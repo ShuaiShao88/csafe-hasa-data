@@ -1,0 +1,116 @@
+{
+  "video_id": "7526778865952279839",
+  "folder": "177_7526778865952279839.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 8536,
+    "completion_tokens": 806,
+    "total_tokens": 9342
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a large-scale, active construction site with multiple cranes, workers, and structural demolition, consistent with real-world construction activity."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible on different levels of the structure and on the ground, easily exceeding six individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a fixed, third-person perspective, showing the entire structure and surrounding area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an open sky, with no indication of an indoor setting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale and design of the building under construction suggest a commercial project, not residential or industrial."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "demolition_renovation"
+      ],
+      "evidence": "The structure is in the core/shell phase, but active demolition of a section is also occurring, indicating both phases are present."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are engaged in demolition activities, and crane operators are visible, indicating equipment operation and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Multiple cranes (heavy machinery), scaffolding (access equipment), and demolition tools (power tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at height without visible fall protection, debris is falling, and heavy machinery is operating nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling debris and proximity to heavy machinery represent high-energy hazards capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly adjacent to the collapsing structure and operating machinery, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Guardrails are visible on the structure, and fencing is present on the ground to demarcate the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers at height are not wearing fall arrest harnesses, despite being exposed to falls_from_height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing demolition at height without fall protection, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Workers | Working at height without fall arrest harness | Exposed to falls_from_height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A large commercial construction site undergoing demolition with multiple workers at height, heavy machinery, and visible hazards including falls and falling debris; workers lack fall arrest harnesses despite exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

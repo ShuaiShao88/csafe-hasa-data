@@ -1,0 +1,112 @@
+{
+  "video_id": "7631070215203196168",
+  "folder": "197_7631070215203196168.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 27120,
+    "completion_tokens": 819,
+    "thoughts_tokens": null,
+    "total_tokens": 27939
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers performing tasks on a real job site."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible across different areas of the construction site throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person walking around and filming the workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows workers both outdoors on the paved walkway and indoors performing demolition/renovation work."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building design, layout, and scale suggest a commercial or multi-unit residential development."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ],
+      "evidence": "Workers are seen breaking concrete indoors and working on exterior finishes and paving."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "demolition"
+      ],
+      "evidence": "Workers are performing general labor tasks outdoors and breaking concrete indoors using a demolition hammer."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "An electric demolition hammer/jackhammer is visible and used on the indoor concrete floor."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The indoor worker is chipping concrete with a power tool, creating a hazard of flying debris."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is flying concrete chips from a hand-held demolition hammer."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly operating the demolition hammer on the ground."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible around the active work areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Some workers are wearing hard hats, high-visibility vests, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker operating the demolition hammer is not wearing safety glasses/goggles and has his hard hat off on the floor beside him."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is operating a demolition hammer without eye protection or a hard hat.",
+      "behavior_acts": [
+        "Worker | Operating demolition hammer without eye protection or hard hat | Risk of eye injury from flying concrete debris and head injury"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video shows a walk-through of an active construction site where multiple workers are engaged in outdoor paving and indoor concrete demolition. One worker indoors is observed breaking concrete with a power tool while missing critical PPE, specifically safety glasses and a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

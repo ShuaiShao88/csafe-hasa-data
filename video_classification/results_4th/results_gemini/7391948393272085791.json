@@ -1,0 +1,114 @@
+{
+  "video_id": "7391948393272085791",
+  "folder": "051_7391948393272085791.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 56,
+  "caption": null,
+  "duration": 56,
+  "usage": {
+    "prompt_tokens": 64520,
+    "completion_tokens": 848,
+    "thoughts_tokens": null,
+    "total_tokens": 65368
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a series of staged instructional clips demonstrating correct and incorrect methods for electrical conduit work and installation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to two workers are visible in the scene during the electrical installation segment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by an observer filming the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The video transitions between an indoor workshop, a tight crawlspace, and an indoor residential room."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The drywall, electrical switches, and crawlspace are typical of a residential home construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is shown bending conduit, drilling in a crawlspace, and installing electrical wall switches."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical tasks including conduit bending and wiring wall switches."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a manual conduit bender, tape measure, pencil, rotary hammer drill, and an impact driver."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is exposed to dust and debris while drilling overhead in a crawlspace, and works on electrical wiring."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards involve low-voltage residential electrical wiring and dust exposure from drilling."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the electrical switches and operating the hammer drill overhead."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are active in the immediate work areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker wears a hard hat, safety glasses, gloves, and work boots during the final segment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is shown drilling overhead with a rotary hammer drill in a crawlspace without wearing safety glasses or eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker performs drilling tasks without eye protection, exposing himself to falling debris.",
+      "behavior_acts": [
+        "Worker | Drilling overhead in crawlspace | No eye protection worn while operating power drill, risking eye injury from falling dust and rock chips"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video demonstrates electrical tasks including conduit bending, crawlspace drilling, and switch installation, highlighting unsafe practices (drilling without eye protection) followed by safe practices with full PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

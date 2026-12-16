@@ -1,0 +1,106 @@
+{
+  "video_id": "7633243953080323342",
+  "folder": "034_7633243953080323342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 8157,
+    "completion_tokens": 579,
+    "total_tokens": 8736
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene appears to be a real-life incident captured on camera."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three individuals are visible in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The incident occurs on a sidewalk, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The setting does not clearly indicate a construction sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction activities are visible to determine the phase."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade activities are visible."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No construction equipment or tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A metal structure falls, posing a hazard of being struck."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The falling structure has low potential energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Individuals are close to the falling structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is worn by the individuals."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are applicable as no construction work is visible."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Individuals are in close proximity to a falling hazard.",
+      "behavior_acts": [
+        "Person | Handling falling structure | Risk of being struck"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Individuals react to a falling metal structure on a sidewalk.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "video_id": "7583789190714887437",
+  "folder": "157_7583789190714887437.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 10229,
+    "completion_tokens": 618,
+    "total_tokens": 10847
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a worker performing a task in a construction environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being done inside a building, as indicated by the wooden walls and enclosed space."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential construction site, given the interior framing and electrical setup."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is handling electrical components, which is part of the MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is working with electrical equipment and wiring."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery or tools are visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is exposed to electrical components, which poses a risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical exposure can be high-energy due to potential for severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing based on visible tasks and environment."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be handling equipment carefully.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is performing electrical work indoors, handling components with appropriate PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

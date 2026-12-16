@@ -1,0 +1,107 @@
+{
+  "video_id": "7597302387954437407",
+  "folder": "144_7597302387954437407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 19,
+  "caption": null,
+  "duration": 19,
+  "usage": {
+    "prompt_tokens": 10926,
+    "completion_tokens": 1743,
+    "total_tokens": 12669
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker measuring a wooden floor, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible (first-person perspective, no other workers in frames)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View is from the worker’s perspective, typical of a worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Setting is an enclosed space with wooden floors and walls, indicating indoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wooden flooring and room layout suggest a residential construction or renovation site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "Measuring floors is part of both site preparation (foundation) and finishing phases of construction."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Measuring wooden floors is a task commonly associated with carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A tape measure (hand tool) is visible in multiple frames."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hazards (e.g., falls, machinery, electrical) in the frames."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazards are present, so no energy source to assess."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazards are present, so no proximity to a source to assess."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., guardrails, signage) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker is wearing gloves in multiple frames (visible on hands holding the tape measure)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker in an active work area (measuring) is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is performing a routine measurement task with no visible unsafe acts.",
+      "behavior_acts": [
+        "Worker | Measuring floor | No unsafe acts observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker measures a wooden floor in an indoor residential setting, wearing gloves but no hard hat, with no visible hazards or safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 95,
+  "usage": {
+    "input_tokens": 44257,
+    "output_tokens": 1193,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Workers with matching UEI-branded uniforms performing electrical rough-in tasks, resembling a trade training environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible across frames installing fixtures, framing and wiring panels."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Frequent first-person views of the wearer's tattooed arms and hands manipulating tools and components."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All activity occurs inside a framed interior with overhead ductwork and lighting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large open framed interior with steel studs, ductwork and electrical panels typical of commercial fit-out or training facility."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers installing light fixtures, running cable, wiring receptacles and electrical panels."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Tasks include mounting a ceiling light, wiring outlets, and working in an electrical panel."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Cordless drill in use, fiberglass step ladders visible, and screwdrivers/pliers on the wall."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers handle live-looking panels and wiring, and stand on ladders reaching overhead."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Open electrical panel with breakers and elevated ladder work present potentially lethal energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers directly handle panel components and wiring by hand."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present",
+        "signage_warnings"
+      ],
+      "evidence": "Multiple workers oversee tasks together and a red DANGER/do-not-operate lockout tag is visible on the panel."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers wear white hard hats and clear safety glasses throughout."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers handle wiring and panel components bare-handed near electrical energy."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker handles electrical panel and wiring bare-handed.",
+      "behavior_acts": [
+        "Electrician | working in energized-looking panel bare-handed | possible shock/arc exposure",
+        "Worker | reaching overhead on step ladder | fall risk from elevated position"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Electricians in hard hats and safety glasses perform MEP rough-in inside a framed commercial/training interior—mounting a ceiling light on a ladder, wiring receptacles, and working in an electrical panel with a lockout tag.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

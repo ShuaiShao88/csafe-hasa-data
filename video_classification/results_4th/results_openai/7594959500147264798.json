@@ -1,0 +1,111 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 9670,
+    "completion_tokens": 2108,
+    "total_tokens": 11778
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Chips masonry/plaster with a rotary hammer without visible eye protection | Flying debris and dust can injure eyes",
+        "Worker | Works in an active demolition/installation area without a hard hat | Overhead/loose debris and wall material are present"
+      ],
+      "evidence": "The worker uses a powered chipping tool on brick and plaster while wearing a cap and no visible safety glasses.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint facing the wall and worker's hands.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, dust extraction, warning signage, guardrails, or other listed controls are visible around the wall work.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A rotary hammer/chipping tool, trowels, a hammer, and a level are used during the wall-box installation.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Chipping the masonry creates flying debris and dust while the worker is close to the wall opening and protruding metal pins.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main hazards are hand-held power-tool debris, dust, and sharp protrusions rather than mobile machinery or major fall/electrical energy.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An indoor worker opens and cleans a masonry wall chase, then fits a gray recessed electrical-style box into the opening. The worker applies mortar or patching compound around the box using hand tools after the powered chipping work.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows removal of wall material followed by installation and patching around an electrical box.",
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker in the active work area has no hard hat, and the worker chips masonry without visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears protective gloves during most of the tool use and box placement.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face area are close to the chipping point, flying debris, dust, and protruding metal pins.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The frames show an interior masonry wall installation, but the building type is not identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task involves wall chasing and fitting a recessed electrical-style box with mortar patching.",
+      "labels": [
+        "electrician",
+        "demolition",
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows real hands, tools, dust, masonry, and installation steps in a physical work area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is performed inside a room against an interior wall and concrete ceiling.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "One worker is clearly visible and an additional assisting hand appears during box positioning.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

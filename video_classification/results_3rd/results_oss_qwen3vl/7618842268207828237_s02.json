@@ -1,0 +1,109 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 732,
+    "total_tokens": 5217
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Overhead security-style footage showing a worker and ladder in a driveway, consistent with real-world work activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at the base of the ladder in the frames where content is clear."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a fixed, elevated third-person perspective, not a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set on a paved driveway with a vehicle and vegetation, clearly outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential driveway with a personal vehicle and house-like surroundings."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is using a ladder near a house, suggesting finishing or maintenance work rather than heavy construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general tasks with a ladder, consistent with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A Louisville ladder (access equipment) is present; a tool or object is being handled by the worker (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "The worker is near a ladder, creating exposure to falls from height; debris on the ground creates slip/trip hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The ladder and ground-level debris pose low-energy hazards (non-lethal if uncontrolled)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly beside the ladder and near ground debris, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; housekeeping is poor due to debris."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is clearly visible on the worker in the frames provided."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Worker is in an active work area without a hard hat; footwear appears to be casual sneakers, not work boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is near a ladder and debris without required PPE, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | standing near ladder and debris without hard hat or boots | exposed to fall and slip hazards"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker in a residential driveway performs tasks near a ladder and debris without PPE, exhibiting unsafe behavior with low-energy hazards and no controls visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

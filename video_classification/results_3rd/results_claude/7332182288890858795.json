@@ -1,0 +1,120 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "input_tokens": 51637,
+    "output_tokens": 1289,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "All frames are 3D-rendered characters and environments, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Most scenes show a single worker, with a rescuer appearing in one sequence."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of workers and machinery throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "Scenes span an indoor factory, an outdoor crane yard, and a confined tank interior."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Factory robot arms, cranes, and tank/vessel work indicate industrial settings."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "mep_fit_out"
+      ],
+      "evidence": "Machinery operation, tank entry, and crane lifting suggest energization and installation tasks."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers operate robots, enter tanks, and ride crane baskets."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Robotic arms, overhead cranes, and a crane man-basket are shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between",
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "struck_by_object"
+      ],
+      "evidence": "A robot arm strikes a worker, a tank contains gas, and a worker falls from a crane basket."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Moving robotic arms, suspended loads, falls from height, and toxic atmosphere can kill."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the robot swing zone and inside the confined tank."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow tape, factory floor markings, and the crane basket guardrail are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Workers wear hard hats, hi-vis coveralls, and gloves in several scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker in crane basket exposed to fall has no visible harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers stand within moving robot reach, enter a gassed tank, and ride a crane basket."
+    },
+    "behavior_acts": [
+      "Worker | standing inside robot arm swing radius | struck/caught by moving machinery",
+      "Worker | entering confined tank via ladder | exposure to hazardous atmosphere, collapse",
+      "Worker | riding crane man-basket without harness | fall from height"
+    ],
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety training montage showing multiple industrial accidents: a worker struck by a robot arm, a fall in a flooded pit, a confined-space tank collapse, and a fall from a crane man-basket.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

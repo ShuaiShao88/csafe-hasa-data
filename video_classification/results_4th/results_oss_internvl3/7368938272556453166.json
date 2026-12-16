@@ -1,0 +1,108 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 15409,
+    "completion_tokens": 544,
+    "total_tokens": 15953
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows animated characters and unrealistic physics."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible on the platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing the workers from outside."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene includes both indoor and outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a commercial structure."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are cleaning windows, a finishing task."
+    },
+    "trade": {
+      "labels": [
+        "painter"
+      ],
+      "evidence": "Workers are cleaning windows, similar to painting tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Workers are on a suspended platform."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are at height without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly exposed to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or harnesses."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Workers wear hard hats and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are at height without fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are at risk of falling without proper harnesses.",
+      "behavior_acts": [
+        "Worker | Not wearing fall harness | Risk of falling"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Workers on a suspended platform cleaning windows without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

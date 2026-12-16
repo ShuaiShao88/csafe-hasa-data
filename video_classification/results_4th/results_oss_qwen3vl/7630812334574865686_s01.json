@@ -1,0 +1,111 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 775,
+    "total_tokens": 5710
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers performing manual labor with concrete and bricks in an uncontrolled outdoor setting, consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are clearly visible working together in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person angle, capturing the workers and environment from a fixed external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with open sky, dirt ground, and distant trees visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale and materials (brick walls, small concrete mixer) suggest a small-scale residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are laying bricks and mixing mortar, indicating structural wall construction during the core shell phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are actively mixing and applying concrete/mortar to lay bricks, which is the primary task of masons."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Workers use trowels (hand tools) and a concrete mixer (heavy machinery) is visible in the background."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are manually lifting and mixing heavy concrete; a concrete mixer (machinery) is nearby."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The concrete mixer and manual handling pose low to moderate risk; no high-energy sources like electricity or falls from height are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling concrete and working within arm’s reach of the concrete mixer."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing gloves and sturdy boots; one worker wears a blue head covering (not a hard hat)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "No worker is wearing a hard hat; no hi-vis vest is worn despite proximity to machinery (concrete mixer)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are manually handling heavy concrete without proper PPE (hard hat, vest) and using awkward postures.",
+      "behavior_acts": [
+        "Worker | manually mixing heavy concrete with bent posture | ergonomic strain risk",
+        "Worker | working near concrete mixer without hard hat or vest | exposure to struck-by and proximity hazards"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two masons manually mixing and applying concrete outdoors on a residential build, with unsafe behavior including missing PPE and ergonomic strain, near a concrete mixer with no controls present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "video_id": "7450580975668546862",
+  "folder": "030_7450580975668546862.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 14341,
+    "completion_tokens": 3196,
+    "total_tokens": 17537
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker near robotic arm | stands within the robot operating area | struck-by or caught-in hazard from moving machinery",
+        "worker in trench/excavation | hammers or chips material | no visible eye protection for flying fragments",
+        "worker at blue industrial machine | leans/reaches into machinery | caught-in/pinch-point hazard"
+      ],
+      "evidence": "The animation shows workers close to a robotic arm, chipping material in an excavation, and leaning into industrial machinery.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are viewed from an external third-person perspective rather than from a worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some scenes show railings or fenced/organized areas around work zones and stored materials.",
+      "labels": [
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "Visible equipment includes an industrial robotic arm, large blue machinery, and a hand hammer/tool.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are shown inside machinery reach zones, near pinch points, and striking/chipping material.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Industrial robotic and machine pinch-point hazards could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is an animated construction/industrial safety sequence with multiple scenes, including an indoor factory-like area with a robotic arm and machinery and an outdoor excavation/trench area. Workers wear some PPE but are shown near moving machinery and using hand tools in hazardous ways.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows chipping/demolition-like work in an excavation and energized machinery operation in an industrial setting.",
+      "labels": [
+        "demolition_renovation",
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker chips material without visible eye protection, and some workers near machinery do not appear to wear hi-vis vests.",
+      "labels": [
+        "vest",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Animated workers are clearly wearing hard hats, hi-vis vests in some scenes, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within reach of the robotic arm and directly at machine pinch-point areas.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Most scenes occur in an animated industrial facility with manufacturing or robotic equipment.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "Tasks include operating or working around industrial machinery and hammering/chipping material.",
+      "labels": [
+        "equipment_operator",
+        "demolition",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, machinery, and environments are rendered as a computer animation.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes an indoor factory/workshop and an outdoor trench-like excavation area.",
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most, two workers are visible together in the same scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

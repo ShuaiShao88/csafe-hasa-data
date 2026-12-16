@@ -1,0 +1,106 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 6729,
+    "completion_tokens": 2145,
+    "total_tokens": 8874
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "First worker | walks through an obstructed scaffold passage | pipe/debris on the walking surface creates a same-level trip hazard",
+        "Two workers | team-carry a long ladder through the passage"
+      ],
+      "evidence": "An animated worker trips and falls while walking over a pipe or debris on the ground, followed by a safer two-person carry demonstration.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is shown from an external third-person viewpoint facing the scaffold and building facade.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A warning sign is mounted on the scaffold and the later demonstration shows the walking route cleared for the ladder carry.",
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ]
+    },
+    "equip": {
+      "evidence": "Scaffolding and a ladder-like access item are visible around the work area.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker trips on a pipe or debris lying across the walking path at ground level.",
+      "labels": [
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main hazard is a same-level trip/fall rather than mobile equipment, electricity, or work at height.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a 3D animated construction-safety scene at a scaffolded building exterior. It shows one worker tripping on an obstructed walkway, then illustrates a safer condition with two hard-hatted workers carrying a long ladder through the area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The unfinished building facade and scaffolding suggest shell-stage construction activity.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers wear hard hats and boots, and no deterministic missing-PPE rule is triggered by the shown task.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The workers are clearly wearing yellow hard hats, and the first worker has work boots visible in the close-up.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker steps directly into the obstructed path and contacts the trip hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scaffolded unfinished building exterior appears to be a generic building-construction setting.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The tasks shown are general site walking/material carrying rather than a specialized trade task.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers and construction site are computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The scaffold, materials, and building exterior are shown in an open outdoor setting.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The maximum number of workers visible at once is two during the ladder-carry segment.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

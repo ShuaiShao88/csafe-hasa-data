@@ -1,0 +1,110 @@
+{
+  "video_id": "7647975410717773057",
+  "folder": "098_7647975410717773057.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 53,
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 56573,
+    "completion_tokens": 630,
+    "total_tokens": 57203
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real demolition site with an excavator in action."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition site is outdoors and appears to be an unfinished site."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The demolition site appears to be a residential area."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows a demolition process."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The worker is performing demolition tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The excavator is a heavy machinery, and the worker may be using power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is near the excavator and may be at risk of being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the excavator."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs, and a supervisor or other worker is present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be behaving safely.",
+      "behavior_acts": [
+        "Worker | operating excavator | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker operates an excavator for demolition while wearing proper PPE and following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

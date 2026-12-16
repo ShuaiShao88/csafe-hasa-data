@@ -1,0 +1,110 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 9324,
+    "completion_tokens": 2181,
+    "total_tokens": 11505
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | work and walk on elevated roof areas without visible fall arrest or continuous edge protection | fall-from-height exposure",
+        "Workers | walk among loose roof tiles, debris, and exposed roof framing | slip/trip and fall-through risk",
+        "Workers | work in active roof area wearing caps/sneakers and no hard hats or harnesses | missing required PPE"
+      ],
+      "evidence": "Multiple workers stand and move on a roof with loose tiles, debris, and unprotected edges without visible fall protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person handheld viewpoint showing workers on the roof.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, harness tie-offs, warning signs, barriers, or organized storage are visible around the active roof work.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers use hand tools such as a long pry/rake tool while removing roofing materials.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed on an elevated roof with loose tiles, debris, and open/exposed roof framing.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the roof height could realistically cause severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Several workers are on a residential roof during roof tile removal or repair work. The roof surface has piles of tiles, broken debris, exposed framing, and nearby unprotected edges.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Roof tiles and decking are being removed or exposed during repair work.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in the active roof area lack hard hats and harnesses, some wear sneakers, and at least one handles rough roofing debris without clear gloves.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one worker appears to be wearing work boots while on the roof, but no hard hats, vests, or harnesses are visible.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are standing within the fall hazard zone on the elevated roof and near unprotected edges/open framing.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is occurring on the roof of a house-like building in a residential neighborhood.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is removing and repairing roof tiles and roof decking.",
+      "labels": [
+        "roofer",
+        "demolition"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real workers on an actual roof worksite rather than animation or a simulated scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All work is shown outside on a rooftop under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to four workers are visible on the roof across the frames.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7590893364506103095",
+  "folder": "099_7590893364506103095.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 48,
+  "caption": null,
+  "duration": 48,
+  "usage": {
+    "prompt_tokens": 24286,
+    "completion_tokens": 734,
+    "total_tokens": 25020
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual electrical tasks on-site with tools and materials, not staged or animated."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building with exposed ceiling framing and ductwork."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building under construction with metal stud framing and MEP infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring and conduit, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wires, using pliers and a drill, consistent with electrician tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A red cordless drill (power tool) and pliers (hand tool) are clearly visible and in use."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling live or potentially live electrical wires, creating exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work poses a high-energy hazard capable of causing severe injury or death if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical wires and components, placing him in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE such as a hard hat, vest, safety glasses, gloves, or boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is performing electrical work without a hard hat, eye protection, gloves, or appropriate footwear (wearing casual pants and no visible boots)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing electrical work without required PPE and no visible lockout/tagout or safety controls.",
+      "behavior_acts": [
+        "Worker | Handling electrical wires without gloves or eye protection | Exposed to electrical shock and arc flash"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician performs wiring tasks indoors during MEP fit-out without any visible PPE or safety controls, exposing himself to high-energy electrical hazards in close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

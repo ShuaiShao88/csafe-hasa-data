@@ -1,0 +1,108 @@
+{
+  "video_id": "7545676822399159574",
+  "folder": "158_7545676822399159574.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 818,
+    "thoughts_tokens": null,
+    "total_tokens": 9238
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The physics of the falling truck and collapsing concrete structure are highly characteristic of a 3D CGI simulation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated construction workers wearing yellow hard hats and orange vests are visible on different levels of the structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, third-person distance observing the building facade."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors against a clear blue sky with a tower crane visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure is a multi-story concrete high-rise building typical of commercial or high-rise residential construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "A dump truck falls through the floors, causing a catastrophic structural collapse of the building levels."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The simulated workers are standing on the decks observing the scene rather than performing specialized trade tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow dump truck and a tower crane hook are visible in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "The collapsing concrete slabs and falling heavy truck create extreme struck-by and fall hazards for any workers on the decks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapse of multiple concrete building floors and a falling multi-ton vehicle represents massive gravitational kinetic energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Simulated workers are standing directly on the concrete slabs as they collapse and break apart."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no active engineering or administrative controls preventing the structural collapse or protecting the workers in this simulation."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The simulated workers are depicted wearing yellow hard hats and high-visibility orange safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are standing near open, collapsing edges at height without any fall arrest harnesses or active guardrails."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly adjacent to a collapsing structure and falling heavy vehicle instead of evacuating.",
+      "behavior_acts": [
+        "Workers | Standing on collapsing concrete decks | Exposed to fatal falls and falling debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A 3D physics simulation depicting a catastrophic structural failure where a large dump truck falls through multiple concrete floors of a high-rise building under construction, causing them to collapse while simulated workers stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

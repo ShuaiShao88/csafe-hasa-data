@@ -1,0 +1,109 @@
+{
+  "video_id": "7641401606906416397",
+  "folder": "004_7641401606906416397.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 36782,
+    "completion_tokens": 1298,
+    "total_tokens": 38080
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing construction tasks (framing, using tools) in a real construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible performing work throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the worker’s actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Construction scenes are inside a building under construction; some scenes are in a car (outdoor)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wooden framing and structure typical of a residential house under construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Worker installing wooden structural elements, indicating early construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker performing framing tasks (installing beams, using nail guns) typical of carpentry."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Visible power nail gun and hammer being used for construction tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker elevated above ground (on ladder/structure) without fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft could result in severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is inside the zone where a fall hazard could reach them (no guardrails)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible fall protection measures (guardrails, harnesses) in construction scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Red gloves and work boots are clearly worn by the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "No hard hat is visible on the worker in active construction areas."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing tasks with fall hazard exposure without proper protection.",
+      "behavior_acts": [
+        "Worker | working at height without fall protection | no harness or guardrails"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker performing framing tasks in a residential building, with additional scenes of the worker in a car and other locations.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7647662123429973261",
+  "folder": "138_7647662123429973261.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1771,
+    "total_tokens": 6763
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a construction site with machinery and workers, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum of two workers visible at once across the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open site with dirt and gravel, no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large construction site with heavy equipment and rebar, typical of heavy civil projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Site has rebar and a loader, indicating foundation preparation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers handling rebar, typical of laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A loader (heavy machinery) is visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near the loader, creating exposure to machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Loader is a high-energy source that could realistically cause harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the loader, inside the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are wearing hard hats, vests, or other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers in an active work area with proximity to machinery lack hard hats and high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near heavy machinery without required PPE.",
+      "behavior_acts": [
+        "Worker | walking near heavy machinery | no hard hat or high-visibility vest"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with a loader and workers near it, lacking proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

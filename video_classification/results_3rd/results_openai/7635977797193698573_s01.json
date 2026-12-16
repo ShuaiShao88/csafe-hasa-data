@@ -1,0 +1,105 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 1584,
+    "total_tokens": 6756
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in jeans | stands near wet concrete wearing sneakers | inappropriate footwear and wet floor create slip/chemical exposure risk"
+      ],
+      "evidence": "A worker in white sneakers stands beside wet concrete and slurry on the floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is shot from an outside third-person view focused on the concrete test setup.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other visible controls are shown around the wet work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers use a concrete test cone/mold and small hand implements, with no powered equipment visible.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Wet concrete and slurry are spread on the floor while workers stand close to it.",
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are wet walking surfaces and caustic wet concrete rather than high-energy machinery or falls.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows workers performing a concrete consistency or slump/flow test indoors by filling a cone with wet concrete and lifting the mold. Wet concrete spreads over a board and the surrounding floor while workers stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task involves fresh concrete testing, but the actual construction phase is not clearly shown.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker near wet concrete is clearly wearing sneakers rather than protective work boots.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "One worker clearly wears protective gloves while handling the concrete mold, and another worker appears to wear work boots.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers' hands and feet are immediately next to the wet concrete and slurry.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The indoor concrete test setup does not clearly indicate residential, commercial, industrial, or infrastructure work.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is handling and testing wet concrete.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows real people physically performing a concrete test with actual wet concrete.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is shown on an indoor floor with surrounding interior space visible.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple workers' hands and legs are visible at the same time around the test setup.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

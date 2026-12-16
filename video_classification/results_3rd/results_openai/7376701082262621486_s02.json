@@ -1,0 +1,108 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 2589,
+    "total_tokens": 7415
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Equipment operator | drives a tracked skid steer over a narrow makeshift ramp while it becomes unstable | rollover/crush hazard",
+        "Nearby workers | stand close to the moving and tipping skid steer | struck-by/crush hazard"
+      ],
+      "evidence": "The skid steer is driven onto an unstable ramp and rolls while people are standing close by.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The footage is shot from outside the workers and equipment rather than from a worn first-person camera.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The skid steer has a protective operator cage, but no barriers or exclusion zone are visible around the ramp.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked skid steer is being operated on the worksite.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to a moving skid steer that tips over, creating struck-by and crush exposure.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A moving skid steer rollover is a high-energy source capable of crushing or maiming workers.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A man in PPE appears at an outdoor construction or equipment yard, followed by a tracked skid steer being driven along a makeshift ramp/loading path. The machine becomes unstable and rolls onto its side while several people stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The frames show equipment movement/loading but no clear construction project phase is identifiable.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Several people near the moving skid steer lack visible hard hats and hi-vis vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The person in the opening frame clearly wears a yellow hard hat and orange hi-vis vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Nearby workers stand within a few feet of the skid steer and its rollover path.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site appears to be a yard with equipment and buildings, but the project sector is not identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is operation of a tracked skid steer.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The skid-steer incident appears to be real outdoor footage rather than animation or a controlled simulation.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs outside in an open yard area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The frames show the skid steer operator and multiple nearby people at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

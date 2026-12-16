@@ -1,0 +1,125 @@
+{
+  "video_id": "7643277596666400033",
+  "folder": "135_7643277596666400033.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 14341,
+    "completion_tokens": 2835,
+    "total_tokens": 17176
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Several roof/framing workers | walk or work on open rafters and elevated roof edges | fall exposure without consistent guardrails or visible fall-arrest harnesses",
+        "Workers setting timber frames | stand close to suspended truss/beam loads from a crane | struck-by and caught-between exposure",
+        "Multiple workers | drill, nail, or cut wood without clearly visible eye protection | eye injury exposure from flying debris",
+        "Workers | handle rough lumber and sharp roofing materials bare-handed in several shots | hand injury exposure"
+      ],
+      "evidence": "Workers are repeatedly shown on elevated framing and near crane-suspended roof members with limited visible fall protection or PPE.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most views are third-person handheld or drone shots rather than a worker-worn perspective.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some scenes show scaffold platforms with guardrails along roof edges, though not all elevated work areas are protected.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows a crane/boom, scaffolds and ladders, circular saws/drills/nailers, and hammers.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to heights, crane-suspended framing, pinch points, heavy material handling, and nearby machinery.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Falls from roof height and crane-suspended timber frames could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A montage shows residential-style construction work including roof framing, timber installation, cutting, drilling, nailing, drywall handling, and roofing/slate work. Workers use ladders, scaffolds, power tools, and crane-assisted lifting while working at height and around open framing.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work includes structural timber/roof framing and later roof covering or interior board installation.",
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Many active work-area workers lack hard hats, hi-vis near crane operations, eye protection during tool use, gloves while handling rough materials, and harnesses at unguarded heights.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some workers clearly wear boots, gloves, eye protection, and high-visibility clothing.",
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand directly beside suspended timber frames, open roof edges, and active cutting or fastening tools.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Most scenes show house framing, roofing, yards, and residential buildings.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "Tasks include carpentry/framing, roofing/slate work, material assistance, and drywall or interior board handling.",
+      "labels": [
+        "carpenter",
+        "roofer",
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be real workers performing construction tasks on actual job sites.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "Most scenes are outdoors on roofs or framing, with one interior room scene installing a board.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least one wide site view shows numerous workers on the ground and structure at the same time.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

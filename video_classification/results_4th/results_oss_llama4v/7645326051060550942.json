@@ -1,0 +1,110 @@
+{
+  "video_id": "7645326051060550942",
+  "folder": "014_7645326051060550942.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 11825,
+    "completion_tokens": 610,
+    "total_tokens": 12435
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show a real work environment with a worker in a hard hat and safety gear."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The video shows an indoor work environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The work environment and equipment suggest an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The video appears to show work on the core or shell of a building."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is working with electrical equipment."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The worker is using power tools and is near heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is near machinery and working with electrical equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical equipment poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the electrical equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs and a supervisor present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing the required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols.",
+      "behavior_acts": [
+        "Worker | performing task | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker in an industrial setting is performing a task near electrical equipment while wearing proper safety gear.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

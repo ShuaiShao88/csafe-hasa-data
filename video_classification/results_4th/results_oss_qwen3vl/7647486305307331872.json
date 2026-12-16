@@ -1,0 +1,112 @@
+{
+  "video_id": "7647486305307331872",
+  "folder": "200_7647486305307331872.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 791,
+    "total_tokens": 7977
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, real-time equipment failure and worker reactions on a dusty, active construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three distinct workers are visible walking near the crane during the incident."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire scene without any first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is under open sky with dirt ground, piles of rebar, and no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scale of rebar, heavy crane, and open dirt site suggest large-scale civil work, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of bulk rebar and heavy lifting equipment indicates early-phase foundation or structural work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are observing and moving around heavy machinery, consistent with laborer/helper roles; operator is implied by crane use."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow crane is central; no power tools visible, but workers may be carrying hand tools (not clearly seen)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near a crane lifting heavy rebar; the load swings and drops, creating risk of being struck."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended rebar bundle is heavy and falling from height, capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the potential swing and drop zone of the suspended rebar load."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; workers are freely walking near active lifting zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visibly wearing hard hats, vests, gloves, or safety glasses; footwear is unclear but appears casual."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Workers are near heavy machinery without hard hats or hi-vis vests; no eye protection; footwear appears to be sneakers or sandals."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing in the path of a swinging, heavy suspended load without PPE or safety zone awareness.",
+      "behavior_acts": [
+        "Workers | Standing under and near suspended rebar load | Risk of being struck by falling object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A crane lifts a bundle of rebar that swings and drops near workers who are not wearing PPE and are standing in the hazard zone, indicating unsafe behavior and high risk.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

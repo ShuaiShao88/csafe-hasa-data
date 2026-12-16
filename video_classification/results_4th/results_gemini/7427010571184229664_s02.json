@@ -1,0 +1,110 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 771,
+    "thoughts_tokens": null,
+    "total_tokens": 5891
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D computer-generated animation demonstrating a workplace accident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two animated characters visible: one forklift operator and one pedestrian worker."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint observing the scene."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set inside an industrial warehouse or factory building."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a manufacturing plant or paper mill warehouse with large rolls of material."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The animation depicts warehouse/factory operations rather than a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is operating a forklift while the other is a floor worker handling materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A forklift is used to transport large rolls of material."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is struck and crushed by a large roll of material falling from the forklift tines."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy roll of material and the moving forklift carry high kinetic energy capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The pedestrian worker stands directly in front of the moving forklift and under the raised load."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, designated walkways, or administrative controls are visible to separate the pedestrian from the machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Both animated characters are wearing blue hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The pedestrian worker is in close proximity to mobile machinery but is not wearing a high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The pedestrian worker stands directly in the path of a moving forklift carrying an unsecured load.",
+      "behavior_acts": [
+        "Pedestrian worker | Standing in the path of a moving forklift carrying an unsecured load | Exposed to being struck and crushed by falling materials"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation demonstrating a severe industrial accident where a pedestrian worker is crushed by a large roll of material falling from a forklift.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

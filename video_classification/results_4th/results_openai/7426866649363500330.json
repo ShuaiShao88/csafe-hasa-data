@@ -1,0 +1,105 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4307,
+    "completion_tokens": 1001,
+    "total_tokens": 5308
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works and bends over on an elevated sloped roof with loose broken tiles | no visible fall protection or edge protection"
+      ],
+      "evidence": "The worker is standing and moving on a sloped roof covered with loose tile debris near roof edges.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking at the worker on the roof.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signage, or other protective controls are visible around the roof work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "No machinery, access equipment, or clearly used tools are visible in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to a fall from the roof and to slipping or tripping on loose broken tiles and debris.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated roof could realistically cause severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is on an outdoor residential roof with broken clay tiles and debris scattered across the surface. He appears to be doing roof maintenance or repair work while standing and bending on the sloped roof without visible edge protection or fall arrest.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task involves repair or removal work on an existing roof surface.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active roof work area without a hard hat or visible fall arrest harness, and there is no guardrail at the edge.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker appears to be wearing sturdy work boots, but no other PPE is clearly visible.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated sloped roof within the fall hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The roof and surrounding buildings appear to be residential houses.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is work on roof tiles and roof surface materials.",
+      "labels": [
+        "roofer"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent real footage of a worker on an actual roof rather than an animation or staged training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside on a roof under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

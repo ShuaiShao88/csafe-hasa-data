@@ -1,0 +1,106 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 1832,
+    "total_tokens": 5668
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First frame shows a worker climbing a ladder in an outdoor setting, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "First frame clearly shows one worker climbing the ladder; second frame is too dark to assess."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "High-angle view of the ladder and worker, not first-person (egocentric) or unclear."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Concrete ground, plants, and a car in the background indicate an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "House, driveway, and residential vehicle suggest a residential construction setting."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear construction phase (e.g., site preparation, finishes) is identifiable from the frames."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker climbing a ladder without specific trade tasks (e.g., carpentry, electrical) visible."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Ladder is present, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is on a ladder, exposing them to a fall hazard from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the ladder, inside the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE items (hard hat, vest, etc.) are clearly worn by the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker climbing a ladder (falls_from_height hazard) without a visible hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker climbing a ladder without a hard hat, an unsafe act.",
+      "behavior_acts": [
+        "WORKER | CLIMBING LADDER | NO HARD HAT"
+      ]
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A worker climbs a ladder outdoors in a residential area, with no visible PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

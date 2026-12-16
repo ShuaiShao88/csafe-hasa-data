@@ -1,0 +1,104 @@
+{
+  "video_id": "7646950948383853855",
+  "folder": "058_7646950948383853855.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 7898,
+    "completion_tokens": 553,
+    "total_tokens": 8451
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a construction site with a deck being built."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the deck and surrounding area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The deck is outdoors with grass and a yard visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The deck is attached to a residential house."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Deck construction appears to be in the foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Deck construction involves carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The deck is elevated, posing a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "No high-energy sources like machinery or electricity are visible."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "No workers are near the deck's edge."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Guardrails are present on the deck."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "No unsafe behavior observed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Residential deck construction with guardrails, no visible workers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

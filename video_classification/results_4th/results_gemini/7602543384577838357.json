@@ -1,0 +1,109 @@
+{
+  "video_id": "7602543384577838357",
+  "folder": "103_7602543384577838357.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 40320,
+    "completion_tokens": 816,
+    "thoughts_tokens": null,
+    "total_tokens": 41136
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction site footage with active crane operations and workers on the ground."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers wearing high-visibility vests and hard hats are visible near the base of the building."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, captured from a vehicle driving past the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction activities, crane lift, and workers are located outdoors along a public street."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction involves a multi-story high-rise commercial or residential apartment building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building's structural shell is complete, and active crane lifts are carrying materials to upper levels."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A tower crane operator is lifting materials, and ground laborers are managing the site and traffic."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tower crane is actively lifting a load over the street and building."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A heavy load is suspended and transported directly over a public road and pedestrian area."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended load is lifted high in the air by a tower crane, posing a fatal gravity hazard if dropped."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The load is suspended directly above active public traffic lanes and near ground workers."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Temporary perimeter fencing is set up along the sidewalk of the construction site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers on the ground are clearly wearing hard hats and high-visibility safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible workers are violating PPE requirements based on their active roles and exposures."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A heavy load is being rigged and swung directly over an open public roadway with active traffic.",
+      "behavior_acts": [
+        "CRANE OPERATOR | Lifting a heavy load directly over active public traffic lanes | Unsafe because a rigging failure would drop the load onto vehicles"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video captures a tower crane lifting a heavy load high above a public street next to a high-rise construction site. Ground workers in high-visibility vests are visible near the site entrance, but traffic continues to flow directly underneath the suspended load, presenting a severe struck-by hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

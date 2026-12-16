@@ -1,0 +1,106 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 7882,
+    "completion_tokens": 1963,
+    "total_tokens": 9845
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized graphics and animated elements (e.g., exclamation marks) indicate a simulated environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker in black clothing is visible in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to observe the scene from an external perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor setting with a building in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large tanker truck and industrial setting are visible."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase activities are visible."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear trade task is being performed by the worker."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large tanker truck is present, which is classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is near a large tanker truck, creating exposure to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Tanker truck is a high-energy source that could realistically cause harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is near the tanker truck, within the zone of potential energy reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., barriers, signage) are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clearly worn PPE (hard hat, vest, etc.) is visible on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker near heavy machinery without a high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is near heavy machinery without required high-visibility vest.",
+      "behavior_acts": [
+        "Worker | Standing near heavy machinery | No high-visibility vest"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated scene of a worker near a large tanker truck in an outdoor industrial area, with hazards from proximity to machinery and missing high-visibility vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

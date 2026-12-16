@@ -1,0 +1,108 @@
+{
+  "video_id": "7269066702229474603",
+  "folder": "164_7269066702229474603.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 53,
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 16445,
+    "completion_tokens": 619,
+    "total_tokens": 17064
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The setting appears to be an active construction site with visible framing and tools."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The construction is taking place inside a building with wooden framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The framing and setup suggest a residential construction environment."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is handling electrical wiring, indicating MEP fit-out, and the framing is visible, suggesting early construction phases."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical cables and installing fixtures."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses hand tools like a hammer and is handling electrical cables."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling electrical wiring, which poses an exposure risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is electrical exposure, which is considered low energy in this context."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical cables, indicating close proximity to the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat or eye protection while handling electrical work."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing necessary PPE like a hard hat and safety glasses.",
+      "behavior_acts": [
+        "Worker | Handling electrical cables | Without proper eye protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is installing electrical wiring in a residential construction site without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

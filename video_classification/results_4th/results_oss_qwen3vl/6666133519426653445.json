@@ -1,0 +1,111 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 686,
+    "total_tokens": 7872
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Mannequin suspended on safety harness while workers observe, suggesting a fall protection demonstration."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four workers visible on the slab at once: one handling the mannequin, three observing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a fixed or handheld camera, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Snow on the slab, open sky, and distant buildings confirm outdoor setting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story concrete structure with rebar and formwork typical of commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete slabs and columns being formed, indicating structural frame construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers observing and managing equipment; one appears to be a safety trainer (other)."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Fall arrest system (access equipment) and ropes/tools visible on the slab."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Mannequin suspended mid-air over open floor, simulating a fall from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from multi-story height poses high risk of death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Mannequin is suspended directly over the open floor, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "supervision_present"
+      ],
+      "evidence": "Temporary guardrails visible at slab edge; multiple workers observing the demonstration."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "All visible workers wear hard hats and vests; mannequin is in a harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No exposed workers without required PPE; mannequin is not a real worker."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Demonstration is controlled with safety equipment and supervision; no unsafe acts observed.",
+      "behavior_acts": [
+        "Workers | Observe mannequin fall test | Training scenario"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Training demonstration of fall protection using a mannequin suspended over an open floor, with workers observing safely from a guarded slab edge.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7526778865952279839",
+  "folder": "177_7526778865952279839.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 6037,
+    "completion_tokens": 1615,
+    "total_tokens": 7652
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on elevated deck | remain on structure during active collapse and falling debris | exposed to struck-by, caught/crush, and fall hazards"
+      ],
+      "evidence": "Several workers are standing on high platforms while concrete and scaffolding collapse around them with dust and debris falling.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a distant third-person view of the construction site.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible around the elevated platforms, but no other clear controls are shown.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Multiple tower/mobile cranes and scaffold-like elevated access platforms are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed on elevated platforms as structural elements and debris collapse near cranes.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The collapsing multi-story concrete structure and crane activity could realistically cause fatal or severe injuries.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A multi-story concrete building frame is shown at an active construction site with several cranes around it. Workers are on elevated platforms as part of the structure collapses, producing heavy debris and dust.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene shows an unfinished structural frame with columns, rebar, and elevated decks.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers near crane activity and collapse hazards do not appear to be wearing high-visibility vests.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Hard hats and high-visibility clothing are visible on several workers, especially at ground level.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are on and immediately beside the collapsing structure within the debris and crane hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site appears to be a large building construction project with tower cranes and a concrete frame.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible work involves structural concrete framing and crane-supported construction activities.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live-action construction activity with real cranes, workers, and a structural collapse.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The construction activity takes place outside in an open-air building site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible across the elevated decks and ground area at the same time.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 649,
+    "total_tokens": 3884
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a worker performing a task in a construction environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting appears to be an indoor construction site."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The environment suggests a large-scale indoor construction, likely commercial."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is cutting a wall, which is typical in core and shell construction phases."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using a saw on a concrete wall."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power saw."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is cutting through a wall, which can produce dust and debris."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is from dust and debris, not high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly operating the power tool on the wall."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat or eye protection while using a power tool."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing necessary PPE while operating a power tool.",
+      "behavior_acts": [
+        "Worker | Operating power tool without hard hat and eye protection | Risk of head injury and eye damage"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is using a power saw on a concrete wall indoors without proper PPE, posing safety risks.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

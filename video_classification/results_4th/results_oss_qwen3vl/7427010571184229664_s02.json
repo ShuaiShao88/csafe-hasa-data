@@ -1,0 +1,109 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3585,
+    "completion_tokens": 762,
+    "total_tokens": 4347
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows stylized, non-photorealistic 3D characters and objects with uniform textures and lighting, typical of a safety training animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker character is visible in both frames, interacting with a large roll."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing a third-person view of the worker and forklift."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set inside a warehouse with a roof, steel trusses, and concrete floor."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a large warehouse with industrial equipment and materials, consistent with industrial sector work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is handling large rolls (possibly insulation or material for installation), suggesting fit-out phase work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is manually handling large materials, consistent with laborer/helper tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A forklift (heavy_machinery) is present; the worker uses no power tools, but manual handling implies hand tools or none."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is dangerously close to a forklift moving a large roll, risking being struck or caught."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The forklift and large roll represent kinetic energy capable of serious injury or death if contact occurs."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly beside the moving forklift and roll, well within the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a blue hard hat and a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing required PPE for proximity to machinery; no other PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is manually pushing a large roll while a forklift is operating nearby, creating a high-risk situation.",
+      "behavior_acts": [
+        "Worker | manually pushing large roll near operating forklift | risk of being struck or caught between moving equipment and load"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training clip showing one worker in an industrial warehouse manually handling a large roll near an operating forklift, creating a high-energy struck-by hazard with no controls and unsafe behavior, despite wearing hard hat and vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

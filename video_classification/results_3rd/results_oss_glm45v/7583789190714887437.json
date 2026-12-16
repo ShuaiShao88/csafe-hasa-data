@@ -1,0 +1,107 @@
+{
+  "video_id": "7583789190714887437",
+  "folder": "157_7583789190714887437.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 19442,
+    "completion_tokens": 1699,
+    "total_tokens": 21141
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "A worker is performing a task in a construction setting with visible mechanical and electrical equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible working throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to view the worker from the side, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a structure with walls and mechanical equipment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Indoor setting with mechanical equipment typical of commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is working on a mechanical system, which is part of MEP (mechanical, electrical, plumbing) fit-out."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is handling a mechanical component, likely related to HVAC or plumbing systems."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using tools to install or adjust a metal component."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is working near an electrical panel with exposed wires."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panel with exposed wires poses a high risk of severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is working directly next to the electrical panel, within the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing red safety glasses and black gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active work area near electrical equipment and has no hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working near electrical equipment without wearing a hard hat.",
+      "behavior_acts": [
+        "WORKER | WORKING NEAR ELECTRICAL PANEL | MISSING HARD HAT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker installs or repairs a mechanical component near an electrical panel in an indoor commercial setting, wearing safety glasses and gloves but missing a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

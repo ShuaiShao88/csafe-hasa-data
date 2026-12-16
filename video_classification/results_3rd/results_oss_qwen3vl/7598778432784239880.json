@@ -1,0 +1,109 @@
+{
+  "video_id": "7598778432784239880",
+  "folder": "045_7598778432784239880.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 17086,
+    "completion_tokens": 741,
+    "total_tokens": 17827
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "A supervisor is addressing a group of workers in a structured huddle on a construction site, consistent with a safety briefing or training session."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "More than six workers are visible standing together in a group throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, showing the entire group and background, not from a first-person viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors on an open construction site with dirt ground and no enclosing walls or roof."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The background features large steel structures and cranes typical of an industrial plant or processing facility under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The visible steel framework and cranes indicate the project is in the structural or core shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are gathered for a briefing; no specific trade task is being performed, suggesting general laborers or unspecified roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large cranes are visible in the background, qualifying as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are standing near large cranes, which constitute a proximity hazard even if not actively operating near them."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of large cranes and steel structures represents a high-energy hazard source capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are standing on the ground at a distance from the cranes and steel structures, not in the immediate operational zone."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A supervisor is actively addressing the crew, indicating supervision is present during this safety huddle."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are appropriately equipped for the environment; no PPE is missing based on the coded hazards."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are standing attentively during a safety briefing, which is a safe and compliant behavior.",
+      "behavior_acts": [
+        "Supervisor | Conducting safety briefing | Ensures crew awareness"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A supervisor conducts a safety briefing with a large crew on an industrial construction site; workers are properly equipped and standing at a safe distance from heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7597302387954437407",
+  "folder": "144_7597302387954437407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 19,
+  "caption": null,
+  "duration": 19,
+  "usage": {
+    "prompt_tokens": 21995,
+    "completion_tokens": 633,
+    "total_tokens": 22628
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real work footage showing a person working on a floor."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera appears to be worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being done indoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work appears to be done in a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The work being done appears to be related to finishing work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker appears to be a laborer or helper."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using power tools and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object"
+      ],
+      "evidence": "There is a risk of slipping or tripping on the floor, and the worker is handling tools that could potentially strike them."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The tools being used do not appear to have high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker appears to be at a safe distance from the tools and materials."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The workspace appears to be organized and clean."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker does not appear to be wearing any personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, gloves, or boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be behaving safely.",
+      "behavior_acts": [
+        "Worker | handling tool | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker using tools on a floor in a residential setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

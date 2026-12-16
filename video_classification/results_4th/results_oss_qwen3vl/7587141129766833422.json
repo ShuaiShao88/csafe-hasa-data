@@ -1,0 +1,108 @@
+{
+  "video_id": "7587141129766833422",
+  "folder": "046_7587141129766833422.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 745,
+    "total_tokens": 7030
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Split-screen shows a man reacting to the work below, suggesting a planned or edited clip rather than raw work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible performing tasks simultaneously on the floor framing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above and to the side, showing a third-person view of the workers and the space."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a building with walls, ceiling, and finished flooring visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale, wood framing, and interior layout are consistent with a single-family home under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing floor joists, which is part of the structural framing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Workers are assembling wood framing, a core carpentry task."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A red cordless drill is being used (power tool), and a hammer is visible in the worker’s hand (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are bent over in awkward postures while installing joists, indicating ergonomic strain."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is ergonomic strain from manual handling; no high-energy sources like electricity, falls, or heavy machinery are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the framing materials and tools, placing them in close proximity to the ergonomic hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, or machine guarding are present to mitigate the ergonomic hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Both workers are wearing sturdy work boots; no other PPE is clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered: no heights, no machinery, no eye hazards, no gloves needed for handling wood, and no fall arrest required."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing standard framing tasks without obvious unsafe acts.",
+      "behavior_acts": [
+        "Worker in pink shirt | using cordless drill on joist | safe act",
+        "Worker in cap | hammering joist | safe act"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two carpenters are installing floor joists indoors in a residential build; the work is physically demanding but no acute safety hazards are present, and no PPE is missing for the tasks shown.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

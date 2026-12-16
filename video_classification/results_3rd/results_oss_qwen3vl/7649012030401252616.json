@@ -1,0 +1,109 @@
+{
+  "video_id": "7649012030401252616",
+  "folder": "189_7649012030401252616.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 8088,
+    "completion_tokens": 776,
+    "total_tokens": 8864
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The video is heavily blurred, making it impossible to determine if this is real work footage, staged, or promotional content."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple figures are visible throughout the clip, with at least 3-5 individuals appearing simultaneously in some frames, though details are obscured."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary or panning in third-person view, not worn by a worker, indicating an allocentric perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, with open sky, power lines, and dirt ground visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Background buildings with signage (e.g., 'Pepsi') suggest a commercial area, not residential or heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Debris, partially demolished structures, and temporary fencing suggest demolition or renovation activity."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers appear to be moving around and observing; no clear trade-specific tools or tasks are visible, suggesting laborer or undefined roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A yellow excavator arm is visible in the background, and workers appear to be carrying or handling small items, suggesting hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are near heavy machinery (excavator), and the ground is uneven with debris, creating slip/trip hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery and potential for moving parts or vehicle movement constitutes high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the operational zone of heavy machinery, indicating close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Temporary metal barriers and signs (partially visible) are present, indicating some attempt at hazard control."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "At least one worker is wearing a high-visibility vest and a hard hat, visible in multiple frames despite blurring."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear evidence of missing PPE; workers visible are wearing hard hats and vests, and no high-risk tasks requiring other PPE are observed."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "Blurring prevents clear observation of specific actions; no overtly unsafe acts can be confirmed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "An outdoor commercial demolition site with multiple workers near heavy machinery and debris; some PPE and controls are present, but blurring limits confidence in specific behaviors and exposures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

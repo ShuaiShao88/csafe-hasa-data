@@ -1,0 +1,107 @@
+{
+  "video_id": "7639866510705462536",
+  "folder": "183_7639866510705462536.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 9038,
+    "completion_tokens": 1634,
+    "total_tokens": 10672
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "camera wearer | handles tangled wire/root debris bare-handed beside the boring rod | rough or sharp material can cut or snag the hand"
+      ],
+      "evidence": "A bare hand picks up tangled debris at the dirty drill head/rod connection while standing next to the boring equipment.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's own perspective with their arms, boots, and shadow visible.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Traffic cones and a barrel are set around the street work area, but no other controls are clearly shown.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A yellow drilling/boring machine and support truck are visible at the roadside work area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are standing close to a boring rig, drill rod, couplings, and tangled debris at ground level.",
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The drilling rig and long metal rod are high-energy machinery that could seriously injure a nearby worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor utility or roadway construction crew working around a horizontal boring/drilling rig at a residential street edge. The camera wearer inspects and removes debris tangled around the drill head or rod while other workers stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work appears to involve installing or servicing underground utility infrastructure from the street edge.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The camera wearer handles tangled rough debris with a bare hand, triggering the glove-missing rule.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "High-visibility sleeves, work boots, and at least one gloved hand are visible on workers in the scene.",
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's feet and bare hand are within arm's reach of the drill rod and machinery connection.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The activity is roadside underground utility boring rather than building construction.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve operating/working around boring equipment and clearing debris by hand.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active roadside work operation with real workers, equipment, cones, and debris.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire clip takes place outside on a street and curbside area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The camera wearer plus at least two other workers' legs/boots are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

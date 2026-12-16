@@ -1,0 +1,122 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 10910,
+    "completion_tokens": 976,
+    "total_tokens": 11886
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple scenes show workers performing varied tasks in different real-world settings (outdoor utility work, indoor electrical panels, kitchen installation) with natural lighting and unpolished camera work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple frames show 2-3 workers simultaneously visible in outdoor scenes; indoor scenes show one worker at a time, but the total number across the clip exceeds one."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, showing workers from an external viewpoint; no first-person perspective is evident."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The clip includes outdoor scenes (utility pole, trench work) and indoor scenes (electrical panel, bathroom, kitchen)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Indoor scenes show a bathroom and kitchen with residential fixtures; outdoor scenes appear to be at a single-family home or small building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Workers are installing electrical panels and fixtures (mep_fit_out) and working on kitchen cabinets and bathroom tile (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are handling electrical conduits, panels, and meters (electrician); others are digging and moving materials (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A backhoe bucket is visible (heavy_machinery); ladders are used (access_equipment); power drills and hand tools are seen in use."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are near live electrical panels and conduits (exposure_to_electricity); working on ladders (falls_from_height); near heavy machinery (proximity_to_machinery); and lifting/carrying materials (manual_handling_ergonomic)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Exposure to live electrical panels and proximity to heavy machinery constitute high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling electrical conduits and standing next to heavy machinery, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Orange traffic cones are visible (signage_warnings); guardrails are implied by ladder use near edges; machinery appears to have guards in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing hard hats, high-visibility vests, gloves, and work boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers handling electrical panels and working on ladders are not wearing safety glasses or fall arrest harnesses, triggering the IF-rules for these items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing high-risk tasks (electrical work, ladder work) without required PPE (safety glasses, fall harness).",
+      "behavior_acts": [
+        "Worker | Working on electrical panel without safety glasses | Exposure to electrical hazard requires eye protection",
+        "Worker | Standing on ladder without fall arrest harness | Fall from height hazard requires fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A compilation of real residential construction scenes showing electricians and laborers performing MEP fit-out and finishing tasks, with multiple high-energy hazards and missing PPE, indicating unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7589402143593860407",
+  "folder": "102_7589402143593860407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 15396,
+    "completion_tokens": 2040,
+    "total_tokens": 17436
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Two men working with a large wall panel in an indoor setting, consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible: one in blue shorts handling the panel, another in red shirt and patterned shorts assisting."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the workers and the wall panel, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Enclosed space with walls, ceiling, and concrete floor, typical of an indoor construction site."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Indoor space likely a house or apartment under renovation, consistent with residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Handling large structural wall panels, a key task in the core structural phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers moving a large, heavy wall panel, a task typical of laborers assisting with structural work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible tools, machinery, or equipment; workers use only their hands to move the panel."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Large, heavy wall panel that could fall and strike workers; manual lifting of a heavy object posing ergonomic risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy wall panel could cause serious injury (e.g., crushing) if it falls, meeting high-energy criteria."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the wall panel, within the zone where it could fall and strike them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, or other safety controls visible to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are shirtless, wearing shorts and sandals; no hard hats, vests, safety glasses, gloves, or harnesses are visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "No hard hats (required for active work areas); no gloves (handling rough material); wearing sandals (inappropriate footwear for construction)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handling a heavy, unstable wall panel without required PPE and improper footwear, creating multiple safety risks.",
+      "behavior_acts": [
+        "Worker | Handling heavy wall panel | No PPE (hard hat, gloves, boots) and improper footwear (sandals)"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers handling a large, heavy wall panel indoors without proper PPE, posing struck-by and manual handling hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

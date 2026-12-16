@@ -1,0 +1,114 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 15725,
+    "completion_tokens": 2477,
+    "total_tokens": 18202
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker in purple | climbs over/onto an elevated guarded area | bypasses fall protection and enters a hazardous elevated zone"
+      ],
+      "evidence": "An animated worker climbs onto an elevated structure just before a fire/explosion fills the area with smoke.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is shown from third-person views following multiple workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails, chain-link/mesh barriers, and warning signs are visible around the work areas.",
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows industrial equipment, elevated ladders/platforms, and workers handling a hose or long timber by hand.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to an elevated platform, explosion/fire smoke, and manual handling of long timber in a confined industrial area.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The fire/explosion and elevated fall exposure could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a CGI safety-style sequence in an industrial or underground work setting. Workers in helmets move through elevated platforms and a confined, mesh-lined area after an explosion/fire and smoke event, with later scenes showing workers carrying material and assisting an injured person.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip appears to depict an incident and response rather than a clear construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The elevated exposed worker is not shown wearing a fall-arrest harness while climbing onto an unprotected elevated area.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are visibly wearing helmets or hard hats, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are shown inside the area reached by the explosion, smoke, and elevated fall hazard.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting contains industrial vessels, metal platforms, and an underground mine-like work area.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "Workers are mainly carrying materials, inspecting, and assisting others rather than performing a clearly identifiable listed trade.",
+      "labels": [
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers and environment are computer-generated animation rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The scenes occur inside industrial and underground enclosed spaces.",
+      "labels": [
+        "indoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible at the same time in the scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

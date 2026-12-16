@@ -1,0 +1,103 @@
+{
+  "video_id": "7640189981692087565",
+  "folder": "061_7640189981692087565.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 17416,
+    "completion_tokens": 2319,
+    "total_tokens": 19735
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with equipment (crane, scaffolding) and a multi-story building under construction."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with no indoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction, typical of commercial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Building structure and scaffolding indicate core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Crane operation is visible, indicating equipment operator trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Crane (heavy_machinery) and suspended scaffolding platform (access_equipment) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Falling scaffolding platform (struck_by_object) and crane (proximity_to_machinery) present hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane and suspended load can realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so proximity to hazard sources (falling platform, crane) cannot be determined."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Chain-link fencing and signage on barriers are visible around the site."
+    },
+    "ppe_present": {
+      "labels": [],
+      "evidence": "No workers are visible, so no PPE can be observed."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "No workers are visible, so no PPE missing can be determined."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so worker behavior cannot be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site with a crane lifting a scaffolding platform that tilts and falls, hitting barriers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "unclear",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

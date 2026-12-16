@@ -1,0 +1,108 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 11265,
+    "completion_tokens": 563,
+    "total_tokens": 11828
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction work being performed."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The worker is seen both outside near a house and inside a structure."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is being done on a residential building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical work is being performed, fitting out the building."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical components and wiring."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker uses a power drill."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling live electrical wiring."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy exposure."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE is worn by the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is exposed to electrical hazards without a hard hat or eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is handling electrical work without proper PPE.",
+      "behavior_acts": [
+        "Worker | Handling live wires | Without safety glasses or hard hat"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker performs electrical work indoors and outdoors without proper PPE, exposing themselves to electrical hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

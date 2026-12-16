@@ -1,0 +1,111 @@
+{
+  "video_id": "7608327120326085901",
+  "folder": "090_7608327120326085901.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 35536,
+    "completion_tokens": 785,
+    "total_tokens": 36321
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The video alternates between a worker performing tasks and sitting in an interview-style setting, suggesting an educational or training purpose rather than real-time work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the video, performing tasks or speaking to the camera."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from various third-person angles, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All work activities occur inside a building under construction, with visible framing, drywall, and electrical panels."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting includes interior rooms with doors, outlets, and residential-style framing, consistent with a home construction project."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is installing electrical wiring and outlets, and later working with finished walls and doors, indicating MEP fit-out and finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wires, testing outlets, and working on breaker panels, which are tasks specific to an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill and a voltage tester (power tools) and also handles hand tools like pliers and wire strippers."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is testing live electrical outlets and working near exposed wiring, indicating exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working with live electrical circuits poses a high-energy hazard capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components and testing outlets, placing them within the zone of potential electrical hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, or machine guarding is present during the electrical work shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is consistently wearing a hard hat, safety glasses, gloves, and work boots throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE for the tasks shown; no PPE is missing based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker follows safety protocols by wearing appropriate PPE and using tools correctly while working with electricity.",
+      "behavior_acts": [
+        "Worker | Testing electrical outlet with voltage tester | Safe procedure for verifying circuit status"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single electrician performs safe, PPE-compliant electrical installation and testing in a residential construction setting, captured in a training-style video with interview segments.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

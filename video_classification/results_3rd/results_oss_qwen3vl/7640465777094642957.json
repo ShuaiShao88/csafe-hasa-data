@@ -1,0 +1,121 @@
+{
+  "video_id": "7640465777094642957",
+  "folder": "043_7640465777094642957.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 35536,
+    "completion_tokens": 875,
+    "total_tokens": 36411
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments with unrealistic physics and movements, indicating it is a simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are visible in different scenes, with up to three shown together at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera consistently shows a third-person perspective, observing the workers and environment from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both an outdoor construction site with scaffolding and an indoor industrial facility with machinery."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The indoor scenes depict a factory or warehouse setting with large machinery and storage racks, typical of industrial work."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video shows scaffolding on a building (core shell), workers handling materials indoors (fit-out), and final assembly or inspection (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown performing general tasks like moving materials and operating machinery, fitting the laborer/helper role; some roles are ambiguous."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A crane and large vehicle are visible (heavy machinery), scaffolding is present (access equipment), and workers handle materials manually (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are on scaffolding (falls), a falling object nearly hits a worker (struck by object), workers are near moving machinery (proximity), and one is caught between materials (caught in between)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling object and proximity to heavy machinery represent high-energy hazards that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly under falling objects and next to operating machinery, indicating they are within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Warning signs are visible, guardrails are on scaffolding, and machinery has protective barriers in some scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are shown wearing hard hats, high-visibility vests, gloves, and work boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE for the tasks and hazards shown; no missing items are evident."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in unsafe positions, such as standing under falling objects and being caught between materials.",
+      "behavior_acts": [
+        "Worker | standing under falling object | exposed to struck-by hazard",
+        "Worker | caught between moving materials | exposed to caught-in-between hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety training video showing workers in industrial and construction settings engaging in unsafe behaviors, including exposure to falling objects, machinery, and being caught between materials, with appropriate PPE worn but controls sometimes insufficient.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

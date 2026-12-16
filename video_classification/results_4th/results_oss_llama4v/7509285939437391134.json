@@ -1,0 +1,115 @@
+{
+  "video_id": "7509285939437391134",
+  "folder": "146_7509285939437391134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 29114,
+    "completion_tokens": 762,
+    "total_tokens": 29876
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation of a construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The scene is set outdoors with a construction site in the background, and the workers are in a relatively contained area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, such as a bridge or highway."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The scene shows workers preparing the site, with a focus on safety and equipment."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is operating a forklift, while the other is assisting or directing."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A forklift is prominently featured, and there are other construction equipment and tools in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are near the forklift and construction materials, posing a risk of being struck by objects or machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The forklift and construction equipment pose a high-energy hazard to the workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the forklift and construction materials."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are safety signs and markings visible, and the workers appear to be following safety protocols."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and vests, which are clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers are not wearing safety glasses or goggles, despite being near hazardous equipment."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols and communicating with each other.",
+      "behavior_acts": [
+        "Worker 1 | operating forklift | safely",
+        "Worker 2 | directing Worker 1 | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a 3D animation of two workers on a construction site, operating a forklift and directing each other, with a focus on safety protocols and equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

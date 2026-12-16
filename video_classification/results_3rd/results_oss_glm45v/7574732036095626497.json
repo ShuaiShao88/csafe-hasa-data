@@ -1,0 +1,113 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 81,
+  "caption": null,
+  "duration": 81,
+  "usage": {
+    "prompt_tokens": 49498,
+    "completion_tokens": 1711,
+    "total_tokens": 51209
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction workers performing various tasks with power tools in real work environments"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum of 2-3 workers visible at any given time throughout the video"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing workers and their activities from a distance"
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include both indoor construction sites with concrete walls and outdoor locations with natural light and greenery"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work appears to be focused on home or small building renovations and demolition rather than large-scale industrial projects"
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ],
+      "evidence": "Video shows cutting, demolition, and renovation activities typical of these construction phases"
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "demolition",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing concrete cutting, tile removal, and general demolition tasks"
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Various power tools including circular saws, grinders, and cutting equipment are prominently featured"
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are exposed to flying debris from cutting operations and harmful dust in the air"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Power tools and cutting operations present significant risk of serious injury"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are operating tools in immediate proximity to the hazard source (cutting blades, flying debris)"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or proper signage in most scenes"
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "hard_hat"
+      ],
+      "evidence": "Some workers are wearing gloves and at least one worker is seen wearing a hard hat in certain scenes"
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Multiple workers are cutting and grinding without visible eye protection"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing hazardous tasks without proper safety equipment and in unsafe positions",
+      "behavior_acts": [
+        "WORKER | USING POWER TOOLS WITHOUT EYE PROTECTION | cutting concrete and tile without safety glasses or goggles",
+        "WORKER | OPERATING EQUIPMENT IN UNSAFE POSITION | working in precarious positions near edges and drop-offs"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Compilation of construction workers performing demolition and cutting tasks in various settings, with multiple instances of unsafe practices including lack of proper PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

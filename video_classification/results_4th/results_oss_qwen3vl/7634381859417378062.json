@@ -1,0 +1,115 @@
+{
+  "video_id": "7634381859417378062",
+  "folder": "026_7634381859417378062.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 41,
+  "caption": null,
+  "duration": 41,
+  "usage": {
+    "prompt_tokens": 21136,
+    "completion_tokens": 832,
+    "total_tokens": 21968
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers in full PPE on an active construction site with heavy machinery and formwork, suggesting authentic work activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are clearly visible at the same time; no more than three are ever seen simultaneously."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is first-person, with the operator’s gloved hand and arm occasionally entering the frame."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is under open sky with dirt ground and no indoor structures visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the concrete foundation and surrounding site layout suggest a commercial building project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are installing or inspecting concrete formwork for a foundation, indicating early-phase construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are handling formwork and equipment; one appears to be supervising or inspecting, fitting 'other' for non-specific trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A yellow excavator is visible (heavy_machinery), a red ladder is propped against formwork (access_equipment), and workers carry or use small tools (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near an unguarded concrete edge (falls_from_height) and a large excavator is operating nearby (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fall from height and proximity to heavy machinery constitute high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within arm’s reach of the unguarded concrete edge and near the excavator’s operational zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, or barriers are visible around the edge or machinery; no supervision or housekeeping controls are evident."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Both workers wear hard hats, high-vis vests, gloves, and work boots; one wears a full-body harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed exposures (falls, machinery) is worn; no deterministic missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are standing and observing; no unsafe acts like climbing, rushing, or ignoring hazards are visible.",
+      "behavior_acts": [
+        "Worker 1 | Standing near formwork | No unsafe act observed",
+        "Worker 2 | Wearing harness near edge | Appropriate PPE for fall risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers in full PPE are on an outdoor commercial construction site during foundation work, near an unguarded edge and heavy machinery, with no visible safety controls; behavior appears safe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

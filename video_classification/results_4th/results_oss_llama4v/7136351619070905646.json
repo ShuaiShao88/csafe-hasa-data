@@ -1,0 +1,111 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 11825,
+    "completion_tokens": 618,
+    "total_tokens": 12443
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation or simulation."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing the entire setup."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The scene is set outdoors, but the environment is somewhat unclear due to blurring."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The equipment and setting suggest an industrial context."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The phase of construction is not clearly identifiable."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade or task being performed is not clear."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "none"
+      ],
+      "evidence": "The video shows a large industrial vehicle and hose, suggesting heavy machinery and potentially power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The video shows a large industrial hose and vehicle, which could pose hazards if not handled properly."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The industrial vehicle and hose suggest a high-energy source."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is at a safe distance from the source of hazard."
+    },
+    "controls": {
+      "labels": [
+        "none",
+        "unclear"
+      ],
+      "evidence": "There are no clear controls or safety measures visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible in the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "It is unclear if PPE is missing due to lack of visible workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "There are no unsafe behaviors observed.",
+      "behavior_acts": [
+        "No worker is shown performing any tasks."
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows an industrial vehicle and hose in an outdoor setting with no workers present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

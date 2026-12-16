@@ -1,0 +1,112 @@
+{
+  "video_id": "7526778865952279839",
+  "folder": "177_7526778865952279839.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 6037,
+    "completion_tokens": 1924,
+    "total_tokens": 7961
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on upper deck | stand/work on elevated platform during structural collapse | exposed to falls and falling debris",
+        "Ground workers | remain near base of collapsing structure | exposed to falling debris and dust from collapse"
+      ],
+      "evidence": "Workers are visible on elevated decks and at ground level while parts of the structure collapse with dust and debris.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint looking at the structure and cranes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible around several elevated work platforms, but no other clear controls are shown.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Multiple tower/mobile cranes and elevated scaffold/platform areas are visible around the structure.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to elevation, collapsing/falling debris, dust, and nearby cranes during the structural failure.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The collapsing multi-story concrete/steel structure and cranes represent potentially fatal high-energy sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor multi-story structural construction area with cranes and workers on elevated platforms is shown. A portion of the structure collapses, producing heavy dust and debris while workers remain nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves an unfinished structural frame, concrete columns, and elevated decks.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to have basic headwear or vests where discernible, and the elevated edges have guardrails, so no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers appear to be wearing hard hats and high-visibility clothing, especially at ground level and on platforms.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are on and beside the collapsing structure within the reach of falling debris and dust.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows a large multi-story building frame under construction rather than a residential or road project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible work centers on concrete structural columns/decks and crane-supported construction activity.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show an actual construction site incident with real workers, cranes, dust, and debris.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worksite is open-air with cranes and sky visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at the same time across the upper decks and ground area.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

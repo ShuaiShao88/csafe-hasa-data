@@ -1,0 +1,107 @@
+{
+  "video_id": "7647975410717773057",
+  "folder": "098_7647975410717773057.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 38516,
+    "completion_tokens": 1461,
+    "total_tokens": 39977
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction activity with heavy machinery (excavator) and a worker performing demolition."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker in high-visibility vest and hard hat visible near the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most of the clip shows a third-person view of the construction site, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outside with trees, houses, and open space."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction involves residential houses (demolition of a house next to another residential structure)."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator is actively demolishing a structure, which is part of demolition/renovation."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The primary work shown is the demolition of a building using heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large excavator (Komatsu) is visible and actively demolishing a structure."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is in close proximity to the operating excavator, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is heavy machinery with high energy potential to cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing near the excavator, within the zone where debris or equipment could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers, fencing, or supervision are clearly shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker has required PPE (hard hat, vest) for proximity to machinery, so no missing items per rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing demolition work while wearing appropriate PPE.",
+      "behavior_acts": [
+        "WORKER | PERFORMING DEMOLITION WORK | WEARING PPE (HARD HAT, VEST)"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site where an excavator is demolishing a house, with one worker in PPE nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

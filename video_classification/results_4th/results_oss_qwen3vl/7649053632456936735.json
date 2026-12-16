@@ -1,0 +1,114 @@
+{
+  "video_id": "7649053632456936735",
+  "folder": "105_7649053632456936735.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 3561,
+    "completion_tokens": 767,
+    "total_tokens": 4328
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Aerial view of active highway construction with workers, traffic, and machinery in real-world conditions."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "More than six workers are visible across multiple lanes directing traffic and working near equipment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The clip is shot from a high, third-person aerial perspective, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on an open highway surrounded by trees and sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Work is occurring on a multi-lane highway, which falls under civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are managing traffic and operating machinery on the roadway, suggesting site prep and possibly utility-related fit-out."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are directing traffic and operating heavy machinery like loaders and dump trucks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Yellow loaders and dump trucks are present; some workers hold stop/slow paddles (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near operating heavy machinery and moving vehicles, creating exposure to being struck."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Mobile heavy machinery and high-speed traffic represent potentially lethal energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the reach zone of moving vehicles and machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Traffic cones, signs, and organized lane closures are visible; materials and equipment are staged neatly."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and sturdy work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers near machinery and traffic are wearing required PPE; no rule triggers for missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are positioned behind cones, using paddles to direct traffic, and maintaining awareness of vehicles.",
+      "behavior_acts": [
+        "Workers | Directing traffic with paddles | Following traffic control plan"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Highway construction crew managing traffic with heavy machinery; workers are properly equipped and following safety controls, with no observed unsafe acts.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

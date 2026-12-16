@@ -1,0 +1,110 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 762,
+    "thoughts_tokens": null,
+    "total_tokens": 11382
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a utility worker performing actual maintenance on overhead power lines."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one utility worker is visible in the bucket of the aerial lift."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person angle looking up at the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors on utility poles against an open sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves electrical utility distribution infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or maintaining electrical utility connections."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling power lines and using insulated tools, characteristic of a lineworker or electrician."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The worker is standing in an aerial lift bucket and using a battery-powered impact wrench."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "The worker is working directly on overhead power lines at an elevated height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The overhead power lines carry high-voltage electricity, and the worker is elevated high off the ground."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly touching and working on the electrical lines."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls or administrative warnings are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a yellow hard hat and heavy insulated electrical safety gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is using a power tool to tighten or loosen components on the line without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a power tool on overhead lines without wearing safety glasses.",
+      "behavior_acts": [
+        "Worker | Operating power impact wrench on overhead lines | No safety glasses worn while using power tools"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrical utility worker in an aerial lift bucket uses a battery-powered impact wrench to work on overhead power lines while wearing a hard hat and insulated gloves, but lacking safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

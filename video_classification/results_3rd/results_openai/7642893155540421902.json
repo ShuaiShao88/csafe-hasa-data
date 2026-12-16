@@ -1,0 +1,112 @@
+{
+  "video_id": "7642893155540421902",
+  "folder": "128_7642893155540421902.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 15107,
+    "completion_tokens": 2120,
+    "total_tokens": 17227
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Camera worker | Installs overhead electrical conduit and box using drill and hand tools while wearing gloves",
+        "Workers below | Stand in active work area wearing hard hats and hi-vis vests"
+      ],
+      "evidence": "The visible work activity is conduit installation with PPE worn, and no clearly unsafe act is shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's own hands and feet while handling tools and conduit.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, shoring, or other listed controls are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill, level, tape/hand tools, conduit materials, and a ladder/access equipment are visible.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated near the ceiling, handling overhead conduit and tools with floor clutter and workers below.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible exposure is an elevated worker near the ceiling where a fall could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker installs electrical conduit and junction boxes inside an unfinished commercial space. Other workers in hard hats and hi-vis vests are visible below while conduit, tools, boxes, and a ladder are present in the work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows electrical conduit and box installation during interior build-out.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers wear required PPE for the coded conditions, and missing eye or fall protection cannot be determined from the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Gloves and work boots are visible on the camera worker, and hard hats and hi-vis vests are visible on workers below.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The elevated worker is directly at the fall and overhead-work source, with other workers below the overhead work area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene is an unfinished large interior room with commercial-style overhead systems and conduit installation.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is installing electrical conduit, boxes, and supports.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show real workers performing actual conduit installation on an active jobsite.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs inside an unfinished building interior.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The first-person worker and two other workers are visible in the same scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

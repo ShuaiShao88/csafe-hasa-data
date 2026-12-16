@@ -1,0 +1,109 @@
+{
+  "video_id": "7434934396060273950",
+  "folder": "184_7434934396060273950.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 100,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 773,
+    "total_tokens": 43959
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a worker performing a realistic electrical installation task in an unfinished wooden structure, with no signs of staging or educational graphics."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, performing all tasks."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, with the camera mounted on the worker’s body or head, showing their hands and tools from their point of view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a structure with exposed OSB walls and wooden framing, indicating an indoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a wood-framed structure typical of residential construction, with standard electrical boxes and wiring."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring and boxes, which is characteristic of the MEP fit-out phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wires, connectors, and boxes, which is the primary task of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless drill/driver (power tool) and screwdrivers (hand tools) during the installation."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling exposed copper wires and electrical components, creating a risk of exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involving exposed wires and connections poses a high-energy hazard capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are directly manipulating the exposed wires and electrical box, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, gloves, and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is handling wires and using power tools without wearing safety glasses or goggles, which is required for this type of work."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical work without eye protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Handling exposed wires and using power tools | No eye protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician performs wiring installation indoors in a residential setting, wearing a hard hat and gloves but lacking eye protection, exposing them to high-energy electrical hazards in close proximity with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

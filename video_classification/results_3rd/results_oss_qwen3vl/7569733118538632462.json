@@ -1,0 +1,113 @@
+{
+  "video_id": "7569733118538632462",
+  "folder": "115_7569733118538632462.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 58,
+  "caption": null,
+  "duration": 58,
+  "usage": {
+    "prompt_tokens": 28786,
+    "completion_tokens": 856,
+    "total_tokens": 29642
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a typical active construction site with multiple workers, heavy machinery, and ongoing work, suggesting authentic footage rather than a staged or promotional video."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least four workers are visible: one in the foreground, one behind him, and two more in the background near the excavation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective, capturing the workers and site from a fixed external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an open sky, with dirt, machinery, and a building under construction visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The presence of a large, partially constructed building with metal siding and a fenced perimeter suggests a commercial construction project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are present around an excavation with concrete forms, indicating foundation work is underway."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are engaged in general site tasks near an excavator, suggesting laborer/helper roles, and an excavator is present implying an equipment operator is on site."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow excavator is visible, and workers in the background appear to be using hand tools near the concrete forms."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are near a large excavator, creating proximity hazard, and the dusty, uneven ground and excavation pose environmental exposure risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source capable of causing serious injury if contacted, and the excavation presents a potential collapse hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the operational zone of the excavator and near the edge of the excavation, placing them in close proximity to high-energy sources."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Red warning tape is strung around the excavation area, and a fence is visible along the perimeter, serving as barriers and visual warnings."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are appropriately equipped with required PPE for the visible hazards; no missing items are evident."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are wearing full PPE, standing at a safe distance from the excavation edge, and appear to be engaged in supervised, routine tasks.",
+      "behavior_acts": [
+        "Workers | Standing and observing near excavation | Following safety protocols with PPE and barriers"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An outdoor commercial construction site during foundation phase with a small crew working near an excavator and excavation; all workers are properly equipped with PPE and safety controls are in place, indicating safe behavior and high-energy hazards managed by barriers and supervision.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

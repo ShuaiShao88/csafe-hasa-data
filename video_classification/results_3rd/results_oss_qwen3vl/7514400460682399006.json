@@ -1,0 +1,116 @@
+{
+  "video_id": "7514400460682399006",
+  "folder": "151_7514400460682399006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 35,
+  "caption": null,
+  "duration": 35,
+  "usage": {
+    "prompt_tokens": 18436,
+    "completion_tokens": 833,
+    "total_tokens": 19269
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing coordinated tasks on a large outdoor site with heavy machinery and trench work, consistent with real construction activity."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "At least 6-8 workers are visible across different frames, working in trenches and on the surface simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held or mounted externally, capturing third-person views of the workers and site throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under open sky, with dirt, trenches, and distant hills visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale trenching and conduit installation for utilities, typical of civil infrastructure projects like roads or substations."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are installing underground conduits and preparing the site for foundations, indicating early-phase groundwork."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are installing and securing large electrical conduits, a task performed by electricians and helpers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is visible, ladders are used for access, and workers use hand tools to secure pipes and apply markings."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are in deep trenches (exposure), near an excavator (proximity), and lifting heavy pipes (manual handling)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The trench walls and nearby excavator represent high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench directly beneath the excavator’s operating zone and adjacent to unstable soil walls."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ],
+      "evidence": "Orange safety fencing is visible, materials are organized, and spray paint is used for marking, indicating some controls are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "All visible workers wear hard hats, high-visibility vests, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; workers are appropriately equipped for the tasks shown."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using proper PPE, coordinating tasks, and following site procedures without visible unsafe acts.",
+      "behavior_acts": [
+        "Workers | Installing conduits in trench | Following safe work practices"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A large crew of electricians and laborers is installing underground conduits on a heavy civil infrastructure site. Workers are in trenches near heavy machinery, but all are wearing appropriate PPE and appear to be following safe work practices. The site has some controls like fencing and organized materials.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

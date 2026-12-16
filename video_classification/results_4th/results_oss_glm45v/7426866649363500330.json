@@ -1,0 +1,107 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4414,
+    "completion_tokens": 1655,
+    "total_tokens": 6069
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker on a roof with text indicating a fall, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker on the roof."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air setting on a residential roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family house roof, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Worker handling roof tiles, a final construction phase task."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Worker performing roof tile installation or repair."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker handling roof tiles with hands, no heavy machinery or power tools visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on an elevated roof without fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the roof, near the edge where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls visible on the roof."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker not wearing hard hat, vest, safety glasses, gloves, or fall harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on roof (falls_from_height) without hard hat and no fall harness or guardrail."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker on roof without fall protection, a clear safety violation.",
+      "behavior_acts": [
+        "WORKER | STANDING ON ROOF WITHOUT FALL PROTECTION | NO HARNESS OR GUARDRAILS"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker on a residential roof handling tiles without fall protection, with text indicating a fall incident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

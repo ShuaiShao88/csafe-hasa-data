@@ -1,0 +1,113 @@
+{
+  "video_id": "7524724398935313694",
+  "folder": "089_7524724398935313694.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 875,
+    "total_tokens": 8061
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a large-scale, complex construction operation with multiple workers, cranes, and a massive concrete structure being lifted, consistent with real-world heavy construction."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "At least 8-10 workers are visible across the frames, positioned on the lifted structure, on crane platforms, and on the ground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing a wide, third-person view of the entire operation, not from a worker's perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an overcast sky, with no visible roof or enclosure."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The background shows a multi-story building under construction with a modern, repetitive facade, typical of commercial or residential high-rise development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The work involves lifting a large precast concrete module onto columns, which is a core structural activity during the core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are guiding a massive load being lifted by cranes, indicating roles of equipment operators and laborers assisting with placement."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Two large tower cranes (heavy machinery) are lifting the load, and workers are standing on the structure and crane platforms (access equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are on an elevated, unstable structure (falls_from_height), near massive cranes (proximity_to_machinery), and under a suspended load (struck_by_object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended concrete structure is massive and being lifted by cranes; a failure could cause catastrophic injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly on the suspended structure and on crane platforms, within the zone the load or machinery could impact."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "supervision_present"
+      ],
+      "evidence": "The lifted structure has temporary guardrails, and a worker in a blue jacket appears to be supervising from a crane platform."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and sturdy work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are wearing required PPE for the hazards present; no deterministic missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing on a suspended, tilting structure without fall arrest harnesses, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Workers on suspended structure | Standing on unstable load | No fall arrest harness while exposed to falls_from_height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A large crew is lifting a massive precast concrete module with cranes on a commercial construction site. Workers are exposed to high-energy hazards including falls from height and proximity to heavy machinery, with some unsafe behavior observed as they stand on the suspended load without fall arrest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

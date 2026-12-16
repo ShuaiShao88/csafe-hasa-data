@@ -1,0 +1,112 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3585,
+    "completion_tokens": 803,
+    "total_tokens": 4388
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers performing concrete finishing and roof work in natural outdoor settings with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in each frame; no evidence of multiple workers present simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective in both frames; camera is not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Both scenes show open sky, trees, and natural daylight; no indoor structures visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is being performed on a single-family home with visible siding, windows, and landscaping typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "First frame shows concrete slab work (foundation phase); second frame shows roof edge work (finishes phase)."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "roofer"
+      ],
+      "evidence": "First worker is finishing concrete (mason); second is working on roof edge (roofer)."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker in first frame uses hand trowel; second worker uses hand tool on roof edge — no power tools or heavy machinery visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Second worker is on roof edge (falls_from_height); first worker is near concrete forms which may imply proximity to machinery (e.g., concrete pump or mixer not visible but implied by context)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (roof edge) constitutes high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker on roof is directly at the edge, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, supervision, or machine guarding in either frame."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Second worker wears high-vis vest, gloves, and work boots; first worker’s PPE is obscured but second worker’s is clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on roof has no hard hat and no visible fall arrest harness despite being exposed to falls_from_height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker on roof edge is not using fall protection and is not wearing a hard hat.",
+      "behavior_acts": [
+        "Worker on roof | working at edge without fall arrest harness or hard hat | exposed to falls_from_height with no PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two separate scenes: one worker finishing concrete slab (mason), another on roof edge (roofer) without fall protection or hard hat. High-energy hazard present; unsafe behavior observed. PPE missing for critical exposures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

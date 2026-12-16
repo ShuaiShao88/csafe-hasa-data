@@ -1,0 +1,113 @@
+{
+  "video_id": "7611646651777797394",
+  "folder": "071_7611646651777797394.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 194,
+  "usage": {
+    "prompt_tokens": 26028,
+    "completion_tokens": 633,
+    "total_tokens": 26661
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker in a construction environment performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the tunnel and outdoor scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker and environment from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video transitions between an outdoor grassy area and a confined tunnel environment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting appears to be a tunnel construction site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The scenes suggest early construction phases, such as site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen handling equipment and walking through the site."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a handheld device and there are vehicles in the tunnel."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The ground is uneven and rocky, and the tunnel environment poses potential hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards visible are not high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are not in immediate danger from visible hazards."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ],
+      "evidence": "The site appears organized with barriers and equipment storage."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are wearing hard hats, high-visibility vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible PPE requirements are met."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are seen performing tasks with appropriate safety measures.",
+      "behavior_acts": [
+        "Worker | Using equipment | Monitoring site conditions"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker conducts site inspections in a tunnel and outdoor area, wearing appropriate PPE and following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

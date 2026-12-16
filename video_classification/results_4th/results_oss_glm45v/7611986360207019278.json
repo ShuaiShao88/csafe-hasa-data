@@ -1,0 +1,108 @@
+{
+  "video_id": "7611986360207019278",
+  "folder": "036_7611986360207019278.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 1732,
+    "total_tokens": 10372
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, heavy machinery, and a crane lifting a pipe."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible in the foreground and background throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire construction scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky, dirt ground, and no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Presence of heavy machinery (crane, bulldozer) and large-scale construction materials (pipe) typical of heavy civil projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers positioning a large pipe, common in site preparation for foundations or utilities."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers assisting with positioning a large pipe, typical of laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane and bulldozer are visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near a suspended pipe (risk of being struck) and close to heavy machinery (bulldozer, crane)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large pipe suspended by a crane, which could kill or maim if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing near the suspended pipe, within the area where it could drop."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers in foreground and background are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing hard hats and high-visibility vests, so no missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers positioned close to a suspended load, creating a risk of being struck.",
+      "behavior_acts": [
+        "Worker | Standing near suspended load | Risk of being struck by falling pipe"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers positioning a large pipe lifted by a crane near heavy machinery on an outdoor site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

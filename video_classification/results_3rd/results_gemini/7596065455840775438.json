@@ -1,0 +1,109 @@
+{
+  "video_id": "7596065455840775438",
+  "folder": "117_7596065455840775438.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 26020,
+    "completion_tokens": 805,
+    "thoughts_tokens": null,
+    "total_tokens": 26825
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker actively framing a wooden structure using a hammer and a pneumatic nail gun."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frame throughout the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective, capturing the worker from a close-up angle."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a dark, enclosed building structure, likely residential framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing and OSB subflooring are typical of residential wood-frame construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is performing structural wood framing, which is part of the core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is framing wood studs using a hammer and a nail gun."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a hand hammer and a pneumatic nail gun."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is using a high-velocity pneumatic nail gun close to his hands and feet, creating a risk of accidental discharge or ricochet."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard source is a hand-held pneumatic nail gun and a hammer."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands and feet are directly adjacent to the point of operation of the nail gun."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible engineering or administrative controls in place for this framing task."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing cowboy boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is framing and using a nail gun without a hard hat, safety glasses, or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker uses his foot to hold the wood stud directly in the path of the nail gun while firing it.",
+      "behavior_acts": [
+        "Worker | Holding wood stud with foot while firing nail gun | Risk of nailing foot or accidental discharge"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A carpenter is shown framing a wooden structure indoors. He uses a hammer to position a stud and then secures it with a pneumatic nail gun while holding the wood in place with his cowboy-booted foot, lacking eye protection, gloves, and a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

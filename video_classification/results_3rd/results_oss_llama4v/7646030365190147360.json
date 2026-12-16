@@ -1,0 +1,111 @@
+{
+  "video_id": "7646030365190147360",
+  "folder": "199_7646030365190147360.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 723,
+    "total_tokens": 13565
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with heavy machinery and workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the work area, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors with a dirt road and grassy area in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of heavy machinery like excavators suggests a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site appears to be in the early stages of preparation, with machinery and materials present."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "One worker is operating the excavator, indicating an equipment operator trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is prominently featured in the video."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in proximity to the operating excavator, posing a risk of being struck by it."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source that could cause serious injury if not handled properly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is walking near the excavator, which is a potential hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures in place to mitigate the hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No personal protective equipment (PPE) is visible on the workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are not wearing required PPE such as hard hats, vests, safety glasses, gloves, or boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing proper PPE and are in proximity to hazardous machinery.",
+      "behavior_acts": [
+        "Worker 1 | walking near excavator | potential struck-by hazard",
+        "Worker 2 | operating excavator without visible PPE | increased risk of injury"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with an excavator and two workers, one operating the machine and the other walking nearby, with no visible PPE or safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

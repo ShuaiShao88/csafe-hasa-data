@@ -1,0 +1,116 @@
+{
+  "video_id": "7643277596666400033",
+  "folder": "135_7643277596666400033.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 37938,
+    "completion_tokens": 1281,
+    "total_tokens": 39219
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple scenes showing actual construction workers performing various tasks on building sites"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum of 3-4 workers visible at any given time across different scenes"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most footage shows third-person perspective of workers, with only occasional first-person views"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Scenes include outdoor construction sites and at least one indoor framing scene"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction work appears to be on houses and residential buildings"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "Video shows foundation work, structural framing, and finishing stages of construction"
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "roofer"
+      ],
+      "evidence": "Workers are shown building wooden structures and installing roof components"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Various power tools (circular saws, drills), hand tools (hammers), and heavy machinery (cranes) are visible"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown on elevated structures without full fall protection and near heavy equipment"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working at height and near heavy machinery presents significant risk of serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly within the hazard zone while performing tasks"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No consistent safety controls like guardrails or fall protection systems are visible throughout the video"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are wearing hard hats, safety vests, gloves, and boots in various scenes"
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Multiple workers are shown working at height without visible fall arrest harnesses"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown performing tasks at height without proper fall protection",
+      "behavior_acts": [
+        "WORKER | WORKING AT HEIGHT | WITHOUT FALL PROTECTION"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Compilation of construction safety scenes showing various workers performing tasks on residential building sites, with multiple instances of fall hazards and inconsistent safety practices",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

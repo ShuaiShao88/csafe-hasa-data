@@ -1,0 +1,106 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "input_tokens": 7537,
+    "output_tokens": 1022,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip is a 3D-rendered animated character and truck, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker is unloading coils on the truck bed."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker and truck throughout."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Scene is outdoors on a road with trees in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Heavy steel/paper coils being transported and unloaded suggest industrial material handling."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "This is material transport/unloading, not a clear construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker manually moving coils with a bar on a truck bed."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker uses a red pry/lever bar to move coils."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic",
+        "falls_from_height"
+      ],
+      "evidence": "Worker stands atop a truck bed among heavy coils that could shift, roll, or crush him."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large heavy coils on a raised truck bed pose crushing and fall risks."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly adjacent to and prying on the heavy coils."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other controls visible on the truck bed."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker wears purple gloves while handling the bar."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Worker has no hard hat and wears sandals/flip-flops near heavy loads."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker stands atop the truck bed prying heavy coils while wearing sandals and checking a phone."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated worker in a vest and gloves uses a pry bar to unload large coils from a truck bed while wearing sandals and no hard hat, exposed to crushing and fall hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

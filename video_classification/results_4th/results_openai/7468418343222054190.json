@@ -1,0 +1,103 @@
+{
+  "video_id": "7468418343222054190",
+  "folder": "118_7468418343222054190.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 7248,
+    "completion_tokens": 2366,
+    "total_tokens": 9614
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Camera-wearing worker | stands or climbs on a narrow railing/structural bar | fall-from-height risk because it is not a proper work platform"
+      ],
+      "evidence": "The POV shows the worker's boot and leg positioned on a narrow metal rail with the floor below.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's perspective and includes their own leg and boot.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No effective work platform, fall protection, barriers, or other safety controls are visible for the worker's elevated position.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Only the metal railing/structure is clearly visible, with no identifiable active tool or access equipment in use.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker appears elevated on a narrow rail above the floor, creating a fall exposure.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated railing area could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a close first-person view inside an unfinished interior stair or railing area. A worker appears to be inspecting or working around a metal railing and wall bracket while standing on or climbing along the rail rather than a proper platform.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Finished drywall surfaces and railing/bracket detailing suggest interior finish or fit-out work.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is exposed to a fall hazard and no fall-arrest harness or protective platform is visible.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A work boot is clearly visible on the worker's foot.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated rail that creates the fall exposure.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The interior building type is not clear enough to distinguish residential from commercial work.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task involves metal railing or bracket work, but the exact trade is not fully clear.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real handheld work footage from an actual interior construction area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The scene is inside a building with drywall walls and an interior railing/stair area.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the camera-wearing worker's leg and boot are visible, with no other workers shown.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7648237327617199391_s01",
+  "folder": "161_7648237327617199391_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1818,
+    "total_tokens": 6298
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in red sleeve | handles wet concrete-covered cone with bare hand | skin is exposed to wet cement",
+        "Workers | conduct concrete flow/slump test close to wet concrete on the floor | possible slip or skin-contact exposure"
+      ],
+      "evidence": "A bare hand is on the concrete-covered mold while wet concrete is being discharged onto the ground-level test board.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed by someone standing outside the work area looking at the workers and test setup.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible barriers, warning signs, guardrails, or other formal controls are shown around the testing area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The workers use a bucket and concrete test cone/mold without visible powered equipment or heavy machinery.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Wet concrete is being manually handled and spilled on the walking surface near workers' hands and feet.",
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are wet concrete contact, manual handling, and same-level slip potential rather than high-energy machinery or falls.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "Several people appear to be demonstrating or performing a concrete flow/slump-style test using a cone, bucket, and marked target boards. Wet concrete is poured out onto the surface while workers stand close and handle the mold.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows concrete material testing, but the broader construction phase is not visible.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least one worker appears to wear sneakers or non-protective footwear while standing next to wet concrete testing work.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Gloves are clearly worn by workers handling the blue bucket in the final frame.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers' hands and feet are immediately next to or touching the wet concrete and mold.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "No building type or project context is visible beyond a concrete test setup.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task shown is handling and testing fresh concrete.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The marked target boards and repeated pouring setup make the clip look like a controlled concrete testing demonstration.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The activity takes place on an exterior concrete surface in daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple workers' hands, legs, and shoes are visible around the test setup at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

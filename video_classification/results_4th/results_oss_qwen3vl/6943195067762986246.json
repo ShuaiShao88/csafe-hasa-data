@@ -1,0 +1,111 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 769,
+    "total_tokens": 6604
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment exhibit stylized, non-photorealistic rendering typical of a video game or simulation, not real-world footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view of the action."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is brightly lit with natural light and shows open sky and distant structures, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the structure and the presence of steel decking suggest a commercial building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing decking on a steel frame, which is characteristic of core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is handling wood and using a hammer, consistent with carpentry or general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a hammer, which is a hand tool."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on an elevated steel deck with no visible edge protection, exposing them to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from this height could result in serious injury or death, qualifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the edge of the open deck, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, signage, or supervision are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker has no hard hat and no fall arrest harness despite being exposed to falls from height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks at height without required fall protection or head protection.",
+      "behavior_acts": [
+        "Worker | Working at height without fall arrest harness or guardrails | Exposed to fatal fall risk",
+        "Worker | No hard hat while on active construction site | Risk of head injury from falling objects or impact"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A simulated clip of a single worker on an elevated steel deck installing decking without fall protection or a hard hat, exhibiting unsafe behavior in a commercial core-shell construction phase.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "input_tokens": 17108,
+    "output_tokens": 1200,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Continuous first-person footage of a worker bending and installing conduit on a real jobsite."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The camera-wearer plus at least one other worker on a ladder are visible."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames show first-person view of the wearer's gloved hands and arms."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Work occurs in an outdoor rooftop/courtyard area with brick walls and open sky, and some interior-like spaces."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large brick building with rooftop HVAC units and electrical panels indicates commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is bending and mounting electrical conduit to walls."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Conduit bending, measuring, and mounting to walls is electrical work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Fiberglass step ladders, cordless band saw/impact driver, and hand tools like tape measure and level are used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker stands on a step ladder mounting conduit on an elevated wall/rooftop."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working on a ladder near a rooftop parapet edge presents fall-from-height energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the ladder at height, directly exposed to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, harness, or signage visible around the elevated work."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker on ladder wears hard hat, hi-vis vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Falls_from_height coded, exposed ladder worker has no harness and no guardrail."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker uses cordless saw and works on ladder near parapet without eye/fall protection."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Ladder worker | mounting conduit on ladder near rooftop parapet | no fall protection at height",
+      "Camera-wearer | operating cordless band saw | no visible eye protection while cutting"
+    ],
+    "overall": {
+      "scene_summary": "Electricians measure, bend, cut, and mount metal conduit along brick walls on a commercial rooftop/courtyard, one working from a step ladder near an elevated edge without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4134,
+    "completion_tokens": 2043,
+    "total_tokens": 6177
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | stands/handles an unsecured ladder area without visible head protection | potential struck-by hazard from the ladder or nearby clutter"
+      ],
+      "evidence": "A partially visible person is next to a ladder on the ground/leaning area with no visible hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from an overhead third-person angle rather than from the worker's viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other controls are visible around the ladder area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A ladder is clearly visible outdoors near the worker.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is close to a ladder and scattered cords/objects on the walking surface.",
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards appear to be a portable ladder and ground clutter rather than mobile machinery or energized systems.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An overhead outdoor view shows a person partially visible beside a portable Louisville ladder near a building and ground clutter/cords. The second sampled frame is mostly dark, so the actual task is not clearly shown.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "No specific construction phase or task progression is visible beyond the ladder setup/area.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker appears to be in an active ladder work area without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly visible on the partially shown worker.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is immediately adjacent to the ladder and cluttered walking surface.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The ladder is beside what appears to be a residential exterior/driveway area, but the project context is not fully clear.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The frames do not show a specific trade task being performed.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The image appears to be real overhead footage of a ladder and person, despite decorative overlay elements.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The ladder and worker are outside on a paved surface near a building wall.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one person is partially visible at the lower edge of the frame.",
+      "label": "one_worker"
+    },
+    "your_confidence": "2 - Slightly confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

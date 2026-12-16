@@ -1,0 +1,109 @@
+{
+  "video_id": "7647975410717773057",
+  "folder": "098_7647975410717773057.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 53,
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 26536,
+    "completion_tokens": 726,
+    "total_tokens": 27262
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows an active demolition site with heavy machinery, debris, and a worker in PPE, consistent with real-world construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is consistently visible standing near the fence throughout the clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is first-person, with a hand occasionally entering the frame, indicating a body-worn or handheld camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors, with visible sky, trees, and open ground."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure being demolished is a multi-story house adjacent to another residential building."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The primary activity is the demolition of an existing structure using heavy machinery."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ],
+      "evidence": "The work involves demolition, and a worker is present near the operating excavator, implying equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow Komatsu excavator is actively tearing down the structure."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is standing near the operating excavator, creating exposure to proximity and potential falling debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source capable of causing severe injury or death if it strikes a person or if debris falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing within the potential swing radius and debris fall zone of the excavator."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "A wooden fence separates the worker from the immediate demolition zone, acting as a barrier."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The visible worker is wearing a yellow hard hat and a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing required PPE for proximity to machinery; no other PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing too close to the operating excavator without adequate distance or additional protection.",
+      "behavior_acts": [
+        "Worker | Standing within swing radius of operating excavator | Risk of being struck by machine or falling debris"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in PPE stands too close to an operating excavator during a residential demolition, creating a high-energy hazard with close proximity and inadequate controls beyond a fence.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

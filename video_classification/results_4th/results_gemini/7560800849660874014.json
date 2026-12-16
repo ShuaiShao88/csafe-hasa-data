@@ -1,0 +1,107 @@
+{
+  "video_id": "7560800849660874014",
+  "folder": "009_7560800849660874014.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 744,
+    "thoughts_tokens": null,
+    "total_tokens": 14464
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows highly unnatural physics, floating hoses, and morphing concrete textures characteristic of an AI-generated Sora simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible on the ground near the concrete pumping truck."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a high, static third-person angle overlooking the site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on an open dirt and gravel construction site."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The presence of large concrete formwork walls and scaffolding suggests a commercial or multi-story building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are pouring concrete for structural walls or foundations."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are handling a concrete pump hose to pour concrete, and a concrete pump truck is operating."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large red concrete boom pump truck is actively operating on site."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are standing directly beneath and handling the heavy hose of the active concrete pump boom."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete pump boom and pressurized hose represent a high-energy mechanical hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly holding and standing underneath the active concrete pump hose."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, guardrails, or administrative controls are visible around the concrete pouring zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and high-visibility safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing hard hats and vests; there is no active cutting, grinding, or fall hazard requiring other specific PPE under the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are performing standard concrete pouring operations within the simulated environment.",
+      "behavior_acts": []
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An AI-generated simulation of a construction site where three workers guide a concrete pump hose connected to a red boom truck to pour concrete next to wooden formwork.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

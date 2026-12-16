@@ -1,0 +1,107 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4271,
+    "completion_tokens": 539,
+    "total_tokens": 4810
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction site and machinery in use."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site outdoors with visible equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Heavy machinery and construction materials present."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Machinery involved in site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Operator in machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Skid steer loader in use."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near operating machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery in operation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near the machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker wearing hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Machinery tipping over.",
+      "behavior_acts": [
+        "Operator | tipping machinery | unsafe operation"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site with machinery tipping, workers nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

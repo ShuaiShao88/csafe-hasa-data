@@ -1,0 +1,110 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 38516,
+    "completion_tokens": 2424,
+    "total_tokens": 40940
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows hands-on electrical work, including conduit installation, wiring, and tool use, consistent with real construction footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "The video primarily features one worker (the camera holder) performing tasks, with occasional background figures not clearly interacting."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, showing the camera holder’s hands and view while working."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include an indoor work area with concrete block walls and a view of the outdoor area through an open doorway."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial or industrial building under construction or renovation, with electrical work being performed."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows electrical installations (conduit, boxes, wiring), which are part of the mechanical, electrical, and plumbing (MEP) fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Tasks like installing conduit, electrical boxes, and wiring are typical of an electrician’s work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video includes the use of power tools (e.g., impact wrench) and hand tools (e.g., pliers, screwdrivers) for electrical work."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are handling electrical components and using tools near electrical installations, exposing them to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high energy that can cause serious injury or death if not properly managed."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with electrical sources (e.g., conduit, boxes) while performing tasks."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear safety controls like signage, supervision, or engineering protections are prominently visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots, but no other PPE (e.g., hard hat, vest, safety glasses) is clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, or gloves while handling electrical components, which are required for these tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical work without required PPE, creating safety risks.",
+      "behavior_acts": [
+        "WORKER | NOT WEARING HARD HAT, SAFETY GLASSES, OR GLOVES WHILE HANDLING ELECTRICAL COMPONENTS | EXPOSURE TO ELECTRICITY AND PHYSICAL HAZARDS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An electrician performs electrical installations in a commercial/industrial building, with unsafe practices like missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

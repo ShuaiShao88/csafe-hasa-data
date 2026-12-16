@@ -1,0 +1,111 @@
+{
+  "video_id": "7624568437699824918",
+  "folder": "187_7624568437699824918.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 19,
+  "caption": null,
+  "duration": 19,
+  "usage": {
+    "prompt_tokens": 23820,
+    "completion_tokens": 790,
+    "thoughts_tokens": null,
+    "total_tokens": 24610
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety simulation demonstrating a fall hazard."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker is shown plastering the wall."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed on the exterior facade of a building."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure resembles a multi-story commercial or residential concrete building."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is applying plaster or finish coating to the exterior wall."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using hand trowels to apply plaster to the concrete wall."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker stands on a scaffold platform and uses hand trowels."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker falls from the scaffold platform and lands on overhead power lines below."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from a high scaffold and contact with high-voltage power lines are high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is working directly on the edge of a high scaffold and falls directly onto the power lines."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails on the scaffold, and the safety harness is unhooked from the lifeline."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "gloves"
+      ],
+      "evidence": "The worker wears a red hard hat, a safety harness, and white gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a harness, but it is not connected to the lifeline, which is a behavioral failure rather than missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker detaches their safety harness lanyard from the lifeline while working on an open scaffold.",
+      "behavior_acts": [
+        "Worker | Detaching safety harness lanyard from lifeline | Left unprotected against a fall from height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety simulation showing a worker plastering an exterior wall from an open scaffold. The worker unhooks their safety harness lanyard from the lifeline, loses their balance, falls off the platform, and is electrocuted upon landing on power lines below.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

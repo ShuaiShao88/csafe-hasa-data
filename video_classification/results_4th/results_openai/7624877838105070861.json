@@ -1,0 +1,116 @@
+{
+  "video_id": "7624877838105070861",
+  "folder": "065_7624877838105070861.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 10189,
+    "completion_tokens": 2752,
+    "total_tokens": 12941
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in white coveralls | cuts concrete or reinforcement with a powered saw producing sparks | no clearly visible eye or face protection"
+      ],
+      "evidence": "One worker operates a saw with sparks while other workers rake and finish wet concrete nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a handheld third-person viewpoint showing multiple workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Orange barriers and elevated platform guardrails are visible around parts of the work area.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A concrete pump boom, mixer trucks, a paving/finishing machine, a powered saw, rakes, trowels, and screeds are visible.",
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are in wet concrete and rebar areas near mobile concrete equipment, pump operations, hoses, and saw sparks.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The concrete pump, mixer trucks, moving finishing equipment, and powered saw are high-energy sources capable of serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Nighttime concrete placement and finishing is shown on a large outdoor slab or pavement area. A large crew rakes, screeds, cuts, and finishes concrete while a pump boom, mixer trucks, and finishing equipment operate nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work is concrete placement and slab or pavement preparation/finishing.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Most workers wear hard hats and vests, but the saw operator has no clearly visible eye protection and some white-suited workers lack visible hi-vis near the active equipment area.",
+      "labels": [
+        "vest",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Multiple workers are clearly wearing hard hats, high-visibility vests, gloves, and rubber or work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand and work within the operating zone of the concrete pump, trucks, finishing machine, wet concrete, hoses, and saw sparks.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be a large slab or pavement pour at a warehouse or loading-dock style site.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The tasks shown are concrete placement, raking, screeding, finishing, saw cutting, and operation of concrete equipment.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active nighttime concrete pour with real workers, tools, trucks, and wet concrete.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire work activity is shown outside at night under site lighting.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several frames show more than six workers present on the slab at the same time.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

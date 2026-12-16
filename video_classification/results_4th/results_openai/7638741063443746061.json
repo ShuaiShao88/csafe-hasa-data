@@ -1,0 +1,107 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 6791,
+    "completion_tokens": 2163,
+    "total_tokens": 8954
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Some workers | work inside the framed work area without hard hats | head protection missing in an active work area",
+        "Workers | work around loose cords and tools on the floor | creates a same-level trip exposure"
+      ],
+      "evidence": "Several people are kneeling and working inside framed walls, with some bare-headed workers and cords/tools on the floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking around the room at multiple workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear guardrails, barriers, organized storage system, or other listed safety controls are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers use small hand tools around framed walls, with corded or cordless tools visible on the floor.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are handling wiring near electrical panels and working around loose cords and tools on the floor.",
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible source is electrical wiring/panels that could present serious electrical energy if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An indoor framed-wall mock-up area shows a small group of workers or trainees kneeling and working on rough-in wiring around electrical panels and wall studs. Some workers wear white hard hats while others appear bare-headed, and tools and cords are scattered on the floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is rough-in installation of wiring within open wall framing.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least one visible worker is in the active framed work area without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Multiple workers are clearly wearing white hard hats, and at least one worker appears to have work gloves on.",
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers have their hands close to wiring and electrical boxes while performing the installation work.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The open wood stud walls and rough-in wiring resemble residential construction, though the setting appears to be a training area.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The work shown centers on installing or handling electrical wiring and electrical panels.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The indoor mock-up with multiple participants practicing in framed wall bays appears to be a training setting rather than an active jobsite.",
+      "label": "training_educational"
+    },
+    "workenv": {
+      "evidence": "The framed wall work area is inside a building with windows and finished flooring.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers or trainees are visible in the work area at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 12506,
+    "completion_tokens": 1569,
+    "total_tokens": 14075
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective of a roof with shingles and a vent pipe, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Shadow of a single person visible in multiple frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Camera angle is from the perspective of the person holding it, showing their shadow and movement."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Roof with shingles, grass, and outdoor lighting visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Roof with shingles and a vent pipe, common in residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Roof with shingles, which is a finishing task in construction."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Work on a roof with shingles, typical of roofing trade."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Person on a roof, which is a height exposure hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Roof height poses a high risk of serious injury or death if a fall occurs."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Person is on the roof surface, within the area where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like guardrails or barriers are visible on the roof."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No hard hat, vest, glasses, gloves, boots, or harness visible in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker on a roof (falls_from_height hazard) with no hard hat visible."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Person on a roof without wearing a hard hat, which is unsafe.",
+      "behavior_acts": [
+        "Worker | Walking on roof without hard hat | No fall protection or head protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "First-person view of a worker on a residential roof, showing no PPE and potential fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

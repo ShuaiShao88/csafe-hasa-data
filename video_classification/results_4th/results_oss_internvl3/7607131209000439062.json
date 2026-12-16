@@ -1,0 +1,107 @@
+{
+  "video_id": "7607131209000439062",
+  "folder": "021_7607131209000439062.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5308,
+    "completion_tokens": 573,
+    "total_tokens": 5881
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The scene appears to be a demonstration involving a vehicle and machinery."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is an outdoor construction site."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Heavy machinery is present, indicating heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase is not evident."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating or overseeing heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large excavator is visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is near heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is close to the machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is evident."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is near operating machinery without additional safety measures.",
+      "behavior_acts": [
+        "Worker | Standing near operating machinery | Unsafe proximity"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in PPE is near heavy machinery, demonstrating unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

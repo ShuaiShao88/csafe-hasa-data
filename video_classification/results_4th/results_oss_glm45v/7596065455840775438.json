@@ -1,0 +1,111 @@
+{
+  "video_id": "7596065455840775438",
+  "folder": "117_7596065455840775438.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 14818,
+    "completion_tokens": 2031,
+    "total_tokens": 16849
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The worker is performing construction tasks (handling wood, using tools) in a realistic work environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible throughout all frames, performing construction tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker’s actions from a third-person perspective, not from the worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting shows wooden structural beams and a dark, enclosed space, indicating an indoor construction environment (e.g., attic or under-roof)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work involves wooden framing, which is typical of residential construction projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is handling wooden beams and using framing tools, which aligns with the structural framing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is performing tasks with wood (handling beams) and using carpentry tools (nail gun, hammer), indicating carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a red nail gun (power tool) and a hammer (hand tool) to work on wooden beams."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker operates a nail gun, which poses a risk of being struck by a nail if it misfires."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The nail gun can fire nails at high speed, capable of causing severe injury (e.g., penetrating skin or eyes)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is holding and operating the nail gun, placing them in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., signage, guardrails, supervision) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing cowboy boots, which are appropriate for construction work."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is in an active work area without a hard hat (no head protection), safety glasses (no eye protection for nail gun use), or gloves (no hand protection for handling materials)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker performs multiple unsafe acts: operating a nail gun without safety glasses, not wearing a hard hat, and handling materials without gloves.",
+      "behavior_acts": [
+        "Worker | Operating nail gun without safety glasses | Why Unsafe: No eye protection from nail gun misfire",
+        "Worker | Not wearing hard hat in active work area | Why Unsafe: No head protection from falling objects or impacts",
+        "Worker | Handling materials without gloves | Why Unsafe: No hand protection from splinters or sharp edges"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker in an indoor residential construction setting (core shell phase) handles wooden beams and uses a nail gun without proper PPE (hard hat, safety glasses, gloves), posing multiple safety hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7642725054664445198",
+  "folder": "008_7642725054664445198.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 5345,
+    "completion_tokens": 1585,
+    "total_tokens": 6930
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | climbs into heavy equipment cab using steps and handrail"
+      ],
+      "evidence": "The worker maintains contact with the handrail while entering the equipment cab.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from another person's position inside or beside the equipment cab, not from the worker's own eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary barriers are visible around parts of the construction area in the background.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker is entering a large yellow machine cab, and a utility vehicle is nearby on the site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is directly beside and climbing into heavy equipment on an active construction site.",
+      "labels": [
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile heavy equipment presents a high-energy source capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A worker wearing a hard hat, high-visibility vest, gloves, and eye protection climbs into the cab of heavy construction equipment. The surrounding area is an outdoor building construction site with barriers, vehicles, and a partially built structure in the background.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "A multi-story structure under construction with exposed framing and formwork is visible in the background.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker has a hard hat and hi-vis vest, and no deterministic missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, gloves, and safety-style glasses.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is in direct contact with the heavy equipment while entering the cab.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site shows a large multi-story building project, but the exact end use is not fully clear.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is accessing or entering heavy equipment rather than performing a hand trade.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary activity on an active construction site rather than a simulation or staged lesson.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker and construction equipment are outside on an open jobsite.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one nearby worker is clearly visible in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

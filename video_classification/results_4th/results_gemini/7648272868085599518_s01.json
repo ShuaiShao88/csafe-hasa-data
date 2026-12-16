@@ -1,0 +1,109 @@
+{
+  "video_id": "7648272868085599518_s01",
+  "folder": "092_7648272868085599518_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7320,
+    "completion_tokens": 841,
+    "thoughts_tokens": null,
+    "total_tokens": 8161
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real workers laying large format tiles on a wet mortar bed inside a building under construction."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the scene: one laying the tile and another standing nearby observing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person observing the tile-laying process from a standing height."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a residential or commercial building with concrete walls and doorways visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The layout, scale, and room structure are characteristic of a residential apartment or house interior."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are installing floor tiles, which represents the interior finishes phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are laying ceramic or porcelain floor tiles onto a wet cementitious mortar bed."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A rubber mallet and buckets for mortar are visible on the floor near the work area."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker slips and falls onto the wet mortar bed while attempting to position a large tile, and performs heavy lifting in an awkward posture."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard involves slipping on a wet floor at ground level, which represents a low-energy impact risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the tile and stepping on the slippery, wet mortar surface."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are present to prevent slips or manage the wet work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is wearing any personal protective equipment; they are in t-shirts, pants, and sneakers/sandals."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "The workers are in an active construction zone without hard hats, and the tile layer is handling wet mortar and heavy tiles bare-handed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker performs a highly unstable physical maneuver to place the tile, resulting in a complete loss of balance and a fall.",
+      "behavior_acts": [
+        "TILE LAYER | Leaning excessively forward on a slippery surface to place a tile | Caused a slip and fall into the wet mortar"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A tile layer attempting to position a large floor tile on a wet mortar bed loses his footing and slips, falling backwards directly onto the wet floor. Neither he nor his coworker is wearing any PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

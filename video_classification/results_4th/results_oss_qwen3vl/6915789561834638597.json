@@ -1,0 +1,110 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6541,
+    "completion_tokens": 783,
+    "total_tokens": 7324
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual pipe cutting on a dirt trench site with real tools and PPE."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view, camera is not worn by the worker and remains stationary or handheld from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Work is being done in an open dirt trench under natural light, clearly outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Setting appears to be a small-scale foundation or utility trench next to a concrete block wall, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Worker is installing or modifying pipes in a trench adjacent to a foundation wall, consistent with site prep or foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Worker is cutting PVC pipes, a task typically performed by plumbers or HVAC technicians."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker is using a yellow cordless reciprocating saw, a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is bent over in a trench (ergonomic hazard) and exposed to dust/debris from cutting pipes (harmful environment)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tool and pipe cutting create low-energy hazards (dust, noise, minor cuts), not high-energy threats like falls or electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling the power tool and pipe, within the zone of potential injury from the cutting action."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, shoring, or supervision; housekeeping is disorganized with debris in the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a white hard hat, orange safety vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker is cutting plastic pipe without eye protection (safety glasses/goggles) and handling the tool and pipe bare-handed (no gloves)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is operating a power tool without required eye protection and gloves, violating basic PPE rules for cutting tasks.",
+      "behavior_acts": [
+        "Worker | cutting PVC pipe with reciprocating saw | no eye protection or gloves"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single plumber/HVAC worker in a residential foundation trench cuts PVC pipes with a reciprocating saw while wearing a hard hat and vest but no eye protection or gloves, exposing them to dust and ergonomic strain in an uncontrolled environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

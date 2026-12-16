@@ -1,0 +1,115 @@
+{
+  "video_id": "7631070215203196168",
+  "folder": "197_7631070215203196168.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 7594,
+    "completion_tokens": 2731,
+    "total_tokens": 10325
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Indoor worker | works in an active demolition/fit-out area initially without a hard hat | head protection missing in active work area",
+        "Crew | leaves cords and tools across walking/working surfaces | creates same-level trip exposure"
+      ],
+      "evidence": "One worker handles rubble near a power tool before putting on a hard hat, and cords/tools are spread across the ground.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person handheld viewpoint looking at workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Scaffolding with rails and green site fencing/gates are visible around the building area.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "Scaffolding, extension cords, a red demolition power tool, and small hand tools/long-handled tools are visible.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near loose cords, tools, debris, and rubble-handling work areas.",
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are mainly cords, debris, and manual handling rather than mobile machinery or major fall exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows several workers at a building construction or fit-out site, moving between an outdoor courtyard and an interior bathroom-like area. Workers wear hi-vis vests and some hard hats while scaffolding, cords, rubble, and a demolition power tool are visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building appears mostly enclosed with bathroom/plumbing fit-out and localized floor breaking or renovation work underway.",
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least one visible worker in the active work area is not wearing a hard hat before later putting one on.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are clearly wearing hi-vis vests, hard hats, gloves, and at least one pair of dark safety-style glasses.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are standing or kneeling directly among the cords, tools, and debris that create the exposure.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows a building project, but the intended occupancy is not visually clear.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task involves rubble handling and concrete/floor breaking around a bathroom fit-out area.",
+      "labels": [
+        "demolition",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to show real workers on an active construction site, though some workers look toward the camera.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip includes an outdoor courtyard and an interior room under construction.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several frames show about four workers visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

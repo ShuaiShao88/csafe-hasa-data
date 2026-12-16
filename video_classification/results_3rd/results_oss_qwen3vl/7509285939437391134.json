@@ -1,0 +1,113 @@
+{
+  "video_id": "7509285939437391134",
+  "folder": "146_7509285939437391134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 14386,
+    "completion_tokens": 784,
+    "total_tokens": 15170
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The characters, environment, and physics appear computer-generated and stylized, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three distinct animated workers are visible at various points in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and site throughout."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place under an open sky with visible ground, trees, and a bridge structure."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of a large bridge structure and heavy steel framework indicates civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The site shows exposed rebar, concrete footings, and steel framing, consistent with early structural phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are seen directing and operating a forklift, consistent with laborer and equipment operator roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A forklift is clearly visible as heavy machinery; workers appear to be using hand tools for inspection or signaling."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are standing near a forklift lifting a large steel structure, creating exposure to machinery and potential falling objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The forklift is lifting a heavy steel structure, which could cause severe injury or death if it falls or strikes a worker."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the potential swing and drop zone of the forklift’s load."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "A red-and-white warning post is visible, and one worker appears to be directing the forklift operator, indicating supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed hazards (hard hat, vest, boots) is being worn by visible workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing too close to a forklift lifting a heavy load without adequate exclusion zone or barrier.",
+      "behavior_acts": [
+        "Worker in blue | standing in forklift load swing zone | risk of being struck by falling or swinging object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety simulation showing workers in close proximity to a forklift lifting a heavy steel structure, with visible PPE but inadequate spatial controls, indicating a high-risk scenario.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

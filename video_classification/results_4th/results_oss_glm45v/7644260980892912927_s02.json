@@ -1,0 +1,111 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 26956,
+    "completion_tokens": 2186,
+    "total_tokens": 29142
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction work with workers, equipment, and site activities."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible (e.g., person filming, worker on ladder, others in background) totaling 4-5."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective, consistent with a camera worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Indoor office space with tools/ladders and outdoor rooftop with HVAC units."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Office building and rooftop HVAC systems typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical wiring and HVAC installation tasks shown."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ],
+      "evidence": "Electrical panel work and HVAC system installation visible."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Ladders (access equipment) and tools on the floor (power tools) present."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Electrical panels/wiring and worker on ladder without fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical hazard is high energy (can cause severe injury/death)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker near electrical panels and wiring, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "Flammable material sign visible near electrical panel."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on ladder has no fall arrest harness, and no guardrail protects the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker on ladder without required fall protection.",
+      "behavior_acts": [
+        "WORKER ON LADDER | NOT WEARING FALL ARREST HARNESS | NO GUARDRAIL PRESENT"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction crew working on electrical and HVAC systems in indoor and outdoor settings, with workers on ladders and handling wiring.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

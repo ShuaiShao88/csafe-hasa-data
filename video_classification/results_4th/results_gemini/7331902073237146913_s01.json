@@ -1,0 +1,111 @@
+{
+  "video_id": "7331902073237146913_s01",
+  "folder": "042_7331902073237146913_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 12820,
+    "completion_tokens": 846,
+    "thoughts_tokens": null,
+    "total_tokens": 13666
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers performing excavation and concrete slab removal tasks on site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are four workers visible in the scene, including the excavator operator and three ground workers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person perspective observing the work area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outside next to a brick building under a clear sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The work is taking place next to a commercial brick building with a large tanker truck visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Workers are removing a large concrete slab from an open trench or pit."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An operator is running the mini excavator while ground laborers assist and observe the operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A red mini excavator is being used to lift and push the concrete slab."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are standing directly next to an active excavator and a heavy concrete slab suspended over an open, unprotected pit."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy concrete slab and the hydraulic excavator arm represent high-energy hazards capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Ground workers are standing within arm's reach of the moving excavator bucket and the heavy concrete slab."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no barriers, guardrails, or warning signs protecting the open pit or isolating the machinery work zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The workers are wearing work boots, but no other protective gear is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in close proximity to heavy machinery and suspended loads without wearing hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing dangerously close to an active excavator bucket and an open pit while a heavy concrete slab is being manipulated.",
+      "behavior_acts": [
+        "Ground workers | Standing directly next to an active excavator bucket and an open pit | Risk of being struck by the machinery, crushed by the falling slab, or falling into the pit"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A mini excavator is used to push a heavy concrete slab into or out of an open pit next to a commercial building while ground workers stand dangerously close to the moving machinery and open edge without wearing hard hats or high-visibility vests.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

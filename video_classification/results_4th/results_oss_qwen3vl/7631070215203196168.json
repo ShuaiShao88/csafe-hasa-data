@@ -1,0 +1,106 @@
+{
+  "video_id": "7631070215203196168",
+  "folder": "197_7631070215203196168.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 668,
+    "total_tokens": 5603
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing tasks on a construction site with no signs of staging or educational setup."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four workers are visible across frames: one in close-up, and three in wider shots working on the ground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing third-person views of the workers and site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors under daylight, with open sky and paved ground visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a multi-story commercial structure under construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are applying or preparing surface materials on paved ground, consistent with finishing work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing general ground-level tasks without specialized tools or trades visible."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using hand tools like trowels or scrapers; no power tools or heavy machinery visible."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are on a paved surface with scattered material, posing a trip hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is limited to slips/trips at ground level; no high-energy sources present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly interacting with the ground surface where the slip/trip hazard exists."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision to mitigate the slip/trip hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are wearing hard hats, high-visibility vests, and safety glasses/goggles."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing based on the observed hazards; workers are appropriately equipped."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing tasks without obvious unsafe acts; no rule violations observed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of laborers in full PPE performs finishing work outdoors on a commercial site, with a low-energy slip/trip hazard present and no engineering controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7522148508015627534",
+  "folder": "101_7522148508015627534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 171,
+  "usage": {
+    "prompt_tokens": 19060,
+    "completion_tokens": 1834,
+    "total_tokens": 20894
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Surveillance-style footage of workers in an industrial factory setting"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers in blue uniforms visible at most times"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the factory scene"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Enclosed factory space with industrial equipment"
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Factory with heavy machinery and industrial processes"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers handling and operating industrial equipment"
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers interacting with and operating heavy machinery"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large industrial machines and equipment visible in the background"
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers positioned near heavy machinery with moving parts"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery capable of causing severe injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the immediate vicinity of the machinery"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible barriers, guardrails, or safety signage near the machinery"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers wearing hard hats while near machinery"
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near heavy machinery without high-visibility vests"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers walking and handling equipment without obvious unsafe acts",
+      "behavior_acts": [
+        "Workers walking and interacting with equipment in a controlled manner"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers in an industrial factory handling equipment near heavy machinery",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

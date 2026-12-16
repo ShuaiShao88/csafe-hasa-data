@@ -1,0 +1,110 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4530,
+    "completion_tokens": 597,
+    "total_tokens": 5127
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers in safety gear performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in the first part, three in the second."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Visible outdoor setting with a fence and trees."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Electrical equipment and high-altitude work."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Not enough context to determine construction phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "ironworker_welder"
+      ],
+      "evidence": "Handling electrical equipment and working at height."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Workers on a raised platform."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Working with electrical equipment and at height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical exposure and height work."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near electrical equipment and at height."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Platform with guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers wearing hard hats, gloves, and harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All necessary PPE appears to be worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers using safety equipment appropriately.",
+      "behavior_acts": [
+        "Workers | Using safety equipment | Proper use of harnesses and hard hats."
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers in safety gear handling electrical equipment and working at height with appropriate safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

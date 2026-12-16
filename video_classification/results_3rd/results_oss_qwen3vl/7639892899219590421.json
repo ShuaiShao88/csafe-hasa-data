@@ -1,0 +1,109 @@
+{
+  "video_id": "7639892899219590421",
+  "folder": "124_7639892899219590421.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 8086,
+    "completion_tokens": 826,
+    "total_tokens": 8912
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows unpolished, continuous work activity on a building under construction with natural lighting and no signs of staging or production."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible on the scaffolding at different times, with one clearly working on the wall and another briefly seen on a lower level."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the entire building and workers from a third-person perspective, not from a wearable or first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors with visible sky, ocean, palm trees, and natural daylight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building under construction appears to be a multi-story house or villa, typical of residential construction near a coastal area."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are applying stucco or plaster to exterior walls, which is part of the core shell phase before interior fit-out."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is applying mortar or plaster to a block wall, which is a masonry task."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Wooden scaffolding is used for access, and the worker uses a trowel, a hand tool, to apply material to the wall."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on scaffolding several feet above ground level without visible guardrails or fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is at height with no fall protection, creating a high-energy hazard that could result in serious injury or death if a fall occurs."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the scaffolding platform, within the zone where a fall could occur, with no edge protection."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, signage, supervision, or machine guarding are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is barefoot, wearing no hard hat, no safety glasses, no gloves, and no visible fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is at height without a hard hat or fall arrest harness, and is wearing no footwear, which violates PPE rules for falls_from_height and general site safety."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks at height without required PPE or fall protection, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker | standing on scaffolding without fall arrest harness or guardrails | exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker applies plaster to a residential building's exterior wall from wooden scaffolding at height, with no fall protection, no hard hat, and no footwear, indicating multiple safety violations in an outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

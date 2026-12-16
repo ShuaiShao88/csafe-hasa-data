@@ -1,0 +1,110 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 10786,
+    "completion_tokens": 757,
+    "total_tokens": 11543
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shaky, first-person view of a worker performing carpentry on a wooden frame under bright sun, consistent with authentic on-site work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, performing all actions."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is mounted on the worker’s head or chest, providing a first-person perspective of their hands and work."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Clear blue sky, trees, and direct sunlight indicate an outdoor work environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wooden framing structure typical of a single-family home under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Worker is assembling wooden wall or floor framing, which is part of the core shell phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is using a power drill to assemble wooden framing, a core carpentry task."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker is using a cordless power drill to drive screws into wood."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is elevated on a wooden frame without fall protection, and is performing repetitive overhead drilling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from height >4ft is a high-energy hazard capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly on the elevated structure, within the fall zone with no guardrails or harness."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, harnesses, signage, or supervision; no engineering or administrative controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Worker is wearing sunglasses (coded as safety glasses/goggles) and work boots are visible on feet."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker has no hard hat and no fall arrest harness while working at height, triggering both PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is exposed to fall risk without PPE and is working shirtless in direct sun, increasing heat stress risk.",
+      "behavior_acts": [
+        "Worker | Working at height without fall arrest harness | Exposed to fall from height hazard",
+        "Worker | No hard hat while on active construction site | Head injury risk from falling objects or impact"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A shirtless carpenter works at height on a residential framing job using a power drill, with no fall protection or hard hat, exposing him to high-energy fall and head injury hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

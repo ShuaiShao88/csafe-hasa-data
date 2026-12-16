@@ -1,0 +1,111 @@
+{
+  "video_id": "7647975410717773057",
+  "folder": "098_7647975410717773057.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 53,
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 61220,
+    "completion_tokens": 846,
+    "thoughts_tokens": null,
+    "total_tokens": 62066
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual demolition work being carried out on a residential structure with an excavator."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An excavator operator is inside the cab and a ground worker is visible spraying water for dust control."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is a third-person view capturing the demolition site from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition activity is taking place entirely outdoors in a residential yard."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The demolition is occurring next to a modern multi-story residential home."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator is tearing down a wooden residential structure, creating a pile of debris."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition",
+        "laborer_helper"
+      ],
+      "evidence": "An operator is running the excavator while a laborer assists with dust control by spraying water."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large Komatsu tracked excavator is actively tearing down the building."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The ground worker is standing close to the active excavator and the falling debris of the structure being demolished."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator and the collapsing structural walls represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The ground worker is standing directly adjacent to the excavator's swing radius and the collapsing structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no physical barriers, fencing, or warning signs separating the ground worker from the active demolition zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The ground worker is wearing a yellow hard hat and a high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a hard hat and a high-visibility vest near the machinery, satisfying the active safety rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The ground worker is standing too close to an active demolition zone and heavy machinery without proper safety barriers.",
+      "behavior_acts": [
+        "GROUND WORKER | STANDING IN CLOSE PROXIMITY TO ACTIVE DEMOLITION AND EXCAVATOR | EXPOSED TO STRUCK-BY HAZARDS FROM FALLING DEBRIS AND SWINGING MACHINERY"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video captures a residential demolition site where a large tracked excavator is tearing down a wooden structure. A ground worker wearing a hard hat and high-visibility vest is standing nearby spraying water to suppress dust, but is positioned unsafely close to the falling debris and active heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

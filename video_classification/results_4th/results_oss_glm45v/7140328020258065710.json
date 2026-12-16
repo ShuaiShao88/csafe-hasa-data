@@ -1,0 +1,104 @@
+{
+  "video_id": "7140328020258065710",
+  "folder": "153_7140328020258065710.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 1553,
+    "total_tokens": 8279
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a construction site with heavy machinery (loader) in operation, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the machinery, showing the loader and surroundings from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The video shows an open, dirt-covered area with trees and sky, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The site features heavy construction machinery (loader) and appears to be a construction site, typical of the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site has exposed dirt and heavy machinery, indicating site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The video shows a large construction loader, which is operated by equipment operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large construction loader is visible in the video."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A large construction loader is in operation, creating a hazard of proximity to machinery for any nearby workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The loader is a large, heavy piece of machinery that could cause serious injury if it were to strike a worker."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No workers are present in the video, so there is no worker-to-source proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls such as signage, barriers, or supervision are visible in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible in the video, so no PPE is present."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present, so there is no PPE missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so their behavior cannot be determined.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A construction site with a loader moving and knocking over a traffic cone, no workers present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

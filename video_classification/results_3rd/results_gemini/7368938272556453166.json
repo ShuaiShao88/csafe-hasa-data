@@ -1,0 +1,110 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 68920,
+    "completion_tokens": 836,
+    "thoughts_tokens": null,
+    "total_tokens": 69756
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D computer-generated animation depicting a window-washing accident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two window washers are shown on the suspended platform, and one supervisor is shown inside the building."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the scene from a third-person perspective, moving around the exterior and interior of the building."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The window washers are outdoors on a suspended scaffold, and the supervisor is inside the building."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting is a modern high-rise commercial office building with a glass curtain wall."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Exterior window cleaning is typically performed during the final finishes phase or post-construction maintenance."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing window cleaning tasks from a suspended platform."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The workers use a suspended platform (access equipment) and manual squeegees/mops (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The workers are suspended on a platform high above the ground, creating a severe fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential fall from a high-rise building represents a high-energy hazard that is fatal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing directly on the suspended platform at height."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The suspended platform is equipped with perimeter guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The animated workers are wearing red hard hats, safety gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "One worker is shown working without wearing his safety harness, which is lying on the floor of the platform, leading to his fatal fall when the platform tilts."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "One worker fails to wear his personal fall arrest harness while working on a suspended platform at height.",
+      "behavior_acts": [
+        "Worker | Working on suspended platform without wearing fall arrest harness | Fails to secure himself against a fall, resulting in falling to his death when the platform tilts"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "This animated safety training video demonstrates the fatal consequences of failing to wear a personal fall arrest harness on a suspended scaffold. When high winds tilt the platform, the worker wearing a harness is saved, while the unsecured worker falls to his death.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

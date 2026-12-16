@@ -1,0 +1,121 @@
+{
+  "video_id": "7598715419578404109",
+  "folder": "150_7598715419578404109.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 17927,
+    "completion_tokens": 696,
+    "total_tokens": 18623
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a house frame collapsing."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The construction site is outdoors, but some parts are unclear due to the collapse."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a residential house."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "unclear"
+      ],
+      "evidence": "The house frame is collapsing, indicating a possible issue during the construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The video shows a house frame, indicating carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "There is no visible equipment in the video."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "The collapsing house frame poses a risk to workers and objects nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsing house frame has high energy due to its size and velocity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The house frame is collapsing close to the camera and potential workers."
+    },
+    "controls": {
+      "labels": [
+        "none",
+        "unclear"
+      ],
+      "evidence": "There are no visible controls or safety measures in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible in the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "No workers are visible, but the lack of PPE is inferred due to the absence of workers wearing it."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "There are no workers visible to exhibit behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A residential house frame collapses during construction, posing risks to workers and objects nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 852,
+    "thoughts_tokens": null,
+    "total_tokens": 11472
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers mixing concrete and performing a concrete slump test."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible across different segments of the video, including the worker at the mixer and the worker performing the slump test."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer capturing the workers and equipment."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The concrete mixing occurs outdoors, while the slump test is conducted indoors on a smooth floor."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the concrete testing and mixing suggests a commercial or infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete mixing and quality testing are typical of the structural core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are mixing, handling, and testing concrete."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A portable concrete mixer is used, along with hand tools like a slump cone and trowel."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "A worker stands directly next to the rotating gears and drum of the concrete mixer, and workers handle wet concrete which is a chemical hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating mechanical parts and heavy drum of the concrete mixer represent a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker operating the mixer stands directly adjacent to the exposed rotating gears."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible engineering or administrative controls, and the mixer gears are completely unguarded."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "One worker wears a high-visibility vest, and the worker performing the slump test wears gloves and rubber boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker operating the concrete mixer lacks a hard hat and a high-visibility vest while working in close proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operating the concrete mixer stands in sandals on an unstable brick platform directly next to unguarded moving gears.",
+      "behavior_acts": [
+        "Worker at mixer | Operating concrete mixer in sandals on loose bricks next to unguarded gears | Risk of entanglement or slips"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video shows concrete preparation and quality testing. It highlights unsafe practices during the mixing phase, where a worker operates an unguarded mechanical mixer without proper PPE or stable footing, followed by a standard concrete slump test performed with better personal protective equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

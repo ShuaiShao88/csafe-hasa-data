@@ -1,0 +1,107 @@
+{
+  "video_id": "7644161978574834958",
+  "folder": "028_7644161978574834958.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 11794,
+    "completion_tokens": 2190,
+    "total_tokens": 13984
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a worker in a construction environment with equipment and debris, indicating real work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible in all frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is from the worker’s point of view, close to their face and actions."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows a clear sky and open construction site."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No clear indicators of the project sector (residential, commercial, etc.) are visible."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase activities (e.g., foundation, demolition) are shown."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The worker’s task is not clearly identifiable as a specific trade (e.g., carpenter, electrician)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is visible in the background of several frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is in close proximity to heavy machinery (excavator)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (excavator) is a high-energy source that could cause serious harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the zone where the machinery’s energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., barriers, guardrails) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE (hard hat, vest, safety glasses on eyes, gloves, boots) is clearly worn by the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker has no hard hat and no high-visibility vest, which are required near heavy machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is near heavy machinery without required PPE (hard hat, high-visibility vest).",
+      "behavior_acts": [
+        "WORKER | NEAR HEAVY MACHINERY | NO HARD HAT OR HIGH-VISIBILITY VEST"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker at an outdoor site near heavy machinery without a hard hat or high-visibility vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

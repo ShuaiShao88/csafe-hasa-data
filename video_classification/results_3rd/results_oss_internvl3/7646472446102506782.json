@@ -1,0 +1,106 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 18776,
+    "completion_tokens": 553,
+    "total_tokens": 19329
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction tasks being performed."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's hands are visible performing tasks."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective of the worker's actions."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Construction activities are taking place inside a building."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Installation of electrical components suggests commercial work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical and plumbing installations are being performed."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is installing electrical components and conduits."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Use of a power drill and other tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is handling electrical components."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling electrical components."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE worn by the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker handles electrical components without gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is handling electrical work without gloves.",
+      "behavior_acts": [
+        "Worker | Handling electrical components | Without gloves"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is performing electrical installations indoors without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

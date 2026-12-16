@@ -1,0 +1,113 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 78820,
+    "completion_tokens": 791,
+    "thoughts_tokens": null,
+    "total_tokens": 79611
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety training simulation depicting various industrial and mining hazards."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three animated workers are visible in the scene at the same time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, showing the workers and their environment from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The scenes take place inside an industrial facility and a confined underground mining tunnel."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings shown are an industrial processing plant and an underground mining operation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The simulation depicts structural support installation and mining excavation activities."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The workers are shown carrying timber, adjusting structural supports, and performing general mining labor."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The workers are carrying timber beams and manually adjusting metal support props."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The simulation shows a worker being crushed by a collapsing mine roof and exposed to dust and falling debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsing roof of the underground mine tunnel represents a high-energy structural failure hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is directly underneath the collapsing roof and is crushed by the falling debris."
+    },
+    "controls": {
+      "labels": [
+        "shoring_trench_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Metal shoring props and chain-link safety fencing are visible in the mining tunnel."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The animated workers are wearing hard hats, safety gloves, and protective boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing appropriate basic PPE for the tasks shown in the simulation."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker enters an unsupported area of the mine tunnel and is crushed by a roof collapse.",
+      "behavior_acts": [
+        "Worker | Entering unsupported mine roof area | Causes worker to be crushed by a sudden roof collapse"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training video demonstrating industrial hazards, specifically focusing on the dangers of entering unsupported areas in an underground mine, resulting in a roof collapse accident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

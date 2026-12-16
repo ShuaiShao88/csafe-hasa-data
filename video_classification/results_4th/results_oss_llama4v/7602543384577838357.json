@@ -1,0 +1,115 @@
+{
+  "video_id": "7602543384577838357",
+  "folder": "103_7602543384577838357.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 37250,
+    "completion_tokens": 703,
+    "total_tokens": 37953
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 3 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, capturing the workers and equipment from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is outdoors, but some areas are confined, such as the scaffolding and netting."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows workers preparing the site and renovating the building."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are laborers or helpers, performing tasks such as carrying materials and walking around the site."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows a crane, scaffolding, and workers carrying materials."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are near the crane and scaffolding, which poses a risk of being struck by an object."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and scaffolding pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the crane and scaffolding."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The video shows workers following safety protocols and a supervisor present on site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers are not wearing safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols.",
+      "behavior_acts": [
+        "Worker 1 | walking |  ",
+        "Worker 2 | carrying material |  "
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with workers and equipment, where the workers appear to be following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

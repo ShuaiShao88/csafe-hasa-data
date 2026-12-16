@@ -1,0 +1,105 @@
+{
+  "video_id": "7637210210368605453_s02",
+  "folder": "002_7637210210368605453_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 1587,
+    "total_tokens": 6413
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Excavator operator/demolition crew | Pulls or allows a large roof/wall section to collapse toward the street and nearby vehicles | Creates a struck-by/crush zone beyond the immediate work area"
+      ],
+      "evidence": "A large building section falls from the excavator side toward the roadway and a nearby van.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from inside a vehicle looking out through the passenger window at the worksite.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary metal fencing/barricades are visible along the site frontage near the street.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator or similar heavy machine is being used to demolish part of the building.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A large section of roof or facade collapses near the street and vehicles while heavy machinery is operating.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The collapsing building section and mobile demolition equipment could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor demolition operation at a commercial-looking building, filmed from inside a nearby vehicle. An excavator pulls down or destabilizes a large roof/facade section, which collapses toward the street close to a white van.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building facade/roof section is being torn down by machinery.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "No workers are clearly visible, so no deterministic missing-PPE rule can be applied.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No worn PPE is clearly visible on any person in the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The falling debris enters the area immediately adjacent to the roadway and nearby van.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure appears to be a nonresidential storefront or commercial building.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is machine-assisted demolition of a building section.",
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an unscripted-looking demolition incident recorded from a nearby vehicle.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The demolition activity occurs outside along a street frontage.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "No workers are clearly visible outside the machinery or in the work area.",
+      "label": "no_workers"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

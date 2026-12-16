@@ -1,0 +1,105 @@
+{
+  "video_id": "7644554774351858976",
+  "folder": "163_7644554774351858976.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 2124,
+    "total_tokens": 7642
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "equipment operator | unloads/operates a massive tracked machine from a trailer while it tips over | rollover and crushing/struck-by risk from unstable heavy machinery"
+      ],
+      "evidence": "The large tracked machine comes off the trailer ramps and rolls/tips sideways, throwing up dust near the work yard.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint outside the machine.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barricades, spotter, or other visible exclusion-zone controls are apparent around the unloading area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A very large tracked machine is being moved on a multi-axle lowboy trailer with ramps.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The heavy tracked machine tips/rolls off the trailer, creating a potential crush or struck-by zone around mobile equipment.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The tipping crawler machine is a high-energy source capable of fatal crushing or struck-by injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor industrial yard shows a massive green tracked machine being unloaded or moved from a lowboy trailer. As it comes down the ramps, the machine tips/rolls sideways and dust rises around it, with other heavy equipment visible nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows equipment transport/unloading rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A small visible person in the active equipment yard appears to lack high-visibility clothing while near heavy machinery.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly visible on the small distant person or any operator.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A visible person and surrounding work area appear within the potential operating or rollover zone of the heavy equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be an equipment or industrial yard rather than a residential or commercial building project.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task is operating or unloading a large piece of tracked machinery.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames appear to show real outdoor footage of heavy equipment in an industrial yard.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The scene is outside under open sky in a paved yard.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one small person is visible in the background near the equipment area.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

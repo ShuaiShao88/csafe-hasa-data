@@ -1,0 +1,111 @@
+{
+  "video_id": "7569733118538632462",
+  "folder": "115_7569733118538632462.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 58,
+  "caption": null,
+  "duration": 58,
+  "usage": {
+    "prompt_tokens": 13822,
+    "completion_tokens": 2695,
+    "total_tokens": 16517
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers at excavation edge | stand/work beside an unguarded excavation edge | fall hazard without guardrail or harness",
+        "Workers in excavation | work at the bottom of a deep excavation near vertical soil walls | potential cave-in/caught-in-between exposure"
+      ],
+      "evidence": "Workers are visible both at the rim and inside a deep open excavation with only caution tape at the edge.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint facing the workers and excavation.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Red caution tape and perimeter fencing are visible around parts of the excavation area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked excavator is beside the excavation, and hand tools or long-handled tools are visible near the work area.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to a deep excavation edge, possible trench wall collapse, and nearby heavy machinery.",
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The deep excavation and tracked excavator could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A crew is working outdoors around a deep excavation or utility trench with a tracked excavator positioned beside it. Several workers are in hard hats and high-visibility vests, including one person speaking to the camera while others work near and inside the excavation.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible activity centers on excavation and below-grade utility or foundation work.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers near the excavation edge are not visibly wearing fall-arrest harnesses and no guardrail protects the edge.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers wear hard hats, high-visibility vests, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside or directly beside the excavation and near the excavator's work area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be large outdoor excavation or utility infrastructure rather than residential building work.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible work involves excavation support and general labor around a trench with an excavator present.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows an active construction site with workers and equipment in use rather than animation or an ad-like setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation site is outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least six hard-hatted workers are visible at the same time across the foreground, edge, and excavation.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

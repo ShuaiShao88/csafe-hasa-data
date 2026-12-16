@@ -1,0 +1,109 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3585,
+    "completion_tokens": 754,
+    "total_tokens": 4339
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker actively using a large power tool on a concrete wall in what appears to be an active construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in both frames, operating the equipment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person angle, showing the worker and surroundings from a fixed external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is enclosed by concrete walls and ceiling, with no visible sky or outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale and materials (concrete block walls, industrial scaffolding) suggest a commercial building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is modifying structural concrete walls, consistent with core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using a large concrete saw on a masonry wall, indicating mason or concrete worker trade."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is operating a large, motorized concrete saw, which is a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is near a large spinning saw blade (proximity_to_machinery) and likely exposed to dust and noise (exposure_to_harmful_environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large concrete saw has rotating blades capable of causing severe injury or death if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly operating the saw, with hands and body within the reach of the rotating blade."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, machine guarding, signage, or supervision; the saw appears unguarded."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a high-visibility vest and heavy work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "hard_hat"
+      ],
+      "evidence": "Worker is cutting concrete without eye protection (safety_glasses_goggles) and is not wearing a hard hat despite being in an active work area."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is operating a high-energy power tool without required PPE and without machine guarding.",
+      "behavior_acts": [
+        "Worker | operating large concrete saw without eye protection or hard hat | exposed to flying debris and head injury risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a commercial indoor construction site is using a large concrete saw without eye protection or a hard hat, exposing them to high-energy hazards in close proximity with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

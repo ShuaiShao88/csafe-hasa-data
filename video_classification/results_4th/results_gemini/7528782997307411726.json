@@ -1,0 +1,108 @@
+{
+  "video_id": "7528782997307411726",
+  "folder": "070_7528782997307411726.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 19420,
+    "completion_tokens": 752,
+    "thoughts_tokens": null,
+    "total_tokens": 20172
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers performing finishing tasks on a door frame inside a residential building."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two distinct workers are visible working together on the door frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person observing the two workers from a close distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a finished drywall room of a building."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The interior layout, drywall, and door frames are typical of a residential apartment or house."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are trimming and installing door frames, which is part of the interior finishing phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The workers are using hand saws to cut and fit wooden door frame components."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The workers are using manual hand saws to cut the door frame."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The workers are using sharp hand saws in close proximity to each other's hands and bodies."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard source is a manual hand saw, which represents low kinetic energy compared to power tools or heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly handling the hand saws and working immediately adjacent to the cutting blades."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Both workers are wearing hard hats, gloves, and boots, and one worker is wearing a high-visibility yellow shirt."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are using manual hand saws, which does not strictly trigger a deterministic missing PPE rule under the provided guidelines."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are carefully using their hand saws to trim the door frame while wearing standard personal protective equipment.",
+      "behavior_acts": []
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two carpenters are shown indoors using manual hand saws to trim and adjust a wooden door frame during the finishing phase of a residential project.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

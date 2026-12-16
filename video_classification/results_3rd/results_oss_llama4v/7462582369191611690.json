@@ -1,0 +1,114 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 63692,
+    "completion_tokens": 599,
+    "total_tokens": 64291
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a staged demonstration of electrical work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place indoors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The electrical room suggests a commercial setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is performing electrical work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker is using a ladder and various tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is exposed to electrical equipment and machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is working with electrical equipment."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the electrical equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are safety signs and possible supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing required PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker has all necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is following safety protocols.",
+      "behavior_acts": [
+        "Worker | Using tool | For task"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker in a commercial setting performs electrical work while wearing proper PPE and following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

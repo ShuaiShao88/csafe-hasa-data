@@ -1,0 +1,105 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 2125,
+    "total_tokens": 7297
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in blue hat | climbs/falls onto a mortar-filled wheelbarrow | risk of same-level fall and direct wet cement contact"
+      ],
+      "evidence": "A worker lunges onto and lies across the wheelbarrow full of wet mortar before getting up.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint watching the presenter and workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, guardrails, signage, machine guarding, or other visible controls are shown around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A trowel and wheelbarrow are used for mortar, with a concrete mixer visible in the background.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to a same-level fall and wet mortar contact when he climbs onto the wheelbarrow.",
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main hazards are wet cement contact and a low-height fall into the wheelbarrow rather than high-energy equipment or height exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip begins with a woman in a hard hat and vest standing at a construction site. It then shows masonry work with mortar in a wheelbarrow near a partially built brick wall, where one worker climbs or falls onto the mortar-filled wheelbarrow.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The partially built brick wall and mortar work indicate shell masonry construction.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Male workers are in an active masonry work area without visible hard hats.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The presenter clearly wears a hard hat and high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is in direct contact with the wet mortar and wheelbarrow hazard source.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The small low-rise brick/block construction site appears consistent with residential building work.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "Workers are handling mortar and working beside a brick wall.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The presenter-style opening and exaggerated wheelbarrow action suggest the clip is staged rather than ordinary documentation.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The work is shown on an open construction site with the exterior surroundings visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible together during the masonry portion.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

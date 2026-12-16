@@ -1,0 +1,110 @@
+{
+  "video_id": "7583156577536871702",
+  "folder": "145_7583156577536871702.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 4789,
+    "completion_tokens": 544,
+    "total_tokens": 5333
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Construction site with workers and machinery."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible on the bridge."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction is taking place outdoors."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Bridge construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural work on the bridge."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers operating machinery and assisting with construction."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "none"
+      ],
+      "evidence": "Cranes and trucks are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers on elevated bridge with machinery nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Potential for severe injury from falling objects or machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near heavy machinery and falling debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on elevated structure without harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers exposed to falling debris and machinery.",
+      "behavior_acts": [
+        "Workers | Not wearing fall arrest harnesses | Risk of falls from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Bridge construction with workers exposed to falling debris and machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

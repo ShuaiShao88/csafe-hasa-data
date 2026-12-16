@@ -1,0 +1,109 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 39672,
+    "completion_tokens": 2140,
+    "total_tokens": 41812
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is clearly animated, with stylized characters and machinery typical of computer-generated content."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible at different times, but no more than 5 workers appear simultaneously in any frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing workers and machinery from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place in a factory with enclosed walls, windows, and indoor lighting."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a factory with heavy machinery, characteristic of the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are operating machinery (lathes, drill presses), which aligns with fit-out installation tasks."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating heavy machinery (lathes, drill presses), indicating equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Lathes and drill presses are large, industrial-grade machinery visible throughout the video."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown placing body parts near rotating machinery (caught in between) and working in close proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery (lathes, drill presses) has the potential to cause serious injury or death, classifying it as high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned within the zone where machinery energy could reach them, indicating close proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., machine guarding, barriers) are visible in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and high-visibility vests during the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers near machinery are not wearing hard hats or high-visibility vests, triggering the deterministic rules for ppe_missing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers perform unsafe acts such as placing body parts near rotating machinery.",
+      "behavior_acts": [
+        "Worker | Operating machinery with body parts near rotating parts | Why Unsafe: Risk of being caught in machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated industrial factory scene showing workers performing unsafe acts around heavy machinery, resulting in accidents.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

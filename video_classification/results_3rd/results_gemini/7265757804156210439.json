@@ -1,0 +1,109 @@
+{
+  "video_id": "7265757804156210439",
+  "folder": "133_7265757804156210439.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 40320,
+    "completion_tokens": 812,
+    "thoughts_tokens": null,
+    "total_tokens": 41132
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is entirely a 3D computer animation demonstrating construction safety procedures."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated construction workers are visible on the floor slab during the simulation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera provides a third-person perspective of the animated workers and the floor opening."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The animation shows an open-air concrete floor slab under construction, combining outdoor exposure with semi-enclosed structural elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The multi-story concrete frame structure is typical of a commercial or multi-family residential building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are shown on a concrete floor slab with exposed rebar columns, indicating structural core and shell work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The animated characters are performing general labor tasks on the floor deck."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, power tools, or access equipment are actively used in this sequence."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "An open, unprotected floor penetration presents a severe fall-from-height hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall through a multi-story floor opening represents a high-energy gravity hazard capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "An animated worker walks directly into the unprotected floor opening and falls through."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The simulation demonstrates the correct safety control by installing a guardrail system around the floor opening."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The animated workers are depicted wearing hard hats, high-visibility safety vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing standard PPE, and fall arrest harnesses are not strictly required if a proper guardrail system is implemented."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is shown walking while distracted on a mobile phone, leading to a fall through the unprotected opening.",
+      "behavior_acts": [
+        "Worker | Walking while talking on a mobile phone near an open floor penetration | Distraction causes the worker to step directly into the unprotected opening and fall."
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational safety animation demonstrating the hazard of an unprotected floor opening, showing a distracted worker falling through, followed by the correct implementation of guardrails and safety netting to prevent falls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

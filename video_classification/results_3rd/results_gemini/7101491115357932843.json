@@ -1,0 +1,108 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 18320,
+    "completion_tokens": 808,
+    "thoughts_tokens": null,
+    "total_tokens": 19128
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers performing trade tasks on an active residential framing site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple distinct workers are shown performing different tasks throughout the house framing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person walking through the site to document the work."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside the framed structure of a house."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, layout, and staircase structure are characteristic of a single-family residential home."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The wood framing is complete, and workers are actively installing electrical wiring and HVAC ductwork."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are seen pulling and routing electrical cables through the wooden wall studs and ceiling joists."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame stepladder is used by a worker to reach the ceiling joists."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "A worker is working from an elevated height on a stepladder, and there are loose cables and debris on the floor."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working from an elevated ladder presents a fall hazard that can result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the upper steps of the ladder to perform overhead work."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering safety controls are visible in the active work areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers are wearing standard work boots on site."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are visible in an active construction zone without wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is standing on the top cap/step of an A-frame ladder while working overhead.",
+      "behavior_acts": [
+        "Worker | Standing on the top step of an A-frame ladder | Unsafe ladder usage increases the risk of losing balance and falling"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An allocentric walkthrough of a residential construction site during the framing and MEP rough-in phase. Electricians are seen routing cables, with one worker performing overhead work while standing unsafely near the top of an A-frame ladder. None of the workers are wearing hard hats.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

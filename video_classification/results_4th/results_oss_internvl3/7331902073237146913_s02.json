@@ -1,0 +1,107 @@
+{
+  "video_id": "7331902073237146913_s02",
+  "folder": "052_7331902073237146913_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 536,
+    "total_tokens": 3771
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction activity and workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Visible outdoor setting with trees and sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Construction of a large structure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Installation of large panels."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers handling large panels."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Lift equipment visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers near an open edge."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Potential fall from height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near the edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers near edge without harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers near edge without fall protection.",
+      "behavior_acts": [
+        "Workers | Handling large panels near edge | Risk of fall"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers handling large panels near an open edge without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

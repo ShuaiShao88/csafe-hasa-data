@@ -1,0 +1,111 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 66,
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "prompt_tokens": 75520,
+    "completion_tokens": 833,
+    "thoughts_tokens": null,
+    "total_tokens": 76353
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing actual electrical installation tasks inside a residential wood-framed building."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one male worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is placed in a fixed third-person perspective capturing the worker's actions."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed entirely inside a wood-framed residential structure under construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, joists, and layout are characteristic of a residential home construction site."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring, boxes, and conduit, which represents the MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is pulling wire, cutting armored cable, and mounting electrical boxes."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses an A-frame stepladder, a cordless drill, and hand tools like wire cutters."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker climbs and stands on an A-frame stepladder to reach the ceiling joists."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working on a ladder presents a fall-from-height hazard that could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is actively standing on the ladder to perform his tasks."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing protective work gloves and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active construction zone with overhead hazards but is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing construction tasks without a hard hat and is seen standing on the top cap/step of a stepladder in some segments.",
+      "behavior_acts": [
+        "Worker | working on a ladder and active site without a hard hat | risk of head injury from overhead structures",
+        "Worker | standing on the top steps of a stepladder | risk of losing balance and falling"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician is shown working inside a wood-framed residential building under construction, pulling wire and installing electrical boxes. He utilizes a stepladder, hand tools, and a cordless drill. While wearing gloves and boots, he lacks a hard hat in an active work environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

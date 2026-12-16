@@ -1,0 +1,107 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 26956,
+    "completion_tokens": 2585,
+    "total_tokens": 29541
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Computer-generated graphics, stylized characters, and blurred visual effects indicate an animated simulation rather than real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Maximum of one worker visible at any given time across the frames (e.g., a worker in black clothing, a worker in a harness)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire scene and workers from a distance, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air setting with visible sky and outdoor structures, no enclosed spaces."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large industrial truck, storage tanks, and industrial equipment indicate an industrial construction or maintenance site."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "Work involves handling equipment on a truck, but no clear match to specific construction phases like foundation or MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "Workers perform general equipment handling tasks, not specific to carpentry, electrical, or other defined trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large industrial truck with a tank trailer is visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are near heavy machinery (truck) and exposed to visible fumes/smoke, indicating hazardous conditions."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery and harmful environment (fumes) pose risks of serious injury or death, qualifying as high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned near the machinery and fume source, within the zone where energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Railings on the truck platform serve as guardrails to prevent falls, visible in multiple frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "boots"
+      ],
+      "evidence": "Workers wear yellow hard hats, red fall-arrest harnesses, and dark boots in clear views."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers wear required PPE (hard hats, harnesses, boots) with no missing items triggering the rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers perform tasks while wearing appropriate PPE and following safety measures (e.g., using harnesses near edges).",
+      "behavior_acts": [
+        "Worker | Wears fall-arrest harness and hard hat | Near machinery and fumes"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated video showing workers handling equipment on a large industrial truck, with hazards like proximity to machinery and harmful environment, and workers wearing appropriate PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

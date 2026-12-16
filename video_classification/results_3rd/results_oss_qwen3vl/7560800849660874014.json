@@ -1,0 +1,112 @@
+{
+  "video_id": "7560800849660874014",
+  "folder": "009_7560800849660874014.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 838,
+    "total_tokens": 8184
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a typical, unpolished construction site with workers performing a concrete pour using a pump truck, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are clearly visible at the same time: two near the pump hose and one standing on scaffolding."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a fixed, elevated third-person perspective, not from a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under open sky, with no indoor structures enclosing the work area."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the site, use of heavy equipment, and presence of formwork suggest a commercial building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are pouring concrete for a slab or foundation, which is part of core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are actively managing a concrete pump hose and directing the pour, which is the task of a concrete worker."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A concrete pump truck is present (heavy machinery), and workers are using long-handled tools to guide the hose (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are near the operating concrete pump (proximity_to_machinery) and are exposed to concrete dust and wet material (exposure_to_harmful_environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete pump is a high-energy source; a hose rupture or uncontrolled movement could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly next to and guiding the pump hose, which is within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or machine guarding are present to mitigate the hazards shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Workers are handling wet concrete and exposed to dust without eye protection or gloves, triggering the IF-rules for missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing tasks without required PPE (gloves, eye protection) and are in close proximity to a high-energy source without controls.",
+      "behavior_acts": [
+        "Worker | Handling concrete hose without gloves | Exposed to wet concrete and dust",
+        "Worker | Standing near active pump without eye protection | Risk of eye injury from splash or dust"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Three workers pour concrete from a pump truck on an outdoor commercial site; they are in close proximity to high-energy machinery and lack required PPE (gloves, eye protection), indicating unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

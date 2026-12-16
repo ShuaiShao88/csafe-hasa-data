@@ -1,0 +1,121 @@
+{
+  "video_id": "7643277596666400033",
+  "folder": "135_7643277596666400033.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 70020,
+    "completion_tokens": 979,
+    "thoughts_tokens": null,
+    "total_tokens": 70999
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video compiles multiple clips of actual construction workers performing framing, roofing, and carpentry tasks on various job sites."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several clips show small crews of two to three workers collaborating to lift trusses or install framing components."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The majority of the clips are filmed from a third-person perspective showing the workers from a distance or side angle."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The compilation features outdoor framing and roofing tasks as well as indoor drywall installation on stilts."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structures being built are residential houses, garages, or small timber-framed outbuildings."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "The clips show structural wood framing and roof truss installation, as well as drywall hanging."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "roofer",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen cutting timber, raising roof trusses, nailing shingles, and installing drywall panels."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A truck-mounted crane lifts a truss, ladders and scaffolding are used for height access, and workers use circular saws, routers, hammers, and slate cutters."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers stand on narrow roof trusses and wall plates high above the ground, work directly beneath a crane-suspended timber load, and operate near a mobile crane."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of a crane lifting heavy timber trusses and workers standing on elevated, unprotected roof frames represents high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly exposed to fall hazards at the roof edge and stand directly underneath the suspended truss load during installation."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No active engineering or administrative safety controls, such as guardrails, safety nets, or warning signs, are visible in the active work zones."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots",
+        "gloves"
+      ],
+      "evidence": "Some workers are wearing work boots and protective gloves while handling materials and tools."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from heights without harnesses, operate under suspended loads without hard hats or high-visibility vests, and use power saws without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple workers are shown performing high-risk tasks at height without fall protection or personal protective equipment.",
+      "behavior_acts": [
+        "Worker | Standing on narrow roof truss at height | No fall arrest harness or guardrails",
+        "Worker | Guiding crane-suspended timber truss | Standing directly underneath a suspended load without a hard hat"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video is a compilation of residential framing and roofing clips. It highlights several unsafe work practices, particularly workers operating at significant heights on roof trusses without fall arrest systems, hard hats, or eye protection while using power tools and working near cranes.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

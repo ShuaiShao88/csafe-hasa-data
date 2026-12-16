@@ -1,0 +1,109 @@
+{
+  "video_id": "7649053632456936735",
+  "folder": "105_7649053632456936735.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4271,
+    "completion_tokens": 584,
+    "total_tokens": 4855
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Construction workers and equipment are visible on a highway."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible in the construction area."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors on a highway."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Construction is taking place on a highway."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Traffic control and equipment suggest initial site work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are managing traffic and operating equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "none"
+      ],
+      "evidence": "Heavy machinery is present, no visible hand or power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery is present, posing high energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the machinery."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Traffic cones and signs are visible for control."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers are wearing high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are managing traffic safely.",
+      "behavior_acts": [
+        "Workers | Managing traffic | Ensuring safe flow"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Highway construction with traffic control and heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

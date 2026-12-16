@@ -1,0 +1,111 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 23438,
+    "completion_tokens": 566,
+    "total_tokens": 24004
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows animated characters and environments."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shown from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Scenes include both outdoor and indoor settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not clearly depicted."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are handling materials and equipment."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "Hand tools are visible, but no heavy machinery or power tools are shown."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are at risk of falls and explosions."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Explosions and falls indicate high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to hazardous sources like explosions."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Workers are wearing hard hats and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are at risk of falls without harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in unsafe acts like climbing without harnesses.",
+      "behavior_acts": [
+        "Worker | Climbing ladder without harness | Risk of fall"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Animated depiction of industrial workers facing high-energy hazards with inadequate safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

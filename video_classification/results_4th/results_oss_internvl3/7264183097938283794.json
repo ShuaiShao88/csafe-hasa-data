@@ -1,0 +1,105 @@
+{
+  "video_id": "7264183097938283794",
+  "folder": "010_7264183097938283794.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4012,
+    "completion_tokens": 578,
+    "total_tokens": 4590
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction site with workers and machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in the trench."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a vehicle."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site outdoors with visible sky and landscape."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large trench and heavy machinery suggest infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers in a trench, likely for foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing manual labor in the trench."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers using shovels in the trench."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers in an unprotected trench."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Trench collapse risk is high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench, close to the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like shoring or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "Workers in trench without shoring."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers in unprotected trench.",
+      "behavior_acts": [
+        "Workers | working in trench | lack of shoring"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers in an unprotected trench with heavy machinery nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

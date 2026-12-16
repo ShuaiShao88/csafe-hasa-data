@@ -1,0 +1,109 @@
+{
+  "video_id": "7140328020258065710",
+  "folder": "153_7140328020258065710.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 17086,
+    "completion_tokens": 812,
+    "total_tokens": 17898
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows unscripted, real-time interaction between a worker and heavy machinery on a dusty construction site, with no signs of staging or production."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the clip, kneeling to retrieve a traffic cone."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside the cab of the loader, showing the operator's perspective through the window and side mirror."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place under open sky on a dirt lot with trees and fencing in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of heavy earth-moving equipment, large pipes, and open dirt grading suggests civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is unpaved with loose soil and construction materials, indicating early site prep or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing a general site task (retrieving a cone) and is not engaged in specialized trade work like electrical or plumbing."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow front-end loader is the primary equipment shown, actively moving and crushing a cone."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is kneeling directly beside the loader’s tire, and the cone he retrieves was just run over by the machine, indicating exposure to both proximity and struck-by hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The loader is a large, heavy machine capable of crushing objects and causing severe injury or death if it contacts a person."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is kneeling within inches of the loader’s tire, well within the zone the machine can reach and crush."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision is present to mitigate the hazard; the worker is alone near the machine."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a white hard hat, a high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the exposure; no PPE rules are triggered for missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker kneels directly beside a large, active piece of heavy machinery to retrieve a cone, placing himself in a high-risk zone.",
+      "behavior_acts": [
+        "Worker | kneeling beside active loader tire to retrieve cone | exposed to crushing hazard from heavy machinery"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker in full PPE kneels dangerously close to a large front-end loader to retrieve a traffic cone it just ran over, demonstrating unsafe behavior with high-energy machinery in an uncontrolled outdoor site environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

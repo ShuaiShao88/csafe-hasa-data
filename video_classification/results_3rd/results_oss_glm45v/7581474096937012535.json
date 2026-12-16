@@ -1,0 +1,108 @@
+{
+  "video_id": "7581474096937012535",
+  "folder": "167_7581474096937012535.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 2070,
+    "total_tokens": 8796
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with heavy machinery (excavator) and a worker in high-visibility gear."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker wearing a hard hat and high-visibility vest visible in the first frame."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View from the excavator's perspective, showing the bucket and surrounding work area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open construction site with dirt, machinery, and natural outdoor lighting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale excavation and heavy machinery typical of civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation work and exposed utility pipe indicate site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker assisting with excavation and utility work near the excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large excavator visible in multiple frames, actively digging and handling materials."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker near operating excavator (proximity to machinery) and exposed colorful electrical cables (exposure to electricity)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (excavator) and exposed electrical cables are high-energy sources capable of serious harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker standing near the excavator's bucket while it is in operation, within the machine's reach zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering (e.g., guardrails) or administrative (e.g., signage) controls in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker in the first frame is wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker has required PPE (hard hat, vest); no other PPE rules apply (no cutting/grinding, etc.)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker positioned near the excavator's bucket while it is in operation, creating a hazard.",
+      "behavior_acts": [
+        "Worker | standing near operating excavator | close proximity to heavy machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site with an excavator digging and pulling exposed electrical cables, with a worker in high-visibility gear nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "video_id": "7639892899219590421",
+  "folder": "124_7639892899219590421.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 14876,
+    "completion_tokens": 692,
+    "total_tokens": 15568
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, showing the worker from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is located outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing roofing and finishing the exterior of the building."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is installing roofing material."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker is using hand tools and standing on scaffolding."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is working at height, handling tools, and is near scaffolding."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is working at a significant height and handling materials."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the edge of the scaffolding and the building."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The worker is using scaffolding and there are guardrails present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, gloves, or boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing proper PPE and is working in a potentially hazardous environment.",
+      "behavior_acts": [
+        "Worker | not wearing hard hat | at risk of head injury",
+        "Worker | not wearing safety glasses | at risk of eye injury",
+        "Worker | not wearing gloves | at risk of hand injury",
+        "Worker | not wearing boots | at risk of foot injury"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is installing roofing material on a residential building without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

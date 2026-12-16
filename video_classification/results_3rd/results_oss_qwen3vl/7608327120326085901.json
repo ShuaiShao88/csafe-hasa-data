@@ -1,0 +1,110 @@
+{
+  "video_id": "7608327120326085901",
+  "folder": "090_7608327120326085901.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 77,
+  "caption": null,
+  "duration": 77,
+  "usage": {
+    "prompt_tokens": 37336,
+    "completion_tokens": 796,
+    "total_tokens": 38132
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The video alternates between a worker performing tasks and sitting in an interview-style setting, suggesting an educational or training purpose rather than real-time work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the video, performing tasks or speaking to the camera."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from various third-person angles, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All work activities occur inside a building with visible framing, drywall, and electrical panels, indicating an indoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting includes interior walls, standard electrical outlets, and wooden framing typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing and testing electrical wiring and outlets, which is characteristic of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wires, testing outlets, and working on a breaker panel, which are tasks performed by an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a voltage tester (power tool) and a pipe bender (hand tool) during the tasks shown."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is testing live electrical outlets and working near an open breaker panel, indicating exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working with live electrical circuits and breaker panels presents a high-energy hazard that can cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components and testing outlets, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding"
+      ],
+      "evidence": "The worker uses a non-contact voltage tester, which acts as a form of machine guarding by allowing safe detection of live circuits without direct contact."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is consistently seen wearing a hard hat, safety glasses, gloves, and work boots during all active tasks."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is fully equipped with required PPE for the tasks shown; no PPE is missing based on the exposure rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker follows safety protocols by wearing appropriate PPE and using tools correctly without any unsafe acts observed.",
+      "behavior_acts": [
+        "Worker | Testing electrical outlet with non-contact voltage tester | Safe procedure for verifying circuit status"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single electrician performs safe, PPE-compliant electrical installation and testing tasks indoors in a residential setting, likely for training purposes, with no observed unsafe behavior or missing controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "prompt_tokens": 74879,
+    "completion_tokens": 636,
+    "total_tokens": 75515
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the simulation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set indoors, within a large room or warehouse."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The sector appears to be industrial, given the equipment and setting."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The simulation shows site preparation and core construction work phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are operating or assisting with equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large yellow crane and possibly an aerial lift are shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near heavy machinery and could be struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and falling objects represent high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the crane and potential falling objects."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Warning signs, supervision, and guardrails are visible in the simulation."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers lack safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in potentially unsafe positions near hazards.",
+      "behavior_acts": [
+        "Worker 1 | moving under load | unsafe proximity",
+        "Worker 2 | not wearing safety glasses | risk of eye injury"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The animation simulation depicts workers in an industrial setting operating heavy machinery and handling materials, with a focus on safety hazards and PPE usage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

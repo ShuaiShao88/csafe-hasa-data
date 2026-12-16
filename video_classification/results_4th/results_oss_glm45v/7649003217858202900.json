@@ -1,0 +1,110 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 13084,
+    "completion_tokens": 1504,
+    "total_tokens": 14588
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "A worker is actively using tools on a construction site with visible wooden framing and outdoor environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible in most frames, with no other workers present at the same time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, showing the worker and their actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors with trees and open sky visible in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction involves wooden framing, typical of residential building projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is assembling wooden structural elements, which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using power tools to work on wood, which is characteristic of carpentry tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power drill and other power tools to fasten wooden beams."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on an elevated wooden frame without visible fall protection, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (even if the exact height is unclear) are high-energy hazards that can cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned directly on the edge of the elevated structure, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering controls are present to prevent falls from the elevated structure."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any required PPE (hard hat, safety glasses, boots, etc.) as visible in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat (required for height work), safety glasses (required for power tool use), and inappropriate footwear (sneakers instead of boots)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is engaging in multiple unsafe acts by lacking required PPE while performing high-risk tasks.",
+      "behavior_acts": [
+        "WORKER | USING POWER TOOLS WITHOUT SAFETY GLASSES | EYE INJURY RISK",
+        "WORKER | WORKING AT HEIGHT WITHOUT A HARD HAT | HEAD INJURY RISK",
+        "WORKER | WEARING INAPPROPRIATE FOOTWEAR (SNEAKERS) ON A CONSTRUCTION SITE | FOOT INJURY RISK"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A shirtless worker uses power tools on an elevated wooden frame outdoors, lacking essential PPE (hard hat, safety glasses, boots) and fall protection, creating multiple safety hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 2756,
+    "total_tokens": 22114
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | Stand and reach near moving industrial conveyors and machinery | exposure to caught-in/between and moving-equipment hazards",
+        "Worker | Walks/stands near suspended or moving loads and equipment | struck-by and crush hazard",
+        "Worker | Uses a powered nail gun on a wooden crate without visible eye protection | projectile/eye injury hazard"
+      ],
+      "evidence": "Animated workers are shown close to operating conveyors, cranes or machines, and one worker uses a nail gun on a crate without visible eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are shown from an external third-person viewpoint rather than from a worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The animation shows some warning signs, hazard striping, fences/rails, and generally organized factory storage areas.",
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage",
+        "barriers_fencing",
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "Visible equipment includes trucks, conveyors, overhead/industrial machinery, and a powered nail gun.",
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are repeatedly positioned within the operating zones of machinery, conveyors, suspended loads, and a nail gun.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Moving industrial machinery, vehicles, suspended loads, and powered fastening tools could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a CGI safety animation showing multiple industrial work scenarios involving conveyors, lifting equipment, factory machinery, material handling, and a nail gun. Several workers are shown too close to moving machinery or loads, with inadequate visible PPE in some scenes.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows general industrial safety scenarios rather than a clear construction project phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers in active machinery areas lack hard hats and hi-vis vests, and the nail-gun user lacks visible eye protection while handling rough wood.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some workers wear uniform footwear that appears to be work boots, while other PPE is not clearly visible.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Several workers are inside the immediate reach of operating conveyors, machinery, loads, or the powered nail gun.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The settings include a factory/plant, industrial machinery, conveyors, and warehouse-like areas.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "Workers are shown operating or working around machinery, handling materials, and fastening a wooden crate with a nail gun.",
+      "labels": [
+        "carpenter",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, machinery, and environments are computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes both outdoor yard/conveyor scenes and indoor factory or warehouse scenes.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most a few animated workers are visible together in the same scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

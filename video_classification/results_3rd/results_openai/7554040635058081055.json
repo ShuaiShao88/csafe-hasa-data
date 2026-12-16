@@ -1,0 +1,114 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 15725,
+    "completion_tokens": 3557,
+    "total_tokens": 19282
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Indoor electrician | works inside an open electrical panel with bare hands and no hard hat | exposed electrical components and inadequate PPE create electrical-contact risk",
+        "Worker at exterior fuse box | places bare finger and pliers near exposed fuse terminals | potential electrical contact with open conductors"
+      ],
+      "evidence": "Several workers use proper hot sticks and insulated gloves, but later workers manipulate open electrical panels with bare hands and minimal PPE.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most frames are filmed from a third-person phone perspective, though some close-up POV shots are included.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A chain-link fence surrounds some electrical equipment, and elevated bucket work includes basket edge protection.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows bucket/access work, cordless power tools, pliers/screwdrivers, and insulated hot sticks around electrical equipment.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers handle overhead conductors and open switchgear, including elevated work on utility structures.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Overhead electrical lines, open energized-looking switchgear, and work at height could realistically cause fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of utility electrical work on overhead power lines, substation equipment, and open electrical panels. Workers are shown using hot sticks, insulated gloves, bucket access, and hand tools, with some segments showing bare-handed work near exposed electrical components.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves electrical installation/servicing and interaction with energized-looking utility equipment.",
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least one indoor worker is actively working at an open electrical panel without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers wear hard hats, hi-vis clothing, gloves, boots, and at least one fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers' hands, tools, and hot sticks are directly adjacent to conductors, fuses, and overhead electrical hardware.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work centers on overhead power distribution lines and substation-style electrical infrastructure.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The tasks shown are electrical line and switchgear work.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows real workers performing utility electrical tasks in outdoor and indoor work areas.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The montage includes outdoor utility/substation scenes and an indoor electrical panel room.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The maximum visible at one time is a small crew of about two workers.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

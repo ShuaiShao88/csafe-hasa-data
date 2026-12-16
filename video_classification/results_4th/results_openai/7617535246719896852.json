@@ -1,0 +1,105 @@
+{
+  "video_id": "7617535246719896852",
+  "folder": "079_7617535246719896852.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 2260,
+    "total_tokens": 7432
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Equipment operator(s) | use a crane-suspended excavator to strike a tall brick chimney | creates suspended-load and falling-debris hazards"
+      ],
+      "evidence": "The suspended excavator is used to break masonry from the top of the chimney, sending debris downward.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint at ground distance.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, signage, edge protection, or other listed controls are clearly visible around the demolition area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A mobile crane is suspending an excavator while the excavator works against the chimney.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Heavy equipment is operating with a suspended excavator and falling brick debris from the chimney.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended excavator, crane, and falling masonry are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor demolition scene shows a crane suspending an excavator beside a tall brick chimney. The excavator strikes the top of the chimney and pieces of masonry fall to the ground, creating dust.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The chimney is being broken apart during removal work.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "No workers are clearly visible close enough to evaluate deterministic PPE-missing rules.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No worn PPE is clearly visible because no worker is clearly seen.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operating excavator is directly against the chimney and within the falling-debris zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The tall brick smokestack and demolition setting resemble an industrial site.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task is mechanical demolition using crane and excavator equipment.",
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show real heavy equipment performing demolition outdoors.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The equipment and chimney are outdoors under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "No individual workers are clearly visible in the sampled frames.",
+      "label": "no_workers"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

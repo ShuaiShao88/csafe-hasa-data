@@ -1,0 +1,111 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 1624,
+    "total_tokens": 20982
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers near crane | Stand and guide loads within the swing/drop zone | suspended loads and mobile machinery could strike or crush them"
+      ],
+      "evidence": "Workers are shown close to a mobile crane while it lifts long beams or pipes on slings.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is mostly viewed from external third-person angles around the crane and workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Red-and-white barricades, organized material stacks, and a supervisor-like worker in a white hard hat and vest are visible.",
+      "labels": [
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A large mobile crane/telehandler is used to lift suspended construction materials.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to a moving crane and suspended loads being hoisted nearby.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended beams/pipes and mobile crane are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated outdoor construction-site sequence shows a mobile crane lifting long materials while workers guide and observe the operation. The clip appears to demonstrate crane-lift planning and safe versus unsafe positioning around suspended loads.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work involves hoisting structural materials at an active building shell site.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers wear hard hats and high-visibility orange clothing or a vest near the crane, with no deterministic missing-PPE rule clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are visibly wearing hard hats and gloves, and one supervisor-like worker wears a high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Several workers stand within the area where a suspended load or crane movement could reach them.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting shows a large building construction site rather than a single-family residential project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible tasks are crane operation, rigging, and guiding hoisted structural materials.",
+      "labels": [
+        "equipment_operator",
+        "ironworker_welder",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, crane, and site are computer-rendered rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The crane operation takes place in an open-air construction yard under the sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to several workers are visible at the same time around the crane and briefing area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

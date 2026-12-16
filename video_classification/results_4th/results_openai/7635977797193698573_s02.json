@@ -1,0 +1,103 @@
+{
+  "video_id": "7635977797193698573_s02",
+  "folder": "175_7635977797193698573_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 2611,
+    "total_tokens": 7264
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker performing slump test | handles wet concrete-contaminated cone with bare hands | skin exposure to caustic/abrasive concrete"
+      ],
+      "evidence": "Bare hands are gripping the concrete-covered slump cone during the wet concrete test.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint focused on the worker's hands and the slump cone.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signs, barriers, guardrails, or other safety controls are visible around the testing area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A manual slump cone and testing plate are used to form and release the concrete sample.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker's bare hands are close to wet concrete while performing the slump test.",
+      "labels": [
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Wet concrete presents a low-energy exposure compared with mobile equipment or fall hazards.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "Workers are performing a concrete slump test on a flat marked plate using a metal or plastic cone filled with wet concrete. The cone is lifted to leave a mound of concrete while other workers stand nearby in a partially open work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task involves testing fresh concrete, consistent with concrete placement or foundation/slab work.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker handling the concrete-contaminated cone is not wearing gloves.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Work boots are visible on workers standing near the test area.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly on the cone and adjacent to the wet concrete.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Only the concrete test area is visible, with no clear indication of the project type.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task shown is handling and testing fresh concrete.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows an actual concrete slump test being performed with workers and wet concrete.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The test is being performed in an open-sided area with daylight and an exterior vehicle visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two people are partly visible at the same time near the slump test.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

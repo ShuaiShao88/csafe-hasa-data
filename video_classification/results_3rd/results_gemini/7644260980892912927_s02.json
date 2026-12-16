@@ -1,0 +1,111 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 45,
+  "usage": {
+    "prompt_tokens": 52420,
+    "completion_tokens": 834,
+    "thoughts_tokens": null,
+    "total_tokens": 53254
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual HVAC and electrical installation work on a commercial rooftop and inside an equipment room."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "At least six workers are visible gathered in the equipment room at the end of the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from a first-person perspective using a camera mounted to the worker's hard hat."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions from an outdoor commercial rooftop to an indoor equipment room."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The work takes place on a commercial building rooftop with large industrial HVAC units."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing and routing electrical wiring and conduits for HVAC equipment."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ],
+      "evidence": "The workers are routing electrical wiring inside commercial HVAC units."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame step ladder is visible and in use inside the equipment room."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are handling electrical wiring inside a control panel, and a worker is standing near the top of an A-frame ladder."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical control panel and wiring represent a high-energy hazard if energized, and the ladder presents a fall hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly touching the electrical wiring and components inside the panel."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are clearly visible or active for the hazards shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The camera operator is wearing a hard hat, safety glasses, and a high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is handling electrical wiring and metal components inside the panel bare-handed without safety gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is standing on the top cap/step of an A-frame ladder, which is an unsafe climbing practice.",
+      "behavior_acts": [
+        "Worker | Standing on the top cap of an A-frame ladder | Risk of losing balance and falling from height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video shows an electrician routing and inspecting wiring inside a commercial rooftop HVAC unit before walking inside to an equipment room where a crew is gathered, including one worker standing unsafely near the top of an A-frame ladder.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

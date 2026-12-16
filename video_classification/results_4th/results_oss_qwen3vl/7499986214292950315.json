@@ -1,0 +1,111 @@
+{
+  "video_id": "7499986214292950315",
+  "folder": "100_7499986214292950315.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 708,
+    "total_tokens": 5643
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing hands-on installation on a ladder in a real indoor setting with construction debris and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames, working alone on a ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a fixed or handheld camera, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All activity occurs inside a building with walls, ceiling, and installed mechanical equipment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Indoor mechanical installation with commercial-grade HVAC equipment and conduit, typical of commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker installing or adjusting mechanical equipment and conduit, consistent with MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ],
+      "evidence": "Worker handling electrical conduit and mechanical equipment, suggesting dual trade involvement."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Worker uses a ladder (access equipment) and appears to be using hand tools for installation."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is elevated on a ladder, creating exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Fall from ladder height is a low-energy hazard compared to suspended loads or high-voltage electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly on the ladder, within the fall zone, with no guardrails or fall arrest."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, fall arrest, signage, supervision, or machine guarding in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is clearly wearing a hard hat, high-vis vest, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker is exposed to falls from height and is not wearing a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is elevated on a ladder without fall protection, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Working at height on ladder | No fall arrest harness or guardrail"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a commercial indoor setting performs MEP fit-out work on a ladder without fall protection, wearing full PPE except for a harness, indicating an unsafe behavior with low-energy hazard exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

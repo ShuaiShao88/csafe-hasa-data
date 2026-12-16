@@ -1,0 +1,112 @@
+{
+  "video_id": "7624934957844024579",
+  "folder": "018_7624934957844024579.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 47,
+  "caption": null,
+  "duration": 47,
+  "usage": {
+    "prompt_tokens": 11919,
+    "completion_tokens": 2633,
+    "total_tokens": 14552
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | stand and work within reach of an operating pumpjack | close proximity to moving machinery creates caught-in-between or struck-by risk"
+      ],
+      "evidence": "Workers remain near the pumpjack structure while the large walking beam and parts appear to move.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is shot from external viewpoints looking at the workers and pumpjack.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Warning signs, yellow perimeter fencing, and railings on the equipment platforms are visible.",
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A large oil pumpjack with fixed stairs/platform access is shown.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to the moving pumpjack and some use elevated stairs/platforms on the structure.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The moving pumpjack is large industrial machinery capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows several workers in red coveralls at an outdoor industrial pumpjack site. They appear to inspect or operate controls and access areas around the moving equipment, including stairs and platforms.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Workers appear to operate or commission the pumpjack by using controls and observing its motion.",
+      "labels": [
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers visible near the machinery wear hard hats and high-visibility coveralls, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible workers wear red hard hats, gloves, and black work boots.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand directly beside and on the pumpjack structure within the reach of moving parts.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene is an oilfield-style pumpjack installation in an industrial setting.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The task shown is operating or checking industrial equipment rather than a specific building trade.",
+      "labels": [
+        "equipment_operator",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The pumpjack scene and workers have a CGI-like rendered appearance.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The pumpjack and workers are outdoors in an open field.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible together near the pumpjack.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

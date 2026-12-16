@@ -1,0 +1,107 @@
+{
+  "video_id": "7483272613100375339",
+  "folder": "147_7483272613100375339.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 2685,
+    "total_tokens": 8833
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real skid-steer loader (Bobcat T110) tipping over in an outdoor setting, with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is visible in the operator's seat of the skid-steer loader throughout the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the machine, providing a third-person view of the entire skid-steer loader and its surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open area with grass, trees, and exposed soil, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The video does not show any specific project type (e.g., residential, commercial) to determine the construction sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video does not provide enough context to identify a specific construction phase (e.g., site preparation, demolition)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating a skid-steer loader, which is a task associated with equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A skid-steer loader (Bobcat T110) is the primary equipment visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The skid-steer loader is tipping over, exposing the worker to the risk of falling from the machine (falls_from_height) and being in close proximity to the heavy machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The skid-steer loader is heavy machinery with the potential to cause severe injury or death if it tips over, classifying it as high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the skid-steer loader, which is the hazard source, placing them in close proximity to the machine's movement and risk."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., guardrails, barriers) are visible in the frames to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker's PPE (e.g., hard hat, vest) is not clearly visible in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered (e.g., no hard hat is visible, but the worker is inside the machine, so no clear violation of PPE requirements is observable)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating the skid-steer loader in a manner that causes it to tip over, creating a hazardous situation.",
+      "behavior_acts": [
+        "Worker | Operating skid-steer loader | Causing machine to tip over"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A skid-steer loader (Bobcat T110) is tipping over on an outdoor construction site, with a worker inside the operator's seat, exposing them to fall and machinery hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

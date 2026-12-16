@@ -1,0 +1,106 @@
+{
+  "video_id": "7644554774351858976",
+  "folder": "163_7644554774351858976.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 2192,
+    "total_tokens": 10652
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real heavy machinery being moved in an industrial outdoor setting"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A worker is visible in the background of some frames"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the machinery and worker"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Clear sky and open industrial area"
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Industrial buildings and heavy machinery present"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Machinery being moved as part of site setup"
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Task involves moving heavy machinery"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large tracked machine is present"
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is near the moving heavy machinery"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery can cause serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is within the zone where the machinery could reach"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible barriers, guardrails, or other controls"
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clearly worn PPE visible on the worker"
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker near heavy machinery without high-visibility vest"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is in close proximity to moving heavy machinery",
+      "behavior_acts": [
+        "WORKER | BEING NEAR HEAVY MACHINERY | UNSAFE DUE TO PROXIMITY TO MOVING EQUIPMENT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A large green tracked machine is being moved on a flatbed trailer in an industrial outdoor area, with a worker nearby",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

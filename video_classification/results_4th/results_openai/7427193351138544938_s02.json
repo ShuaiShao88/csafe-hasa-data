@@ -1,0 +1,105 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1028,
+    "total_tokens": 5508
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Two workers | Operate electrical switchgear from a distance using an insulated hot stick while wearing visible protective gear"
+      ],
+      "evidence": "The workers use a long insulated pole to interact with an open electrical cabinet while standing back.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a stationary third-person viewpoint facing the workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The electrical cabinet is inside a fenced outdoor equipment area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A long insulated hand tool is being used at an open electrical cabinet.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are operating exposed electrical switchgear in an open cabinet.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open electrical switchgear could present severe shock or arc-flash energy.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are outdoors at an open electrical cabinet near a metal fence. One worker in protective clothing and another in a hard hat use a long insulated pole to operate or service the equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The workers appear to be operating or energizing electrical switchgear rather than doing structural work.",
+      "labels": [
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers have protective gear, and none of the deterministic missing-PPE rules clearly fire.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A worker wears a hard hat and both workers appear to wear gloves and work boots while handling the electrical operation.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A worker is standing immediately beside the open energized cabinet while manipulating it with a pole.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows outdoor electrical service equipment, but the specific project sector is not clear.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task involves operating or servicing electrical switchgear.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows workers performing an apparent real electrical equipment operation outdoors.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The workers and electrical cabinet are outside under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

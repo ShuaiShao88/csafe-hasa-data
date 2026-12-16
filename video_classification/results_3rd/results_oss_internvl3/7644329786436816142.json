@@ -1,0 +1,105 @@
+{
+  "video_id": "7644329786436816142",
+  "folder": "067_7644329786436816142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 18776,
+    "completion_tokens": 548,
+    "total_tokens": 19324
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with machinery and workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person view from inside the machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site is outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Residential buildings in the background."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation work is being performed."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Operator is controlling the machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Excavator is visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near the excavator."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator operation poses high energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the excavator."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible PPE requirements are met."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be maintaining safe distances from machinery.",
+      "behavior_acts": []
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Excavator operator working with workers nearby, all wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

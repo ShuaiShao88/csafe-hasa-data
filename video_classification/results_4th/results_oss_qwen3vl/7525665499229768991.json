@@ -1,0 +1,117 @@
+{
+  "video_id": "7525665499229768991",
+  "folder": "190_7525665499229768991.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 8536,
+    "completion_tokens": 910,
+    "total_tokens": 9446
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a multi-story concrete building under active demolition with heavy machinery, workers in PPE, and dust/debris consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible across several floors of the structure, with at least 6-8 individuals clearly present in different frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a fixed, third-person perspective, showing the entire building and surrounding equipment, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an overcast sky, with no enclosed or confined spaces visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The multi-story concrete structure resembles a commercial or residential building under construction or demolition, not industrial or heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The building is being actively demolished with heavy machinery, indicating the demolition_renovation phase."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are engaged in demolition activities, operating heavy machinery, and assisting on-site, consistent with demolition and equipment operation trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A large crane and excavator are visible (heavy_machinery), scaffolding and guardrails are present (access_equipment), and demolition tools are being used (power_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are near falling debris and suspended loads (struck_by_object), working at height without visible fall protection (falls_from_height), near heavy machinery (proximity_to_machinery), and in a dusty environment (exposure_to_harmful_environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended load from the crane and falling debris from demolition represent high-energy sources capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly under and near the falling debris and suspended load, placing them within the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Guardrails are installed on the building edges, barriers are visible around the site, and warning signs are likely present (though not clearly legible)."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and sturdy boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers at height are not wearing fall arrest harnesses, and no guardrails are present at the edge where they are working."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating near falling debris and suspended loads without adequate fall protection or safe distancing.",
+      "behavior_acts": [
+        "Workers | Standing near falling debris and suspended load | Risk of being struck by object or falling from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A multi-story building is being demolished with heavy machinery and a large crew. Workers are exposed to high-energy hazards including falling debris and suspended loads, with inadequate fall protection. PPE is partially present, but critical safety measures are missing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

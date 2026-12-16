@@ -1,0 +1,115 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 78820,
+    "completion_tokens": 844,
+    "thoughts_tokens": null,
+    "total_tokens": 79664
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video consists of 3D animated safety training simulations depicting industrial and mining accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show small groups of animated workers, such as a crew of three in the mining tunnel."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, tracking the animated characters from behind or from a side angle."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The scenes take place inside an industrial processing facility and a confined underground mining tunnel."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The video depicts industrial chemical processing equipment and underground mining operations."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The mining scene shows workers installing brick finishes and structural supports in an active tunnel."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The animated workers are performing general labor tasks and specialized mining operations."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "The simulation features large industrial tanks, mining conveyors, and hand-carried timber supports."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object",
+        "caught_in_between"
+      ],
+      "evidence": "The simulation depicts a gas explosion on a tank, a structural collapse striking a worker, and a worker caught in a conveyor belt."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown include a high-pressure gas explosion and a structural tunnel collapse."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly next to the exploding tank and directly underneath the collapsing tunnel roof."
+    },
+    "controls": {
+      "labels": [
+        "shoring_trench_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The mining tunnel features metal hydraulic roof supports and chain-link safety fencing."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The animated miners are wearing hard hats with headlamps, protective gloves, and safety boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The animated workers are depicted wearing basic protective equipment required for their tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The simulation demonstrates unsafe behaviors leading to accidents, such as climbing on pressurized tanks and working under unsupported roofs.",
+      "behavior_acts": [
+        "Worker | Climbing onto a pressurized vessel ladder | Unsafe access leading to fall and explosion exposure",
+        "Worker | Carrying timber under an unstable roof section | Entering a collapse zone without verifying support stability"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training compilation simulating industrial plant explosions, structural collapses in underground mines, and conveyor belt entanglement hazards to educate workers on safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

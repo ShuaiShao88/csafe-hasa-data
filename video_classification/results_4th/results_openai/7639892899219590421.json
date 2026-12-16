@@ -1,0 +1,106 @@
+{
+  "video_id": "7639892899219590421",
+  "folder": "124_7639892899219590421.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 1596,
+    "total_tokens": 7460
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker on scaffold | works on an elevated plank scaffold without guardrails and with bare feet/no hard hat | fall exposure and missing required head/foot protection"
+      ],
+      "evidence": "The worker is plastering from an elevated wooden scaffold with open edges while barefoot and without a hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a distant third-person viewpoint looking at the exterior of the building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other listed controls are visible around the scaffold platform.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A wooden scaffold platform surrounds the building and the worker uses a small hand tool for plastering.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to a drop from an elevated scaffold platform with open edges.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the multi-story scaffold could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A worker is applying mortar or plaster to the exterior wall of a multi-story building near the roofline. The work is being done from a wooden scaffold in an outdoor coastal residential setting.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is exterior wall plastering/finishing on an unfinished block wall.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and appears barefoot on the scaffold.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker appears to be wearing gloves and a harness/lanyard tied above him.",
+      "labels": [
+        "gloves",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is standing directly on the elevated platform at the open edge where the fall hazard exists.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure appears to be a multi-story house or villa rather than a commercial or industrial site.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The worker is applying cementitious material to a block wall with a hand tool.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent real exterior construction work rather than animation or a staged training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside on the exterior of the building.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible at once in the wider scaffold views.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

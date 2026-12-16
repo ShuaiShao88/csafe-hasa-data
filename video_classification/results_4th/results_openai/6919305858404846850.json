@@ -1,0 +1,105 @@
+{
+  "video_id": "6919305858404846850",
+  "folder": "142_6919305858404846850.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 1943,
+    "total_tokens": 7807
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | stands on a railed elevated platform while wearing visible hard hat and hi-vis"
+      ],
+      "evidence": "The visible worker is inside a guarded platform and no clearly unsafe act is shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is shot from a third-person view looking at a camera and then out a window toward the site.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible around the worker's elevated platform and along parts of the building under construction.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Tower cranes are visible at the high-rise and the worker appears on a railed elevated access platform.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is shown elevated on a platform near a high-rise construction area.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated work location presents a potentially fatal fall-from-height energy source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a camera being used from inside a nearby building to film a high-rise construction project outdoors. A worker in hard hat and hi-vis is briefly visible on a railed elevated platform, and tower cranes and partially completed upper floors are seen on the building.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The high-rise has active upper-floor structure and exterior facade work visible.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker has a hard hat and hi-vis, and the elevated platform has guardrails, so no deterministic missing PPE rule fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker visible on the camera screen is wearing a white hard hat and high-visibility clothing.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is positioned on the elevated platform within the fall-hazard area, though guarded by rails.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site is a large urban high-rise building project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "No specific construction task or trade activity is clearly visible beyond a worker standing on a platform.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real camera footage of an active high-rise construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The construction activity shown is outdoors on a high-rise building.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is clearly visible at one time on the camera display.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

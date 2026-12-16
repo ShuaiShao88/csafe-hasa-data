@@ -1,0 +1,110 @@
+{
+  "video_id": "7581474096937012535",
+  "folder": "167_7581474096937012535.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 733,
+    "total_tokens": 6568
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Footage shows active excavation with heavy machinery and a worker in PPE, consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the background wearing a hard hat and vest."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside the cab of the excavator, looking out through the windshield."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with open sky, dirt, and distant buildings visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Excavation and large pipe installation suggest civil infrastructure work, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation and pipe laying are typical of site preparation and utility installation phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An excavator operator is implied by the camera view; a worker in PPE is present, likely assisting."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Excavator is heavy machinery; a long-handled tool (possibly a shovel or probe) is visible in the trench."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Worker is near operating excavator; trench environment poses potential for soil collapse or exposure to contaminants."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator bucket moving near worker and trench wall poses high-energy risk of crushing or collapse."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is within reach of the excavator’s bucket and near the trench edge, indicating close proximity to energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, shoring, signage, or supervision; trench appears unprotected."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker in background is clearly wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing required PPE for proximity to machinery; no other PPE rules triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is standing too close to moving excavator bucket without adequate trench protection.",
+      "behavior_acts": [
+        "Worker | standing near active excavator bucket | risk of being struck or caught in machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Egocentric view from excavator cab shows worker in PPE standing too close to moving bucket during trench work; no trench protection or supervision visible; high-energy hazard present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

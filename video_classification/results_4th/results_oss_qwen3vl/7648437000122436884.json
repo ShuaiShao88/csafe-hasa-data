@@ -1,0 +1,107 @@
+{
+  "video_id": "7648437000122436884",
+  "folder": "173_7648437000122436884.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 613,
+    "total_tokens": 5098
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "No clear indicators of staging, promotion, or training; could be real work footage but lacks context."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers visible in any frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view, camera is not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Concrete steps and ground visible under natural light, no indoor structures."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Concrete steps and small-scale repair suggest a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "Cracked concrete steps suggest repair or finishing work, possibly part of foundation or final surface work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "mason_concrete_worker"
+      ],
+      "evidence": "Concrete repair work implies mason or laborer involvement, though no worker is visible."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No tools visible; possible hand tools implied by repair work, but not shown."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "Cracked and uneven concrete steps pose a trip hazard at ground level."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Trip hazard from uneven concrete is low-energy; unlikely to cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No workers present to be in proximity to the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible, so no PPE can be observed."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible, so no PPE is missing by rule."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers visible to assess behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Outdoor residential concrete step repair with no workers visible; hazard is slips/trips from uneven surface, low energy, no controls or PPE observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

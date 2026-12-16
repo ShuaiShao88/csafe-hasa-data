@@ -1,0 +1,108 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4414,
+    "completion_tokens": 1705,
+    "total_tokens": 6119
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features stylized, animated characters and environments typical of animation rather than real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's perspective, showing the worker and surroundings from a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open, outdoor construction area with visible sky and open space."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The construction site appears to be for an industrial structure, given the large concrete elements and scaffolding."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is on a large concrete structure, which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general tasks on the construction site, not a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Hand tools like pliers are visible on the work surface."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on an elevated platform without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the elevated platform could result in serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the edge of the elevated platform, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow guardrails are present around the elevated platform."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a yellow hard hat, high-visibility vest, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is on an elevated platform without a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks on an elevated platform without proper fall protection.",
+      "behavior_acts": [
+        "Worker | working at height | no fall arrest harness"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction worker on an elevated platform with guardrails, wearing hard hat, vest, and boots, but missing fall arrest harness, with tools on the platform.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

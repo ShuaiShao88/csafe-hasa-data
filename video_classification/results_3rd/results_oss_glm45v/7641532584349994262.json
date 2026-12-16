@@ -1,0 +1,107 @@
+{
+  "video_id": "7641532584349994262",
+  "folder": "012_7641532584349994262.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 24644,
+    "completion_tokens": 2662,
+    "total_tokens": 27306
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with scaffolding, a ladder, and a worker’s gloved hand interacting with a panel."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A worker’s hand and foot are visible in multiple frames, indicating at least one worker."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, consistent with a worker holding the camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Grass, bushes, and open sky are visible, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scene features a brick building with multiple windows, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding and exterior work on the building suggest core structural or shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "A worker is handling a large panel, a task consistent with laborer or helper work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A ladder (access equipment) and the worker’s gloved hands (hand tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is near a ladder, which poses a fall hazard from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is close to the ladder, the source of the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A 'DANGER' sign is visible on the panel, indicating signage as a control."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Black gloves are clearly worn by the worker in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is visible and not wearing a hard hat, triggering the hard_hat rule."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is handling the panel without obvious unsafe acts.",
+      "behavior_acts": [
+        "WORKER | HANDLING PANEL | NO UNSAFE ACTS OBSERVED"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker handling a large panel near a ladder on a residential building site with scaffolding.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

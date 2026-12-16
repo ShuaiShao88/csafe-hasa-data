@@ -1,0 +1,113 @@
+{
+  "video_id": "7569733118538632462",
+  "folder": "115_7569733118538632462.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 58,
+  "caption": null,
+  "duration": 58,
+  "usage": {
+    "prompt_tokens": 66720,
+    "completion_tokens": 848,
+    "thoughts_tokens": null,
+    "total_tokens": 67568
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers performing utility installation tasks at an active jobsite."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are at least six workers visible across the site, including the speaker, the supervisor behind him, workers in the excavation pit, and workers near the fence line."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective, capturing the speaker and the surrounding construction activities."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction activity takes place entirely outdoors under an open sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The site involves deep excavation, heavy machinery, and the installation of large concrete drainage structures."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are performing excavation and installing underground utility structures."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The crew consists of laborers installing concrete structures and an operator for the heavy excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow tracked excavator is parked near the edge of the excavation pit."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to fall hazards near the unprotected edge of the deep excavation pit, and are working in close proximity to a heavy excavator."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The deep excavation pit and the heavy excavator represent high-energy hazards capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly inside the excavation pit and near its unprotected edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, trench shoring, or physical barriers protecting the deep excavation pit."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The primary speaker is wearing a hard hat, high-visibility vest, safety glasses, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing hard hats and high-visibility vests; no specific PPE missing rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating inside and around a deep, steep-walled excavation pit that lacks shoring, shielding, or edge protection.",
+      "behavior_acts": [
+        "Workers | Working inside an un-shored excavation pit | Risk of trench collapse and cave-in"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An active heavy civil construction site showing utility installation with workers inside a deep, unprotected excavation pit next to a heavy excavator, while a spokesperson explains the operations.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

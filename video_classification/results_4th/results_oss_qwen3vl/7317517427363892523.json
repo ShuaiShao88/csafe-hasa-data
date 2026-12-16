@@ -1,0 +1,112 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 31486,
+    "completion_tokens": 790,
+    "total_tokens": 32276
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated characters and machinery with exaggerated, non-photorealistic physics and movements, indicating it is a simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At most two distinct workers are visible at any one time, interacting with machinery in different scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer, never showing a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a large factory or workshop with walls, windows, and a roof structure."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a factory floor with heavy machinery, consistent with industrial manufacturing."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are operating and interacting with industrial machinery, which aligns with fit-out and equipment installation phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "Workers are shown operating lathes and drills, fitting the equipment operator trade; some actions (e.g., handling materials) are generic and coded as other."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Large industrial machines (lathe, drill press) are present and operated, qualifying as heavy machinery and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown being pulled into or entangled with rotating machinery, indicating caught-in-between and proximity-to-machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating machinery has sufficient force to cause severe injury or death, qualifying as high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown in direct contact with or being pulled into the machinery, indicating close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, machine guarding, signage, or supervision is present to mitigate the hazards shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, gloves, and work boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are operating rotating machinery without eye protection, triggering the PPE missing rule for safety glasses/goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown engaging in actions that lead to entanglement with machinery, which is clearly unsafe.",
+      "behavior_acts": [
+        "Worker | Entangled in rotating lathe chuck | Caught in between rotating parts",
+        "Worker | Leans over active drill press | Proximity to high-energy rotating equipment without guarding"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated simulation depicts workers in an industrial factory setting operating heavy machinery without adequate guarding or eye protection, resulting in entanglement hazards and unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

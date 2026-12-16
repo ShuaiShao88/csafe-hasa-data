@@ -1,0 +1,113 @@
+{
+  "video_id": "7560806525703425311",
+  "folder": "160_7560806525703425311.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 836,
+    "thoughts_tokens": null,
+    "total_tokens": 14556
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual security camera footage of a residential excavation site collapse."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible inside the trench, and one operator is visible inside the mini excavator cab."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The footage is captured from a fixed, elevated third-person security camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are inside a deep, narrow earthen trench outdoors in a residential neighborhood."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The background shows suburban single-family houses and a residential street."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The crew is preparing a deep trench foundation with wooden shoring walls."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Two laborers are working inside the trench while an operator controls the mini excavator at the edge."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A mini excavator is operating at the edge, and a worker is using a handheld power tool inside the trench."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are exposed to cave-in hazards inside an unstable trench and are working directly beneath an active excavator bucket."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The deep trench walls and heavy operating excavator represent high-energy hazards capable of causing fatal crushing injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly inside the trench when the shoring and earthen walls collapse on top of them."
+    },
+    "controls": {
+      "labels": [
+        "shoring_trench_protection"
+      ],
+      "evidence": "Wooden shoring walls are installed in the trench, though they fail and collapse during the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, high-visibility safety vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing standard required PPE for the visible tasks, and no specific missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are working inside a deep trench directly beneath an active excavator bucket with inadequate/failing shoring.",
+      "behavior_acts": [
+        "Workers | Working inside an unstable trench under an active excavator bucket | High risk of trench collapse and struck-by injuries"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A security camera captures a sudden, catastrophic trench collapse where the wooden shoring walls and soil cave in on two workers inside the excavation pit while a mini excavator operates at the edge.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

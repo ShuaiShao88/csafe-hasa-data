@@ -1,0 +1,112 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 667,
+    "total_tokens": 7407
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of a dangerous stunt."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two men visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the action from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The video takes place in a driveway, which is an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The video appears to be set in a residential area, with a house and garage visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video does not appear to depict a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The video does not depict a specific trade or occupation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A lawn mower and a pickup truck are visible in the video."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The man on the lawn mower is at risk of being struck by the mower or the truck."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The lawn mower and truck pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The man on the lawn mower is in close proximity to the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The men in the video are not wearing any PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The men in the video are not wearing any PPE, which is missing given the hazards present."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The man on the lawn mower is performing a dangerous stunt.",
+      "behavior_acts": [
+        "Man on mower | riding mower on truck bed | potentially unsafe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A man rides a lawn mower on the back of a moving pickup truck while another man watches.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

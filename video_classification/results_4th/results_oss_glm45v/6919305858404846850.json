@@ -1,0 +1,107 @@
+{
+  "video_id": "6919305858404846850",
+  "folder": "142_6919305858404846850.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 9616,
+    "completion_tokens": 1919,
+    "total_tokens": 11535
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker in PPE on a construction site, recorded by a camera, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the camera's viewfinder in the initial frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The majority of the clip shows the construction site from a third-person perspective, with the camera's viewfinder visible in some frames but not the majority."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is visible outdoors with buildings and cranes in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "A tall commercial building under construction is visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The construction site shows a tall building in the structural and enclosure phase."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade task is visible, only a worker in PPE."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane is visible in the construction site."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a structure at height, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can result in serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the edge of a structure at height, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker in the viewfinder is wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is at height without visible fall protection (harness), which is required for falls_from_height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is at height without visible fall protection, which is unsafe.",
+      "behavior_acts": [
+        "WORKER | WORKING AT HEIGHT | NO VISIBLE FALL PROTECTION"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker in PPE is shown on a camera's viewfinder, with the camera panning to a tall commercial building under construction with a crane, indicating a high-height work environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

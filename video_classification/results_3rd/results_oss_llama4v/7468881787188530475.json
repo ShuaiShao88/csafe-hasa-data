@@ -1,0 +1,115 @@
+{
+  "video_id": "7468881787188530475",
+  "folder": "192_7468881787188530475.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 85,
+  "caption": null,
+  "duration": 85,
+  "usage": {
+    "prompt_tokens": 89117,
+    "completion_tokens": 702,
+    "total_tokens": 89819
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a person actively working with a power tool in a construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is mounted on the worker's body or tool, providing a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The work is taking place indoors in a confined space under construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a residential building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The video shows various stages of construction, including site preparation, demolition, and core work."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "electrician",
+        "equipment_operator"
+      ],
+      "evidence": "The worker is performing tasks that require carpentry, electrical, and equipment operation skills."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power tool, likely a drill, and there is heavy machinery nearby."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is exposed to the risk of being struck by the power tool or machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The power tool being used has high energy and could cause serious injury if not handled properly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the power tool and potential hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warnings and supervision present, but not clearly visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is not wearing a high-visibility vest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols.",
+      "behavior_acts": [
+        "Worker is carefully using the power tool and wearing PPE."
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is using a power tool in a residential construction site, wearing some PPE, and appears to be following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

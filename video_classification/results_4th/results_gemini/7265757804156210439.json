@@ -1,0 +1,109 @@
+{
+  "video_id": "7265757804156210439",
+  "folder": "133_7265757804156210439.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 6220,
+    "completion_tokens": 756,
+    "thoughts_tokens": null,
+    "total_tokens": 6976
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety training simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated construction workers are visible on the elevated concrete slab."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective showing the workers and the environment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is an open-air, elevated concrete floor of a building under construction."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The multi-story concrete frame structure resembles a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are on an active concrete deck with exposed rebar columns, indicating structural framing."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are handling materials and working around concrete formwork and rebar."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, access equipment, or power tools are actively shown being operated."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "An open, unprotected floor penetration (shaft opening) is present on the elevated deck."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "An open floor shaft on an upper level represents a high-energy fall hazard that could be fatal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is shown walking directly adjacent to and stepping into the unprotected floor opening."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The floor opening lacks any guardrails, covers, or warning barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The animated characters are wearing yellow hard hats and high-visibility safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker near the unprotected edge/opening is not wearing a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is walking backward or inattentively near an open, unguarded shaft.",
+      "behavior_acts": [
+        "Worker | Walking near an unguarded floor opening without looking | Fall hazard from height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training video demonstrating the hazard of an unguarded floor opening on an elevated construction deck, where a worker inattentively falls through the unprotected shaft.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 5723,
+    "completion_tokens": 627,
+    "total_tokens": 6350
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be an animated simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The worker is in an outdoor setting with a confined work area."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial construction site."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is performing tasks related to the core construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker's task appears to be related to labor or helper work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using hand tools and is on access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is at height and near machinery."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard energy appears to be low, but still present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are guardrails and barriers present for edge protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is wearing a vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is missing a hard hat, safety glasses, gloves, and appropriate boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing an unsafe act.",
+      "behavior_acts": [
+        "Worker | walking without proper PPE | unsafe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker in an industrial setting is performing a task at height without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

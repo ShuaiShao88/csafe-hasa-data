@@ -1,0 +1,108 @@
+{
+  "video_id": "7611986360207019278",
+  "folder": "036_7611986360207019278.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5308,
+    "completion_tokens": 588,
+    "total_tokens": 5896
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction site with workers and machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in the background."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site is outdoors with open sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large machinery and infrastructure work visible."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Site preparation activities with heavy machinery."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers and machinery involved in site preparation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Cranes and bulldozers are present."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Pipe being lifted by crane poses a risk of falling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Potential for severe injury from falling pipe."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near the suspended pipe."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have appropriate PPE for the visible hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers near suspended load without additional safety measures.",
+      "behavior_acts": [
+        "Worker | Standing under suspended pipe | Risk of being struck by falling object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site with workers near suspended pipe, posing a risk of being struck by object.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

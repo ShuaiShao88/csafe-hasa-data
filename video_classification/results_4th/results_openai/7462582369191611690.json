@@ -1,0 +1,107 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 7594,
+    "completion_tokens": 2526,
+    "total_tokens": 10120
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Works from an elevated stepladder at an open electrical cabinet without visible fall-arrest protection | fall-from-height exposure while reaching into the cabinet"
+      ],
+      "evidence": "The worker climbs a stepladder and reaches into an open electrical cabinet while pulling cable.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint facing the worker and electrical cabinets.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, machine guarding, or other listed controls are clearly visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A blue A-frame ladder is used to access the open electrical cabinet.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on a ladder and handling cables inside open electrical equipment.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open switchgear/electrical cabinet represents a potentially high-energy electrical source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker in an indoor electrical room climbs a stepladder and pulls cable into or through an open electrical cabinet. Large electrical panels and overhead conduit are visible behind the worker.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is installing or routing electrical cabling in equipment cabinets.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is exposed to a fall from the ladder with no visible harness or guardrail protection.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and gloves.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and body are directly at the open electrical cabinet and ladder fall zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is inside a building electrical room with large distribution cabinets, consistent with commercial construction.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is routing cable inside electrical panels and conduit.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show an actual worker performing electrical installation work in a real jobsite room.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs indoors in an electrical equipment room with concrete block walls and conduit.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the clip.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

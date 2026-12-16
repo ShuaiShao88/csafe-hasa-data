@@ -1,0 +1,111 @@
+{
+  "video_id": "7514400460682399006",
+  "folder": "151_7514400460682399006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 1936,
+    "total_tokens": 8084
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, equipment, and infrastructure visible."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers (more than 5) visible in each frame, engaged in tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers and site, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All frames show open outdoor construction areas with no indoor or confined spaces."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Trench work and infrastructure installation (pipes) typical of heavy civil projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation of trenches and pipe installation, indicating early site preparation."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Workers installing large pipes, consistent with plumbing/HVAC trade tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Concrete pump (heavy machinery) and hand tools (e.g., for pipe handling) visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers in trenches (fall hazard) and near heavy machinery (concrete pump)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and proximity to heavy machinery pose high risk of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside trenches and near heavy machinery, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other safety controls in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers clearly wearing hard hats, high-visibility vests, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE (hard hat, vest, gloves, boots) is present; no rules for missing PPE apply."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are working in trenches without guardrails, an unsafe act.",
+      "behavior_acts": [
+        "Workers | working in trench without guardrails | risk of trench collapse"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers installing pipes in trenches with heavy machinery present, wearing PPE but working in an environment with fall and machinery hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

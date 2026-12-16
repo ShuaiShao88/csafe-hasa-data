@@ -1,0 +1,117 @@
+{
+  "video_id": "7515967624187088158",
+  "folder": "063_7515967624187088158.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 18356,
+    "completion_tokens": 749,
+    "total_tokens": 19105
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-3 workers visible on the roof."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors with an unfinished building structure."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a single-family home or small residential building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the early stages of construction, with the foundation and core structure visible."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "roofer"
+      ],
+      "evidence": "The workers are performing tasks related to roofing and carpentry."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The workers are using hand tools and power tools for their tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are at risk of falling from the roof, being struck by objects, and experiencing manual handling strain."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are at risk of falling from a significant height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the hazard (falling from height)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "none"
+      ],
+      "evidence": "One worker is wearing a hard hat, but other PPE is not visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The workers are not wearing vests, safety glasses, gloves, boots, or fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are performing tasks in an unsafe manner, such as carrying heavy objects on the roof without proper support.",
+      "behavior_acts": [
+        "Worker 1 | carrying | large plywood sheet | why: no proper support or safety measures",
+        "Worker 2 | walking | on roof edge | why: no fall protection"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a small crew of workers performing roofing tasks on a residential construction site without proper safety measures in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

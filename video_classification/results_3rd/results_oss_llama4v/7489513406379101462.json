@@ -1,0 +1,113 @@
+{
+  "video_id": "7489513406379101462",
+  "folder": "120_7489513406379101462.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 9791,
+    "completion_tokens": 689,
+    "total_tokens": 10480
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with scaffolding and workers' tools."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing the construction site from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is outdoors, but partially enclosed by scaffolding."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction site appears to be for a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The site is being prepared, and core work is being done on the building."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The work being performed appears to be related to sealing or coating the building's exterior."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Scaffolding is used for access, and a tool is used for applying a substance to the wall."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The scaffolding and height of the building pose a fall risk, and the substance being applied may be harmful."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The substance being applied does not appear to be highly energetic."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The camera and any potential workers are at a safe distance from the substance being applied."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The scaffolding provides a barrier around the work area."
+    },
+    "ppe_present": {
+      "labels": [],
+      "evidence": "No PPE is visible in the video frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "No workers are visible, but the lack of PPE suggests potential risks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "There are no workers visible, so no behavior can be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with scaffolding and a substance being applied to the building's exterior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

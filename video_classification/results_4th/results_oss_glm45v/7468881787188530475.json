@@ -1,0 +1,107 @@
+{
+  "video_id": "7468881787188530475",
+  "folder": "192_7468881787188530475.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 85,
+  "caption": null,
+  "duration": 85,
+  "usage": {
+    "prompt_tokens": 51810,
+    "completion_tokens": 1162,
+    "total_tokens": 52972
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective showing actual construction work being performed"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker visible throughout the clip"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective showing what the worker sees while drilling"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Interior construction site with exposed wooden framing and windows"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Residential construction with typical home framing and window installation"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Framing stage of construction with exposed structural elements"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker drilling holes likely for electrical wiring installation"
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker using a cordless power drill with long bit"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker drilling near visible electrical conduit/piping"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Drilling into electrical wiring could cause electrocution"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker drilling very close to electrical conduit"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage or barriers"
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Worker wearing work boots, but other PPE not clearly visible"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker drilling near electrical wiring without visible hard hat or safety glasses"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing drilling operation near electrical wiring without proper PPE",
+      "behavior_acts": [
+        "WORKER | DRILLING NEAR ELECTRICAL WIRING | WITHOUT SAFETY GLASSES AND HARD HAT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "First-person view of a construction worker drilling holes in a residential building's framing near electrical conduit without proper PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

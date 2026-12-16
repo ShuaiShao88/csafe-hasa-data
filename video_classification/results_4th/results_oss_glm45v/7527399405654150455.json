@@ -1,0 +1,111 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 16552,
+    "completion_tokens": 2510,
+    "total_tokens": 19062
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is clearly animated, with stylized characters and environments typical of computer-generated imagery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in multiple frames (e.g., one in the foreground and one in the background in the first frame)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera uses a third-person perspective, showing both workers and the surrounding environment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open field with mountains and wind turbines, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting is a wind farm, which is a large-scale infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are on the wind turbine structure (core_shell_work) and likely performing mechanical/electrical tasks (mep_fit_out)."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The work involves specialized wind turbine maintenance/installation, which is not covered by the specific trade labels (e.g., carpenter, electrician)."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are holding tools (e.g., a wrench in the background of the first frame), indicating use of hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on the wind turbine, which is at height, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height on a wind turbine can realistically cause serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the edge of the turbine, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, high-visibility vests, gloves, boots, and fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the identified hazards (falls from height) is present, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are wearing appropriate PPE and following safety procedures for working at height.",
+      "behavior_acts": [
+        "WORKER | PERFORMING TASK ON WIND TURBINE | USING FALL ARREST HARNESS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated scene of construction workers on a wind turbine, showing safety equipment and fall hazard, with one worker eventually falling.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

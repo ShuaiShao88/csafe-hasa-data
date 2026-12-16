@@ -1,0 +1,109 @@
+{
+  "video_id": "7500115813140073750",
+  "folder": "171_7500115813140073750.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 2152,
+    "total_tokens": 7670
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | stand close to an unguarded quarry edge beside a tipping mixer truck | exposed to fall, rollover, and struck-by hazards",
+        "Mixer truck/operator | dumps or operates at the cliff edge until the truck tips over | high-energy rollover/fall hazard"
+      ],
+      "evidence": "Workers remain near the unguarded edge while the mixer truck tips over the drop-off.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking at the truck and workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fencing, warning signs, or other controls are visible at the edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A large concrete mixer truck is operating at the quarry edge.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The truck is tipping over a high unprotected edge while workers stand nearby in dust.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A heavy mixer truck rolling over a high quarry edge is a high-energy source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor quarry or excavation scene shows a concrete mixer truck dumping at the edge of a steep drop. The truck progressively tips over the edge while several workers in high-visibility vests and hard hats stand nearby in dusty conditions.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity appears to involve earthwork or material placement at an excavation/quarry edge.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are exposed to an unguarded height with no visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible workers are wearing hard hats and orange high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand close to the unstable truck and the unprotected drop-off.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is occurring on a large outdoor quarry or excavation road rather than a building interior.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task involves operating or guiding a heavy mixer truck near an excavation edge.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears as photorealistic site footage, though the exact authenticity is not fully verifiable from the frames.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire scene is outside in an open quarry or excavation area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to five workers are visible together near the truck.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

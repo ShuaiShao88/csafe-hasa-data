@@ -1,0 +1,113 @@
+{
+  "video_id": "7648005982773054750",
+  "folder": "196_7648005982773054750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 163,
+  "usage": {
+    "prompt_tokens": 46066,
+    "completion_tokens": 928,
+    "total_tokens": 46994
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a residential house with an active roof repair job, workers on the ground and roof, and typical construction equipment and debris, indicating real work is occurring."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible on the roof and on the ground at various points, with at least 3-5 individuals seen working or present in the yard and on the structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held at a distance, capturing the entire house and yard from a third-person perspective, not from a worker's point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outside on a residential lawn with an overcast sky, no indoor environments are shown."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure is a single-family home with a porch, lawn, and typical residential architecture, indicating a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The roof is partially stripped and being repaired, which is a finishing activity for a residential structure, not foundational or core work."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are actively removing and replacing roofing materials on the house, which is the primary task of a roofer."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "A ladder is used to access the roof (access_equipment), and tools like hammers or nail guns are implied by the work; a red generator is visible, suggesting power tools are in use."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are on the roof without visible fall protection (falls_from_height), debris is being thrown or falling from the roof (struck_by_object), and a generator and van are present near workers (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fall from the roof and falling debris from height constitutes high-energy hazards that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers on the ground are directly beneath the roof work area, placing them in the zone where falling debris or a falling worker could strike them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, safety netting, signage, or supervision is apparent; the work area appears uncontrolled with debris on the ground and no barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "At least one worker is wearing a high-visibility vest and work boots; other PPE like hard hats or gloves are not clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on the roof are not wearing hard hats or fall arrest harnesses, which are required for this type of work, triggering the IF-rules for these missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are on the roof without fall protection and debris is being dropped or thrown to the ground where others are standing, indicating unsafe acts.",
+      "behavior_acts": [
+        "Worker on roof | no fall arrest harness | exposed to fall hazard",
+        "Worker on ground | standing under active roof work | exposed to struck-by-object hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A residential roof repair job with a small crew working without adequate fall protection or debris control, exposing workers to high-energy hazards including falls and being struck by objects.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

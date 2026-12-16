@@ -1,0 +1,104 @@
+{
+  "video_id": "7646950948383853855",
+  "folder": "058_7646950948383853855.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 14240,
+    "completion_tokens": 1956,
+    "total_tokens": 16196
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real backyard scene with a wooden deck, toys, and a hand pointing at structural elements."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No people visible in any frame of the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire backyard and deck from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Grass, sky, and open backyard setting are visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family home with a backyard deck, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction activity or phase-specific tasks are shown; the deck appears existing."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No workers or construction tasks are visible to determine the trade."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools (machinery, power tools, etc.) are visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Elevated wooden deck with visible cracks, posing a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from the elevated deck could realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A hand (implied worker) is near the deck structure, inside the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (guardrails, signage, etc.) are visible to mitigate the deck hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess PPE usage."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present, so no PPE missing can be determined."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible performing actions to assess behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A backyard with a wooden deck showing structural cracks, with a hand pointing at the deck to highlight damage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

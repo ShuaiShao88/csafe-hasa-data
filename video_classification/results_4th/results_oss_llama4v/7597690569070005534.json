@@ -1,0 +1,114 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4706,
+    "completion_tokens": 703,
+    "total_tokens": 5409
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real work footage as it shows a person wearing protective gear and performing a task in a workshop or construction site setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective appears to be egocentric, as if the camera is worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The work environment appears to be an indoor setting, possibly a workshop or construction site, and seems confined."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The sector appears to be industrial, based on the equipment and setting."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The construction phase appears to be core shell work, based on the presence of equipment and materials."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The trade appears to be equipment operator or laborer/helper, based on the tasks being performed."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The equipment visible includes heavy machinery and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The hazards present include proximity to machinery and the risk of being struck by an object."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazard energy appears to be high, based on the presence of heavy machinery and power tools."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker appears to be in close proximity to the source of the hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "machine_guarding"
+      ],
+      "evidence": "The controls visible include signage warnings, supervision present, and machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The PPE present includes a hard hat, safety glasses/goggles, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The PPE missing appears to be a vest, as the worker is not wearing one."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be behaving safely, as they are wearing PPE and using equipment properly.",
+      "behavior_acts": [
+        "Worker | putting on safety gear | "
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is shown wearing PPE and performing a task in a workshop or construction site setting, with heavy machinery and power tools present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

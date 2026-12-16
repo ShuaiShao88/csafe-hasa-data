@@ -1,0 +1,123 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 17628,
+    "completion_tokens": 1834,
+    "total_tokens": 19462
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker in orange coveralls | enters/works at edge of a water-filled pit and falls in | fall/drowning exposure inside a barricaded hazardous area",
+        "worker in blue clothing | stands inside an operating robot arm envelope | struck-by/caught-in-between exposure from moving machinery",
+        "worker in blue clothing | works beneath/next to an overhead crane hook and steel member | struck-by-object exposure",
+        "worker in blue coveralls | enters a vessel/confined space alone | exposure to harmful atmosphere and difficult rescue conditions",
+        "worker in aerial work platform | raises platform into overhead power lines | exposure to electricity",
+        "worker in aerial work platform | leans/climbs over platform guardrail | fall-from-height exposure"
+      ],
+      "evidence": "The animated scenes show workers falling into a pit, being hit or pinned by machinery, entering a fume-filled vessel, and contacting overhead power lines from a raised platform.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is shown from third-person views of animated workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails, platform rails, warning-striped barricades, and fenced/railed industrial walkways are visible in several scenes.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows an industrial robot, overhead/gantry cranes, a truck-mounted boom platform, hooks, and ladders/platform access.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to falls, moving machinery, crane hooks/steel members, confined-space fumes, and overhead power lines.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile/automated machinery, overhead crane equipment, power lines, and falls from height are all potentially fatal sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "This is an animated safety-simulation montage showing multiple industrial and construction-adjacent accident scenarios. Workers are shown falling, being struck or crushed by machinery, entering a hazardous confined space, and contacting overhead electrical lines from a raised work platform.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scenes depict general industrial safety scenarios rather than a clear construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Several exposed workers in active machinery or elevated areas lack hard hats, hi-vis vests, and fall-arrest harnesses where fall exposure is shown without adequate edge protection.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some animated workers visibly wear hard hats, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within reach of the robot arm, crane hook/steel, confined-space atmosphere, and overhead electrical lines.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Most scenes occur in factories, industrial platforms, tanks, and crane/utility work areas.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The tasks involve operating or working around cranes, robot machinery, access platforms, and industrial vessels rather than a specific building trade.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "All scenes are computer-generated animations rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The montage includes indoor factory scenes, outdoor crane scenes, and the inside of a tank or vessel.",
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are clearly visible at the same time in the rescue/confined-space sequence.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

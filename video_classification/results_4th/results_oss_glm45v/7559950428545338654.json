@@ -1,0 +1,106 @@
+{
+  "video_id": "7559950428545338654",
+  "folder": "019_7559950428545338654.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 2308,
+    "total_tokens": 10948
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with a crane lifting a structural beam and workers present."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers (approximately 3-5) visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction site visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large building under construction, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural framing and scaffolding visible, indicating core construction phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers handling a structural steel beam, a task associated with ironworkers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane (heavy machinery) present and actively lifting a beam."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers near a crane (proximity_to_machinery) and a suspended beam (struck_by_object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane and suspended load can realistically cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where the crane and suspended beam could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "Workers wearing high-visibility vests and hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules triggered (workers have vests and hard hats, no exposure to missing PPE)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following procedures near the lift operation.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with a crane lifting a structural beam, workers in high-visibility gear present, outdoor environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

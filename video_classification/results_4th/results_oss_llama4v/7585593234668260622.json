@@ -1,0 +1,117 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 13859,
+    "completion_tokens": 848,
+    "total_tokens": 14707
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration or a historical reenactment, given its black-and-white nature and the risky activities being performed."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Mostly one worker is visible at a time, performing tasks at heights."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to observe the worker from a third-person perspective, often showing the worker's actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work environment appears to be outdoors, possibly on a high structure such as a building or bridge, with a cityscape visible in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The sector appears to be related to heavy civil infrastructure, given the high structures and construction-like activities."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The phase seems to involve site preparation or demolition/renovation, as indicated by the worker's activities at heights and the presence of construction materials."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The trade appears to involve laborer/helper tasks, possibly with some equipment operation, given the worker's actions and the presence of construction materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Equipment and tools visible include what appears to be heavy machinery or access equipment, and possibly hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Hazards present include falls from height, being struck by objects, and proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazard energy appears to be high, given the worker's elevation and the potential for falls or being struck by objects."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the source of the hazard, often directly interacting with the construction materials or equipment."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Controls visible include guardrails/edge protection and possibly barriers/fencing."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "PPE present includes hard hats, which are visible on the workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "PPE missing includes vests, safety glasses/goggles, gloves, boots, and fall arrest harnesses, based on the worker's actions and attire."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker's behavior appears to be unsafe, given the risky actions being performed without proper safety measures.",
+      "behavior_acts": [
+        "Worker | climbing | why unsafe: no harness visible"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker performing construction tasks at heights without proper safety measures, indicating potential hazards and unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

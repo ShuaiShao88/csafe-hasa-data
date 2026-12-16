@@ -1,0 +1,111 @@
+{
+  "video_id": "7648237327617199391_s01",
+  "folder": "161_7648237327617199391_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 2838,
+    "total_tokens": 7830
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show workers performing concrete-related tasks in a construction setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible across frames, but no more than 5 at any time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing workers and their actions from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "First frame shows outdoor dirt ground; other frames show indoor/covered areas with concrete floors."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Concrete-related tasks are shown, but insufficient context to determine specific construction sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Tasks involve concrete handling, typical of site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are performing tasks involving concrete, such as handling cylinders and pouring."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers use tools to handle concrete cylinders and pour concrete, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers handle heavy concrete materials, creating ergonomic hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Hazard is manual handling, which is low energy and unlikely to cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with concrete material, the source of the manual handling hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., signage, supervision, engineering controls) are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "A worker in the fourth frame is clearly wearing blue gloves while handling concrete."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers in the first frame lack hard hats (head protection), gloves (handling rough material bare-handed), and boots (wearing sneakers)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing required PPE, creating safety risks.",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat | Required for head protection in active work areas",
+        "Worker | Handling rough concrete material bare-handed | Risk of hand injuries from sharp/abrasive materials",
+        "Worker | Wearing sneakers in construction area | Inappropriate footwear for protection against heavy objects or slips"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers perform concrete-related tasks in a construction setting, with some not wearing required PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

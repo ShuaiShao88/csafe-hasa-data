@@ -1,0 +1,122 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "input_tokens": 40927,
+    "output_tokens": 1383,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "All scenes are 3D-rendered CGI characters and environments, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show two to several workers together, e.g. electricians at the panel."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most shots are third-person views of the animated workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes span an indoor electrical room and outdoor equipment yard."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Foundry/furnace, wheel loader yard, and electrical switchgear room suggest industrial settings."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "Electrical panel wiring and energization causing arc flash are shown."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "equipment_operator",
+        "laborer_helper",
+        "ironworker_welder"
+      ],
+      "evidence": "Panel electricians, loader operator, wheelbarrow laborers, and a welding machine scene appear."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Wheel loader, jackhammer, welding machine, wheelbarrows and hand tools are shown."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height",
+        "proximity_to_machinery",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Arc-flash panel explosion, work at height on a wall, loader near workers, falling stone, and molten furnace exposure appear."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Arc-flash explosion, molten metal furnace, suspended stone and mobile loader are all lethal energies."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand directly at the exploding electrical panel and beside the furnace opening."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning banners and yellow barrier rails appear in some scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers wear hard hats, hi-vis vests, gloves, and a harness during wall work."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The jackhammer/chipping worker operates without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers operate energized panels bare-handed and stand in danger zones leading to arc flash and burns."
+    },
+    "behavior_acts": [
+      "Electrician | touching/operating energized panel closely | causes arc-flash explosion and burns",
+      "Laborer | pushing wheelbarrow beside molten furnace | risk of fatal burns",
+      "Ground workers | standing near loader carrying suspended stone | struck-by/crush risk"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A CGI safety-awareness animation depicting multiple industrial hazard scenarios: molten furnace exposure, loader with suspended stone near workers, work at height, jackhammering, and an electrical panel arc-flash explosion injuring a worker.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

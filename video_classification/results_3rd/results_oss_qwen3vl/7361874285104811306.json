@@ -1,0 +1,121 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 33736,
+    "completion_tokens": 901,
+    "total_tokens": 34637
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments with exaggerated physics, such as a worker being thrown by an explosion, indicating it is a simulation, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are visible at different times, with up to four appearing simultaneously in some frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and environment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The scenes take place inside industrial structures with low ceilings, metal grating, and enclosed spaces, consistent with indoor and confined environments."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes large tanks, pipes, and machinery typical of an industrial plant or factory."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are shown inspecting and interacting with electrical panels and piping systems, suggesting MEP fit-out and startup/energization phases."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "One worker inspects an electrical panel (electrician), others carry materials or observe (laborer/helper), and some roles are ambiguous (other)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "Large tanks and industrial equipment are present (heavy_machinery); workers carry wooden planks (hand tools); no power tools or access equipment are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment",
+        "falls_from_height",
+        "struck_by_object",
+        "other_hazard"
+      ],
+      "evidence": "Workers interact with electrical panels (exposure to electricity), are near explosions (harmful environment), climb ladders (falls from height), and are near falling debris (struck by object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The explosion and electrical panel interactions represent high-energy sources capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly next to or interacting with the explosion source and electrical panels, placing them within the zone of potential harm."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning signs are visible, guardrails are present on walkways, and chain-link fencing separates work areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "All visible workers wear hard hats, gloves, and boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; workers are appropriately equipped for the hazards shown."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown climbing without fall protection and standing near an explosion without adequate shielding.",
+      "behavior_acts": [
+        "Worker | Climbing ladder without fall arrest harness | Exposed to falls_from_height",
+        "Worker | Standing near explosion source | Exposed to high-energy hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety simulation showing workers in an industrial plant exposed to multiple high-energy hazards including explosions and electrical risks, with some unsafe behaviors like climbing without fall protection, despite the presence of some engineering controls and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

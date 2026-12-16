@@ -1,0 +1,108 @@
+{
+  "video_id": "7647975410717773057",
+  "folder": "098_7647975410717773057.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 18776,
+    "completion_tokens": 575,
+    "total_tokens": 19351
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual demolition work with machinery and debris."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible in the background."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the demolition site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Demolition taking place outdoors with visible trees and sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Demolition of a residential structure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Demolition activity is ongoing."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Excavator operator and a worker present."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Excavator is actively demolishing the structure."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker near operating machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator demolition poses high energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is close to the demolition site."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible worker."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to maintain a safe distance from machinery.",
+      "behavior_acts": [
+        "Worker | Observing demolition | Maintaining safe distance"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Demolition of a residential structure with one worker and heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

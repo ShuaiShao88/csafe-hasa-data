@@ -1,0 +1,105 @@
+{
+  "video_id": "7648737413459627294",
+  "folder": "066_7648737413459627294.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 13084,
+    "completion_tokens": 1736,
+    "total_tokens": 14820
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction equipment (excavator, bulldozer) and a burning pile in a forested area."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site, showing equipment and surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open forested area with dirt ground and trees, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Land clearing with heavy machinery, typical of infrastructure projects like site preparation."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Clearing trees and burning debris, which are tasks in site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Heavy machinery (excavator, bulldozer) is being operated for site preparation tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Excavator and bulldozer are visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Heavy machinery is present (proximity hazard) and smoke from burning debris (harmful environment exposure)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery and fire are high-energy sources that could cause serious harm."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No workers are visible, so there is no worker-to-source relationship to assess."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., barriers, signage) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE is observed."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so worker behavior cannot be determined.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Outdoor construction site with heavy machinery operating near a burning pile of debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

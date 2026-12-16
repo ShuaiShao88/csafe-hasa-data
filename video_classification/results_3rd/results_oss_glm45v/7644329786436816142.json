@@ -1,0 +1,110 @@
+{
+  "video_id": "7644329786436816142",
+  "folder": "067_7644329786436816142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 38516,
+    "completion_tokens": 1213,
+    "total_tokens": 39729
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view from inside an excavator showing actual construction work at a site"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "One excavator operator visible plus at least one ground worker near the trench"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View from inside the excavator cab showing the operator's perspective"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site with exposed earth and trenches in an open-air environment"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Background shows residential-style housing under construction"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation work digging trenches typical of foundation or utility installation"
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Worker operating excavator for earthmoving tasks"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Large excavator and various construction tools visible in operation"
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers near operating excavator and working in an unprotected trench"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery operation and trench work present life-threatening hazards"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Ground worker positioned within the excavator's operational zone near the trench"
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Site perimeter fencing visible and apparent coordination between operator and ground worker"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Ground worker wearing hard hat and high-visibility vest; operator wearing high-visibility vest"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE appears to be properly worn by visible workers"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Operator and ground worker maintaining safe distance and coordination during excavation",
+      "behavior_acts": [
+        "EXCAVATOR OPERATOR | COORDINATING WITH GROUND CREW | MAINTAINING SAFE DISTANCE WHILE DIGGING"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Excavator operator digging trench with ground worker nearby at residential construction site, showing proper safety coordination and PPE usage",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

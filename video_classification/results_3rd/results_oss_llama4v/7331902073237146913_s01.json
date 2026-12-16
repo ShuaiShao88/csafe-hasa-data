@@ -1,0 +1,112 @@
+{
+  "video_id": "7331902073237146913_s01",
+  "folder": "042_7331902073237146913_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 14876,
+    "completion_tokens": 700,
+    "total_tokens": 15576
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of a construction process."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 3 workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers and equipment from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors in an industrial area with a brick building and a large pipe in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of heavy machinery and industrial equipment suggests an industrial construction project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The workers are preparing the site for construction, digging a hole and pouring concrete."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are operating heavy machinery and assisting with the construction process."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "An excavator and a concrete mixer are visible in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are working near heavy machinery and equipment, and there is a risk of being struck by moving objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator and concrete mixer pose a high-energy hazard to the workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the heavy machinery and equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs and a supervisor present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Some workers are not wearing vests, which are required for high-risk areas."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols and wearing required PPE.",
+      "behavior_acts": [
+        "Worker 1 | operating excavator | safely",
+        "Worker 2 | monitoring concrete pour | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a staged demonstration of a construction process, with workers operating heavy machinery and equipment to prepare the site for construction.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

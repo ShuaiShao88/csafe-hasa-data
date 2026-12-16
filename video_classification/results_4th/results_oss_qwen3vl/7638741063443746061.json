@@ -1,0 +1,112 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 7080,
+    "completion_tokens": 781,
+    "total_tokens": 7861
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Workers in hard hats performing electrical work in a controlled, framed environment with visible instructional equipment, suggesting a training setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers are visible simultaneously in multiple frames, working in close proximity within the framed structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing a third-person view of the workers and environment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is entirely enclosed within wooden framing, with no visible outdoor elements, indicating an indoor construction environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale and framing style resemble typical residential construction, with no indicators of commercial or industrial scale."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "Exposed wooden framing suggests core shell work, while visible electrical panels and wiring indicate MEP fit-out activities."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are handling electrical panels and wiring, consistent with electrician tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Tools such as drills and wire strippers are visible, indicating use of both power and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near live electrical panels and equipment, and machinery is present in the workspace."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panels and wiring pose a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling and working within inches of electrical panels and wiring, indicating close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "machine_guarding"
+      ],
+      "evidence": "Electrical panels have warning labels, and equipment appears to have protective guards in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, gloves, and work boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; workers are appropriately equipped for the tasks shown."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are following safety protocols, wearing PPE, and working methodically without risky actions.",
+      "behavior_acts": [
+        "Workers | Handling electrical wiring | Following safety procedures"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of electricians in a residential training environment performs MEP fit-out work with electrical panels, wearing appropriate PPE and following safety protocols, with high-energy hazards present but controlled.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

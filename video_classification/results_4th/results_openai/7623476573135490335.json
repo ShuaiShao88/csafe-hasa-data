@@ -1,0 +1,109 @@
+{
+  "video_id": "7623476573135490335",
+  "folder": "195_7623476573135490335.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 121,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 2175,
+    "total_tokens": 21533
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "camera worker | handles cut metal conduit bare-handed | sharp conduit edges can cut hands",
+        "camera worker | leaves conduit pieces and tools on walking surface | creates a same-level trip hazard"
+      ],
+      "evidence": "The worker repeatedly handles metal conduit with bare hands while conduit sections and a bender lie on the floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view shows the worker's hands and boots from the worker's own perspective.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No clear barriers, guardrails, warning signs, or other listed controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows drills/impact drivers, pliers, a level, tape measure, a conduit bender, and ladders nearby.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Loose conduit and tools are on the floor, and the worker manually handles and bends long metal conduit pieces.",
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are mainly trip, hand-cut, and manual handling hazards rather than mobile machinery or major fall/electrical energy.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker installs and measures metal electrical conduit in an indoor mechanical/electrical room with overhead pipes and panels. The worker uses hand tools, a drill/driver, a level, tape measure, and a conduit bender while another worker briefly appears nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task involves installing electrical conduit and supports as part of building systems fit-out.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker handles metal conduit with bare hands, triggering the glove-missing rule.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Work boots are visible on the camera worker, and another worker appears to be wearing a hard hat.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly handling the conduit and working among loose materials on the floor.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a large indoor building service room with electrical panels, piping, and overhead utilities.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible work is measuring, bending, fastening, and installing electrical conduit.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show actual jobsite conduit installation from a worker's viewpoint.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All frames show an indoor mechanical/electrical room with finished floor, walls, and overhead utilities.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The camera worker is visible by hands and boots, and another worker briefly appears nearby.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

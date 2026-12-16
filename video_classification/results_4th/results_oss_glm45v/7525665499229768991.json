@@ -1,0 +1,108 @@
+{
+  "video_id": "7525665499229768991",
+  "folder": "190_7525665499229768991.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 10194,
+    "completion_tokens": 1589,
+    "total_tokens": 11783
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, heavy machinery, and a building under demolition."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible on different levels of the building and around the site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Wide, third-person view of the entire construction site and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with no enclosed structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Structure being demolished with heavy machinery (crane)."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Workers overseeing the demolition of a building structure."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large crane and excavator visible on the site."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near a falling structure and heavy machinery (crane, excavator)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling structure and heavy machinery pose a risk of death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where falling debris or machinery could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety barriers, signage, or other controls in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "All visible workers wear hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE missing rules apply (all workers have hard hats and vests; no other hazards require additional PPE)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to a falling structure, exposing them to struck-by hazards.",
+      "behavior_acts": [
+        "Workers | standing near a collapsing structure | risk of being struck by falling debris"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site with a large crew overseeing the demolition of a multi-story building using heavy machinery, with workers in close proximity to falling debris and equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

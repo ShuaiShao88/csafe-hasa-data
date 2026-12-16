@@ -1,0 +1,108 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 9520,
+    "completion_tokens": 802,
+    "thoughts_tokens": null,
+    "total_tokens": 10322
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker marking a board with a speed square and then cutting it with a miter saw outdoors."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the frame: one operating the saw and another standing nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, showing the worker and the equipment from the side."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors on a concrete surface next to a parked van."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The light framing lumber and portable miter saw setup are typical of residential carpentry or remodeling."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is cutting structural framing lumber."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is marking and cutting wood framing members, which is standard carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "An electric miter saw is used to cut the lumber."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is operating a high-speed rotating saw blade, which poses a risk of flying wood chips or debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electric miter saw operates at high speeds and can cause severe lacerations, amputation, or eye injury from flying debris."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands are directly on the saw handle and holding the workpiece near the blade."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding"
+      ],
+      "evidence": "The miter saw is equipped with a standard blade guard."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing safety glasses and protective gloves while operating the saw."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing safety glasses while cutting, and there is no active exposure to falling objects or heavy machinery requiring a hard hat or high-vis vest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker uses a speed square to mark the cut, wears safety glasses and gloves, and operates the saw with proper hand placement.",
+      "behavior_acts": [
+        "Worker | Cutting lumber with miter saw | Safe execution with safety glasses, gloves, and hands clear of the blade path"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker wearing safety glasses and gloves uses a speed square to mark a piece of framing lumber, then safely cuts it using a portable electric miter saw outdoors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

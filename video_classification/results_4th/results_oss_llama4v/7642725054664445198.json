@@ -1,0 +1,109 @@
+{
+  "video_id": "7642725054664445198",
+  "folder": "008_7642725054664445198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 11825,
+    "completion_tokens": 591,
+    "total_tokens": 12416
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a worker performing tasks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is mounted on the worker's helmet, providing a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is on a construction site outdoors."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is being prepared for construction."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating heavy equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The worker is operating a large piece of heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is close to the operating machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery being operated has high energy potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is very close to the machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures being used."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat, vest, gloves, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be behaving safely.",
+      "behavior_acts": [
+        "Worker | operating machinery | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A construction worker safely operates heavy machinery on a site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

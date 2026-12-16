@@ -1,0 +1,112 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 7421,
+    "completion_tokens": 2159,
+    "total_tokens": 9580
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Roof workers | walk and carry materials on sloped roof near unprotected edges | fall exposure without visible guardrails or fall-arrest harnesses",
+        "Visible workers | work in active construction areas without hard hats | head protection missing"
+      ],
+      "evidence": "Workers are on sloped roof areas near open edges with no visible guardrails, hard hats, or harnesses.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from an outside third-person viewpoint rather than a worker-worn view.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other clear protective controls are visible around the roof edges or work areas.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A measuring wheel, wheelbarrow, and other small manual implements are visible, but no heavy machinery is shown.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to roof-edge fall hazards, loose roof materials, and manual material handling.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The roof work presents a fall-from-height source that could cause serious injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A small crew performs exterior residential work involving a sloped roof and pool-area materials. Workers walk on the roof, move roofing/insulation materials, use a measuring wheel, and handle wet blue material near the pool.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows work on existing roof and pool surfaces with new materials being placed or applied.",
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers in active work areas lack hard hats, and roof workers near unprotected edges lack visible fall-arrest harnesses.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers visibly wear hi-vis vests, gloves, and work boots.",
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are standing and walking within the potential fall zone at the roof edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is taking place on and around a house with a yard and pool.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible tasks include roof work, moving materials, and handling cementitious or pool-surfacing material.",
+      "labels": [
+        "roofer",
+        "mason_concrete_worker",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show people actively performing construction tasks at a real residential site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs outside on the roof, yard, and pool area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least four workers are visible together in the pool-area frames.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7594566534329011487",
+  "folder": "005_7594566534329011487.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 17130,
+    "completion_tokens": 2046,
+    "total_tokens": 19176
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction workers handling a roof truss on a building site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "5 workers visible in the frames lifting the roof truss."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the workers and construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor setting with residential buildings in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family home under construction, typical of residential sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers installing roof trusses, which is part of structural framing in core_shell construction."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Handling roof trusses is a carpentry task for structural framing."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers using hand tools to lift and position the roof truss."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers on an elevated platform without fall protection; heavy truss could fall and strike workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft can cause serious injury or death, classifying as high_energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the edge of the elevated platform, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls visible to mitigate fall hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers wearing hard hats, vests, or other PPE in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers in an active elevated work area without hard hats, triggering the hard_hat rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers performing a task with fall hazard without fall protection.",
+      "behavior_acts": [
+        "Workers | lifting roof truss without fall protection | risk of falling from height"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers on a residential site lifting a roof truss without fall protection, resulting in a collapse.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

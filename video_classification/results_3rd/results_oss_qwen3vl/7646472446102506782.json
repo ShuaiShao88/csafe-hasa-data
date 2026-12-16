@@ -1,0 +1,108 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 30586,
+    "completion_tokens": 784,
+    "total_tokens": 31370
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of hands performing electrical installation tasks on a cinder block wall, using real tools and materials in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's hands and arms are visible throughout the clip; no other workers are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker's own hands and tools as they perform tasks."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire clip takes place inside a building with cinder block walls and concrete floors, with no outdoor scenes visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial or industrial building under construction, with multiple electrical panels and conduit runs."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit and boxes, which is characteristic of the MEP fit-out phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing electrical conduit, boxes, and panels, which are tasks performed by an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill/impact driver and a tape measure, which are power and hand tools respectively."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is installing electrical components, which involves exposure to electrical hazards, even if the system is not yet energized."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The electrical system appears to be de-energized during installation, posing a low-energy hazard at this stage."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components and tools, placing them in close proximity to the potential energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, or machine guarding is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE such as hard hats, vests, gloves, or safety glasses are visible on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is using power tools and handling sharp metal conduit without eye protection or gloves, triggering the PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks without required PPE and potentially without verifying the electrical system is de-energized.",
+      "behavior_acts": [
+        "Worker | Using power tools without safety glasses or gloves | Exposed to flying debris and sharp edges"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician performs MEP fit-out work indoors in a commercial building, installing conduit and electrical boxes using power and hand tools. The worker is not wearing required PPE, creating an unsafe condition with exposure to low-energy electrical hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

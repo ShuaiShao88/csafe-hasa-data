@@ -1,0 +1,109 @@
+{
+  "video_id": "7640470859022470413",
+  "folder": "116_7640470859022470413.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 37938,
+    "completion_tokens": 1350,
+    "total_tokens": 39288
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, equipment, and ongoing work visible."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers in high-visibility vests and hard hats are visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a distance showing the entire construction site and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction site with no enclosed structures."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large concrete bridge columns and superstructure under construction, typical of heavy civil projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Construction of bridge columns and superstructure, indicating core structural work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers performing tasks on concrete bridge columns and structural elements."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Mobile elevating work platform (lift) and other heavy machinery visible on site."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker climbing concrete column without fall protection; heavy machinery nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in close proximity to the concrete column while climbing without protection."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Concrete barriers separating the work area from the adjacent road."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers in high-visibility vests and hard hats are clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker climbing concrete column without fall arrest harness while exposed to falls_from_height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing a high-risk task without required fall protection.",
+      "behavior_acts": [
+        "Worker climbing concrete column | without fall arrest harness | exposed to falls from height"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers performing tasks on a bridge structure, with one worker climbing a column without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

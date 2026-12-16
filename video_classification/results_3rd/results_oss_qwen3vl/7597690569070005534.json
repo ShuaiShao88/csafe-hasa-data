@@ -1,0 +1,119 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 12136,
+    "completion_tokens": 876,
+    "total_tokens": 13012
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Multiple scenes show different people using angle grinders in controlled settings, including one with a mannequin, suggesting a staged demo rather than real work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 different individuals are shown across frames, including one with a mannequin, indicating a small crew or multiple demonstrators."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Several frames are shot from a first-person perspective, showing the operator’s hands and tools, consistent with a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include both outdoor work under a canopy with greenery and indoor work in a workshop or expo hall setting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting includes a large indoor space with booths and multiple workers, suggesting a commercial or trade show environment."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Workers are cutting metal and wood materials, consistent with fit-out and finishing tasks in commercial construction."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Tasks involve cutting metal and wood with power tools; one person appears to be a demonstrator or trainer, fitting 'other'."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Angle grinders (power tools) are prominently used; some frames show hand tools or manual handling of materials."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Sparks and debris from grinding create harmful environment; proximity to rotating blades and flying particles pose struck-by and machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Angle grinders produce sparks and high-speed rotation, capable of causing serious injury or death if misused."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the angle grinders with hands near the blade, placing them within the zone of potential injury."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "machine_guarding"
+      ],
+      "evidence": "Some frames show safety signage and supervision; machine guarding is implied by tool design, though not always fully visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots",
+        "safety_glasses_goggles",
+        "vest"
+      ],
+      "evidence": "Workers are seen wearing gloves, boots, safety glasses, and high-vis vests in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers shown are wearing appropriate PPE for the tasks; no missing items per deterministic rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "One worker is grinding metal without a guard and in close proximity to the blade, and another is grinding near exposed skin.",
+      "behavior_acts": [
+        "Worker | grinding metal without guard | risk of flying debris and blade contact",
+        "Worker | grinding near exposed leg | risk of laceration from sparks or blade"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A staged demonstration of angle grinder use across indoor and outdoor settings, showing multiple workers with appropriate PPE but engaging in unsafe behaviors like grinding without guards and near exposed skin, posing high-energy hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

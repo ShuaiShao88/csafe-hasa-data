@@ -1,0 +1,127 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 14687,
+    "completion_tokens": 2397,
+    "total_tokens": 17084
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker at furnace | climbs/rides a wheelbarrow at an unguarded molten-material opening | loses balance and falls into a high-energy hot hazard",
+        "Pedestrian near loader | stands/walks inside the loader and dump-truck work zone | exposed to being struck by the moving bucket or falling block",
+        "Loader operator | carries an unsecured large block overhead/near a pedestrian | creates struck-by exposure from a dropped load",
+        "Worker on suspended platform | uses a power tool on a wall without visible eye protection | exposed to flying debris",
+        "Electrical worker | works on an energized electrical cabinet that arcs/explodes | exposed to electrocution and arc flash"
+      ],
+      "evidence": "The animated scenes show workers entering hazardous zones, falling into molten material, standing under/near mobile equipment, drilling without eye protection, and triggering an electrical arc flash.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is shown from third-person viewpoints observing the animated workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some safety signs and yellow barriers/rails are visible, but they do not fully isolate the hazardous areas.",
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows a wheel loader and dump truck, a suspended access platform/vertical work setup, and powered drilling/electrical equipment.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to molten/fire hazards, mobile machinery, falling loads, falls into an opening, flying debris from drilling, and energized electrical equipment.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe sources include molten material, mobile machinery, a dropped concrete block, and an electrical arc flash.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "This is a 3D animated safety clip showing several industrial/construction hazard scenarios. Workers are shown near a molten-material opening, a loader and dump truck, a suspended wall-work area, and an electrical control room where an arc flash occurs.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible tasks include electrical cabinet work and powered wall/equipment work rather than a single clear construction stage.",
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers in active hazardous areas lack hard hats or high-visibility vests, the drilling worker lacks visible eye protection, and the worker at the unguarded opening has no fall-arrest protection.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several animated workers wear hard hats, orange vests, gloves, boots, and one worker wears a fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Multiple workers are inside the immediate danger zones of molten material, mobile equipment, falling objects, and energized electrical equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scenes occur around industrial equipment such as a furnace, switchgear, and heavy material-handling machinery.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The tasks shown include loader operation, electrical cabinet work, concrete/wall drilling, and general material handling.",
+      "labels": [
+        "electrician",
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The characters, equipment, fire, and electrical effects are computer-generated animation.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes outdoor equipment-yard scenes, indoor electrical-room scenes, and a narrow vertical work area.",
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most a small group of about three workers is visible in the same scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

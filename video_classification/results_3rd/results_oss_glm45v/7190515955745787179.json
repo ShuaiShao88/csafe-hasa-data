@@ -1,0 +1,106 @@
+{
+  "video_id": "7190515955745787179",
+  "folder": "097_7190515955745787179.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 17130,
+    "completion_tokens": 1344,
+    "total_tokens": 18474
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Close-up of hands working with pliers and a nail, typical of construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple hands and feet visible, indicating at least two workers."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View is from the worker's perspective, showing their hands and the work area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Background shows an outdoor construction site with wood panels and tools."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work involves wooden framing materials, common in residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Wooden framing materials and construction activity typical of core_shell_work."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Handling wood and using tools for construction, typical of carpentry."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Pliers are visible, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Worker using pliers near their hand, risk of being struck by the tool or nail."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The tool is a hand tool, so low energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The pliers are in close contact with the worker's hand."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage, supervision, or engineering barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing black gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing gloves, and no other PPE rules apply (no hard hat, vest, etc. required here)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker using pliers near their hand, creating a risk of injury.",
+      "behavior_acts": [
+        "Worker | Using pliers near hand | Risk of being struck by pliers or nail"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker removes a nail from their glove using pliers, showing an unsafe act with potential for injury.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

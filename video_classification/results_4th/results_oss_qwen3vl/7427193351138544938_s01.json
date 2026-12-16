@@ -1,0 +1,114 @@
+{
+  "video_id": "7427193351138544938_s01",
+  "folder": "062_7427193351138544938_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 788,
+    "total_tokens": 6173
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Two workers in full PPE performing a controlled task with an electrical panel, one holding a safety barrier, suggesting a safety drill or demonstration."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Exactly two workers are visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to capture the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with walls, ceiling, and industrial flooring."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of large electrical panels and industrial flooring suggests an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Workers are interacting with electrical panels, indicating commissioning or energization phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are handling electrical equipment, consistent with electrician tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "One worker holds a long orange tool resembling a non-powered safety barrier or probe."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is directly interacting with an open electrical panel, exposing them to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panel work poses a risk of electrocution or arc flash, which can kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is standing directly in front of and touching the open electrical panel."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "machine_guarding"
+      ],
+      "evidence": "Orange safety mat and floor markings suggest signage/warnings; second worker acts as a spotter/supervisor; panel door is open but worker is using a tool, implying some guarding protocol."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Both workers wear full PPE including hard hats, vests, gloves, boots, and one wears a face shield; no fall hazard, but harness is visible on one worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for electrical work and proximity to machinery is visibly worn by both workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using proper PPE and one is holding a safety barrier while the other works on the panel, indicating controlled, safe procedure.",
+      "behavior_acts": [
+        "Worker 1 | holding safety barrier | to maintain safe distance from electrical panel",
+        "Worker 2 | operating electrical panel | with full PPE and supervision"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two electricians in full PPE perform a safe, supervised electrical panel operation indoors in an industrial setting, with controls in place and no missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

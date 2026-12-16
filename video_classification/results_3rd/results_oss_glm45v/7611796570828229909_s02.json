@@ -1,0 +1,108 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 31,
+  "caption": null,
+  "duration": 31,
+  "usage": {
+    "prompt_tokens": 20598,
+    "completion_tokens": 1731,
+    "total_tokens": 22329
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction accident with emergency responders and collapsed structure."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in high-visibility vests and hard hats, but not a large group."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site and accident scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open urban street with buildings and construction activity."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Tall buildings in a city, typical of commercial construction projects."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Collapsed structure indicates demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers handling debris and responding to the accident aftermath."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Collapsed crane visible in the background, indicating heavy machinery use."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Collapsed structure could strike workers; crane was nearby before collapse."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane collapse is a high-energy event capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the collapsed structure, within the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible barriers, guardrails, or other engineering controls protecting from the collapse."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have required PPE (hard hats, vests) for the identified hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to a collapsed structure, exposing them to falling debris.",
+      "behavior_acts": [
+        "Workers | Responding to collapsed structure | Near falling debris"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site with a collapsed structure, workers in PPE responding to the accident, and emergency vehicles present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

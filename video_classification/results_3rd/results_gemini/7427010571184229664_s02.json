@@ -1,0 +1,109 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7320,
+    "completion_tokens": 780,
+    "thoughts_tokens": null,
+    "total_tokens": 8100
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video uses 3D computer animation to simulate an industrial accident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two animated workers are visible in the warehouse scene: one on foot and one operating a forklift."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer watching the warehouse floor."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is an indoor industrial manufacturing or warehouse facility."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scene depicts a manufacturing plant or paper mill warehouse with large rolls of material."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video shows warehouse operations rather than a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is operating a forklift while the other is a floor laborer handling materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A forklift is used to transport large rolls of paper."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is struck and crushed by a large rolling paper roll pushed by a forklift."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy rolling paper roll and moving forklift represent high-energy hazards capable of causing fatal crushing injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The pedestrian worker is directly in the path of the moving forklift and rolling material."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no physical barriers, designated pedestrian walkways, or warning signs separating the worker from the heavy machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The animated workers are wearing blue hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The pedestrian worker is in close proximity to active heavy machinery but is not wearing a high-visibility safety vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The pedestrian worker stands directly in the blind spot of the forklift operator with his back turned to the moving load.",
+      "behavior_acts": [
+        "Pedestrian worker | Standing in the blind spot of a moving forklift with his back turned | Exposed to being struck and crushed by the moving load"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety video demonstrates a severe warehouse accident where a pedestrian worker is struck and run over by a large roll of paper being pushed by a forklift.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

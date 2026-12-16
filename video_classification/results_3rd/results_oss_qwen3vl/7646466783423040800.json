@@ -1,0 +1,113 @@
+{
+  "video_id": "7646466783423040800",
+  "folder": "106_7646466783423040800.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 816,
+    "total_tokens": 8002
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a real, unscripted recovery operation with heavy machinery, a stuck truck, and bystanders, consistent with actual field work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: one in the foreground observing and another in the background near the cranes, with possibly more obscured."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint, capturing the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire operation takes place under open sky next to a waterway and dirt embankment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves road/embankment repair or recovery near a waterway, typical of civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The scene involves earthmoving and recovery of a vehicle from a collapsed embankment, suggesting site prep or remediation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Operators are running cranes, and laborers are present on-site assisting with the recovery operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Two large mobile cranes are actively lifting a dump truck, qualifying as heavy machinery and access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are near operating cranes; the embankment is unstable and collapsing; workers may be manually managing slings or directing lifts."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended dump truck and collapsing embankment represent high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the potential fall zone of the suspended load and the collapsing embankment."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; the embankment is unshored and actively failing."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No worker is visibly wearing hard hats, vests, gloves, or safety glasses; the observer wears casual clothing."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are near heavy machinery without hard hats or hi-vis vests; the observer wears sandals/sneakers, inappropriate for the site."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to high-energy hazards without PPE or controls.",
+      "behavior_acts": [
+        "Worker | Standing near collapsing embankment and suspended load | No PPE or barriers"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A high-risk recovery operation where two cranes lift a dump truck from a collapsing embankment; workers are exposed to high-energy hazards without PPE or controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

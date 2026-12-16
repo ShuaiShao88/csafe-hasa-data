@@ -1,0 +1,108 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 9616,
+    "completion_tokens": 2099,
+    "total_tokens": 11715
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a person working in a workshop with a table saw, no signs of staging."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera is positioned in front of the worker, providing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Setting is a workshop with shelves and tools, no outdoor elements."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Not a specific construction site; just a workshop with no clear sector context."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase is visible; only wood cutting is shown."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is using a table saw, a tool commonly associated with carpentry."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Table saw is a power tool being used in the clip."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Worker uses a table saw without safety glasses, risking being struck by the blade and exposed to wood dust."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Table saw is a high-energy source that can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker’s hands are near the saw blade, inside the zone of potential harm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or signage are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is not wearing any personal protective equipment (hard hat, vest, safety glasses, gloves, etc.)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker is cutting wood with a table saw without safety glasses (risk of eye injury) and handling rough wood bare-handed (risk of hand injury)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker uses a table saw without safety glasses, which is an unsafe act.",
+      "behavior_acts": [
+        "WORKER | USING TABLE SAW WITHOUT SAFETY GLASSES | RISK OF EYE INJURY"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a workshop uses a table saw without safety glasses, exposing themselves to eye injury and other hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

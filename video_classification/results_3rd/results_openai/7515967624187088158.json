@@ -1,0 +1,108 @@
+{
+  "video_id": "7515967624187088158",
+  "folder": "063_7515967624187088158.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5636,
+    "completion_tokens": 1108,
+    "total_tokens": 6744
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Foreground roofer/carpenter | works and carries a large sheathing panel on a steep roof edge without visible fall protection | fall from height risk",
+        "Foreground roofer/carpenter | loses footing/slides on sloped roof surface | fall from height risk"
+      ],
+      "evidence": "The foreground worker is on a steep roof deck and appears to slip or fall while handling a sheathing panel with no visible harness or guardrail.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking across the roof.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, or other visible fall-protection controls are present along the roof edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A pneumatic nailer or similar power tool with an air hose is visible on the roof deck.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed on a steep elevated roof and the foreground worker slips while handling a sheet of material.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated roof could realistically cause severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Workers are sheathing or framing a sloped residential roof outdoors. One worker carries and places a large panel on the roof deck, then appears to slip or fall on the steep surface with no visible fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The roof framing and sheathing are being installed on an unfinished structure.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in the active roof work area lack hard hats, and the exposed roof worker has no visible harness or guardrail protection.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No required PPE items are clearly identifiable on the visible workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the unprotected sloped roof surface at the fall hazard.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure appears to be wood-framed housing with roof sheathing.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The workers are installing roof sheathing/framing materials.",
+      "labels": [
+        "carpenter",
+        "roofer"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show an actual construction site incident rather than a staged or animated scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside on an exposed roof.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least three workers are visible on the roof area at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

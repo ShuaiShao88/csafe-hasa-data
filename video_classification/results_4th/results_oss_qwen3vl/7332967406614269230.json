@@ -1,0 +1,111 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4035,
+    "completion_tokens": 761,
+    "total_tokens": 4796
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows computer-generated characters and environments with stylized, non-photorealistic rendering, indicating it is an animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible in the first two frames, and two in the third frame, all appearing simultaneously in their respective scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing a third-person view of the workers and environment throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is a large enclosed industrial building with steel framing, windows, and artificial lighting."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment features heavy machinery, large-scale industrial equipment, and structural steel, typical of an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The scene shows structural steel and large equipment installation, consistent with core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen near heavy machinery and handling materials, suggesting roles of equipment operators and laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large overhead crane and suspended load are visible (heavy machinery), and workers appear to be using hand tools near material piles."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near a suspended load from a crane, creating exposure to being struck by falling objects and proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended load from the overhead crane represents a high-energy source capable of causing serious injury or death if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly under or very near the suspended load, placing them within the zone the energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow-and-black hazard tape and guardrails are visible around elevated platforms and machinery areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests in the first two frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers near machinery are wearing hard hats and vests; no deterministic PPE missing rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing under a suspended load, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Workers | Standing under suspended load | Risk of being struck by falling object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated industrial scene showing workers near heavy machinery and a suspended load, with visible PPE but unsafe positioning under the load, indicating high-risk exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

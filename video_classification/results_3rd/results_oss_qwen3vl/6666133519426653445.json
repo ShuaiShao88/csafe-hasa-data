@@ -1,0 +1,108 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 642,
+    "total_tokens": 7828
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Mannequin suspended on safety harness with observers on deck, suggesting a fall arrest demonstration."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four individuals visible on the deck observing the demonstration."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a fixed external position, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Snow on surfaces, open sky, and city skyline visible in background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story concrete structure with rebar and formwork typical of commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete slabs and vertical rebar indicate structural framing phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers observing and managing safety equipment, not performing specialized trades."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Fall arrest system (access equipment) and ropes/tools on deck (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Mannequin suspended mid-air from a height, simulating a fall."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from height >4ft with potential for serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Mannequin is suspended directly within the fall zone, demonstrating exposure."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "supervision_present"
+      ],
+      "evidence": "Temporary guardrails along edge and multiple observers present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "All visible workers wear hard hats, high-vis vests, and harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for fall exposure and proximity to machinery is worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Demonstration conducted with proper controls and PPE; no unsafe acts observed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Training demonstration of fall arrest system using a mannequin suspended from a concrete structure, with observers and full PPE, in a commercial construction setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

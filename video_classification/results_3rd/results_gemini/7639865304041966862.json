@@ -1,0 +1,108 @@
+{
+  "video_id": "7639865304041966862",
+  "folder": "017_7639865304041966862.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 27,
+  "usage": {
+    "prompt_tokens": 32620,
+    "completion_tokens": 817,
+    "thoughts_tokens": null,
+    "total_tokens": 33437
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers at an active commercial building site."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are multiple workers visible on the ground level and at least two workers visible on the upper levels of the building facade."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a third-person perspective, likely from a passing vehicle."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction activities and workers are located on the exterior facade and ground level of the building."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building is a multi-story modern commercial or high-rise residential structure."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are performing exterior facade panel installation and window work on the completed structural shell."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Ground workers are assisting with site tasks, and facade installers are working on the building exterior."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Scaffolding and suspended platforms are visible on the upper levels of the building."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "A worker is clinging to the exterior facade of the building several stories up without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker on the facade is exposed to a fall from a height of multiple stories, which is a life-threatening hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly suspended on the exterior wall of the building, fully exposed to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Chain-link perimeter fencing is installed around the ground-level work zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers on the ground are wearing high-visibility vests and hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker climbing on the exterior building facade is not wearing or anchored by a visible fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is scaling the exterior facade of a high-rise building without fall protection equipment.",
+      "behavior_acts": [
+        "Worker on facade | Climbing/clinging to the exterior building wall several stories up | No fall arrest harness or safety line is used, creating an extreme fall hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video captures a highly dangerous situation where a construction worker is clinging to the exterior facade of a multi-story building without any visible fall protection or safety harness, while other crew members work on the ground below.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 24736,
+    "completion_tokens": 714,
+    "total_tokens": 25450
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip features computer-generated characters and physics, with exaggerated actions like falling without injury and glowing harnesses, indicating it is not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are consistently visible on the suspended platform throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing the workers and platform from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set on the exterior of a high-rise building with visible sky and ground below."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building has a modern glass facade typical of commercial office towers."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are cleaning windows, which is a finishing activity after construction is complete."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The workers are performing window cleaning, which is not listed in the trade vocabulary and falls under 'other'."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "The workers are on a suspended platform, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are at height on a suspended platform, and one is shown falling, indicating exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from height presents a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the platform at height, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The suspended platform has yellow guardrails, providing edge protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are visibly wearing red hard hats, white gloves, dark boots, and orange fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the hazard (falls from height) is present; no missing items are observed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is shown falling from the platform, indicating an unsafe act or failure of controls.",
+      "behavior_acts": [
+        "Worker | Falls from suspended platform | Failure to maintain secure position or harness failure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated simulation showing two workers on a suspended platform cleaning windows of a commercial building; one worker falls from height despite wearing a harness, demonstrating a safety failure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

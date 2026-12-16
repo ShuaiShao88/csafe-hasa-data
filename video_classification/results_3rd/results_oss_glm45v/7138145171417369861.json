@@ -1,0 +1,112 @@
+{
+  "video_id": "7138145171417369861",
+  "folder": "174_7138145171417369861.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 19442,
+    "completion_tokens": 1595,
+    "total_tokens": 21037
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing a construction task in a warehouse setting, with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip, performing tasks with a concrete saw."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer, capturing the worker and surroundings from a fixed angle."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene includes both the indoor warehouse interior and the outdoor concrete area near the warehouse entrance."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is an industrial warehouse with storage racks and industrial equipment, typical of industrial construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is using a concrete saw to cut concrete, which is part of site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is performing concrete cutting, a task associated with masonry or concrete work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a red concrete saw, which is a power tool for cutting concrete."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object"
+      ],
+      "evidence": "The concrete saw creates dust (harmful environment) and the rotating blade poses a struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete saw is a high-energy tool that can cause serious injury if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close contact with the concrete saw, within the zone where the blade could cause injury."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present near the worker or saw."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, safety glasses, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the task (hard hat, vest, safety glasses, gloves, boots) are worn; no missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using the concrete saw in a controlled manner while wearing all required PPE.",
+      "behavior_acts": [
+        "WORKER | USING CONCRETE SAW | NO UNSAFE ACTS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker in an industrial warehouse uses a concrete saw while wearing full PPE, with no visible safety controls but no unsafe behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

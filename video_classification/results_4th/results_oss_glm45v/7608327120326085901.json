@@ -1,0 +1,111 @@
+{
+  "video_id": "7608327120326085901",
+  "folder": "090_7608327120326085901.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 44874,
+    "completion_tokens": 1285,
+    "total_tokens": 46159
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a construction worker performing electrical tasks in a real work environment"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the video"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most shots are third-person views showing the worker performing tasks"
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Shows both indoor construction site and outdoor scenes with worker in vehicle"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Electrical work being performed in what appears to be a residential building under construction"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker installing electrical wiring and components in a partially constructed building"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker performing electrical installation tasks including wiring and circuit testing"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Worker using electrical tools including wire strippers, testers, and installation equipment"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handling live electrical circuits and components"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working with electrical systems that could cause fatal injuries"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in direct contact with electrical sources while performing tasks"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific engineering or administrative controls are clearly visible"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker consistently wears hard hat, safety glasses, gloves, and work boots"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE items are missing based on the visible work tasks and hazards"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker follows proper safety procedures and wears required PPE",
+      "behavior_acts": [
+        "WORKER | Using proper PPE including hard hat, safety glasses, and gloves | Performing electrical work safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction electrician performing various electrical installation and testing tasks in both indoor and outdoor settings, consistently using appropriate safety equipment",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7154123435109666094",
+  "folder": "041_7154123435109666094.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 27,
+  "caption": null,
+  "duration": 27,
+  "usage": {
+    "prompt_tokens": 18286,
+    "completion_tokens": 1473,
+    "total_tokens": 19759
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real workers on a construction site with visible fire and smoke."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible throughout the clip, with at least 6 in some frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a distance, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor surroundings visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large roof structure typical of commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers applying roofing material on a building roof."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers handling roofing materials and tools on a roof."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers using hand tools to handle roofing materials."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Visible fire and smoke on the roof."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fire can cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the burning area."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers wearing hard hats, high-visibility vests, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers have appropriate PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are actively managing the fire with tools while wearing PPE.",
+      "behavior_acts": [
+        "Workers | Responding to fire | Using appropriate PPE and tools to manage the fire."
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers on a commercial roof managing a fire while wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7596065455840775438",
+  "folder": "117_7596065455840775438.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 26020,
+    "completion_tokens": 759,
+    "thoughts_tokens": null,
+    "total_tokens": 26779
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing framing tasks on a residential construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible framing the floor joists."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is framing inside a residential structure under construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing and OSB subflooring are typical of residential home construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing wood framing and subflooring."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is performing wood framing, aligning joists, and using a nail gun."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a pneumatic or cordless nail gun and a claw hammer."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is operating a high-power nail gun in close proximity to his hands and feet."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard source is the nail gun, which poses a localized puncture/struck-by hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands and feet are directly adjacent to the discharge point of the nail gun."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are present in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing leather cowboy boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is actively nailing wood with a nail gun without wearing safety glasses or a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker uses his foot to hold the lumber in place directly adjacent to where he is firing the nail gun.",
+      "behavior_acts": [
+        "Worker | Holding lumber with foot while firing nail gun | High risk of accidental discharge into foot"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker is framing wood joists inside a residential structure, using his foot to hold a piece of lumber in place while firing a nail gun directly next to his boot without wearing eye protection or a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

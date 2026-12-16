@@ -1,0 +1,114 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 36,
+  "caption": null,
+  "duration": 36,
+  "usage": {
+    "prompt_tokens": 10016,
+    "completion_tokens": 2182,
+    "total_tokens": 12198
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Driver | drives a motorized cargo vehicle close to an open excavation edge | vehicle overturns/falls into the pit",
+        "Worker | stands/works near unstable moving material | exposure to being struck or pinned"
+      ],
+      "evidence": "The animated worker drives a yellow cargo vehicle over the edge of an excavation and it overturns with the worker beside or under it.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is shown from third-person viewpoints looking at the workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Warning signs, fenced/railed areas, and striped barriers are visible around parts of the simulated work areas.",
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The frames show a motorized cargo vehicle, a blue access lift, and a hand wrench/tool.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are shown near moving/overturning equipment, unstable material, and an open excavation edge.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A motorized vehicle falling into an excavation could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip appears to be a CGI safety scenario showing workers moving materials in an industrial/construction setting. A yellow motorized cargo vehicle is driven near an excavation edge and overturns into the pit, creating a severe fall/crush hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The outdoor portion shows an excavation or trench area with temporary barriers.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The exposed vehicle operator is near mobile equipment and an unprotected excavation edge without a visible hi-vis vest or fall-arrest harness.",
+      "labels": [
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The vehicle operator appears to wear a blue hard hat or helmet.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is on or immediately beside the motorized vehicle as it goes over the excavation edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting resembles an industrial yard/warehouse with material handling equipment and controlled work zones.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve operating a motorized vehicle and moving/handling materials.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The people, equipment, and environment are rendered as computer graphics rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes both an indoor warehouse-like area and an outdoor excavation area.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible at the same time in the indoor equipment scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

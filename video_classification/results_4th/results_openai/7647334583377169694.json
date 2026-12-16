@@ -1,0 +1,105 @@
+{
+  "video_id": "7647334583377169694",
+  "folder": "121_7647334583377169694.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 10288,
+    "completion_tokens": 2124,
+    "total_tokens": 12412
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Camera worker | Carries a nail gun while walking across the work area"
+      ],
+      "evidence": "The point-of-view worker walks through the site holding a red nail gun without performing an obviously unsafe operation.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's perspective with their hands, gloves, and tool visible in front of the camera.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Orange perimeter fencing is visible around part of the work area and materials are partly stacked in designated piles.",
+      "labels": [
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A red powered nail gun is carried, with pallets and construction materials visible nearby.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker walks over uneven gravel and dirt with scattered boards and materials nearby.",
+      "labels": [
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible exposure is mainly a same-level walking/tripping hazard on uneven ground.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A point-of-view worker walks around an outdoor construction site carrying a red nail gun. The site includes gravel, dirt, lumber stacks, pallets, foundation/slab work, and a few distant workers.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows a prepared foundation/slab area with formwork and materials staged around it.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are visible but no deterministic missing-PPE rule clearly fires from the visible actions and exposures.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The camera worker clearly wears work gloves and visible work boots while carrying the tool.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The camera worker is walking directly on the uneven gravel and dirt surface that creates the trip exposure.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The slab, lumber, and wooded lot setting appear consistent with a residential build, though the exact project type is not fully certain.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The worker is carrying a nail gun near stacked lumber and framing materials.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active outdoor jobsite from a worker's perspective rather than a staged or animated scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs outside on an open gravel and dirt construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two distant workers are visible at the site while the camera worker's hands are also visible.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

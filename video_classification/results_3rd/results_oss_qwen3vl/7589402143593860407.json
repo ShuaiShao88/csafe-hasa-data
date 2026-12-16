@@ -1,0 +1,109 @@
+{
+  "video_id": "7589402143593860407",
+  "folder": "102_7589402143593860407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 12586,
+    "completion_tokens": 731,
+    "total_tokens": 13317
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Two men manually moving a large concrete panel in an unfinished building, consistent with actual construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible simultaneously moving a panel."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to capture the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The activity occurs inside an unfinished building with walls and a ceiling."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale and finish of the interior suggest a residential building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing or moving large structural panels, typical of core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are handling large concrete panels, consistent with masonry or concrete work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No machinery or tools are visible; workers are using manual labor."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are manually lifting a heavy panel, risking ergonomic injury and potential impact if it falls."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large concrete panel could cause serious injury or death if it falls or strikes a worker."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with the heavy panel, within the zone it could strike them if it falls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, or other safety controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are shirtless and wearing sandals; no PPE is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots",
+        "gloves"
+      ],
+      "evidence": "Workers are in an active work area with no hard hats, are wearing sandals (not boots), and are handling rough material bare-handed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are manually lifting a heavy panel without PPE or mechanical aids, creating high risk.",
+      "behavior_acts": [
+        "Two workers | manually lifting heavy concrete panel without PPE or mechanical aid | high risk of ergonomic injury or being struck"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two shirtless workers in sandals manually lift and move a large concrete panel indoors with no PPE or safety controls, demonstrating high-risk unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

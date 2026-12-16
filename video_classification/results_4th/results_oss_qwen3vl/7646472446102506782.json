@@ -1,0 +1,112 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 30586,
+    "completion_tokens": 892,
+    "total_tokens": 31478
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of hands performing electrical installation tasks on a cinder block wall, using real tools and materials in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's hands and arms are visible throughout the clip; no other workers are clearly present in the frame."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker’s own hands and tools, consistent with a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire clip takes place inside a building with cinder block walls and concrete floors, with no outdoor scenes visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial or institutional building under construction, based on the scale and materials (cinder block, conduit, electrical panels)."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit and boxes, which is characteristic of the MEP fit-out phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing electrical conduit, boxes, and fittings, which is the core task of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless impact driver (power tool) and a tape measure, screwdriver, and pliers (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is installing electrical components, creating exposure to electricity; repetitive handling of tools and conduit suggests ergonomic strain."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is exposure to electricity from low-voltage conduit work, not live high-voltage systems; no high-energy sources like heavy machinery or falls are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are directly manipulating electrical components and tools, placing them in close proximity to the energy source (electrical system)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; the work is being done without any apparent engineering or administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE (hard hat, vest, gloves, safety glasses, boots, or harness) is visibly worn by the worker in any frame."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is handling tools and metal conduit without gloves; no eye protection is worn during work; footwear appears to be casual sneakers, not safety boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical work without required PPE and without visible lockout/tagout or supervision, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Handling metal conduit and using power tools bare-handed | Risk of cuts and electrical shock",
+        "Worker | Working on electrical components without safety glasses | Risk of eye injury from debris or sparks",
+        "Worker | Wearing casual sneakers on a construction site | Inadequate foot protection from falling objects or punctures"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "First-person footage of an electrician performing MEP fit-out work indoors in a commercial building, installing conduit and boxes without PPE, demonstrating unsafe behavior with exposure to electricity and ergonomic hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

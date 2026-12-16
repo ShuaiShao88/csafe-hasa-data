@@ -1,0 +1,113 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 18517,
+    "completion_tokens": 617,
+    "total_tokens": 19134
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip features animated characters and unrealistic scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two visible workers in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is in a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The clip transitions between outdoor and indoor settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes industrial equipment and machinery."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not clearly depicted."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating machinery and handling materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "none"
+      ],
+      "evidence": "Heavy machinery is visible, but no specific tools are shown."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "other_hazard"
+      ],
+      "evidence": "Workers are at risk of falls and other hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery and falls present high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to machinery and elevated areas."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls without harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in unsafe acts like walking on elevated surfaces without harnesses.",
+      "behavior_acts": [
+        "Worker | Walking on elevated surface | Risk of fall",
+        "Worker | Operating machinery | No visible safety measures"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Animated clip showing workers in industrial settings with safety hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

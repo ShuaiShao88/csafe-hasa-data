@@ -1,0 +1,115 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 74,
+  "caption": null,
+  "duration": 74,
+  "usage": {
+    "prompt_tokens": 45452,
+    "completion_tokens": 1532,
+    "total_tokens": 46984
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows stylized, computer-generated workers and construction scenes with exaggerated movements and safety scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible throughout the video, including at least 2-3 workers in different scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most of the video uses third-person perspective showing workers and their actions from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place in outdoor construction environments, including ground-level work and wind turbine structure work."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves wind turbine construction/maintenance, which falls under heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows both site preparation work with excavation and turbine installation/maintenance phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown operating heavy machinery and performing general labor tasks on the construction site."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video features an excavator (heavy machinery), equipment for working at height on wind turbines (access equipment), and various hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are shown in close proximity to operating machinery, working at height on wind turbines, and in positions where they could be struck by equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The most severe hazard is falls from height on the wind turbine structure, which could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown working in immediate danger zones near operating machinery and at the edge of height exposures."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding"
+      ],
+      "evidence": "Some safety measures are visible including machine guarding on equipment and fall arrest harnesses used on the wind turbine."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are consistently shown wearing hard hats, high-visibility vests, gloves, and fall arrest harnesses during height work."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "One worker is shown near heavy machinery without a high-visibility safety vest, violating proximity-to-machinery PPE requirements."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The video demonstrates multiple unsafe practices including working too close to operating machinery and improper positioning near height exposures.",
+      "behavior_acts": [
+        "Worker near excavator without proper high-visibility vest | Working in close proximity to operating heavy machinery | Unsafe positioning near edge of wind turbine structure"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video demonstrates various construction safety scenarios focusing on machinery operation hazards and fall protection on wind turbine structures, showing a mix of safe PPE use and unsafe work practices.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

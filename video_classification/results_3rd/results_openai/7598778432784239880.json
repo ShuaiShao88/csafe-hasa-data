@@ -1,0 +1,107 @@
+{
+  "video_id": "7598778432784239880",
+  "folder": "045_7598778432784239880.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 9324,
+    "completion_tokens": 1580,
+    "total_tokens": 10904
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Crew | standing in a group for a briefing while wearing hard hats and high-visibility vests"
+      ],
+      "evidence": "Workers are stationary and listening to a person speaking, with required PPE visible.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person handheld viewpoint facing the group.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A supervisor or lead is addressing the crew, orange fencing is visible, and elevated platforms have guardrails.",
+      "labels": [
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "Large cranes are visible behind the crew on the construction site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The crew is gathered on an active site with cranes operating or staged nearby in the background.",
+      "labels": [
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile cranes are high-energy sources capable of severe injury if workers enter their operating zone.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A large group of construction workers is gathered outdoors for what appears to be a toolbox or safety briefing. They are wearing hard hats and high-visibility vests on an industrial construction site with cranes and elevated steel structures in the background.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The background shows structural steel framing and elevated platforms under construction.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to have hard hats and high-visibility vests, and no task-specific PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Hard hats, high-visibility vests, and work boots are clearly worn by the gathered workers.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The cranes are visible in the background rather than immediately adjacent to the gathered workers.",
+      "label": "safe_distance"
+    },
+    "sector": {
+      "evidence": "The steel structures, cranes, and large worksite layout resemble an industrial construction project.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task is a group briefing rather than a specific trade activity.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real workers on an active construction site rather than animation or a staged ad.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The crew is standing outside on an open construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible in the group at the same time.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

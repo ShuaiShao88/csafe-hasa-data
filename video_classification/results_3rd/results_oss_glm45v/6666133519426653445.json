@@ -1,0 +1,110 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 2038,
+    "total_tokens": 10498
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers performing tasks and using safety equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four workers visible on the construction site at the same time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site and workers from above."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site with snow on the ground, open-air environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large concrete structures and construction activity typical of commercial building projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete columns and formwork indicate structural construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing general construction tasks related to structural work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Cranes and other heavy machinery visible in the background."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker suspended in a harness above a lower level, indicating fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from height could realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is suspended near the edge of the upper level, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "Other workers are present and observing the suspended worker."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Multiple workers wearing hard hats, high-visibility vests, gloves, boots; suspended worker using fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE; no missing items per rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is using fall arrest harness while working at height, which is safe.",
+      "behavior_acts": [
+        "Worker | Uses fall arrest harness | To prevent falls from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers on a site with one worker suspended in a fall arrest harness, others observing, indicating fall protection work or demonstration.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

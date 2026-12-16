@@ -1,0 +1,109 @@
+{
+  "video_id": "7583789190714887437",
+  "folder": "157_7583789190714887437.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 15736,
+    "completion_tokens": 731,
+    "total_tokens": 16467
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing hands-on electrical installation in an unfinished interior space with exposed framing and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to view the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with exposed wooden framing and interior walls."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the electrical panel and framing suggests a commercial or industrial setting rather than residential."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or connecting electrical equipment, which is part of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical panels and wiring, consistent with an electrician’s tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker appears to be using hand tools to install or adjust components; no power tools or heavy machinery are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is working directly with an open electrical panel, exposing them to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panels can carry lethal voltage, constituting high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is kneeling directly in front of and manipulating the open electrical panel, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; no machine guarding on the open panel."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing safety glasses, gloves, and work boots; no hard hat or vest visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker is in an active construction area with exposed electrical components but is not wearing a hard hat or high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is exposed to live electrical components without full PPE and no visible lockout/tagout or safety controls.",
+      "behavior_acts": [
+        "Worker | Working on open electrical panel without hard hat or vest | Exposed to electrical hazard without full PPE or controls"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician is installing or working on an open electrical panel indoors during MEP fit-out, exposed to high-energy electrical hazard with no engineering controls and missing required PPE (hard hat, vest), indicating unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7522148508015627534",
+  "folder": "101_7522148508015627534.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 171,
+  "usage": {
+    "prompt_tokens": 101920,
+    "completion_tokens": 770,
+    "thoughts_tokens": null,
+    "total_tokens": 102690
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows security camera footage of an industrial manufacturing facility with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three workers are visible in the facility during the incident."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is captured from a high-angle fixed security camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is inside a large manufacturing plant or industrial workshop."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The facility is dedicated to heavy industrial manufacturing and assembly of machinery components."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are assembling and handling heavy structural steel components."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are manually guiding and handling loads suspended from an overhead crane."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An overhead crane is used to lift and transport a large metal component."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between"
+      ],
+      "evidence": "A worker is struck and pinned underneath a heavy suspended load when it swings and drops."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A heavy suspended load lifted by a crane possesses high gravitational and kinetic energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker stands directly underneath and next to the suspended load as it is being moved."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, taglines, or exclusion zones are implemented to keep workers clear of the suspended load."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing hard hats and standard work uniforms; no specific PPE rules are violated based on the visible hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers stand directly underneath a suspended load and attempt to guide it manually without taglines.",
+      "behavior_acts": [
+        "Workers | Standing directly under and manually pushing a heavy suspended load | Unsafe because the load can swing, fall, or pin workers against other structures"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "In an industrial workshop, workers are manually guiding a large, heavy metal component suspended from an overhead crane. One worker stands directly under the path of the load. The load swings unexpectedly, striking and pinning the worker underneath it against the floor.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

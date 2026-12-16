@@ -1,0 +1,108 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 2146,
+    "total_tokens": 5982
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized characters and environment indicate animation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible: one pushing a roll and one operating a forklift."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing both workers and equipment."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Indoor warehouse setting with high ceilings and industrial equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Industrial warehouse environment with heavy machinery and large materials."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear construction phase indicators visible in the animation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "One worker handling materials (laborer_helper) and another operating a forklift (equipment_operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Forklift is visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker pushing a large roll near a forklift, exposing them to being struck by the roll or machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Forklift and large rolls could cause serious injury or death if involved in an incident."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in close proximity to the forklift and the large roll, within the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing blue hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers are near machinery (forklift) but not wearing high-visibility vests, which is required for proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is pushing a large roll near a forklift, creating a risk of being struck.",
+      "behavior_acts": [
+        "Worker | Pushing large roll near forklift | Risk of being struck by roll or forklift"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animation of workers handling large rolls in an industrial warehouse with a forklift, showing unsafe proximity to machinery and moving objects.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 49120,
+    "completion_tokens": 804,
+    "thoughts_tokens": null,
+    "total_tokens": 49924
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated simulation showing safety procedures on a tanker truck."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker is shown performing tasks on top of the tanker."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, viewing the worker and the vehicle from various external angles."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open outdoor industrial yard with a clear sky."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is an industrial facility or yard where chemical or material transport tankers are operated."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video focuses on material transport and vehicle operations rather than a specific building construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is operating and maintaining a bulk transport tanker truck."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large bulk transport tanker truck is featured throughout the video."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker climbs and stands on top of the elevated tanker truck, creating a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the top of a large tanker truck to the concrete ground is a high-energy hazard that could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on top of the tanker truck next to the unprotected edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering controls like guardrails are present on the top of the tanker where the worker is standing."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "boots"
+      ],
+      "evidence": "The worker is shown wearing a yellow hard hat, safety boots, and a full-body fall arrest harness connected to a lifeline."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing the appropriate fall protection harness, hard hat, and boots for working at height on the vehicle."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker correctly wears and anchors a fall arrest harness before opening the tanker hatch.",
+      "behavior_acts": [
+        "Worker | Wears and anchors a fall arrest harness while working on top of the tanker | Safe practice to prevent fall injuries"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation demonstrating the correct safety procedures for working on top of a bulk transport tanker truck, specifically highlighting the use of a fall arrest harness and lifeline when opening hatches.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

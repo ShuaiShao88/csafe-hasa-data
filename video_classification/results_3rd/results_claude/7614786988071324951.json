@@ -1,0 +1,110 @@
+{
+  "video_id": "7614786988071324951",
+  "folder": "029_7614786988071324951.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "input_tokens": 5131,
+    "output_tokens": 1070,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Rendering has an AI/CGI look with unnatural motion and body proportions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two ground workers plus a forklift operator are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the scene throughout."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open dirt lot with scaffolding and sky visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Scaffolded building under construction with pipe material staging."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural pipe delivery near a scaffolded building shell."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A forklift operator moves pipes while laborers handle/receive material."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A rough-terrain forklift carries a load of large pipes."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers stand near the moving forklift and its pipe load which spills/rolls."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Mobile forklift and heavy suspended/loaded pipes can kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand directly beside and in front of the forklift load."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No barriers, guarding, or exclusion zone around the machine."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers wear hard hats, hi-vis vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers wear hi-vis near the machinery, so no missing-PPE rule fires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers stand within the load path of a moving forklift as pipes spill."
+    },
+    "behavior_acts": [
+      "Ground worker | standing directly in front of loaded forklift | inside struck-by/crush zone",
+      "Worker | reaching toward falling pipes | risk of being struck by rolling material"
+    ],
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "An AI-generated clip shows a forklift carrying large pipes near two ground workers who then react as the load spills on a dusty commercial jobsite.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

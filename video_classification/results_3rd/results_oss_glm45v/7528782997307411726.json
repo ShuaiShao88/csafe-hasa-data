@@ -1,0 +1,112 @@
+{
+  "video_id": "7528782997307411726",
+  "folder": "070_7528782997307411726.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 11350,
+    "completion_tokens": 1826,
+    "total_tokens": 13176
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real workers performing construction tasks in an indoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing both workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with walls and ceilings."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The indoor construction site does not clearly indicate residential or commercial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Workers are performing wall finishing tasks typical of mep_fit_out and finishes phases."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Workers are performing wall finishing tasks, which is typical of carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers are using a power tool (sander) and a hand tool (trowel)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are generating dust from wall finishing, which is a harmful environment exposure."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is dust exposure, which is low energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the wall they are finishing, which is the source of dust."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage, supervision, or engineering controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Both workers are wearing hard hats, high-visibility vests, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers have the necessary PPE (hard hats, vests, gloves, boots) with no missing items per the rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using tools appropriately and wearing required PPE.",
+      "behavior_acts": [
+        "Worker in yellow shirt | using power tool | no unsafe acts observed",
+        "Worker in blue hoodie | using trowel | no unsafe acts observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two workers performing wall finishing tasks in an indoor construction site, wearing appropriate PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

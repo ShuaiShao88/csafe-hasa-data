@@ -1,0 +1,110 @@
+{
+  "video_id": "7591124671781686542",
+  "folder": "083_7591124671781686542.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 849,
+    "thoughts_tokens": null,
+    "total_tokens": 14569
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video captures a real-world construction accident involving an excavator sliding down a steep embankment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An operator is inside the excavator, one worker is visible on the ridge, and two others are standing near the concrete structure below."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is recorded from a third-person perspective overlooking the slope."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The site is an open outdoor area with a large dirt embankment and fields in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large concrete retaining walls, drainage structures, and major earthworks indicates heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The work involves grading, slope stabilization, and earthmoving around concrete infrastructure."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An operator is driving the excavator, and ground laborers are observing and directing from a distance."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A tracked excavator is the primary equipment shown in the video."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "The excavator slides out of control down a steep slope, creating a severe rollover/tip-over hazard for the operator and a struck-by hazard for nearby workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "An out-of-control multi-ton excavator sliding down a steep embankment represents a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the sliding excavator, directly exposed to the high-energy hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls, barriers, or safety systems are in place to prevent the machine from sliding down the slope."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker on the ridge and the workers below are wearing hard hats and high-visibility safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible ground workers are wearing appropriate basic PPE (hard hats and high-visibility vests) for their proximity to the machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The excavator is operated on a slope that is far too steep for its traction and stability, leading to a complete loss of control.",
+      "behavior_acts": [
+        "OPERATOR | Operating excavator on an excessively steep slope | Causes machine to lose traction and slide out of control down the embankment"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An excavator loses traction on a steep dirt embankment and slides completely out of control down the slope, crashing into a concrete retaining wall at the bottom while ground workers watch.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 42562,
+    "completion_tokens": 1712,
+    "total_tokens": 44274
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows stylized, animated characters in an industrial setting with exaggerated features and animation style typical of digital animations rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible throughout the video in various scenes, but not in large groups - approximately 3-5 distinct workers can be seen at different times."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person perspective, showing multiple characters and wide shots rather than a first-person viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place in enclosed, indoor environments that appear to be an industrial facility or mine with artificial lighting and structural elements."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting shows industrial infrastructure with heavy machinery, mining elements, and underground environments typical of industrial or mining operations."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows both foundational work and structural elements being constructed or maintained, indicating multiple construction phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are shown performing various tasks including manual labor, equipment operation, and what appears to be mining-related activities."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "The video shows industrial equipment and machinery as well as hand tools being used by workers in the construction setting."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown at elevated positions, in environments that appear hazardous, and in close proximity to industrial machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The industrial/mining environment presents significant risk of serious injury or death from falls, machinery, or environmental hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown near machinery and in hazardous areas with limited clearance between them and potential danger sources."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Fencing is visible in several scenes separating work areas, and there appears to be coordination or supervision between workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are consistently shown wearing hard hats, and some are also wearing what appear to be safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers appear to be wearing appropriate PPE with no clear instances of missing required safety equipment."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Some workers are shown in hazardous positions and situations that violate standard safety protocols and procedures.",
+      "behavior_acts": [
+        "Worker climbing structure without visible fall protection | WHY UNSAFE: No fall arrest harness or guardrails visible while working at height"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated industrial/mining environment where workers perform various tasks with some safety hazards present, including work at heights and proximity to machinery, while wearing PPE but occasionally engaging in unsafe behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

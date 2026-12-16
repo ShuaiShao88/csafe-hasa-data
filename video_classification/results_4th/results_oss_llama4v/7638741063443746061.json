@@ -1,0 +1,109 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 15893,
+    "completion_tokens": 668,
+    "total_tokens": 16561
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The video appears to show a group of students or trainees working on a construction project in a controlled environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are approximately 5 workers visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a building with exposed framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be for a residential project based on the framing and electrical work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are engaged in electrical work, installing wiring and outlets."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are performing electrical tasks, such as wiring and installing electrical boxes."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Workers are using hand tools and power tools for the electrical work."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are exposed to electrical hazards and are working near potential machinery or tools."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The electrical energy appears to be low-level, as the workers are handling wiring and outlets directly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the electrical sources they are working with."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "There appears to be supervision or guidance present, possibly from an instructor."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Most workers are wearing white hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers appear to be missing high-visibility vests and safety glasses/goggles while handling tools and wiring."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers seem to be following proper procedures and safety protocols.",
+      "behavior_acts": [
+        "Worker1 | Handling wiring | Using proper techniques"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a group of students or trainees working on electrical construction tasks in a residential setting under supervision.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

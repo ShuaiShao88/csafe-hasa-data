@@ -1,0 +1,109 @@
+{
+  "video_id": "7644554774351858976",
+  "folder": "163_7644554774351858976.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 841,
+    "thoughts_tokens": null,
+    "total_tokens": 14761
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real heavy crawler machine tipping over off a flatbed trailer in an industrial yard."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "A driver is inside the tipping machine, and at least one ground worker is visible running away as the machine falls."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the entire vehicle and trailer from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The action takes place outdoors in an open yard under a blue sky with clouds."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is an industrial equipment yard or manufacturing facility with other heavy machinery parked nearby."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The activity is equipment transport and unloading, which is not tied to a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The operator drives the crawler machine, and a ground worker monitors the unloading process."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large green crawler machine and a flatbed transport truck are shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The heavy crawler machine tips completely over, creating a severe struck-by hazard for nearby workers and exposing the operator to impact."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tipping of a multi-ton crawler machine off a trailer involves massive gravitational kinetic energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the falling machine, and a ground worker is standing directly next to the tipping path before running away."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, spotters, or stabilization controls are active to prevent the machine from tipping off the narrow ramps."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible ground worker is wearing standard clothing without any clear PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The ground worker is in close proximity to active heavy machinery without a hard hat or high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The machine is driven off the trailer without proper alignment or stabilization, leading to a catastrophic tip-over.",
+      "behavior_acts": [
+        "Operator | Driving heavy crawler off trailer ramps without proper alignment | Causes the machine to slip off the side and tip over completely"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A large green crawler machine attempts to back down the ramps of a flatbed trailer, loses alignment, slips off the side of the ramps, and tips completely over onto its side, creating an extremely dangerous situation for the operator inside and a nearby ground worker.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

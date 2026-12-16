@@ -1,0 +1,114 @@
+{
+  "video_id": "7382678772924845358",
+  "folder": "020_7382678772924845358.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 79,
+  "caption": null,
+  "duration": 79,
+  "usage": {
+    "prompt_tokens": 38236,
+    "completion_tokens": 867,
+    "total_tokens": 39103
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers in full PPE are actively engaged in a construction task with heavy machinery on a real site, suggesting authentic work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least four workers are visible at various points: two in the foreground and at least two others working in the trench and near the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person, fixed viewpoint, capturing the workers and machinery from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors, with open sky, dirt, and trees visible in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The installation of a large concrete structure (likely a manhole or catch basin) with heavy machinery is typical of civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The work involves excavating and placing a foundational concrete structure, which falls under site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are manually guiding and positioning the concrete structure, while another operates the excavator, indicating laborer and equipment operator roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow excavator is present (heavy machinery), and workers are using hand tools like levels and shovels."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are in close proximity to the operating excavator, and they are manually handling and positioning a heavy concrete structure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source capable of causing severe injury or death if it malfunctions or moves unexpectedly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the swing radius of the excavator and directly next to the trench where the heavy concrete structure is being placed."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "A supervisor appears to be directing the work, and the site is relatively organized with tools and materials placed deliberately."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, safety glasses, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed tasks and hazards is being worn by the workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are following safety protocols, wearing PPE, and communicating during the lift and placement of the concrete structure.",
+      "behavior_acts": [
+        "Supervisor | Directing excavator operation | Ensuring safe placement of concrete structure",
+        "Workers | Guiding concrete structure into trench | Coordinating with machinery operator"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A small crew of construction workers, including a supervisor and equipment operator, are safely installing a large concrete structure in a trench using an excavator. All workers are wearing full PPE, and the site appears to be well-managed with supervision and communication during the high-energy task.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

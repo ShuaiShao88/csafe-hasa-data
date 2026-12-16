@@ -1,0 +1,108 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5308,
+    "completion_tokens": 634,
+    "total_tokens": 5942
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The scene appears to be a demonstration with a mannequin used for safety training."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four workers are visible on the construction site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show a third-person view of the site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors with visible snow."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale and structure suggest a commercial construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The site shows structural elements like columns and beams, indicating core shell work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers appear to be involved in general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "The mannequin is suspended using access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The mannequin is suspended at a height, demonstrating fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from height could result in severe injury."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are at a safe distance from the suspended mannequin."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Guardrails are visible around the edge of the platform."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are wearing hard hats, vests, and fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible PPE requirements are met."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are observing safety protocols during the demonstration.",
+      "behavior_acts": [
+        "Workers | Observing the demonstration | Ensuring safety measures are followed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A safety training demonstration using a mannequin to show fall hazards at a commercial construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

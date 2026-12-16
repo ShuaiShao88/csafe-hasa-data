@@ -1,0 +1,106 @@
+{
+  "video_id": "7427193351138544938_s01",
+  "folder": "062_7427193351138544938_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 2074,
+    "total_tokens": 6900
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "electrician | operates an electrical switchgear cabinet while wearing arc-flash-style protective clothing and gloves",
+        "assistant | stands back holding an insulated orange pole during the electrical task"
+      ],
+      "evidence": "The workers appear to be performing a controlled electrical switching/testing task with protective gloves and an insulated pole.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person position looking into the equipment room.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The room is orderly and warning labels are visible on the electrical cabinets.",
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ]
+    },
+    "equip": {
+      "evidence": "An orange insulated pole or hand tool is being used at the electrical cabinet.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is directly interacting with large electrical switchgear cabinets.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The large electrical cabinets could involve high-energy electrical exposure or arc-flash potential.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are inside an electrical equipment room at a bank of switchgear cabinets. One worker in protective clothing operates or tests the cabinet while another stands back holding an insulated pole.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve energizing, switching, or testing electrical equipment.",
+      "labels": [
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers are in an active work area and no hard hats are clearly worn.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Orange protective gloves and eye/face protection are visible on the workers.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The suited worker is directly at the electrical cabinet with hands near the equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a facility electrical switchgear room rather than a residential space.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The workers are performing a task on electrical switchgear equipment.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real workers and real electrical equipment in a facility room.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The task is taking place inside an enclosed electrical equipment room.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

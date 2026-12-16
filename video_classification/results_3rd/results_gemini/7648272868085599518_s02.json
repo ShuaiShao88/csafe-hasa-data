@@ -1,0 +1,107 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7320,
+    "completion_tokens": 753,
+    "thoughts_tokens": null,
+    "total_tokens": 8073
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers installing a glass shower panel in a residential bathroom."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible inside the bathroom handling the glass panel."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned on a tripod or held by a third person looking into the bathroom."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a residential bathroom."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a home bathroom renovation."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are installing a glass shower enclosure, which is a finishing trade task."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The workers are glaziers installing a glass shower panel."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Hand tools and a stepladder are visible in the foreground."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The tempered glass shower panel shatters suddenly, exposing the workers to flying glass shards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The shattering glass panel poses a laceration hazard but is unlikely to cause fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are holding the glass panel directly as it shatters."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are in place to prevent the glass from shattering or to protect the workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The workers are wearing closed-toe work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The workers are handling glass bare-handed and without eye protection, which is highly dangerous when the glass shatters."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are handling a large glass panel without gloves or eye protection, leading to exposure when it shatters.",
+      "behavior_acts": [
+        "Workers | Handling large glass panel bare-handed and without safety glasses | High risk of laceration and eye injury if the glass breaks"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two workers are installing a large glass shower panel in a residential bathroom when the glass suddenly shatters completely in their hands. They are not wearing safety glasses or gloves, exposing them directly to flying shards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

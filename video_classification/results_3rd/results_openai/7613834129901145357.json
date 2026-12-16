@@ -1,0 +1,111 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 17417,
+    "completion_tokens": 2205,
+    "total_tokens": 19622
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on ladder | uses a drill/driver to fasten conduit without visible eye protection | eye injury risk",
+        "Crew | leaves conduit, tools, cardboard, and insulation debris scattered in the walking area | trip hazard"
+      ],
+      "evidence": "A worker fastens conduit from a ladder while the work area below contains scattered tools, conduit, boxes, and debris.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most frames show the camera wearer’s hands, gloves, boots, and tools from a first-person viewpoint.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or organized housekeeping controls are visible around the ladder work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The workers use ladders, a drill/driver, a conduit bender, tape measure, and level while installing metal conduit.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker works from a ladder and the ground area has scattered tools, conduit, boxes, and debris that create trip exposure.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible exposure is a worker elevated on a ladder where a fall could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are installing metal electrical conduit along an exterior brick wall in an outdoor service area. They measure, bend, position, and fasten conduit while using ladders, hand tools, and a drill/driver.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task is installation of exterior electrical conduit on an existing building wall.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The ladder worker has no visible eye protection while using a drill/driver and no visible fall-arrest harness while exposed to a fall from height.",
+      "labels": [
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The coworker clearly wears a hard hat, high-visibility vest, work boots, and gloves are visible on the camera wearer.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The ladder worker is directly within the fall hazard zone and workers walk among scattered materials on the slab.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on the exterior service area of a large brick building with mechanical and electrical equipment.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The workers are measuring, bending, and fastening metal electrical conduit to the wall.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows actual workers performing conduit installation on a real building exterior.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The scene is outside with open sky and exterior brick walls visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible at the same time: the camera wearer and a coworker in a hard hat and vest.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

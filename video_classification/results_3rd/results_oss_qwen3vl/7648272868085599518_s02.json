@@ -1,0 +1,112 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 840,
+    "total_tokens": 5325
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Two workers are actively installing a shower wall in a bathroom with tools and materials present, consistent with real on-site work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible working together in the bathroom throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to capture the workers from a third-person perspective, not from a wearable device."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a finished bathroom with tiled walls, ceiling lights, and fixtures."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a modern bathroom with decorative tile and standard residential fixtures, indicating a home renovation or new build."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Workers are installing shower fixtures and wall tile, which falls under MEP fit-out and finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac",
+        "laborer_helper"
+      ],
+      "evidence": "One worker handles plumbing fixtures (shower head/hose), while the other assists with wall paneling, suggesting plumbing and general labor roles."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "A ladder and small hand tools (e.g., screwdriver) are visible; no power tools, heavy machinery, or access equipment are in use."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are lifting and positioning heavy wall panels, and tools/materials are scattered on the floor, creating trip hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards involve manual handling and trip risks; no high-energy sources like electricity, falling from height, or heavy machinery are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling heavy panels and working near scattered tools on the floor, placing them within the zone of potential ergonomic strain and trip hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE (hard hat, vest, gloves, safety glasses, boots, or harness) is visibly worn by either worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are handling rough wall panels bare-handed (gloves missing) and wearing casual footwear (boots missing) in a wet, cluttered environment."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are handling heavy materials without gloves and wearing inappropriate footwear, increasing risk of injury.",
+      "behavior_acts": [
+        "Worker 1 | Handling heavy wall panel bare-handed | Risk of hand injury from sharp edges or abrasion",
+        "Worker 2 | Wearing sneakers on wet, cluttered floor | Risk of slip/trip and foot injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers in a residential bathroom are installing a shower wall without PPE, creating ergonomic and slip/trip hazards; no engineering or administrative controls are visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

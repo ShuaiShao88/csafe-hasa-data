@@ -1,0 +1,107 @@
+{
+  "video_id": "7598715419578404109",
+  "folder": "150_7598715419578404109.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 19,
+  "caption": null,
+  "duration": 19,
+  "usage": {
+    "prompt_tokens": 11236,
+    "completion_tokens": 731,
+    "total_tokens": 11967
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a real-time collapse of a wooden-framed structure on a construction site, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames during or after the collapse."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint, capturing the entire structure and its collapse from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors under an open sky with visible clouds and ground-level dirt and concrete."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure is a wood-framed house under construction, typical of residential building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the framing stage, with roof trusses and wall studs erected but no sheathing or finishes."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The work involves wood framing, which is the primary task of carpenters in residential construction."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No power tools or heavy machinery are visible; hand tools may be implied but not seen, so 'none' is also included for accuracy."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "The collapse of the entire roof and wall structure creates a hazard of falling objects and potential falls from height for anyone nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapse involves a large mass of wood falling from height, which could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "No workers are visible near the collapsing structure, suggesting no one was in the immediate danger zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "none"
+      ],
+      "evidence": "A red warning sign is visible on the ground near the structure, but no guardrails, barriers, or supervision are seen."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be observed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE rules are triggered for missing items."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so no behavior can be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A residential wood-framed house under construction collapses during core-shell work; no workers are present, but the event presents high-energy hazards including struck-by and fall-from-height risks. A warning sign is visible, but no other controls or PPE are observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

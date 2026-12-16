@@ -1,0 +1,108 @@
+{
+  "video_id": "7500115813140073750",
+  "folder": "171_7500115813140073750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 1412,
+    "total_tokens": 10052
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a cement truck on the edge of a cliff with workers nearby, consistent with real construction footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers (at least 5) in orange vests and hard hats are visible near the cement truck."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective, showing the entire scene including the truck and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open, outdoor area with a cliff and rugged terrain."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting appears to be a large-scale construction project in a rugged, outdoor environment typical of heavy civil work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The cement truck is actively pouring material, suggesting site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating a cement truck, a key task for equipment operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large cement truck, classified as heavy machinery, is the primary equipment in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The cement truck is on the edge of a cliff (falls_from_height) and workers are close to the heavy machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The truck’s position on the cliff edge poses a high risk of fatal or severe injury if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing very close to the cement truck, which is the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present to mitigate the cliff edge risk."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers have hard hats and vests, and no other PPE rules are triggered (e.g., no eye protection needed for the observed task)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The cement truck is positioned on the edge of a cliff, creating an extreme fall hazard for workers nearby.",
+      "behavior_acts": [
+        "Workers | Standing near a cement truck on the edge of a cliff | Risk of falling from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A cement truck is positioned on the edge of a cliff with workers nearby, creating a high-risk situation for falls from height.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

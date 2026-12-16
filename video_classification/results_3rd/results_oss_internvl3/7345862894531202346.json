@@ -1,0 +1,107 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 68,
+  "caption": null,
+  "duration": 68,
+  "usage": {
+    "prompt_tokens": 20330,
+    "completion_tokens": 565,
+    "total_tokens": 20895
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows animated characters and tools."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is in a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene transitions between indoor and outdoor settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment suggests an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not clearly identifiable."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are using cutting tools on metal."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Power tools are being used for cutting."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "A worker is exposed to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical exposure poses high energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to electrical sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are not wearing eye protection while cutting."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not using safety glasses while cutting.",
+      "behavior_acts": [
+        "Worker | Cutting metal without eye protection | Risk of eye injury"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated workers cutting metal with electrical hazards and missing eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

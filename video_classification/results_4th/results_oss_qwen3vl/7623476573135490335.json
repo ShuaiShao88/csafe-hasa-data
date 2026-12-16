@@ -1,0 +1,114 @@
+{
+  "video_id": "7623476573135490335",
+  "folder": "195_7623476573135490335.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 121,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 874,
+    "total_tokens": 44060
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker performing actual installation tasks with tools and materials in a commercial setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip, performing all tasks from an egocentric perspective."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, consistent with a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a building with finished ceilings, walls, and flooring."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The environment features large-scale MEP systems, industrial equipment, and a clean, finished interior typical of a commercial facility."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing and securing pipes and conduits, which is characteristic of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is installing metal pipes and conduits, consistent with plumbing or HVAC work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless impact driver (power tool) and pliers, levels, and tape measures (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Worker handles long pipes and tools, and the floor has scattered tools and materials creating trip hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are ergonomic and trip-related; no high-energy sources like electricity, heavy machinery, or falls from height are present."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is not in close proximity to any high-energy sources; hazards are low-energy and related to handling and floor conditions."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a high-visibility yellow shirt (vest) and brown work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker is not wearing a hard hat, safety glasses, or gloves while handling tools and materials, which triggers the IF-rules for these PPE items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing tasks without required PPE (hard hat, gloves, safety glasses) and with tools and materials on the floor creating trip hazards.",
+      "behavior_acts": [
+        "Worker | Handling pipes and tools without gloves | Risk of cuts and abrasions",
+        "Worker | Working without safety glasses | Risk of eye injury from debris or tools",
+        "Worker | Working without hard hat | Risk of head injury from overhead objects or accidental contact",
+        "Worker | Leaving tools and materials on floor | Creates trip hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a commercial indoor setting performs MEP fit-out tasks, installing pipes and conduits using power and hand tools. The worker is not wearing required PPE (hard hat, gloves, safety glasses) and creates trip hazards by leaving tools on the floor, indicating unsafe behavior. The environment is clean and organized otherwise, with no high-energy hazards present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

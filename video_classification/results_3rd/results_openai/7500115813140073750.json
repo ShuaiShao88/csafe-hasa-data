@@ -1,0 +1,109 @@
+{
+  "video_id": "7500115813140073750",
+  "folder": "171_7500115813140073750.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1116,
+    "total_tokens": 6634
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers/spotters | stand and signal close to a tipping concrete mixer at an unprotected cliff edge | could be struck/crushed by the vehicle or fall from height"
+      ],
+      "evidence": "Workers in high-visibility vests stand near an unstable concrete mixer as it leans over a steep quarry edge with no barrier.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint across the quarry edge.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fencing, or other visible controls separate workers or the truck from the drop-off.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A large concrete mixer truck is operating at the edge of the excavation.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near a heavy truck tipping over an unprotected high edge amid dust and falling material.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The tipping mixer truck, steep drop, and falling material are high-energy sources capable of fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor quarry or excavation scene shows a concrete mixer truck leaning over a steep edge while discharging material or losing stability. Several workers in hard hats and high-visibility vests stand nearby on the same unprotected road edge.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work appears to involve earthwork or material placement at an excavation/quarry edge.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers exposed near the unprotected drop-off do not have visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers are clearly wearing hard hats and orange high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within a few steps of the tipping heavy vehicle and the unprotected edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting is a large outdoor excavation or quarry-like civil earthwork area.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task involves operation/spotting around a concrete mixer truck rather than a specific building trade.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show photorealistic outdoor work activity, but the exact production context is not evident.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The truck and workers are outside in an open excavation area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to five workers are visible together near the truck.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

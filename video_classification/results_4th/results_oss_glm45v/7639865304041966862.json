@@ -1,0 +1,107 @@
+{
+  "video_id": "7639865304041966862",
+  "folder": "017_7639865304041966862.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 14818,
+    "completion_tokens": 1719,
+    "total_tokens": 16537
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers performing tasks on a building."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers in yellow vests are visible across the frames, with a maximum of 5 workers at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, showing a third-person view of workers and the building."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outside with open sky and construction materials visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction site is for a multi-story building, likely a commercial structure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the structural phase with scaffolding and exterior work being performed."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing general construction tasks, with no specific trade (e.g., electrician, mason) clearly identifiable."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using tools, but no heavy machinery or power tools are clearly visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on the exterior of a multi-story building, exposed to fall risks from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft are a high-energy hazard that could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the building facade, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "A chain-link fence is present around the construction site, acting as a barrier."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered; workers are wearing required PPE (hard hats, vests)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are on the building facade without visible fall arrest harnesses, exposing them to fall risks.",
+      "behavior_acts": [
+        "Workers on building facade | working at height without fall arrest harness | exposed to fall risk"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with workers performing exterior work on a multi-story building, with fall hazards present and workers wearing hard hats and vests.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

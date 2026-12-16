@@ -1,0 +1,115 @@
+{
+  "video_id": "7640470859022470413",
+  "folder": "116_7640470859022470413.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 30136,
+    "completion_tokens": 920,
+    "total_tokens": 31056
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows an active, un-staged highway bridge construction site with multiple workers, heavy machinery, and ongoing work, consistent with real-world footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 4-5 workers are visible simultaneously: one in a lift, one climbing a column, and 2-3 on the ground near the barrier."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, likely from a moving vehicle, observing the construction site from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under a clear blue sky, with no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project involves constructing large concrete columns and steel girders for a highway overpass, which is characteristic of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The work involves erecting structural elements (columns and girders), which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are handling steel girders and operating a boom lift, indicating ironworker and equipment operator roles; others on the ground appear to be laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A JLG boom lift (access equipment) and a front-end loader (heavy machinery) are present; workers are using hand tools to secure components."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is climbing a tall column without a visible harness (falls_from_height), and workers are near heavy machinery like the boom lift and loader (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fatal fall from height and the presence of heavy mobile machinery constitute high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker climbing the column is directly exposed to the fall hazard, and ground workers are within the operational zone of the boom lift and loader."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Concrete barriers separate the work zone from traffic, and guardrails are visible on the elevated platform; multiple workers are present, suggesting supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats and high-visibility vests; boots are visible on ground workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker climbing the column is not wearing a fall arrest harness, which is required for falls_from_height exposure."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is climbing a column without a fall arrest harness, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker | climbing column without fall arrest harness | exposed to fall from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A highway bridge construction site with a small crew working on structural columns and girders. A worker is climbing a column without a fall arrest harness, creating a high-energy fall hazard. Other workers are near heavy machinery, and controls like barriers and guardrails are in place. PPE like hard hats and vests are worn, but the missing harness is a critical safety failure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

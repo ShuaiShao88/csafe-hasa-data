@@ -1,0 +1,108 @@
+{
+  "video_id": "7560800849660874014",
+  "folder": "009_7560800849660874014.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 1691,
+    "total_tokens": 10331
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers operating equipment and pouring concrete."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "High-angle view of the construction site, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open construction site with gravel and equipment, no indoor elements."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large construction site with heavy machinery and structural elements, typical of industrial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers operating a concrete pump to pour concrete, which is part of core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers guiding concrete hoses and managing the pour, typical of laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large red concrete pump truck is visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in close proximity to the concrete pump truck, which is heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery like concrete pumps have high energy potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing near the concrete pump truck, within the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering controls like guardrails or barriers, and no clear administrative controls like signage or supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers have hard hats, high-visibility vests, and appropriate footwear."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing as all workers have hard hats, vests, and boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are following proper procedures for concrete pouring, no unsafe acts observed.",
+      "behavior_acts": [
+        "Workers | Guiding concrete pump hoses during pour | No unsafe acts observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers pouring concrete with a pump truck, wearing PPE, in an outdoor industrial site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "video_id": "7640465777094642957",
+  "folder": "043_7640465777094642957.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 35536,
+    "completion_tokens": 894,
+    "total_tokens": 36430
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments with stylized, non-photorealistic rendering, indicating it is a simulation or animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show 2-3 workers interacting at a time, with a maximum of 3 visible simultaneously in the indoor factory setting."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and environment throughout the entire clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video opens with an outdoor construction site scene and transitions to an indoor factory or warehouse setting."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The indoor scenes depict a factory environment with machinery and material handling, consistent with industrial sector work."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The outdoor scene shows a building under construction with scaffolding (core_shell_work), while the indoor scene involves material handling and assembly (mep_fit_out/finishes)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown performing general material handling and assembly tasks; one scene depicts a worker being struck, suggesting a safety demonstration role (other)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A crane and truck are visible (heavy_machinery), scaffolding is present (access_equipment), and workers handle materials manually (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is struck by a falling object, another is on a high platform, workers manually lift heavy panels, and machinery is present nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling object and crane operations represent high-energy sources capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly under or near the falling object and operating close to heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Warning signs are visible, supervisors are present, guardrails are on the platform, and machinery has protective barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, and work boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed hazards is present; no missing PPE is evident based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is shown being struck by a falling object, and another is improperly handling materials, indicating unsafe acts.",
+      "behavior_acts": [
+        "Worker | Struck by falling object | Not maintaining safe distance from suspended load",
+        "Workers | Manual handling of large panel | Not using mechanical aid or proper lifting technique"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training video depicting multiple construction and industrial hazards, including struck-by and fall risks, with workers demonstrating unsafe behaviors despite the presence of controls and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

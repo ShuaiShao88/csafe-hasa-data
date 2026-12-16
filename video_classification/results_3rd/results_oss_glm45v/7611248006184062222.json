@@ -1,0 +1,108 @@
+{
+  "video_id": "7611248006184062222",
+  "folder": "131_7611248006184062222.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 2218,
+    "total_tokens": 9522
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers performing ice removal on a tall building, typical of real construction work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "4-5 workers visible on the lift platform in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers, lift, and building facade."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air setting with city buildings in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Tall building with storefront signage, typical of commercial sector."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Workers removing ice from building facade, a renovation task."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers using hand tools to perform manual ice removal."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Workers on an elevated lift (access equipment) using shovels (hand tools) to remove ice."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers on a lift at significant height, exposed to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the lift platform, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The lift platform has guardrails to prevent falls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Multiple workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers have hard hats, and no rules for other PPE missing apply."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers use appropriate PPE (hard hats, vests) and work on a lift with guardrails, following safety protocols.",
+      "behavior_acts": [
+        "Workers | Using lift with guardrails and wearing hard hats | Performing ice removal safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers on an elevated lift removing ice from a tall commercial building in an urban outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

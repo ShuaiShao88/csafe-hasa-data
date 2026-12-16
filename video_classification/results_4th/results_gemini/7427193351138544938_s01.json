@@ -1,0 +1,109 @@
+{
+  "video_id": "7427193351138544938_s01",
+  "folder": "062_7427193351138544938_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 9520,
+    "completion_tokens": 837,
+    "thoughts_tokens": null,
+    "total_tokens": 10357
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real utility or industrial workers performing a high-voltage switching operation inside an electrical room."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible: one operator performing the switch and one safety observer holding a rescue hook."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned statically on a tripod or held by a third person observing the scene."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The activity takes place inside an electrical substation or switchgear room."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is an industrial power distribution facility or electrical substation room."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "The workers are operating high-voltage switchgear, which is part of commissioning, testing, or energization."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are operating high-voltage electrical switchgear panels."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The safety observer is holding an insulated electrical rescue hook (hot stick)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The operator is switching high-voltage electrical panels, presenting a severe risk of arc flash or electrocution."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "High-voltage switchgear operations carry a lethal risk of arc flash explosions and electrocution."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is standing directly in front of the open/active switchgear cabinet to operate the handle."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A safety observer is present with a rescue hook to pull the operator away in case of an electrical emergency."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The operator wears specialized arc-flash protective gloves, boots, and a full arc-flash suit with a hood."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The operator is wearing a complete arc-flash suit (including hood, visor, and gloves) appropriate for high-voltage switching."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are following standard safety protocols, including wearing full arc-flash PPE and utilizing a safety observer with an insulated rescue hook.",
+      "behavior_acts": [
+        "OPERATOR | Operating high-voltage switchgear while wearing full arc-flash PPE | Safe execution of high-risk electrical switching",
+        "OBSERVER | Standing by with an insulated rescue hook to assist in case of an arc flash | Safe standby/supervision protocol"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician in full arc-flash protective gear operates a high-voltage switchgear panel while a second worker stands by as a safety observer holding an insulated rescue hook.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

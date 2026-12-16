@@ -1,0 +1,108 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 95,
+  "usage": {
+    "prompt_tokens": 41740,
+    "completion_tokens": 1459,
+    "total_tokens": 43199
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing electrical tasks in a construction site with visible tools and materials."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible, including one on a ladder and another with tattoos, with no more than 5 workers at once."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View is from a first-person perspective, showing the camera holder's hand and the worker's actions."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Scene is inside a building with exposed wooden framing and ceilings."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Scale and type of construction (exposed framing, electrical work) suggest a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are installing electrical components like outlets, wiring, and a panel, typical of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are handling electrical wiring, outlets, and a panel, which is characteristic of electricians."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A power drill is visible, and other hand tools are present during installation tasks."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are handling exposed electrical wiring and components, posing an electrical hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical hazards can result in electrocution, which is a high-energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near exposed wiring and electrical panels, within the zone of potential electrical energy."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or supervision are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are clearly wearing hard hats and safety glasses during tasks."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE (hard hats, safety glasses) with no missing items based on exposure rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using PPE and performing tasks without obvious unsafe acts.",
+      "behavior_acts": [
+        "WORKER | INSTALLS OUTLET ON WALL | USING SAFETY GLASSES AND HARD HAT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers performing electrical installation tasks in an indoor commercial construction site, wearing PPE and handling electrical components.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

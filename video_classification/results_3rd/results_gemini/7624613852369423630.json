@@ -1,0 +1,120 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 72220,
+    "completion_tokens": 902,
+    "thoughts_tokens": null,
+    "total_tokens": 73122
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video consists of 3D computer-animated safety training simulations."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show small groups of animated workers, such as two electricians in the final segment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person perspective tracking the animated characters."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between outdoor industrial yards and indoor electrical control rooms."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings depict heavy industrial environments, including a smelting furnace and an electrical substation."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "The final segment shows workers operating and testing electrical switchgear panels."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The simulation features equipment operators, laborers hauling waste, and electricians working on panels."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A front-end loader is shown in the yard, and a power drill falls in the ladder shaft."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers fall from ladders, get struck by falling tools and heavy loads, fall into molten metal, and suffer electrical arc flashes."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards include high-voltage electrical arc flashes and falling from extreme heights."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly touching live electrical components and standing directly under suspended loads."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No active engineering or administrative controls are successfully implemented to prevent the simulated accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The animated workers are depicted wearing standard PPE, including hard hats, safety vests, and harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are shown wearing the required PPE for their tasks, though accidents occur due to behavioral failures."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The simulation highlights multiple unsafe acts leading to severe accidents.",
+      "behavior_acts": [
+        "Worker | Hauling waste into a molten furnace without edge protection | Falls into molten metal",
+        "Operator | Lifting a heavy concrete block over the cab | Block falls and crushes the cab",
+        "Worker | Dropping a power tool down a ladder shaft | Strikes worker climbing below",
+        "Electrician | Touching live high-voltage components with standard gloves | Suffers severe electrical shock and arc flash"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training compilation showing various simulated construction and industrial accidents, including falls into molten metal, crushing by heavy machinery loads, falling objects in shafts, and high-voltage electrical arc flashes.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

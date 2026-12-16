@@ -1,0 +1,108 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3585,
+    "completion_tokens": 724,
+    "total_tokens": 4309
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of hands performing manual work with metal and wood, consistent with on-site labor."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one pair of gloved hands visible throughout; no other workers seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Point-of-view shot from worker’s perspective, showing their own hands and immediate workspace."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Ground surface appears to be asphalt or concrete outdoors; natural lighting and no ceiling visible."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No contextual clues (building type, signage, equipment) to determine residential, commercial, or industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "Handling metal flashing and wood suggests framing or finishing tasks, possibly during core shell or fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "other"
+      ],
+      "evidence": "Handling wood and metal components suggests carpentry or general construction trade; specific trade not fully identifiable."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker is manually handling materials; no power tools or heavy machinery visible."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is manually handling metal and wood pieces, posing ergonomic risk from lifting or awkward postures."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "No high-energy sources (e.g., electricity, machinery, height) visible; manual handling is low-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker’s hands are directly manipulating materials, placing them in close proximity to the ergonomic hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or organized storage; no engineering or administrative controls apparent."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker is clearly wearing black gloves while handling materials."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No exposure triggers for hard hat, vest, eye protection, boots, or fall harness; gloves are worn, so no missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is wearing gloves and handling materials without obvious unsafe acts; no risky behavior observed.",
+      "behavior_acts": [
+        "Worker | Handling metal and wood components | No unsafe act observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Egocentric view of a single worker outdoors handling metal and wood components, likely during core shell or finishing phase. Worker wears gloves; no other PPE or controls visible. Hazard is ergonomic from manual handling; behavior appears safe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

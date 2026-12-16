@@ -1,0 +1,107 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 641,
+    "total_tokens": 3876
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows actual construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done outside, with trees and a building visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential area with a house in the background."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The workers are laying concrete slabs, which is part of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are handling concrete slabs, indicating masonry work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The workers are using hand tools to handle the concrete slabs."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "One worker is on a roof, which poses a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from the roof could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker on the roof is in close proximity to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or harnesses are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves"
+      ],
+      "evidence": "One worker is wearing a high-visibility vest and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker on the roof lacks a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker on the roof is not using fall protection.",
+      "behavior_acts": [
+        "Worker on roof | Sitting on edge without harness | Fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers are performing masonry work, with one on a roof without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

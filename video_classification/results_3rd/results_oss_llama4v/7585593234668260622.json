@@ -1,0 +1,116 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 63692,
+    "completion_tokens": 706,
+    "total_tokens": 64398
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The worker is on a high-rise building with limited space."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction site appears to be a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is performing tasks related to the core and shell work, as well as MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "equipment_operator"
+      ],
+      "evidence": "The worker is performing tasks that require ironworking and equipment operation skills."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The worker is using heavy machinery and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is at risk of falling from a height and being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is exposed to high-energy sources, such as the risk of falling from a height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The worker is using guardrails and machine guarding as controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing personal protective equipment, including a hard hat, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is not wearing a high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks that appear to be unsafe, such as working at heights without proper fall protection.",
+      "behavior_acts": [
+        "Worker is climbing on a beam at a high elevation without proper fall protection."
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker performing construction tasks at a high elevation, with risks of falling and being struck by objects.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

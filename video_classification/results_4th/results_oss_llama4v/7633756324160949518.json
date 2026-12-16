@@ -1,0 +1,112 @@
+{
+  "video_id": "7633756324160949518",
+  "folder": "016_7633756324160949518.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 11825,
+    "completion_tokens": 659,
+    "total_tokens": 12484
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world construction scene with a worker and ladders."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the worker and ladders from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done outdoors in a residential area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction is taking place at a single-family home."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is removing shingles from the roof."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is performing roofing work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Two ladders are being used to access the roof, and the worker is using hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is working at height and there are ladders nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is at risk of falling from the roof."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing near the base of the ladders."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible safety controls or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, or proper footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing proper PPE.",
+      "behavior_acts": [
+        "Worker | not wearing hard hat | at risk of head injury",
+        "Worker | not wearing safety glasses | at risk of eye injury",
+        "Worker | wearing sneakers | at risk of foot injury"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is removing shingles from a residential roof using ladders and hand tools, but is not wearing proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

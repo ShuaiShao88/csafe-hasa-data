@@ -1,0 +1,107 @@
+{
+  "video_id": "7648005982773054750",
+  "folder": "196_7648005982773054750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 163,
+  "usage": {
+    "prompt_tokens": 26028,
+    "completion_tokens": 535,
+    "total_tokens": 26563
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction activity and damage to a residential building."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several workers are visible around the house."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction is taking place outside a house."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is being done on a residential house."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Roof damage and preparation for repair."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are handling roofing materials."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery or tools are clearly visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on the roof, which poses a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Potential for falls from the roof."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the damaged roof area."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE on workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on the roof without visible hard hats or harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers on the roof without visible safety gear.",
+      "behavior_acts": [
+        "Workers | on the roof | without safety gear"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Residential roofing work with visible hazards and lack of safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

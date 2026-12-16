@@ -1,0 +1,117 @@
+{
+  "video_id": "7514400460682399006",
+  "folder": "151_7514400460682399006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 904,
+    "total_tokens": 6289
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual trench work with pipes and concrete, wearing standard PPE, in an uncontrolled outdoor site with no staging cues."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible across frames, with up to 4-5 seen simultaneously in different shots, working in a coordinated manner."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing third-person views of workers and the trench; no first-person perspective is shown."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All activity occurs in an open excavation under clear sky, with no indoor structures or confined spaces visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scale of excavation, use of large pipes, and concrete pouring suggest utility or infrastructure work, not residential or commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Trenching and pipe installation are part of site prep and MEP fit-out; concrete is being poured around pipes, indicating foundational utility work."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are installing and securing large-diameter pipes in a trench, consistent with plumbing or utility work, assisted by laborers."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Ladders are used for access; hand tools are visible; a concrete mixer truck is present, qualifying as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are in deep trenches (fall hazard), near a concrete mixer (proximity to machinery), and exposed to dust and uneven ground (harmful environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The trench depth and proximity to operating concrete mixer represent potential for serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench directly beneath the edge and near the concrete mixer’s chute, within the zone of potential collapse or impact."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Red flags and string lines mark the trench edge; tools and materials are organized; no visible shoring, but edge marking is present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "All visible workers wear hard hats, high-visibility vests, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing per deterministic rules: workers near machinery wear vests, no grinding/cutting without eye protection, no bare hands on rough material, no fall from height without guardrail or harness needed."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using ladders to enter/exit trench, wearing full PPE, and working in coordinated teams without risky shortcuts.",
+      "behavior_acts": [
+        "Workers | Use ladders to access trench | Prevents falls from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of plumbers and laborers installs large pipes in a deep outdoor trench during heavy civil infrastructure work, using ladders and concrete equipment; all wear full PPE and exhibit safe behavior with edge marking controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

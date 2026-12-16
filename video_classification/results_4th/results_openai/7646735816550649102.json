@@ -1,0 +1,106 @@
+{
+  "video_id": "7646735816550649102",
+  "folder": "001_7646735816550649102.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 7248,
+    "completion_tokens": 3678,
+    "total_tokens": 10926
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "equipment operators | operate excavator, dump truck, and roller within the road repair area",
+        "ground workers | stand on the repaired lane wearing high-visibility vests"
+      ],
+      "evidence": "The visible work consists of machinery resurfacing a roadway patch and two hi-vis workers standing on the finished area without a clearly unsafe act shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed elevated third-person view over the roadway.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear temporary cones, signage, fencing, or other work-zone controls are visible around the repair patch.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator, dump truck, and road roller are used to remove, fill, and compact the pavement.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are operating or standing around active road-construction machinery.",
+      "labels": [
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile heavy equipment such as an excavator, dump truck, and roller could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows outdoor highway pavement repair on a damaged section of roadway. Heavy equipment breaks up and removes the old surface, dumps new asphalt or aggregate, and compacts it with a roller, followed by two workers standing on the repaired lane.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows removal of damaged pavement and resurfacing/compaction of the repaired road section.",
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible ground workers wear hi-vis, and no missing-PPE rule is clearly triggered from the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Two ground workers at the end are clearly wearing high-visibility vests.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within or immediately adjacent to the operating heavy equipment work zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is performed on a multi-lane roadway/highway.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The tasks shown are machine operation for road repair and ground support work.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real roadway equipment performing an apparent pavement repair sequence.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The roadwork takes place outside on an open highway.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two ground workers are visible at the same time near the end of the clip.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 3494,
+    "completion_tokens": 550,
+    "total_tokens": 4044
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The scene appears to be a computer-generated environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are multiple workers visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The perspective is third-person, showing the entire scene."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is an indoor industrial facility."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment resembles an industrial construction site."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase is not identifiable."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade being performed is not identifiable."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane is visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane represents a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the crane."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Guardrails are visible around the machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is evident based on visible workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers in an industrial setting near heavy machinery with visible safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

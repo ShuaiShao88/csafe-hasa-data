@@ -1,0 +1,112 @@
+{
+  "video_id": "7611986360207019278",
+  "folder": "036_7611986360207019278.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 669,
+    "total_tokens": 13511
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are several workers visible in the video, but not more than 5."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors with open space."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is being prepared for construction with workers and equipment."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows a crane, bulldozer, and other heavy equipment."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are near the crane and heavy pipe, which could fall or swing and hit them."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane is lifting a heavy pipe, which poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are close to the crane and pipe."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are signs and supervisors visible, and the site appears organized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers are not wearing safety glasses or goggles while working with power tools."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety procedures.",
+      "behavior_acts": [
+        "Worker | walking |  |  "
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with workers and equipment, including a crane lifting a heavy pipe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

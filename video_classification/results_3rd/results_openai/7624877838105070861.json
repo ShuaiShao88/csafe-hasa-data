@@ -1,0 +1,116 @@
+{
+  "video_id": "7624877838105070861",
+  "folder": "065_7624877838105070861.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 10189,
+    "completion_tokens": 2244,
+    "total_tokens": 12433
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in white coverall | operates a cutoff saw producing sparks | no clear eye/face protection is visible near flying sparks",
+        "Workers in white coveralls | work near the active concrete pour/machinery without hi-vis | reduced visibility around mobile equipment at night"
+      ],
+      "evidence": "A worker cuts at the slab edge with sparks while other workers in white coveralls are nearby and do not have visible high-visibility vests.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a handheld third-person viewpoint watching workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Red barriers/cones and a railed platform/stair structure are visible around parts of the work area.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The scene includes concrete trucks/pump boom and a finishing machine, plus a cutoff saw and hand finishing tools.",
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to concrete pumping/finishing equipment, wet uneven concrete, rebar/formwork, and flying sparks from cutting.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The active concrete pump/trucks and powered cutting operation are high-energy sources that could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A nighttime outdoor concrete pour is underway on a large slab with multiple workers spreading, screeding, cutting, and finishing concrete. Concrete trucks, a long pump boom, and finishing equipment are visible while workers operate in wet concrete and around rebar/formwork.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Workers are placing and finishing a concrete slab/pavement area.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker cutting with sparks has no clearly visible eye protection, and some nearby white-coverall workers lack visible hi-vis vests around machinery.",
+      "labels": [
+        "vest",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Many workers are clearly wearing hard hats, reflective vests, gloves, and work boots/rubber boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within the active pour zone near the pump hose, finishing equipment, wet concrete, and cutting sparks.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The large paved/slab area and commercial building/loading-bay style background suggest a commercial project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "Tasks shown include concrete placement, raking/screeding, cutting, and equipment-assisted finishing.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active nighttime jobsite with real workers, tools, concrete trucks, and a live pour.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside at night under site lighting.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at the same time in the wide pour shots.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

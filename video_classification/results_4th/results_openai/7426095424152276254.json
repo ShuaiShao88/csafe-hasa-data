@@ -1,0 +1,110 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4134,
+    "completion_tokens": 1619,
+    "total_tokens": 5753
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Works seated at an unprotected elevated edge without visible fall arrest | fall hazard",
+        "Worker | Works in active construction areas without a hard hat | head protection missing"
+      ],
+      "evidence": "The worker is shown working near an elevated exterior edge and another worker is in an active work area wearing only a cap.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The footage is filmed from a third-person viewpoint looking at the workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other visible controls are apparent around the work areas.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The workers appear to be using small manual tools around concrete or exterior building work, with no clearly visible powered equipment.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are bent or kneeling during manual work, and one is positioned at an unprotected elevated edge.",
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated exterior edge could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows outdoor residential construction or repair work, including concrete or hardscape work near a house and a worker seated at an elevated exterior edge. Some details of the work are obscured, but workers and basic site conditions are visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves exterior concrete or hardscape placement/repair and exterior building work rather than interior fit-out.",
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker in an active work area has no hard hat, and the elevated-edge worker has no visible harness or guardrail protection.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "One worker clearly wears a high-visibility vest, gloves, and work boots.",
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly at the elevated edge within the fall hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is shown at the exterior of a house or residential property.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The tasks appear to include concrete or hardscape work and exterior roof/edge work.",
+      "labels": [
+        "mason_concrete_worker",
+        "roofer"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real workers at an actual outdoor jobsite rather than animation or a classroom setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "Both frames are outdoors beside a house and landscaping.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one worker is visible in either sampled frame.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

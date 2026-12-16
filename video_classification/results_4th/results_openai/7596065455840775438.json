@@ -1,0 +1,108 @@
+{
+  "video_id": "7596065455840775438",
+  "folder": "117_7596065455840775438.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 7421,
+    "completion_tokens": 1097,
+    "total_tokens": 8518
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | operates a nail gun and positions lumber with bare hands/foot close to the firing area | hands and foot are near the point of operation without eye or hand protection"
+      ],
+      "evidence": "The worker uses a red nail gun on lumber while his bare hands and boot are close to the fastening area.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a fixed third-person angle near the floor rather than from the worker's viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other visible controls are apparent around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A red power nailer and a hand tool are visible on the wooden floor near the lumber.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is fastening and handling lumber with a nail gun close to his hands and feet, with loose tools and boards on the floor.",
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The nail gun is an energized fastening tool capable of serious puncture or eye injury at close range.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is inside a dark unfinished wood-framed area positioning a board on the floor. He uses a red nail gun and hand tools while standing and kneeling close to the lumber.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task involves fastening framing lumber or subfloor components.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker has no hard hat, no visible eye protection while nailing, and handles rough lumber bare-handed.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing boots, but no other PPE is visible.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and boot are immediately beside the nail gun and board being fastened.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished wood framing and subfloor area appear consistent with residential construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is positioning and fastening lumber with a nail gun.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to show an actual worker performing a construction task in a real unfinished space.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place inside a dark enclosed unfinished structure.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

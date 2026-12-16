@@ -1,0 +1,108 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3585,
+    "completion_tokens": 737,
+    "total_tokens": 4322
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "Only two frames shown; first frame shows ladder and partial worker, second frame is almost entirely black — insufficient context to determine authenticity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One person is partially visible at the base of the ladder in the first frame; no other workers visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "View is from above and to the side, not first-person; consistent with third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Concrete ground, vehicle, and foliage visible — clearly outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Setting appears to be a driveway or residential exterior; no indicators of commercial or industrial scale."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Ladder suggests work at height, possibly painting or minor repair — consistent with finish work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Worker near ladder performing undefined task; could be helper or general laborer; no clear trade-specific tools or actions."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Orange Louisville ladder is clearly visible — classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is near a ladder, implying potential exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Ladder fall risk is present but not high-energy (no suspended loads, electricity, or heavy machinery)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is at the base of the ladder — within the zone where a fall or ladder collapse could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or other controls in the frame."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker’s head, torso, and feet are not clearly visible — no PPE can be confirmed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Worker is near access equipment (ladder) with no visible hard hat; footwear appears to be dark casual shoes, not boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker near ladder without visible hard hat or proper footwear; potential for unsafe act.",
+      "behavior_acts": [
+        "Worker | standing near ladder without hard hat or boots | exposed to fall risk without PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker is near an orange Louisville ladder outdoors, likely performing finish work. No PPE visible, suggesting unsafe behavior. Hazard is falls from height with low energy and close proximity. Controls are absent. Confidence is moderate due to limited frames and obscured worker details.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

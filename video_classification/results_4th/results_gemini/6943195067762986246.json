@@ -1,0 +1,110 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 780,
+    "thoughts_tokens": null,
+    "total_tokens": 11400
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated simulation of a construction worker performing tasks on a high-rise structure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker character is visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective, viewing the worker from above and behind."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is an open-air, elevated construction deck."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure resembles a multi-story commercial or high-rise building frame."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing wooden formwork over steel rebar grids."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using a hammer to secure wooden boards on a deck."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is holding and using a hand hammer."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is working at the unprotected edge of an elevated deck with a significant drop below."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from this elevated deck height would result in fatal or severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the edge of the elevated deck with no barrier."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety nets, or fall protection systems visible at the deck edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The character is wearing a high-visibility vest and yellow work gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is wearing a blue beanie instead of a hard hat, and has no fall arrest harness while exposed to a fall hazard."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands at an unprotected edge without fall protection and falls off the deck at the end of the clip.",
+      "behavior_acts": [
+        "Worker | Working at unprotected edge without fall protection | High risk of falling from height",
+        "Worker | Falls off the edge of the deck | Lack of fall arrest systems or guardrails"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated simulation depicting a construction worker installing wooden decking over rebar at a high elevation without fall protection, culminating in the worker falling over the edge.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

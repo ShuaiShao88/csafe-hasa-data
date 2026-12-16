@@ -1,0 +1,110 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 1633,
+    "total_tokens": 6459
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Operator | rides a mower down narrow ramps from a pickup bed | rollover, fall, and crush risk",
+        "Nearby person | stands close to the unloading path | potential struck-by or crush exposure if the mower slips off the ramps"
+      ],
+      "evidence": "A person rides a mower down two narrow ramps from a pickup while another person stands nearby in the driveway.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint facing the people and vehicle.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, spotter controls, guardrails, or other listed safety controls are visible around the unloading area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A riding mower/mobile machine is being moved from a pickup using ramps.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The operator is on a mobile mower on elevated ramps and a nearby person is within the potential fall/strike zone.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile mower could roll or fall from the truck/ramp height and seriously injure someone.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor residential driveway where a riding mower is being unloaded from the back of a pickup truck using two metal ramps. One person operates the mower while another person stands nearby watching.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "No clear construction phase is visible; the task appears to be equipment unloading at a residence.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The people near the mobile equipment are not wearing hard hats or high-visibility vests, and one visible person appears to be wearing sneakers.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "One person in the opening frame clearly wears a hard hat and orange high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operator is on the mower and the other person stands close to its unloading path.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The main activity occurs in a house driveway beside a garage.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is operating and unloading a mobile mower rather than a specific construction trade task.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to show a real person unloading equipment in a driveway rather than an animation or formal training scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The activity takes place outside on a driveway.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two people are visible at the same time during the unloading scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

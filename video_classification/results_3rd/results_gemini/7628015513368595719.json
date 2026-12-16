@@ -1,0 +1,108 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 26020,
+    "completion_tokens": 770,
+    "thoughts_tokens": null,
+    "total_tokens": 26790
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a man demonstrating safety and comedic scenarios with a table saw and fake fingers."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one man is visible performing the tasks in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in front of the worker, capturing his actions from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The video is filmed inside a residential garage and kitchen area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a home garage and kitchen, typical of DIY residential projects."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is shown cutting trim moulding and installing trim pieces."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is cutting wood on a table saw and installing trim moulding."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A table saw and a power drill are used in the video."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker operates a table saw with his bare hands close to the blade and drives screws with a drill near his fingers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The spinning blade of the table saw represents a high-energy hazard capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands are directly adjacent to the spinning table saw blade and the drill bit."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical guards, push sticks, or administrative controls are used during the demonstration."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is cutting wood on a table saw and drilling without wearing safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker places his hands extremely close to an unguarded spinning saw blade and uses his finger to guide a screw.",
+      "behavior_acts": [
+        "Worker | Operating table saw without blade guard or push stick | Risk of severe laceration or amputation",
+        "Worker | Holding a screw with his thumb directly in front of the drill bit | Risk of puncture injury"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A comedic and educational demonstration where a worker highlights table saw and drilling hazards using fake prop fingers to simulate injuries.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

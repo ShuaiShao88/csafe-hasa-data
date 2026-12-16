@@ -1,0 +1,105 @@
+{
+  "video_id": "7611796570828229909_s01",
+  "folder": "056_7611796570828229909_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 11350,
+    "completion_tokens": 1804,
+    "total_tokens": 13154
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a crane with smoke and falling parts, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No human figures are present in any frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire crane and surrounding buildings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and urban buildings visible, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Tall glass and steel buildings typical of commercial construction in a city."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Building with exposed structural elements and construction materials under development."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Presence of a large tower crane, which is operated by equipment operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large tower crane visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Crane (machinery) is present, and falling parts could strike workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane is a high-energy source with potential for catastrophic failure (falling parts could kill or maim)."
+    },
+    "proximity_to_source": {
+      "label": "unclear",
+      "evidence": "No workers are visible to determine their proximity to the crane."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (signage, guardrails, etc.) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present to wear PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present, so no PPE to be missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible to assess behavior as safe or unsafe.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction crane emitting smoke and its arm falling in an urban setting with tall buildings.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "unclear",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

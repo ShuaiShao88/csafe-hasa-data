@@ -1,0 +1,110 @@
+{
+  "video_id": "7642524655210761502",
+  "folder": "068_7642524655210761502.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 13936,
+    "completion_tokens": 783,
+    "total_tokens": 14719
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is performing actual electrical installation tasks in a construction setting with no signs of staging or performance."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from multiple third-person angles."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All work occurs inside a building with finished walls and ceiling, no outdoor scenes."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building with exposed ceiling infrastructure and electrical panels."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring and panels, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is pulling, routing, and terminating electrical wires in a panel, which is the core task of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A cordless drill is visible on the scissor lift, and hand tools are used for wire termination."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling live or potentially live electrical wires and working inside an open electrical panel."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panel work involves high-energy sources capable of causing electrocution or arc flash."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are inside the electrical panel, directly manipulating wires and terminals."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, or machine guarding is present during the electrical work."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing a hard hat, high-visibility vest, work boots, and gloves during the task."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is handling electrical wires and using tools near an open panel without eye protection, triggering the IF-rule for safety_glasses_goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing electrical work without eye protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Handling electrical wires and tools near open panel | No eye protection increases risk of injury from sparks or debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single electrician performs MEP fit-out work inside a commercial building, installing wiring in an electrical panel. While wearing hard hat, vest, gloves, and boots, the worker is not wearing safety glasses, constituting an unsafe act with high-energy exposure to electricity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

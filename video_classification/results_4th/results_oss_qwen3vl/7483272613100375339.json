@@ -1,0 +1,107 @@
+{
+  "video_id": "7483272613100375339",
+  "folder": "147_7483272613100375339.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 752,
+    "total_tokens": 6137
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The skid-steer is actively tipping over on a dirt site with natural lighting and no studio indicators, suggesting real-world footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single operator is visible inside the cab of the skid-steer throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the machine, capturing a third-person view of the tipping event."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in a grassy, wooded area with natural daylight and exposed soil, clearly outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The small-scale earthwork and surrounding greenery suggest a residential lot rather than commercial or industrial."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The machine is operating on bare earth, consistent with grading or excavation for a foundation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating heavy machinery, which defines the trade as equipment operator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The skid-steer loader is a piece of heavy machinery used for earthmoving."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "The operator is inside the tipping machine, exposed to both the machinery’s instability and potential fall from the elevated cab."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tipping skid-steer represents a high-energy hazard capable of crushing or ejecting the operator."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the machine as it tips, placing them directly within the zone of energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision are present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The operator’s PPE is not clearly visible due to distance and cab obstruction; cannot confirm what is worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rule triggers because the operator’s exposure is not clearly visible to confirm missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is in a machine that is tipping over, indicating an unsafe act or condition.",
+      "behavior_acts": [
+        "Operator | Operating skid-steer on unstable ground | Risk of overturning"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A skid-steer loader tips over on a residential site during earthwork, exposing the operator to high-energy hazards with no visible controls or PPE confirmation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

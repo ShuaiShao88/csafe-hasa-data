@@ -1,0 +1,108 @@
+{
+  "video_id": "7607131209000439062",
+  "folder": "021_7607131209000439062.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 632,
+    "total_tokens": 13474
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of a car's durability."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the vehicle, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors in a construction area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of heavy machinery suggests a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site appears to be under preparation, with a focus on foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is overseeing the operation of heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large excavator is prominently featured in the video."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The car is driven under the excavator's bucket, posing a risk of being struck."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator's bucket poses a significant risk due to its potential to fall or crush objects."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The car is driven very close to the excavator's bucket."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A worker is present and overseeing the operation."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be ensuring the safe operation of the vehicle under the excavator.",
+      "behavior_acts": [
+        "Worker | monitoring | ensuring safe distance"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A staged demonstration showing a car being driven under an excavator's bucket while a worker oversees the operation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

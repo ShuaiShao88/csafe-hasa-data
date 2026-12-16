@@ -1,0 +1,107 @@
+{
+  "video_id": "7509285939437391134",
+  "folder": "146_7509285939437391134.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 8286,
+    "completion_tokens": 1625,
+    "total_tokens": 9911
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | stand and walk within the forklift/lattice structure operating zone | exposed to moving machinery and a falling structural member",
+        "Forklift operator | handles a tall lattice section with nearby pedestrians | creates struck-by exposure if the load/structure tips"
+      ],
+      "evidence": "Workers are close to the forklift and orange lattice section, which later tips/collapses near a worker.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is shown from an external third-person viewpoint rather than a worker-worn view.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear exclusion barrier, guardrail, shoring, machine guarding, or warning signage is visible around the forklift operation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A forklift is operating next to the orange lattice structure.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers stand near an operating forklift and a lattice structure that collapses, creating struck-by exposure.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The forklift and falling steel lattice structure are high-energy sources that could seriously injure a worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated outdoor construction site shows a forklift handling or positioned beside a tall orange lattice structure while several workers stand nearby. The structure appears to tip or collapse, leaving one worker on the ground, and the clip then shows workers near the incident area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The site contains exposed rebar, concrete elements, scaffolding, and structural work in progress.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are near mobile machinery without clearly worn high-visibility vests.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible workers wear hard hats, and the front worker's boots are clearly visible.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the area reachable by the forklift and tipping lattice structure.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The background includes an overpass/bridge-like structure and large civil construction elements.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task centers on operating a forklift and workers assisting around the material-handling area.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The people, equipment, and site are computer-generated animation rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The construction activity takes place outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible at the same time, including the forklift operator and two nearby workers.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

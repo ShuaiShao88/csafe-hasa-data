@@ -1,0 +1,113 @@
+{
+  "video_id": "7560806525703425311",
+  "folder": "160_7560806525703425311.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1643,
+    "total_tokens": 7161
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Excavator operator | digs/manipulates bucket at the trench wall directly above workers | workers are exposed to machinery and trench/shoring collapse",
+        "Workers in trench | remain inside the excavation while soil and timber shoring fail | risk of being struck, buried, or caught in collapse"
+      ],
+      "evidence": "Workers are in the trench beside the excavator bucket as the timber wall and soil collapse around them.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person camera above the excavation.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Large timber trench/shoring panels and bracing are visible, but they collapse and no edge barriers are apparent.",
+      "labels": [
+        "shoring_trench_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A mini excavator, ladder, and handheld tool are visible at the excavation.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are in a deep trench next to an operating excavator when soil and timber panels collapse into the excavation.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The trench collapse and operating excavator are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor residential excavation shows two workers inside a deep trench while a mini excavator operates at the edge. Timber shoring or formwork and soil collapse into the trench, partially engulfing the workers and debris.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows excavation and trench/foundation support work.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers appear to be wearing hard hats and high-visibility vests, and no other PPE-missing rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The workers in the trench wear hard hats, high-visibility vests, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the collapse zone and directly beside the excavator bucket.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The excavation is in front of houses on a residential street.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve excavator operation and workers handling trench/foundation materials.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real surveillance-style footage of an active excavation incident.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation is outside along a residential street.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible in the trench and an excavator operator is visible above.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

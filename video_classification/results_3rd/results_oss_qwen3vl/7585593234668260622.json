@@ -1,0 +1,113 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 29686,
+    "completion_tokens": 844,
+    "total_tokens": 30530
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Black-and-white and color footage shows workers performing tasks on steel beams at height, consistent with historical and modern construction practices."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple frames show groups of workers, including a group of about six sitting on a beam and at least two others working individually at height."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, showing workers from a distance or from another vantage point, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are set outdoors on high-rise steel structures with cityscapes and sky visible in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting is a high-rise building under construction in a dense urban environment, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are erecting and working on structural steel frames, which is characteristic of the core and shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are shown walking on and working on steel beams, including using power tools to bolt or drill, consistent with ironworker tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers are on steel beams (access equipment), and one is using a power drill; others appear to be using hand tools or are equipped with tool belts."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are operating on unprotected steel beams at significant heights with no visible guardrails or fall protection in many segments."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fatal fall from extreme height constitutes high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the edge of beams with no guardrails, placing them within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or other controls are present in the frames showing the highest-risk activities."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Modern worker is wearing a hard hat, high-vis vest, gloves, boots, and a fall arrest harness; historical workers wear hats and some have tool belts, but PPE is not clearly modern."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Historical footage shows workers without hard hats or fall arrest harnesses while working at height, triggering the IF-rules for these items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are walking and working on unprotected beams at height without fall protection in historical footage.",
+      "behavior_acts": [
+        "Historical worker | walking on steel beam without fall protection | exposed to fatal fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The clip juxtaposes historical and modern ironworkers on high-rise steel structures, highlighting unsafe behavior in the past (no PPE, no fall protection) versus modern safety practices (harness, vest, hard hat).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

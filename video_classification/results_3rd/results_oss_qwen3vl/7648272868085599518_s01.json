@@ -1,0 +1,107 @@
+{
+  "video_id": "7648272868085599518_s01",
+  "folder": "092_7648272868085599518_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 682,
+    "total_tokens": 5167
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing manual labor in an unfinished building with construction materials and debris, suggesting authentic on-site work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible simultaneously in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the workers from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside an unfinished building with concrete walls and floors, no visible sky or outdoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale and interior layout resemble a residential building under construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Workers are installing flooring or paneling, consistent with fit-out and finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are manually handling and positioning large panels, typical of laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "No power tools or heavy machinery are visible; workers are using their hands to position materials."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "One worker slips and falls on the floor while handling a panel, indicating a slip/trip hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The fall occurs at ground level with no high-energy source like machinery or electricity involved."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly in contact with the slippery surface that caused the fall."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision to prevent slips or falls."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers are wearing sneakers or work shoes, which are not appropriate safety boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers are wearing inappropriate footwear (sneakers) for a construction environment with slip hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker slips and falls while handling a panel, indicating unsafe handling or lack of slip prevention.",
+      "behavior_acts": [
+        "Worker | slips and falls while handling panel | unsafe handling and inappropriate footwear"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers in an indoor residential construction site are installing panels; one slips and falls due to a slip hazard, wearing inappropriate footwear with no safety controls present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

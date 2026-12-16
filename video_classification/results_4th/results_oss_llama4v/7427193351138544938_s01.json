@@ -1,0 +1,112 @@
+{
+  "video_id": "7427193351138544938_s01",
+  "folder": "062_7427193351138544938_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 8774,
+    "completion_tokens": 623,
+    "total_tokens": 9397
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of a safety procedure."
+    },
+    "worker_count": {
+      "label": null,
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place in an indoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The sector appears to be industrial based on the equipment and setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The phase appears to be related to electrical or mechanical work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "One worker is performing a task that suggests they are an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The workers are using a power tool or equipment connected to a long orange pole."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are in proximity to electrical machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazard source appears to be electrical, which is a high-energy source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is in close proximity to the electrical machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are safety markings on the floor, and the workers appear to be following a procedure."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Both workers are wearing hard hats, vests, safety glasses/goggles, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE appears to be missing based on the visible workers and tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety procedures.",
+      "behavior_acts": [
+        "Worker 1 | holding pole | ensuring safe distance",
+        "Worker 2 | performing task on machinery | following procedure"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Two workers in an industrial setting performing a safety procedure on electrical machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

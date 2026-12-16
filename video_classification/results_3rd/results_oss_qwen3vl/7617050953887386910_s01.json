@@ -1,0 +1,104 @@
+{
+  "video_id": "7617050953887386910_s01",
+  "folder": "057_7617050953887386910_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 728,
+    "total_tokens": 5663
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a real skid-steer loader operating near a house in a residential setting with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames; only the machinery and environment are shown."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, observing the scene from outside the action."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, with plants, trees, and a house exterior visible under daylight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building is a single-family home with brick siding and a porch, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The skid-steer is maneuvering near landscaping and a house foundation, suggesting site prep or grading work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The skid-steer is actively being operated, indicating the presence of an equipment operator, even if not visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A yellow skid-steer loader, classified as heavy machinery, is the primary equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The machinery is operating very close to the house and landscaping, creating exposure risk even without visible workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The skid-steer is a mobile machine capable of causing serious injury or death if it contacts a person or structure."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The machine’s bucket is within inches of the house wall and plants, indicating a zone where energy could reach if uncontrolled."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or machine guarding are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be confirmed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE rules can be triggered; the deterministic conditions for missing PPE are not met."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No worker is visible to assess behavior; the machine is operating but no human actions can be observed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A skid-steer loader operates in close proximity to a residential house during site preparation, with no visible workers or safety controls; hazard exposure is high due to machinery proximity, but no PPE or behavior can be assessed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

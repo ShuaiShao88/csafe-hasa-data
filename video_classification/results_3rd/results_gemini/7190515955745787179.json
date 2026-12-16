@@ -1,0 +1,108 @@
+{
+  "video_id": "7190515955745787179",
+  "folder": "097_7190515955745787179.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 30420,
+    "completion_tokens": 830,
+    "thoughts_tokens": null,
+    "total_tokens": 31250
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers on a residential framing site demonstrating a close call where a nail pierced a glove."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two distinct workers are visible in the frame, with one holding the pliers and another wearing the pierced glove."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person filming the interaction between the two workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene is an active residential wood-framing site that is partially open to the outdoors but has subflooring laid down."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, OSB subflooring, and typical residential layout indicate a home construction site."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are engaged in wood framing and subfloor installation, which is part of the core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The workers are handling framing lumber, nails, and hand tools typical of carpenters."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Pliers are used to pull the nail out of the glove, and loose lumber is scattered on the floor."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A nail has pierced through the worker's glove, presenting a puncture/struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is a static nail caught in a glove, which represents a low-energy puncture risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in direct contact with the nail piercing their glove."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are active or visible in this immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing protective work gloves and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing gloves and boots; no specific rule for missing PPE is triggered by the visible tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is using pliers to pull a nail out of a glove while it is still being worn on another worker's hand.",
+      "behavior_acts": [
+        "WORKER | Pulling a nail out of a glove with pliers while the glove is still worn on a hand | Risk of puncturing the hand if the pliers slip or the nail shifts"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "On a residential framing site, a worker uses pliers to carefully pull a framing nail out of another worker's glove, showing that the nail miraculously missed the worker's finger.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

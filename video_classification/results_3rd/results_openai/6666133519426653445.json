@@ -1,0 +1,107 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 2143,
+    "total_tokens": 7661
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Suspended worker | hangs and swings below an open slab edge without a hard hat | head injury risk in an active construction area"
+      ],
+      "evidence": "A worker is suspended below the slab edge in a harness while not wearing a hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a fixed third-person position looking across the construction floor and down into the opening.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary edge posts/rails and rope or barrier lines are visible around the slab edge.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A tower crane and construction support/shoring equipment are visible on the active site, but no hand or power tools are being used.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is hanging over the edge of an elevated concrete slab.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated slab opening presents a potentially fatal fall distance.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a multi-story concrete construction site with several workers observing a worker suspended in a fall-arrest harness below a slab edge. Temporary edge protection and lifelines are visible, suggesting a controlled fall-arrest or rescue demonstration, but the suspended worker is not wearing a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building frame, concrete slab, rebar, columns, and shoring indicate structural work is underway.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The suspended worker is in an active work area and is visibly not wearing a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers wear hard hats, high-visibility vests, boots, and fall-arrest harnesses.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The suspended worker is directly in the fall zone below the slab edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene appears to be a large multi-story concrete building project rather than a small residential job.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible activity is a fall-arrest or rope-safety demonstration rather than a standard trade task.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The worker appears deliberately suspended while several others observe with fall-protection equipment present.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The scene is on an open-air construction floor with exterior surroundings visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "About five workers are visible at the same time, including the suspended worker and observers on the slab.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

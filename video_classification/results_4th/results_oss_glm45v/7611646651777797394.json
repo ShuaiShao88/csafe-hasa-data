@@ -1,0 +1,111 @@
+{
+  "video_id": "7611646651777797394",
+  "folder": "071_7611646651777797394.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 194,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1686,
+    "total_tokens": 56386
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers in a construction site (tunnel and outdoor) performing tasks like using equipment and walking through the site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the tunnel scenes, but not a large crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera follows the worker from a third-person perspective, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The video includes both outdoor grassy/hilly scenes and indoor tunnel scenes."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of a large tunnel and construction activities indicates heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Outdoor scenes with equipment setup (site preparation) and tunnel construction activities (core shell work)."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker uses specialized equipment, but the exact trade is not clearly identifiable from the video."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker uses a portable electronic device with cables, which is a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers use electrical equipment and are near vehicles in the tunnel, creating exposure to electricity and proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The use of electrical equipment and presence of vehicles in a tunnel pose high energy risks."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are walking near vehicles and handling electrical equipment in the tunnel, inside the energy reach zone."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Barriers are visible along the tunnel walls, providing protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a blue hard hat, high-visibility vest, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE is worn, so no missing items are identified."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using PPE and moving safely through the site without observable unsafe acts.",
+      "behavior_acts": [
+        "WORKER | USING PPE AND MOVING SAFELY | NO UNSAFE ACTS OBSERVED"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in PPE moves between outdoor and tunnel environments, using equipment and interacting with other workers in a construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

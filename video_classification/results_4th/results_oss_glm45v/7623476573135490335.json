@@ -1,0 +1,109 @@
+{
+  "video_id": "7623476573135490335",
+  "folder": "195_7623476573135490335.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 121,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1264,
+    "total_tokens": 55964
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective showing actual construction work being performed in an industrial setting"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible throughout most of the clip, with possible second worker in background in some frames"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Consistent first-person viewpoint showing the worker's hands and arms performing tasks"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Interior space with industrial piping, ductwork, and equipment visible"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Mechanical room or utility space in what appears to be a commercial building"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Pipe installation and mechanical work typical of MEP fit-out phase"
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Worker performing pipefitting and mechanical installation tasks"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Cordless drill, pliers, and ladder visible being used during work"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker on ladder and near industrial equipment and piping"
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Work involves standard construction tasks without high-risk energy sources"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in immediate vicinity of equipment and working at height"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety barriers, guardrails or other engineering controls in most scenes"
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker wearing high-visibility safety vest"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker not wearing hard hat while performing tasks at height"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to be following standard work procedures",
+      "behavior_acts": [
+        "WORKER | Using proper tools for pipefitting tasks | No obvious unsafe acts observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "First-person view of a plumber/HVAC worker installing pipes and performing mechanical work in an indoor commercial setting, with safety concerns regarding lack of hard hat and fall protection",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

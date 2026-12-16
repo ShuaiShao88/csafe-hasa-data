@@ -1,0 +1,107 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4012,
+    "completion_tokens": 559,
+    "total_tokens": 4571
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction activities and tools."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site with open space and natural light."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Brickwork and small-scale construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Bricklaying and cement work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers handling cement and bricks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Use of trowels and wheelbarrows."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker lifting heavy wheelbarrow."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Manual labor with no high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers not in immediate danger from machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE like hard hats or vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers without hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker lifting heavy load improperly.",
+      "behavior_acts": [
+        "Worker | lifting heavy wheelbarrow | risk of strain"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers handling cement and bricks with manual labor hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7591124671781686542",
+  "folder": "083_7591124671781686542.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 1801,
+    "total_tokens": 10441
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real excavator operating on a construction site slope with visible workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum of 2-5 workers visible (e.g., one in first frame, two in later frames)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the excavator and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open field and construction site setting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale construction with heavy machinery and infrastructure elements (concrete walls, pipes)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation and site preparation visible (trench, slope)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Excavator being operated as the primary task."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large yellow excavator present."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near heavy excavator, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the excavator (source of hazard)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible effective controls (e.g., barriers, shoring) near the unstable slope."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have required PPE for proximity to machinery; no rules firing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Excavator operating on a steep, unstable slope, creating risk.",
+      "behavior_acts": [
+        "Equipment operator | Operating excavator on steep, unstable slope | Risk of machine tipping or falling"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A yellow excavator operates on a steep, unstable slope at a construction site, with workers nearby observing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

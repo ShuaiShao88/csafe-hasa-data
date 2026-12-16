@@ -1,0 +1,109 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 760,
+    "thoughts_tokens": null,
+    "total_tokens": 5880
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an apprentice electrician drilling into metal conduit supports in an active utility room."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one female worker is visible in the frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned on a tripod or held by another person, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside an electrical or utility room with overhead piping and concrete walls."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The density of heavy electrical conduits and utility piping suggests a commercial or institutional building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or securing electrical conduit systems."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is working directly with electrical conduits and fittings."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a cordless hammer drill/driver."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Drilling into metal creates a risk of flying metal shavings or debris striking the eyes."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is low-energy flying particles from drilling."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's face is in close proximity to the drilling point."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls or administrative barriers are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, and protective work gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing standard prescription eyeglasses instead of rated safety glasses or goggles while drilling."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is drilling metal without proper eye protection.",
+      "behavior_acts": [
+        "Worker | Drilling metal conduit support | Unsafe due to lack of rated safety glasses or face shield to protect against flying metal shavings"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An apprentice electrician is shown drilling into a metal conduit bracket in an indoor utility room using a cordless hammer drill. While wearing a hard hat, vest, and gloves, she is missing proper safety glasses, relying only on prescription eyewear.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

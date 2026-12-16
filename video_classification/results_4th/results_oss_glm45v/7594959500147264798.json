@@ -1,0 +1,108 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 22332,
+    "completion_tokens": 1721,
+    "total_tokens": 24053
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing construction tasks (demolishing a wall, installing an electrical box) in a real indoor setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip, performing all tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer, showing the worker and the wall rather than a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is clearly inside a building, with visible walls and a ceiling."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work appears to be on an interior wall of a residential building, as indicated by the wall structure and context."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is demolishing a wall section and preparing it for installation of an electrical box, which is part of renovation."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The primary task is breaking through a wall with a power tool, which is demolition work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power drill/hammer to demolish the wall."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Demolishing the wall generates debris that could strike the worker."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The power tool used is capable of causing serious injury (e.g., from debris or tool malfunction)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is holding the power tool, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., signage, supervision, guardrails) are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is clearly wearing gloves while handling tools and materials."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat, high-visibility vest, or safety glasses while using a power tool (required for eye protection during cutting/grinding)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates a power tool without safety glasses, exposing themselves to eye injury from debris.",
+      "behavior_acts": [
+        "Worker | using power tool without safety glasses | no eye protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker demolishes an interior wall with a power tool, installs an electrical box, and applies plaster, wearing gloves but lacking other required PPE (hard hat, safety glasses, high-visibility vest).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

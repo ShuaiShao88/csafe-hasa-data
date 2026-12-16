@@ -1,0 +1,105 @@
+{
+  "video_id": "7644554774351858976",
+  "folder": "163_7644554774351858976.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1591,
+    "total_tokens": 7109
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Equipment operator/crew | unloading or moving a large tracked machine on trailer ramps as it overturns | unstable high-energy machinery creates struck-by/crush risk"
+      ],
+      "evidence": "The large tracked machine tips off the trailer ramps and falls onto its side with dust while a person is visible nearby in the yard.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint outside the machine.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, spotters, warning signs, or other visible controls are apparent around the overturning equipment.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A very large tracked machine is being moved on a multi-axle trailer with ramps.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The overturning tracked machine creates struck-by, crush/caught-between, and mobile machinery proximity exposure for the nearby visible person.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The overturning machine is massive mobile equipment capable of fatal crushing injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor industrial yard shows a very large green tracked machine being unloaded or moved on a lowboy trailer. The machine becomes unstable on the ramps and overturns onto its side, raising dust, with at least one person visible nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows equipment transport or unloading rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The nearby visible person appears to lack high-visibility clothing while close to heavy machinery, but other PPE cannot be confirmed.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly visible on the distant person in the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A person is visible within the area affected by the overturning heavy machine and dust cloud.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be an industrial equipment yard with large machinery and industrial buildings.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task is moving or unloading heavy tracked equipment.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show real outdoor heavy-equipment handling footage.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The equipment and buildings are outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one person is visible near the equipment in the later frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

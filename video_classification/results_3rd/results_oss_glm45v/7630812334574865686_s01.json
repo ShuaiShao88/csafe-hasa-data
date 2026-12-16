@@ -1,0 +1,110 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7448,
+    "completion_tokens": 2109,
+    "total_tokens": 9557
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show a construction site with workers performing tasks like mixing cement and building a brick wall."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Frames show at least three workers (a woman in a hard hat, a man in a blue hat, and another man in gray)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The majority of frames are third-person views of the construction site and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Frames show an open area with trees, construction equipment, and no indoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site features brick wall building, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are building a brick wall, which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are laying bricks and handling cement, indicating masonry work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A cement mixer (heavy machinery) is visible, and workers use trowels (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers handle cement (generating dust, harmful environment) and perform manual lifting (ergonomic hazard)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The cement mixer is a high-energy source that could cause injury if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the cement mixer, within the zone where it could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The woman is wearing a hard hat and high-visibility vest; the man in the blue hat wears a hat (likely hard hat)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Workers handling cement are not wearing safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handle cement without proper PPE, exposing them to risks.",
+      "behavior_acts": [
+        "Worker | Handling cement without gloves or safety glasses | Exposure to harmful environment and eye injury risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction site where workers build a brick wall; a woman in PPE observes, while other workers handle cement without gloves or safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

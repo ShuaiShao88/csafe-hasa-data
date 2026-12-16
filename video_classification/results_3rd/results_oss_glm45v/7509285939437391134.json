@@ -1,0 +1,106 @@
+{
+  "video_id": "7509285939437391134",
+  "folder": "146_7509285939437391134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 17708,
+    "completion_tokens": 1781,
+    "total_tokens": 19489
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized characters and environment indicate animated content, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers (one in red hard hat, one in orange) are visible in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire scene from a distance, not worn by a character."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction site with dirt ground and trees in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large infrastructure like a bridge and structural steel elements are visible, indicating heavy civil work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Foundation work (concrete blocks) and structural steel installation are shown, typical of early construction phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "A forklift is being operated, indicating equipment operation tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A forklift (heavy machinery) is visible and in use."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are standing near a moving forklift, exposing them to machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The forklift is a high-energy source that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where the forklift’s movement could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers, guardrails, or signage are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Both workers are wearing hard hats (red and orange)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near heavy machinery are not wearing high-visibility vests, which is required for proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing too close to a moving forklift, creating a hazard.",
+      "behavior_acts": [
+        "Worker | Standing near moving forklift | Without safe distance"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated construction site showing workers near a forklift, with hazards from proximity to machinery and missing high-visibility vests.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

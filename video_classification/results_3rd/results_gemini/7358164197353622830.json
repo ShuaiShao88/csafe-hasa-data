@@ -1,0 +1,116 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 86520,
+    "completion_tokens": 855,
+    "thoughts_tokens": null,
+    "total_tokens": 87375
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety simulation depicting various industrial accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to two animated workers are shown in the scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the scenes from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The simulation depicts both outdoor yards with cable reels and indoor industrial plant environments."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings shown are industrial manufacturing plants and processing facilities."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video focuses on general industrial operations rather than a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The workers are depicted performing general industrial labor, material handling, and climbing ladders."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "The simulation features a motorized cable reel machine, industrial ladders, and a transport truck."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The animation depicts workers falling from ladders, getting caught in rotating cable reels, and falling from high truck beds."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown include falls from heights greater than 4 feet and heavy rotating machinery capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are shown directly interacting with and falling from the hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The simulation demonstrates accidents occurring due to a lack of proper safety controls or misuse of equipment."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "gloves"
+      ],
+      "evidence": "Workers are shown wearing hard hats, gloves, and safety harnesses in some of the simulated scenarios."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots",
+        "hard_hat"
+      ],
+      "evidence": "In the cable reel scene, the worker is wearing open-toed sandals instead of safety boots, and has no hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animation explicitly demonstrates unsafe behaviors leading to severe accidents.",
+      "behavior_acts": [
+        "Worker | Handling rotating cable reel bare-headed and wearing sandals | Caught and crushed by rotating reel",
+        "Worker | Climbing a ladder without maintaining three points of contact | Falling from ladder",
+        "Worker | Standing on top of a high truck load without securing fall protection | Falling from truck bed"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D safety animation demonstrating the severe consequences of unsafe industrial behaviors, including getting crushed by a cable reel, falling from a ladder, and falling from a loaded truck bed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

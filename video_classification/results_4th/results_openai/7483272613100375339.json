@@ -1,0 +1,104 @@
+{
+  "video_id": "7483272613100375339",
+  "folder": "147_7483272613100375339.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 1036,
+    "total_tokens": 5862
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Operator | operates tracked skid-steer into a rollover/tip-over condition | machine instability creates crush/rollover risk"
+      ],
+      "evidence": "The tracked loader tips forward and rolls onto its side/roof with the operator inside the cab.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint outside the machine.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, spotter, signage, or other visible protective controls are shown around the rollover area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked skid-steer/compact track loader is operating on the dirt area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The operator is inside a heavy machine as it tips and rolls over, creating crush/caught-in-between exposure.",
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A rolling heavy loader can realistically crush or seriously injure the operator.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor clip shows a tracked skid-steer or compact track loader operating on disturbed soil near a wooded edge. The machine tips forward and rolls over with the operator visible inside the cab.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible activity is earthmoving or grading on bare soil.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The operator is partially obscured by the cab cage, so missing PPE cannot be determined reliably.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No specific PPE item is clearly distinguishable on the operator through the cab cage.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operator is inside the overturning machine and within the hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows earthwork in an open area, but the project type is not identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is operating a tracked loader.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real outdoor footage of a loader incident rather than animation or a staged demo.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The machine is operating outside on soil beside trees.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "One operator is visible inside the loader cab.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

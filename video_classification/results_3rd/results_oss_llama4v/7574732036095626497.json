@@ -1,0 +1,110 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 81,
+  "caption": null,
+  "duration": 81,
+  "usage": {
+    "prompt_tokens": 85049,
+    "completion_tokens": 636,
+    "total_tokens": 85685
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video starts indoors and then moves outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction work appears to be in a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is demolishing a wall."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The worker is performing demolition work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power saw."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is at risk of being struck by falling objects or debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is using a power saw, which has high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the power saw."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs and supervision present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is not wearing a high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing a high-visibility vest.",
+      "behavior_acts": [
+        "Worker | not wearing hi-vis vest | why-unsafe: proximity to machinery"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is performing demolition work in a residential setting, using a power saw and wearing a hard hat and safety glasses, but not wearing a high-visibility vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

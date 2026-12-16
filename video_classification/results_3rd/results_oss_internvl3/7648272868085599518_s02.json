@@ -1,0 +1,107 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 558,
+    "total_tokens": 4311
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction work in a bathroom setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Work is taking place inside a bathroom."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Bathroom setting suggests residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Installation of bathroom fixtures and finishes."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "Workers handling and installing a glass shower enclosure."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Tools visible on a ladder."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers handling a large glass panel."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "No high-energy sources visible."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are not in immediate danger from any energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE worn by the workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers handle glass without gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handling glass without gloves.",
+      "behavior_acts": [
+        "Worker | Handling glass without gloves | Risk of cuts"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two workers installing a glass shower enclosure in a bathroom without gloves.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

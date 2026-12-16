@@ -1,0 +1,108 @@
+{
+  "video_id": "7641532584349994262",
+  "folder": "012_7641532584349994262.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 24644,
+    "completion_tokens": 1869,
+    "total_tokens": 26513
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a construction site with scaffolding, a ladder, and a worker’s gloved hand interacting with a panel, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A worker’s gloved hand and partial body (e.g., foot) are visible in multiple frames, indicating at least one worker."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, as if the worker is holding the camera, with views of the ladder and panel from the worker’s viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene includes grass, bushes, and an open-air construction site, confirming an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The brick building with multiple windows and scaffolding is typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding and structural work (handling panels) are characteristic of core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general tasks (handling panels, using a power tool) without specialized trade indicators, consistent with laborer/helper work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A ladder (access equipment) and a power tool (visible in frames) are present on site."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is near a tall ladder without fall protection, creating a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (ladder) can result in serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in direct contact with the ladder, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A 'DANGER' sign is visible on the ladder, indicating signage as a control measure."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker’s gloved hand is clearly visible in multiple frames, confirming gloves are worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is not wearing a hard hat (visible in frames) and lacks a fall arrest harness near the ladder (no guardrail present)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is handling a panel near a ladder without fall protection, creating an unsafe condition.",
+      "behavior_acts": [
+        "WORKER | HANDLING PANEL NEAR LADDER | RISK OF FALL"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker handles a panel near a ladder on a residential site with scaffolding, showing fall hazards and missing PPE (hard hat, fall harness).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

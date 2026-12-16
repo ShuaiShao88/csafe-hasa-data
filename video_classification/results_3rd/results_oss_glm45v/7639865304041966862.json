@@ -1,0 +1,107 @@
+{
+  "video_id": "7639865304041966862",
+  "folder": "017_7639865304041966862.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 27,
+  "caption": null,
+  "duration": 27,
+  "usage": {
+    "prompt_tokens": 18286,
+    "completion_tokens": 2194,
+    "total_tokens": 20480
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers (approximately 4-5) are visible in the construction site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, showing a third-person view of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is located outdoors, with open sky and surrounding buildings visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The site features a multi-story building under construction, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building shows exposed structural elements, indicating core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing general construction tasks, consistent with laborer or helper roles."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific equipment or tools are clearly visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "A worker is visible on the upper level of the building, indicating work at height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft are classified as high energy, which could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker on the building is positioned close to the edge, within the fall hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "A chain-link fence is visible around the construction site, serving as a barrier."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers in the video are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE (hard hats and vests), so no missing items are identified."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are wearing required PPE and working in a controlled environment with barriers.",
+      "behavior_acts": [
+        "Workers | wearing hard hats and vests | working in a fenced construction site"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site with workers performing tasks, including work at height, with safety measures like PPE and fencing in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

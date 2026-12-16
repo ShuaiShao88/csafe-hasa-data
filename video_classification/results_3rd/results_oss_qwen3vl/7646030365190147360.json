@@ -1,0 +1,108 @@
+{
+  "video_id": "7646030365190147360",
+  "folder": "199_7646030365190147360.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 835,
+    "total_tokens": 8181
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows an excavator being transported on a flatbed truck on a dirt road with a worker walking nearby, consistent with real-world construction activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible walking on the dirt road near the machinery throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a third-person perspective, capturing the scene from a fixed external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place under open sky with visible dirt road, vegetation, and no enclosed structures."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of heavy machinery and dirt road suggests civil infrastructure work, such as road or site development."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The excavator being transported and the unpaved ground suggest early site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The excavator implies an equipment operator, and the walking worker may be a laborer or helper assisting with site logistics."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tracked excavator is clearly visible on a flatbed truck, qualifying as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is walking near a large excavator being transported, creating exposure to proximity-to-machinery hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a large, heavy machine capable of causing serious injury or death if it moves or falls, qualifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is walking within a few meters of the excavator, well within the zone where it could cause harm if it were to move or tip."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker is not wearing any identifiable PPE such as a hard hat, vest, or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is in an active work area near heavy machinery and is not wearing a hard hat or high-visibility vest, triggering both PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is walking near heavy machinery without required PPE and without maintaining a safe distance.",
+      "behavior_acts": [
+        "Worker | walking near excavator without PPE | exposed to proximity hazard and lacks required hard hat and vest"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker walks near a large excavator being transported on a flatbed truck in an outdoor, heavy civil infrastructure setting. The worker lacks required PPE (hard hat, vest) and is in close proximity to high-energy machinery, indicating unsafe behavior and uncontrolled hazard exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

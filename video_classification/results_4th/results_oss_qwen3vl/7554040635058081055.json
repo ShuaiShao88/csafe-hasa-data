@@ -1,0 +1,113 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 749,
+    "total_tokens": 6584
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is performing live electrical work on a utility pole with real equipment and no staging cues."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames, working alone in a bucket."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from the worker’s perspective, likely from a chest or helmet-mounted camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is on a utility pole under open sky with residential rooftops visible in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Work involves utility power lines and poles, which fall under civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Worker is connecting or adjusting live power lines, consistent with energization or maintenance."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is manipulating electrical conductors and insulators on a utility pole."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Worker is in a bucket lift (access equipment), using a cordless impact driver (power tool) and handling line hardware (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Worker is near live power lines and elevated in a bucket, exposing them to electrical and fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Live power lines and elevated work create potential for fatal injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker’s gloved hands are directly manipulating live conductors and hardware."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Worker is in a bucket with guardrails, providing edge protection from falls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker wears a hard hat, face shield/goggles, insulated gloves, work boots, and is secured by a harness in the bucket."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for electrical and fall exposure is visibly worn; no rule triggers for missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is using proper PPE and equipment, following safe procedures for live-line work.",
+      "behavior_acts": [
+        "Worker | uses insulated gloves and tools while handling live conductors | follows safe electrical work protocol"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician in full PPE performs live-line work from a bucket lift, exposed to high-energy electrical and fall hazards but with appropriate controls and safe behavior observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

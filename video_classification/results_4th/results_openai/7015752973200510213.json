@@ -1,0 +1,107 @@
+{
+  "video_id": "7015752973200510213",
+  "folder": "084_7015752973200510213.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 6556,
+    "completion_tokens": 2009,
+    "total_tokens": 8565
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Ground worker | walks and stands close to a suspended concrete load | within struck-by/crush zone during lifting"
+      ],
+      "evidence": "A worker in a hard hat and vest walks beside the concrete rings while they are suspended from the excavator hook.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a fixed observer/operator-like position looking at the excavator boom and load.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No exclusion zone, spotter-controlled barrier, or other visible control surrounds the suspended load area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator or similar heavy machine is lifting the stacked concrete rings with rigging.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is close to mobile equipment and a suspended concrete load over muddy uneven ground.",
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended concrete rings and mobile machinery could cause severe or fatal injury if they fell or swung.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction site shows an excavator lifting a stack of concrete rings or manhole components with slings. A worker in high-visibility clothing walks close to the suspended load on muddy ground while the lift is underway.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity appears to be site utility or drainage installation during early sitework.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker near the machinery appears to be wearing a hard hat and high-visibility vest, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible worker is clearly wearing a hard hat and high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is within the swing/drop zone of the suspended concrete rings.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work involves outdoor civil/site utility installation with heavy equipment and drainage components.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The task involves operating heavy equipment and a ground worker assisting with the lift.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active muddy construction site with real equipment, materials, and workers.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The lift takes place outside on a muddy construction site under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least the main ground worker and a partially visible second person appear in the work area at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

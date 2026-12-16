@@ -1,0 +1,113 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 11054,
+    "completion_tokens": 2676,
+    "total_tokens": 13730
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Indoor workers | work/stand in an active work area without hard hats | head protection missing",
+        "Worker on ladder | stands elevated on a stepladder without visible fall protection | fall exposure from height"
+      ],
+      "evidence": "Several indoor workers are in the work area without hard hats, and one worker is elevated on a stepladder.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most views are from the worker's point of view while inspecting equipment and entering the room.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "A red flammable warning placard is visible on the rooftop equipment.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "A stepladder is set up indoors, and tools are visible on the floor near the work area.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Open electrical cabinets, an elevated ladder worker, and tools/cords on the floor are visible.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open electrical equipment and ladder work could create serious injury hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a worker inspecting wiring and control components inside rooftop mechanical/electrical equipment, then moving indoors to a hallway work area. Several workers are gathered around ceiling/MEP work, with one worker on a stepladder and tools on the floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves wiring, controls, rooftop equipment, and ceiling service access.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Indoor workers in the active work area lack hard hats, and the ladder worker has no visible harness.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The camera-facing worker outdoors wears a hard hat, hi-vis vest, and eye protection.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A hand is inside or immediately next to open electrical wiring, and a worker is on the ladder.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The rooftop units and interior corridor appear to be part of a nonresidential building.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The tasks shown involve electrical controls, wiring, and mechanical/HVAC equipment access.",
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The handheld footage shows an active jobsite inspection/work situation with real workers and equipment.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip shows both rooftop outdoor equipment and an indoor hallway work area.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible together in the indoor hallway.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

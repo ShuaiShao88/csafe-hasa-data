@@ -1,0 +1,114 @@
+{
+  "video_id": "7560806525703425311",
+  "folder": "160_7560806525703425311.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "input_tokens": 7727,
+    "output_tokens": 1234,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Fixed surveillance-style camera captures workers in a deep trench with an excavator; a wall collapse occurs."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the trench plus an excavator operator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Stationary third-person view overlooking the excavation."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "Open residential street setting, but workers stand inside a deep narrow trench."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Suburban homes and cul-de-sac surround the foundation excavation."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Deep excavation with formwork/shoring boards for a foundation."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers handle foundation formwork while an operator runs the excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Mini excavator working at trench edge; workers use hand tools on formwork."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "struck_by_object",
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers in a deep unshored trench that collapses, burying formwork with excavator overhead."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Deep trench collapse and mobile excavator represent lethal energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand directly inside the trench beneath the excavator bucket when the wall fails."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No trench box, shoring, or edge protection; formwork boards are not protective shoring."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Both trench workers wear hard hats and hi-vis vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Visible workers wear hard hats and vests; no other rule clearly fires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers inside an unshored deep trench beneath active excavator when the wall collapses.",
+      "behavior_acts": [
+        "Trench workers | working inside deep unshored excavation | trench collapse buries them",
+        "Excavator operator | digging beside occupied trench | risk of striking/burying workers"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers install foundation formwork inside a deep unprotected trench while a mini excavator digs at the edge; the trench wall and formwork collapse into the excavation with workers present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

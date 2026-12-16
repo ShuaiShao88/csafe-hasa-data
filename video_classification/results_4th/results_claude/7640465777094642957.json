@@ -1,0 +1,118 @@
+{
+  "video_id": "7640465777094642957",
+  "folder": "043_7640465777094642957.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "input_tokens": 47227,
+    "output_tokens": 1243,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered animated characters and environments throughout the clip."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two to three animated workers appear together in most scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of workers and scenes throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes move between outdoor high-rise/scaffold areas and an indoor glass factory."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Indoor glass-handling factory with racks and machinery dominates."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "High-rise structural scaffolding plus indoor glass material handling."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers manually handle glass panels and move around a factory floor."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Crane/hook, wheeled machine, scaffolding and conveyor racks are shown."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near edges at height, falling objects, glass tipping, and vehicles/cranes nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height, suspended loads and mobile machinery depicted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand at unprotected edges and directly handle tipping glass and machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning signs and red rack fencing/barriers appear in factory scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Some workers wear yellow hard hats, hi-vis vests and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Factory workers handling glass wear only caps, and edge workers at height have no harness or guardrail."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers near unprotected heights and mishandling heavy glass leading to tipping incidents."
+    },
+    "behavior_acts": [
+      "Worker on scaffold | standing at unprotected edge | fall from height risk",
+      "Worker | crushed under vehicle/falling object | struck-by / caught-in risk",
+      "Factory worker | tipping/mishandling large glass panel | manual handling and struck-by injury"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated safety-simulation clip showing workers at heights, near machinery, and manually handling large glass panels, depicting several unsafe fall, struck-by, and handling scenarios.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

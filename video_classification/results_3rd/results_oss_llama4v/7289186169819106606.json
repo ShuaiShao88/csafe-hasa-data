@@ -1,0 +1,114 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 94202,
+    "completion_tokens": 698,
+    "total_tokens": 94900
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2 workers visible in the simulation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The workers are in an indoor setting with limited space."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial or manufacturing environment."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The simulation shows workers handling materials and equipment, suggesting site preparation or demolition."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers are performing tasks that require physical labor and equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The simulation features heavy machinery and power tools being used by the workers."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are near heavy machinery and could be struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery and power tools suggest a high-energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the heavy machinery and power tools."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are signs and warnings visible, and a supervisor or colleague is present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers are wearing hard hats and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Some workers are not wearing high-visibility vests despite being near heavy machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Some workers are not maintaining a safe distance from the machinery or wearing required PPE.",
+      "behavior_acts": [
+        "Worker 1 | operating heavy machinery | without proper safety gear",
+        "Worker 2 | not wearing vest | near heavy machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The simulation shows 2 workers in an industrial setting operating heavy machinery and power tools with some safety gear but also some unsafe behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

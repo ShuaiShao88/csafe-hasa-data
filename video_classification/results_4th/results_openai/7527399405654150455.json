@@ -1,0 +1,112 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 7940,
+    "completion_tokens": 2211,
+    "total_tokens": 10151
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on wind turbine | stands and walks on an unguarded turbine blade/tower surface at height | fall hazard",
+        "Worker on wind turbine | remains exposed during apparent high wind and flying debris | risk of fall or being struck"
+      ],
+      "evidence": "The animated worker is shown on top of a wind turbine structure at height and is later thrown/falls away from it.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from an external third-person perspective rather than through a worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, or other listed site controls are clearly protecting the worker on the turbine.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Large wind turbines are visible and appear to be the main machinery in the scene.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed at height on the turbine while debris and motion around the turbine indicate struck-by and machinery-related danger.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the turbine height and exposure near large turbine machinery could realistically be fatal.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a CGI/animated sequence showing workers in PPE on or near a wind turbine in an outdoor wind farm. One worker is on an elevated turbine surface during apparent high wind/debris and is shown being thrown or falling to the ground area. A brief indoor industrial-looking scene appears at the end.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The turbine work appears to be maintenance or a simulation rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible exposed worker appears to wear a hard hat, hi-vis vest, gloves, boots, and fall-arrest harness, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears an orange hard hat, orange vest, gloves, boots, and a harness with lanyards.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the turbine structure and within the fall and machinery hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting is a wind-energy installation with large turbines rather than a typical building site.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The task appears to involve wind turbine work, which does not fit the listed construction trades precisely.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The characters, turbines, landscape, and motion are clearly computer-generated.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "Most frames show an outdoor wind farm, with a final frame showing an indoor industrial area.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two hard-hatted workers are visible at the same time near the turbine.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

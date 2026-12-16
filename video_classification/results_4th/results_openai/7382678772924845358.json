@@ -1,0 +1,114 @@
+{
+  "video_id": "7382678772924845358",
+  "folder": "020_7382678772924845358.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 79,
+  "caption": null,
+  "duration": 79,
+  "usage": {
+    "prompt_tokens": 17455,
+    "completion_tokens": 2439,
+    "total_tokens": 19894
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers in excavation | Work below/near an active excavator bucket and chain | exposed to struck-by/crushing hazards from moving equipment or suspended components",
+        "Foreground worker | Stands at unprotected excavation edge | fall hazard without guardrail or fall arrest"
+      ],
+      "evidence": "Several workers are in and around an open excavation while an excavator bucket and chain operate directly nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person handheld view facing the workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A foreground worker appears to be directing or explaining the work while others coordinate near the excavation, but no guardrails or physical barriers are visible.",
+      "labels": [
+        "supervision_present"
+      ]
+    },
+    "equip": {
+      "evidence": "A large excavator, ladders into the excavation, and small hand tools or layout tools are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to an open excavation, unstable dirt edges, and an operating excavator with its bucket and chain near them.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The excavator, suspended bucket/chain, and deep excavation are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor excavation/utility installation with a crew around a precast concrete structure. A yellow excavator operates at the edge while workers stand in the excavation and on the surrounding dirt slopes.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work involves excavation and placement of an underground concrete structure during early site work.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are near an unprotected excavation edge without visible fall-arrest harnesses or guardrails.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers wear hard hats, high-visibility vests or shirts, work boots, and some eye protection.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within the reach area of the excavator bucket and at the edge or bottom of the excavation.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows excavation and installation of an underground concrete utility structure rather than building interior work.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The tasks shown include excavator operation, labor support, and placement of a concrete utility structure.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows an active real construction site with workers and heavy equipment operating.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place outside on an open dirt construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least six workers are visible at once including foreground workers, crew in the excavation, a spotter, and the excavator operator.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

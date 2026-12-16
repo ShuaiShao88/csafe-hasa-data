@@ -1,0 +1,110 @@
+{
+  "video_id": "7394176393673723169",
+  "folder": "182_7394176393673723169.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 31486,
+    "completion_tokens": 782,
+    "total_tokens": 32268
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Worker is speaking directly to the camera and gesturing toward installed electrical components, suggesting an instructional or explanatory purpose."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in front of the worker, capturing him from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with cinder block walls and no visible outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building under construction, based on the scale and materials (cinder block, metal framing, electrical panels)."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or explaining electrical panels and conduit, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical panels and conduit, and his vest says 'KK ELECTRICAL CONTRACTOR'."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Cordless drills and screwdrivers are visible on the floor; no heavy or access equipment is present."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is near exposed electrical panels and wiring, indicating potential exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The electrical panels appear to be installed but not energized; no visible sparks or live wires, suggesting low energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly next to and touching the electrical panel, placing him in close proximity to the potential energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is handling electrical components without safety glasses or gloves, which is required for this task per PPE rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is handling electrical components without required eye and hand protection.",
+      "behavior_acts": [
+        "Worker | Handling electrical panel without safety glasses or gloves | Exposed to potential electrical arc or sharp edges"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician in a commercial indoor setting demonstrates electrical panel installation without required eye or hand protection, posing a low-energy electrical hazard in close proximity with no engineering controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

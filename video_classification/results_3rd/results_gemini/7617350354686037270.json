@@ -1,0 +1,109 @@
+{
+  "video_id": "7617350354686037270",
+  "folder": "156_7617350354686037270.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 813,
+    "thoughts_tokens": null,
+    "total_tokens": 14733
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real bridge construction accident where a massive concrete segment falls from a gantry crane."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are dozens of workers visible on the barge below and several on the bridge deck above."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is captured from a high-angle third-person aerial perspective, likely from a drone."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is located outdoors over a large body of water."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project is a major highway bridge crossing a wide river or bay."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are hoisting and installing precast concrete bridge segments to form the main structure."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Operators are controlling the gantry crane and barge, while laborers assist with rigging and positioning on the deck and barge."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A massive yellow bridge-launching gantry crane is hoisting the concrete segment."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A massive concrete segment falls directly onto the barge where workers are standing, creating a severe struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended concrete segment weighs many tons and is suspended at a high elevation over workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly underneath and adjacent to the suspended load on the barge as it falls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no physical barriers, exclusion zones, or safety nets preventing workers from standing directly under the active suspended load."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers on the barge are wearing high-visibility vests and hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing standard PPE, but no specific PPE rule was triggered for missing items under these conditions."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are positioned directly underneath a massive suspended load during a critical lift.",
+      "behavior_acts": [
+        "Crew on barge | Standing directly underneath a heavy suspended load | Exposed to fatal crushing hazard if rigging fails"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A catastrophic rigging failure occurs during bridge construction, causing a massive precast concrete segment to fall from a launching gantry crane directly onto a transport barge below, narrowly missing workers and plunging into the water.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

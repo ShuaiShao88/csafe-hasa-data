@@ -1,0 +1,111 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 36233,
+    "completion_tokens": 678,
+    "total_tokens": 36911
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world electrical work scenario."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, capturing the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The worker is in a confined indoor space, likely a basement or crawl space."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The electrical panel and wiring suggest a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is performing electrical work, which is part of the MEP (Mechanical, Electrical, Plumbing) fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical tasks, such as wiring and connecting circuits."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a drill and other hand tools for the electrical work."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is handling electrical wires and components, and performing manual labor."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is working with live electrical circuits."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the electrical panel and wiring."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs and labels on the electrical panel, and the worker appears to be following safety protocols."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is not wearing a high-visibility vest, which is recommended for electrical work."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols and taking necessary precautions.",
+      "behavior_acts": [
+        "Worker | connecting wires | ensuring safety"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a worker performing electrical work in a residential setting, with a focus on safety protocols and proper equipment usage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

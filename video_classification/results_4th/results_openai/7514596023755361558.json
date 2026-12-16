@@ -1,0 +1,104 @@
+{
+  "video_id": "7514596023755361558",
+  "folder": "166_7514596023755361558.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 1069,
+    "total_tokens": 6241
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Concrete crew | Work and walk at the edge of a large unprotected slab opening | Fall from height risk without guardrails or fall arrest"
+      ],
+      "evidence": "Workers are finishing wet concrete directly beside a large broken/open slab edge with no visible edge protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a fixed third-person view looking across the slab.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other visible controls protect the large slab opening.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers use hand tools such as concrete rakes, screeds, and trowels on the slab.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near an unprotected elevated opening and wet concrete surface with scattered tools and rebar.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open elevated slab edge could result in a severe or fatal fall.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A large concrete crew is placing and finishing wet concrete on an elevated building slab outdoors. The foreground shows a large broken or open slab area with exposed reinforcement and debris below, while workers continue working close to the unprotected edge.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The workers are pouring and finishing a structural concrete floor slab.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers exposed to the unprotected elevated opening have no visible fall arrest harness, and no guardrail protects the edge.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Multiple workers are clearly wearing hard hats while working on the slab.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Several workers are within a few feet of the unprotected slab opening.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The elevated concrete slab and multi-worker structural pour appear to be a building construction project, but the exact building type is not fully clear.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is concrete placement and finishing.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active construction crew performing real concrete finishing work.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The slab work is taking place outdoors with trees and sky visible beyond the structure.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible on the slab at the same time.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

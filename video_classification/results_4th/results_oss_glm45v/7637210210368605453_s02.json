@@ -1,0 +1,105 @@
+{
+  "video_id": "7637210210368605453_s02",
+  "folder": "002_7637210210368605453_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 1435,
+    "total_tokens": 7583
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with heavy machinery (crane) and a structure being demolished."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside a vehicle, showing the dashboard and side mirror, indicating a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors with open sky and surrounding buildings visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure being demolished appears to be a commercial building (e.g., gas station or similar)."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows a structure being torn down by a crane, indicating demolition work."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The activity shown is the demolition of a structure using heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large crane is visible in the background, used for demolition."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A large structure is being demolished by a crane, with debris falling (struck-by hazard), and the crane is in close proximity to the area."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and falling structure have high energy potential, capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The crane is in close proximity to the structure being demolished, and falling debris is near the vehicle and surrounding area."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls such as guardrails, barriers, or signage are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present in the video frames, so no PPE is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible in the video, so behavior cannot be determined.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A crane is demolishing a structure near a vehicle, with debris falling, in an outdoor commercial construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

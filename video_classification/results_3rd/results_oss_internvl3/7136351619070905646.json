@@ -1,0 +1,108 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 13596,
+    "completion_tokens": 583,
+    "total_tokens": 14179
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a computer-generated simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene includes both indoor and outdoor elements."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial area with a large tank."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not clearly identifiable."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade is not identifiable."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tank is visible, indicating heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Smoke is visible, indicating a hazardous environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Smoke and potential explosion suggest high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the tank emitting smoke."
+    },
+    "controls": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is wearing a hard hat and fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is evident based on visible equipment."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing appropriate PPE.",
+      "behavior_acts": [
+        "Worker | Wearing PPE | Ensuring safety"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A simulated industrial environment with a worker handling a tank emitting smoke, wearing appropriate PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

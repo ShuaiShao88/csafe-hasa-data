@@ -1,0 +1,108 @@
+{
+  "video_id": "7583156577536871702",
+  "folder": "145_7583156577536871702.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 2038,
+    "total_tokens": 9342
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with a crane lifting a large concrete beam and workers present."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible throughout the frames, exceeding 6 individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective from an elevated angle, showing the entire construction scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor setting with no enclosed structures."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Bridge construction, a key component of heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Lifting and placing a large concrete structural beam, typical of core/shell construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Handling and positioning a large concrete structural element, a task for mason/concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large crane visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers near a heavy crane (proximity_to_machinery) and a large suspended concrete beam (struck_by_object hazard)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy crane and large concrete beam pose a risk of death or serious injury (high energy)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where the crane and suspended beam could cause harm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and orange high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have required PPE (hard hats, vests) for proximity to machinery; no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near heavy machinery and a suspended load, creating unsafe exposure.",
+      "behavior_acts": [
+        "Workers | Near heavy crane lifting large beam | Proximity to machinery and potential struck-by hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site where a crane lifts a large concrete beam, with workers nearby; the beam collapses, damaging equipment and creating a hazardous situation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

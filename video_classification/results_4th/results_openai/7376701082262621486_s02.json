@@ -1,0 +1,108 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1109,
+    "total_tokens": 5589
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Equipment operator | Drives a compact track loader over narrow loose boards/ramps | Machine tips and overturns during loading/unloading",
+        "Ground worker | Stands and walks close to the moving/tipping loader | Inside the potential crush/strike zone"
+      ],
+      "evidence": "The loader is driven onto boards, tips onto its side, and a ground worker remains nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a third-person handheld camera watching the loader and workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, spotter controls, signage, or other protective controls are visible around the loading path.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A compact track loader/skid steer is operating in the yard.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A moving loader overturns near workers, creating crush, strike, and machinery proximity exposure.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The overturning compact loader is heavy mobile machinery capable of fatal crushing injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor work yard shows a compact track loader being driven over loose boards or ramps, apparently during loading or unloading. The machine tips onto its side while one operator is inside and another worker stands nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows equipment movement/loading rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in an active machinery area appear to lack hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, eye protection, gloves, safety boots, or harness is clearly worn by the visible workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The ground worker is close to the moving loader as it tips over.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The outdoor equipment yard and loading activity do not clearly identify a residential, commercial, industrial, or infrastructure project.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is operating a compact track loader, with a nearby ground worker possibly assisting.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real handheld footage of an actual equipment incident.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The loader, boards, vehicles, and workers are outside under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible at the same time: the loader operator and a ground worker.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 95,
+  "usage": {
+    "prompt_tokens": 26028,
+    "completion_tokens": 539,
+    "total_tokens": 26567
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing construction tasks in a real environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible performing tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The construction is taking place inside a building with visible wooden framing."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The environment suggests a commercial construction setting."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Wooden framing and electrical installations are visible."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are handling electrical components and wiring."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A power drill is being used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are handling exposed electrical wiring."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy exposure."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling electrical components."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is evident based on visible tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing tasks with appropriate PPE and tools.",
+      "behavior_acts": [
+        "Worker | installing electrical components | following safety protocols"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers are installing electrical components in a commercial construction site with appropriate safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

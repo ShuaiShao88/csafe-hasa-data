@@ -1,0 +1,114 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 45,
+  "caption": null,
+  "duration": 45,
+  "usage": {
+    "prompt_tokens": 28690,
+    "completion_tokens": 1844,
+    "total_tokens": 30534
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers performing construction tasks in real-world settings (rooftop and indoor office)."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in indoor and outdoor scenes (e.g., 4-5 workers in the office space)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Dominant first-person perspective from a worker’s worn camera, showing their view of tasks."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Scenes include a rooftop (outdoor) and an indoor office space with construction materials."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Work in an office building (indoor) and rooftop equipment typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Electrical wiring (mep_fit_out) and interior finishing work (finishes) visible."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Handling electrical wires (electrician) and performing general construction tasks (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Electrical work with tools and a ladder (access_equipment) for elevated tasks."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers handling electrical wires (exposure_to_electricity) and using a ladder without fall protection (falls_from_height)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy hazards that could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with exposed electrical wires and near the ladder’s fall zone."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "Multiple workers coordinating tasks, suggesting active supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker in first frame wears a hard hat, high-visibility vest, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on ladder has no fall arrest harness, and no guardrail protects the edge (per rule for falls_from_height)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker on ladder lacks fall protection, creating a fall hazard.",
+      "behavior_acts": [
+        "WORKER ON LADDER | USING LADDER WITHOUT FALL ARREST HARNESS | NO GUARDRAIL PRESENT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers perform electrical and interior finishing tasks, with safety concerns including lack of fall protection on a ladder.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

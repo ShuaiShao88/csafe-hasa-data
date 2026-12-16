@@ -1,0 +1,115 @@
+{
+  "video_id": "7617535246719896852",
+  "folder": "079_7617535246719896852.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 796,
+    "total_tokens": 11604
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with heavy machinery and workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is taking place outdoors, with a large open area and a mountain range in the background. The workers are also in a relatively confined space around the chimney."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows the demolition of a large brick chimney, which is part of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows the demolition of a brick chimney."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The workers are demolishing a brick chimney."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows a large crane and an excavator, which are examples of heavy machinery and access equipment. The excavator is also using a power tool to demolish the chimney."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are at risk of being struck by the falling chimney or the excavator. They are also in close proximity to the heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows a large crane and an excavator, which are capable of causing serious injury or death if not handled properly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the falling chimney and the heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The video shows a worker in a white shirt who appears to be supervising. There are also guardrails and barriers in place to protect the workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers are not wearing safety glasses or goggles while operating the heavy machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are not maintaining a safe distance from the falling chimney.",
+      "behavior_acts": [
+        "Worker 1 | operating excavator | no safety glasses",
+        "Worker 2 | standing under load | risk of being struck"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows the demolition of a large brick chimney using heavy machinery. Workers are present but not wearing proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

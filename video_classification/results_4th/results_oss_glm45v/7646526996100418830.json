@@ -1,0 +1,105 @@
+{
+  "video_id": "7646526996100418830",
+  "folder": "125_7646526996100418830.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 1955,
+    "total_tokens": 8681
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a construction site with heavy machinery (excavator) and a worker, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker wearing a high-visibility vest and hard hat is visible in the background."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view appears to be from the operator's perspective of the excavator, showing the bucket and surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is open and outdoors, with visible sky and dirt."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of an excavator and a large trench suggests heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The trench and exposed pipe indicate site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade (e.g., plumber, electrician) is not identifiable from the frames."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is clearly visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is near an excavator, which is a source of hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the excavator, within the zone where the machinery could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "A worker in the background is wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker is wearing a hard hat and vest, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No clear unsafe or safe behavior is observed in the frames.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site with an excavator and a worker in a high-vis vest, showing a trench and a pipe, with the excavator's bucket near the pipe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

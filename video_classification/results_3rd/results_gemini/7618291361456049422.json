@@ -1,0 +1,106 @@
+{
+  "video_id": "7618291361456049422",
+  "folder": "186_7618291361456049422.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 30420,
+    "completion_tokens": 803,
+    "thoughts_tokens": null,
+    "total_tokens": 31223
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing maintenance or installation on overhead pipes in an active facility."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible standing on the top cap of the stepladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, filming the worker on the ladder from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside an industrial warehouse or utility corridor with concrete floors and overhead piping."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is an industrial facility or warehouse with storage racks and complex overhead utility piping."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is performing maintenance or modification work on existing overhead piping systems."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker is performing facility maintenance or pipefitting tasks on overhead utility lines."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame stepladder is used to access the overhead work area."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on the very top cap of an A-frame ladder, creating a severe fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Standing on the top cap of a tall stepladder presents a high-energy fall hazard that could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly exposed to the fall hazard by standing on the prohibited top cap of the ladder."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No fall protection, ladder stabilization, or administrative controls are present to mitigate the fall risk."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific PPE missing rules are triggered as there is no active construction site requiring hard hats, nor is there a fall arrest harness requirement for standard stepladders under normal rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing directly on the top cap of the stepladder, which is a prohibited and highly unstable practice.",
+      "behavior_acts": [
+        "Worker | Standing on the top cap of an A-frame stepladder | Highly unstable position that violates safety standards and creates a severe fall hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An indoor industrial maintenance scene where a single worker is standing unsafely on the top cap of a red A-frame stepladder to reach overhead pipes, presenting a severe fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

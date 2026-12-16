@@ -1,0 +1,112 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4706,
+    "completion_tokens": 701,
+    "total_tokens": 5407
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show a genuine construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in each frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's perspective, showing them from an external view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done outdoors in a residential area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be in a residential setting, possibly a home or yard."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is smoothing out concrete, indicating a finishing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker's task appears to involve manual labor, possibly assisting in construction."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power tool (likely a concrete smoother or trowel) and possibly hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is on a slope and near wet concrete, posing risks of slips, trips, and ergonomic strain."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present are more related to accidents from tools and slips rather than high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the wet concrete and tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls such as signage, supervision, or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat, high-visibility vest, or safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing proper PPE for the tasks being performed.",
+      "behavior_acts": [
+        "Worker | Not wearing safety glasses while working with concrete | Risk of eye damage from splashes."
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is performing construction tasks outdoors in a residential area, showing unsafe behavior by not wearing proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

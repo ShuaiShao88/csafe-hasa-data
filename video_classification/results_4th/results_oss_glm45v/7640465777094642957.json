@@ -1,0 +1,114 @@
+{
+  "video_id": "7640465777094642957",
+  "folder": "043_7640465777094642957.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 44874,
+    "completion_tokens": 2073,
+    "total_tokens": 46947
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and scenes, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum of 3 workers visible at once in various scenes (e.g., two on a crane, three in a factory)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most scenes use third-person perspective, showing multiple characters and wide shots."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Scenes include an outdoor construction site with a crane and an indoor factory with machinery."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The video shows both construction (crane, scaffolding) and industrial (factory with glass panels) settings."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Outdoor scenes show site preparation with cranes; indoor scenes show factory work with glass panels."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen handling materials and performing general tasks (e.g., moving glass panels)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery (crane, truck) and hand tools (for handling glass) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers on a crane (falls hazard), a rock falling near a truck (struck by object), and workers near heavy machinery (proximity)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and heavy machinery pose high energy risks (e.g., potential for serious injury or death)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to hazards (e.g., rock near truck, workers on crane)."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning signs are present in some scenes; green barriers are used in the factory."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Workers wear hard hats, high-visibility vests, and gloves in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is observed; workers wear appropriate safety gear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is near a truck when a rock falls, creating a struck_by_object hazard.",
+      "behavior_acts": [
+        "Worker near truck | standing in path of falling rock | struck_by_object hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video depicts multiple construction and industrial safety scenarios, including workers on a crane, a falling rock near machinery, and factory work with glass panels, highlighting various hazards and unsafe behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

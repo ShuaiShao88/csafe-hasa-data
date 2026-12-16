@@ -1,0 +1,126 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 31036,
+    "completion_tokens": 959,
+    "total_tokens": 31995
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and exaggerated, cartoonish physics (e.g., falling into lava, electrical explosion), indicating it is not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple distinct animated workers appear across different scenes, with up to two visible simultaneously in most segments."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and their actions throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both outdoor scenes (e.g., loader operating on a site) and indoor scenes (e.g., electrical panel room)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes involve heavy machinery, electrical panels, and industrial-scale operations, consistent with an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "The video depicts structural work (e.g., climbing on steel), MEP installation (electrical panels), and energization (electrical explosion)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "electrician",
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown operating a loader, working on electrical panels, climbing steel structures, and pushing wheelbarrows."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A front-end loader (heavy machinery), ladders (access equipment), welding/grinding tools (power tools), and wheelbarrows (hand tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers fall from height, get electrocuted, operate near heavy machinery, and are struck by falling objects (e.g., concrete block)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards involve lethal potential: falling from height, electrocution, and heavy machinery operation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly interacting with or falling into hazardous sources (e.g., lava, electrical panels, machinery)."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Signs like 'Safety First' are visible, guardrails are present near edges, and machinery has protective guards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are shown wearing hard hats, safety vests, gloves, boots, and fall arrest harnesses in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers shown are wearing appropriate PPE for the tasks depicted; no missing PPE is evident."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in clearly unsafe acts, such as falling into lava, getting electrocuted, and being struck by falling objects.",
+      "behavior_acts": [
+        "Worker | Falls into lava while pushing wheelbarrow | Why unsafe: No fall protection, proximity to extreme hazard",
+        "Worker | Gets electrocuted while working on panel | Why unsafe: No lockout/tagout, direct contact with live components",
+        "Worker | Struck by falling concrete block | Why unsafe: No exclusion zone, unsafe load handling"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Animated safety training video showing multiple hazardous scenarios including falls, electrocution, and machinery accidents, with workers wearing PPE but engaging in unsafe behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

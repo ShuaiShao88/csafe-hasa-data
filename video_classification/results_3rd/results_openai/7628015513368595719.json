@@ -1,0 +1,107 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 7421,
+    "completion_tokens": 2099,
+    "total_tokens": 9520
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | operates a table saw with bare hands close to the exposed blade | amputation/cut risk and no visible eye protection"
+      ],
+      "evidence": "The worker pushes lumber across a table saw with fingers close to the exposed blade and no visible safety glasses.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker and tools are filmed from an external handheld viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible blade guard, barriers, warning signs, supervision, or other safety controls are shown.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A table saw, drill/driver, and sanding block are visible during the clip.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker's hands are near the exposed table-saw blade while cutting wood, creating blade contact and kickback exposure.",
+      "labels": [
+        "caught_in_between",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The exposed powered saw blade could realistically cause severe laceration or amputation.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A man in a home garage/workshop demonstrates cutting a board on a table saw, with later close-ups of apparent prop fingers and other home-repair or kitchen gag shots. The main construction-related action shows carpentry/finish work using power tools indoors.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves cutting, drilling, and sanding small residential components rather than structural work.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area with no hard hat, cuts/drills without eye protection, and handles lumber bare-handed.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, eye protection, gloves, vest, boots, or harness are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are within inches of the saw blade during the cut.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a home garage and kitchen with residential repair-style tasks.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The construction task shown is cutting and fitting wood with carpentry tools.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip includes apparent prop severed fingers on the saw and staged gag-like cutaways.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "All visible work and later shots occur inside a garage or home interior.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

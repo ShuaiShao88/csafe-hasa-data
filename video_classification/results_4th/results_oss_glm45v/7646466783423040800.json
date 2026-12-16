@@ -1,0 +1,107 @@
+{
+  "video_id": "7646466783423040800",
+  "folder": "106_7646466783423040800.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 1526,
+    "total_tokens": 9986
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with cranes and a truck being lifted from a steep embankment"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in the background near the cranes"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a distance, not first-person"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and natural surroundings, no indoor elements"
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale construction with cranes and earthmoving, typical of heavy civil projects"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Construction site with earthmoving and equipment setup, indicative of site preparation"
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers operating cranes and heavy machinery"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Multiple cranes and a dump truck, all classified as heavy machinery"
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near operating cranes and heavy machinery, exposing them to machinery hazards"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Cranes lifting heavy loads, which can cause serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the operating cranes, within the danger zone of the machinery"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety barriers, guardrails, or other engineering controls near the embankment"
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible workers wearing hard hats, high-visibility vests, or other PPE"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers near heavy machinery (proximity_to_machinery) without hard hats or high-visibility vests"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers near heavy machinery without required PPE",
+      "behavior_acts": [
+        "Workers near heavy machinery without hard hats or high-visibility vests"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with cranes lifting a dump truck from a steep embankment; workers present without proper PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

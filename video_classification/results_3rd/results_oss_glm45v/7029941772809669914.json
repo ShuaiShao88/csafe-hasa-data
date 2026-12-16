@@ -1,0 +1,106 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 1631,
+    "total_tokens": 10091
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment appear computer-generated, not real."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera shows the worker from a third-person perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is open-air with construction structures visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment includes large industrial structures and construction equipment."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase is not clearly identifiable from the frames."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade task is visible; the worker is just moving around."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Yellow scaffolding (access equipment) is visible around the elevated platform."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on an elevated platform, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft are considered high energy and could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the edge of the elevated platform, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow guardrails are visible around the elevated platform, providing edge protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a yellow hard hat, high-visibility vest, and white gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing as the worker is wearing appropriate gear for the environment."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is moving around the site without engaging in any clearly unsafe acts.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in high-visibility gear moves around an elevated construction platform with guardrails, in an outdoor industrial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 611,
+    "total_tokens": 3846
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows actual construction work in a bathroom setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a bathroom."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential bathroom."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The work involves finishing tasks like tiling and painting."
+    },
+    "trade": {
+      "labels": [
+        "painter",
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are engaged in painting and tiling tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Hand tools are visible on the ladder."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "There is a risk of slipping due to wet surfaces and debris."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is slips and trips, which are low-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the wet and debris-covered floor."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE is worn by the workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers are handling materials without gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing appropriate PPE and are near a wet floor.",
+      "behavior_acts": [
+        "Worker | Handling materials without gloves | Risk of cuts or injuries"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two workers are performing finishing tasks in a residential bathroom with a risk of slips and trips due to wet surfaces and debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

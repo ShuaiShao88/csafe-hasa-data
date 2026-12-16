@@ -1,0 +1,113 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 663,
+    "total_tokens": 13505
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows an animated character in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera shows the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The worker is in an outdoor setting with some confined areas."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting appears to be a construction site for a large infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows the worker interacting with construction equipment and materials."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker's tasks are not specific to a trade, but they appear to be a general laborer."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "The worker is shown interacting with large construction materials and using hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is shown near large materials and equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The materials and equipment shown could pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is shown close to the materials and equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The video shows some safety controls, such as guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker is shown wearing a hard hat, vest, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not shown wearing safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is shown behaving safely, wearing PPE and interacting with equipment cautiously.",
+      "behavior_acts": [
+        "Worker | walking | "
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows an animated worker in a construction setting, interacting with equipment and materials while wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

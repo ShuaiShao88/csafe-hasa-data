@@ -1,0 +1,109 @@
+{
+  "video_id": "7587141129766833422",
+  "folder": "046_7587141129766833422.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 6556,
+    "completion_tokens": 2651,
+    "total_tokens": 9207
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker operating circular saw | cuts lumber while coworker holds the material directly beside the blade | exposes coworker to blade contact",
+        "Two workers | perform cutting without visible eye protection | cutting can eject debris toward the eyes"
+      ],
+      "evidence": "A worker uses a red circular saw while another worker's hands are close to the cut area and neither appears to wear eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The work scene is filmed from a third-person viewpoint looking down at the workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible guards, barriers, signage, or other site controls are apparent around the cutting task.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A circular saw is being used, and hand tools are visible on the framed floor area.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The workers are exposed to the saw blade and possible flying debris, with a loose cord also visible on the floor.",
+      "labels": [
+        "caught_in_between",
+        "struck_by_object",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered circular saw could cause a severe laceration or amputation.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip includes a reaction-style view above an indoor construction scene. In the work area, two workers are framing a wood floor or platform and using a circular saw to cut lumber while positioned very close together.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Exposed studs and floor joists indicate structural wood framing work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers are in an active work area without hard hats and are cutting/handling lumber without visible eye protection or gloves.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "One worker appears to be wearing tan work boots while kneeling by the framing.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A coworker's hands are directly next to the powered saw's cutting area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows wood-frame interior construction typical of a residential build.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is cutting and assembling wood framing members.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The construction portion shows live people performing framing work with real tools and materials.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The framing work occurs inside a partially built structure.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time in the construction work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

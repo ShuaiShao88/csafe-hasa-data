@@ -1,0 +1,106 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 7121,
+    "completion_tokens": 581,
+    "total_tokens": 7702
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip features animated characters and construction elements."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two animated workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The perspective is third-person, showing the workers and environment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting appears to be an outdoor construction site."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The specific sector is not identifiable from the animation."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not specified in the animation."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade is not identifiable from the animation."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific equipment or tools are clearly shown."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "A worker slips and falls on the ground."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard involves a slip and fall, which is low-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is close to the hazard source (ground)."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A warning sign is visible in the background."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing based on visible hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker slips and falls.",
+      "behavior_acts": [
+        "Worker | Slips and falls | Unsafe movement on uneven ground"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction site with a worker slipping and falling, demonstrating unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

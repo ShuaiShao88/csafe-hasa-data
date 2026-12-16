@@ -1,0 +1,108 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 812,
+    "thoughts_tokens": null,
+    "total_tokens": 9232
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker installing ceiling tiles in an active indoor construction environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building with finished walls and a drop ceiling grid."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The layout, drop ceiling, and wide doorways suggest a commercial office or retail space."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is installing acoustic ceiling tiles, which is a finishing trade task."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is installing ceiling tiles and using a framing square to measure/align."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a rolling scaffold, an A-frame ladder, and a hand square."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on an A-frame ladder that is placed on top of a rolling scaffold platform, creating an elevated fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The combined height of the scaffold and the ladder exceeds 4 feet, presenting a high-energy fall hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the unstable ladder-on-scaffold setup."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, fall arrest systems, or wheel locks visibly engaged to mitigate the fall risk."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall from height without a harness or guardrails, and is working under an open ceiling grid without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker has set up an A-frame ladder on top of a rolling scaffold platform to gain extra height.",
+      "behavior_acts": [
+        "Worker | Standing on an A-frame ladder placed on top of a rolling scaffold | Highly unstable setup that violates ladder and scaffold safety standards, creating a severe fall hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker is performing ceiling tile installation by standing on an A-frame ladder that has been unsafely placed on top of a rolling scaffold platform, creating an extreme fall hazard with no fall protection controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

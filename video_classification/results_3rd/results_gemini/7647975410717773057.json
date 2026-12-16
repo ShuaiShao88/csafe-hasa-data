@@ -1,0 +1,109 @@
+{
+  "video_id": "7647975410717773057",
+  "folder": "098_7647975410717773057.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 71120,
+    "completion_tokens": 775,
+    "thoughts_tokens": null,
+    "total_tokens": 71895
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual demolition work being performed on a residential structure."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An excavator operator is inside the cab and a ground worker is visible spraying water."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third-person observer pointing at the work site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition is taking place in an open residential backyard."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work involves tearing down a residential house next to another residential home."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator is actively tearing down the walls and roof of a building."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ],
+      "evidence": "An operator is running the excavator while a demolition laborer manages dust control."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow Komatsu tracked excavator is being used to demolish the house."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The ground worker is standing close to the active excavator and falling structural debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator and large falling pieces of the building structure represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The ground worker stands directly adjacent to the excavator's swing radius and falling debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, fencing, or warning signs are present to isolate the ground worker from the demolition zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The ground worker is wearing a yellow hard hat and a high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The ground worker is wearing a hard hat and high-visibility vest as required near heavy machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The ground worker is standing directly inside the active demolition zone near falling debris.",
+      "behavior_acts": [
+        "Ground worker | Standing inside the active demolition zone to spray water | Exposed to falling structural debris and heavy machinery movement"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A ground worker is spraying water for dust control directly inside the active demolition zone of a residential house while a large excavator tears down the structure, exposing the worker to struck-by hazards from falling debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

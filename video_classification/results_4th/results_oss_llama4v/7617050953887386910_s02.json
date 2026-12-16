@@ -1,0 +1,107 @@
+{
+  "video_id": "7617050953887386910_s02",
+  "folder": "110_7617050953887386910_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 7757,
+    "completion_tokens": 576,
+    "total_tokens": 8333
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a realistic demolition process with an excavator tearing down a shed."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is visible operating the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the excavator, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition is taking place in an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The shed being demolished appears to be in a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows the demolition of a shed."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating an excavator for demolition."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is being used for the demolition."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is operating heavy machinery near the structure being demolished."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator poses a high-energy hazard due to its mechanical power."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the operating excavator."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is unclear if the worker is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker appears to be wearing a high-visibility vest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker seems to be operating the excavator in a controlled manner.",
+      "behavior_acts": [
+        "Operator | operating excavator | for demolition"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a controlled demolition of a shed using an excavator operated by a single worker.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

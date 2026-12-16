@@ -1,0 +1,107 @@
+{
+  "video_id": "7644161978574834958",
+  "folder": "028_7644161978574834958.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 9784,
+    "completion_tokens": 840,
+    "total_tokens": 10624
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The setting appears to be an active outdoor construction site with debris, a dumpster, and heavy machinery, suggesting authentic work footage rather than a staged or promotional scene."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, with no other workers appearing in the background or foreground."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is positioned close to the worker’s body and moves with him, consistent with a first-person or body-worn camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors under a bright sky with clouds, and features a construction site with open ground and a dumpster."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The background includes a large, curved building facade and commercial-style dumpster, suggesting a commercial construction project rather than residential or industrial."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The presence of debris, scattered wood, and a worker handling materials near a dumpster suggests demolition or renovation activities."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is manually handling materials and debris without specialized tools or trade-specific equipment, consistent with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A yellow excavator or skid-steer loader is visible in the background, qualifying as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is standing very close to heavy machinery, creating an exposure hazard from potential movement or operation of the equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The proximity to heavy machinery, which can cause severe injury or death if it moves unexpectedly, constitutes a high-energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is within arm’s reach of the heavy machinery, placing him inside the zone where the energy from the machine could reach him."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or machine guarding is present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing sunglasses on his head, which may serve as eye protection, but they are not worn over the eyes; however, given the context, they are the only item resembling eye protection."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is in an active work area with heavy machinery nearby and is not wearing a hard hat or high-visibility vest, triggering the deterministic rules for ppe_missing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing in close proximity to heavy machinery without required PPE, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Standing close to heavy machinery without hard hat or vest | Exposed to potential struck-by or caught-in-between hazards"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in an outdoor commercial demolition/renovation site stands in close proximity to heavy machinery without required PPE (hard hat, vest), exhibiting unsafe behavior with high-energy hazard exposure and no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

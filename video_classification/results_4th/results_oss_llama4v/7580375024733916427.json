@@ -1,0 +1,114 @@
+{
+  "video_id": "7580375024733916427",
+  "folder": "149_7580375024733916427.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 14876,
+    "completion_tokens": 708,
+    "total_tokens": 15584
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and a crane collapse."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the foreground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, capturing the workers and crane from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The construction site is outdoors, but the environment is not clearly visible due to the focus on the crane collapse."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large building or infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The building structure is partially constructed, indicating a core and shell work phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are likely involved in operating or assisting with the crane."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large crane is prominently featured in the video."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The crane collapse poses a risk of workers being struck by objects or being in proximity to the machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane collapse represents a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the crane as it collapses."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "There are blue tarps and barriers around the construction site, and workers are wearing PPE."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers appear to be wearing necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are shown moving away from the crane as it collapses, indicating safe behavior.",
+      "behavior_acts": [
+        "Worker 1 | moving away from crane | safe behavior",
+        "Worker 2 | observing from a distance | safe behavior"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A crane collapses at a construction site, and workers are shown reacting to the incident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

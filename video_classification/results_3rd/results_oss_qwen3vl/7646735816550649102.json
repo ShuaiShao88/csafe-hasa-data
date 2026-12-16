@@ -1,0 +1,121 @@
+{
+  "video_id": "7646735816550649102",
+  "folder": "001_7646735816550649102.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 30586,
+    "completion_tokens": 990,
+    "total_tokens": 31576
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows multiple real-world, large-scale infrastructure repair projects with heavy machinery, workers, and natural environments, consistent with authentic construction footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "In the bridge repair segment, 3-5 workers are visible on the deck and in the cofferdam; other segments show 1-2 workers, so the maximum visible at once is small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The entire video is shot from a fixed, elevated third-person perspective, likely a drone or tower camera, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place outdoors on highways, mountain roads, and over rivers, with no indoor environments shown."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves repairing highways, culverts, and a major bridge over a river, which are all heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "site_preparation_foundation",
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "The video shows demolition (removing damaged pavement and bridge), site prep (cofferdam, gravel base), core work (concrete piers, girders), and finishes (asphalt paving)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Operators are seen running excavators, rollers, and cranes; laborers assist with barriers and concrete; 'other' covers roles like traffic control or supervision not explicitly shown."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Excavators, dump trucks, rollers, and cranes are heavy machinery; the cofferdam is access equipment; power tools are implied for concrete and paving work."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near operating excavators and cranes (proximity_to_machinery); working in fast-flowing rivers and on high bridges (exposure_to_harmful_environment, falls_from_height); risk of falling debris (struck_by_object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery, high water flow, and work at height over a river constitutes high-energy hazards that could cause death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly adjacent to operating excavators, within the river’s flow, and on the edge of the bridge deck, placing them inside the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "shoring_trench_protection",
+        "supervision_present",
+        "signage_warnings"
+      ],
+      "evidence": "Orange barriers block traffic; cofferdams provide shoring; supervisors are visible; signage is implied by the organized work zone and traffic control."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, high-visibility vests, and sturdy boots in all visible segments."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing; workers are appropriately equipped for the hazards present (machinery, height, water)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using controls, wearing PPE, and operating machinery in an organized manner without visible unsafe acts.",
+      "behavior_acts": [
+        "Workers | Operating heavy machinery with controls in place | Safe"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A compilation of real heavy civil infrastructure repair projects, including highway patching, culvert replacement, and bridge reconstruction over a river, showing organized work with appropriate PPE and controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7528782997307411726",
+  "folder": "070_7528782997307411726.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 6383,
+    "completion_tokens": 1593,
+    "total_tokens": 7976
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in hoodie | chips and trims doorway edge with a hand tool while wearing hard hat and gloves"
+      ],
+      "evidence": "Workers use hand tools on a doorway opening with hard hats and gloves visible, and no clearly unsafe act is shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person handheld view looking at the workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, machine guarding, or other site controls are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The workers are using hand tools on the wall and doorway opening.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Chipping and sawing the doorway edge creates dust and debris close to the workers.",
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard source is hand-tool debris and dust rather than mobile machinery, height, or electricity.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are indoors trimming or chipping a doorway opening during interior construction or renovation. They use hand tools around drywall or plaster surfaces, with dust and debris collecting on the floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The workers appear to be modifying and finishing an interior wall opening.",
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Hard hats and gloves are visible, and no deterministic missing-PPE rule clearly fires from the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Both workers wear hard hats and gloves, with work boots visible and eye protection visible on at least one worker.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face are close to the chipping and sawing area that produces dust and debris.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be an interior room in a residential-style building.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task involves trimming or modifying an interior doorway opening with hand tools.",
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary workers performing real interior construction work rather than animation or a staged training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All frames show work inside an unfinished interior space.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 12136,
+    "completion_tokens": 831,
+    "total_tokens": 12967
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing varied construction tasks on a residential property with real tools and materials, no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 distinct workers are visible across different frames performing tasks simultaneously or in sequence."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, showing workers from an external viewpoint; no first-person perspective is used."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All work occurs outside under open sky, with trees, a house, and a pool visible; no indoor scenes are shown."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is being performed on a single-family home with a backyard pool, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "Workers are installing roofing underlayment and applying pool plaster, indicating both structural and finish phases."
+    },
+    "trade": {
+      "labels": [
+        "roofer",
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are installing roofing materials, plastering a pool, and moving materials, matching these trades."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools",
+        "none"
+      ],
+      "evidence": "Workers use hand tools (trowels, rollers) and power tools (possibly a nail gun); no heavy or access equipment is visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are on sloped roofs and uneven ground; one carries heavy insulation; another works near a pool edge."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height on a sloped roof constitute high-energy exposure capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the roof surface and near the edge, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, supervision, or machine guarding are present in any frame."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Multiple workers wear high-vis vests, gloves, and work boots; no hard hats or eye protection are clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on roofs have no hard hats or fall arrest harnesses, triggering the deterministic rules for these exposures."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are on roofs without fall protection and carry heavy loads without visible ergonomic aids.",
+      "behavior_acts": [
+        "Worker on roof | working without fall arrest harness | exposed to fall from height",
+        "Worker carrying insulation | lifting heavy material without mechanical aid | ergonomic strain risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew performs roofing and pool finishing on a residential property; workers are exposed to falls from height and manual handling hazards with no fall protection or hard hats, indicating unsafe behavior despite wearing vests and boots.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

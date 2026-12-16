@@ -1,0 +1,108 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 585,
+    "total_tokens": 7325
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real work footage showing a person working on a roof."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "The shadow of one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is from the worker's point of view, likely from a wearable camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The roof and surrounding grassy area are visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The roof appears to be part of a residential building."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker seems to be working on the roof shingles."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is working on the roof shingles."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "No specific equipment is visible, but the worker may be using hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a roof, which poses a fall risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The fall risk is present, but no high-energy sources are visible."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the roof, close to the potential fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls or gear are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker's shadow suggests they may not be wearing PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker appears to be without a hard hat, safety glasses, and fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is on the roof without proper safety gear.",
+      "behavior_acts": [
+        "Worker | Working on roof | No safety gear"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A roofer works on a residential roof without proper safety gear.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

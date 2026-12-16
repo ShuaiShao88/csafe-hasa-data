@@ -1,0 +1,117 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 24029,
+    "completion_tokens": 664,
+    "total_tokens": 24693
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are multiple workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done outside a house."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction is being done on a house."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are applying a finish to the pool and patio."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The workers are performing general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The workers are using various tools and equipment."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are at risk of slipping or tripping on the construction site."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present are not extremely energetic."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The workers appear to be at a safe distance from the hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are some controls in place, such as signage and supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are wearing personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers are not wearing hard hats or safety glasses."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are performing tasks in a safe manner.",
+      "behavior_acts": [
+        "Worker 1 | handling material | using proper technique",
+        "Worker 2 | walking on site | wearing required PPE"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows construction work being performed on a residential property, including tasks such as tiling and roofing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

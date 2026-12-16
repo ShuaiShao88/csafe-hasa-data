@@ -1,0 +1,123 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 849,
+    "total_tokens": 44035
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments with stylized, non-photorealistic rendering, indicating it is a simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are shown across different scenes, with up to three visible in a single frame, consistent with a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and equipment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both an outdoor industrial site with a truck and conveyor and an indoor factory setting with machinery and storage."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes depict heavy machinery, conveyor systems, and factory environments typical of industrial operations."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video includes scenes of structural assembly, equipment installation, and finishing tasks like using a nail gun."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown operating machinery, handling materials, and performing tasks not specific to a single trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video includes a large conveyor system, a truck, a nail gun, and other tools used in industrial settings."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown near moving machinery, with one appearing to be struck by a falling object, and another near electrical equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery, falling objects, and electrical equipment indicates a high-energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown in close proximity to moving machinery and falling objects, indicating a high-risk situation."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "machine_guarding"
+      ],
+      "evidence": "Warning signs and machine guards are visible in the scenes, indicating some safety controls are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are shown wearing hard hats, vests, safety glasses, gloves, and boots in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visibly missing from workers in the scenes where they are performing tasks that require it."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in unsafe positions near machinery and falling objects, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | standing under falling object | risk of being struck",
+        "Worker | operating machinery without guard | risk of caught in between"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video is an animated simulation of industrial construction work, showing multiple workers in both indoor and outdoor settings, engaging in tasks with heavy machinery and power tools, with some unsafe behaviors and adequate PPE use.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

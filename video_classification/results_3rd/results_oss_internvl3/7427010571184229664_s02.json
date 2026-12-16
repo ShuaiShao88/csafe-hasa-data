@@ -1,0 +1,110 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 657,
+    "total_tokens": 4410
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows animated characters and machinery in a stylized environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One animated worker is visible interacting with machinery."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The perspective is third-person, showing the worker and environment."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a warehouse or industrial building."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial warehouse with large machinery."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not discernible from the clip."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating a forklift."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A forklift is visible in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is at risk of being struck by the large rolls being moved by the forklift."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for serious injury from being struck by heavy machinery is high."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is close to the forklift and large rolls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible on the animated worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is near heavy machinery without any visible PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is in close proximity to moving heavy machinery without PPE.",
+      "behavior_acts": [
+        "worker | standing close to moving forklift | risk of being struck by object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated worker operates a forklift in an industrial setting, showing unsafe behavior due to lack of PPE and close proximity to heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

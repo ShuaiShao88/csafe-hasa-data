@@ -1,0 +1,108 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 6220,
+    "completion_tokens": 738,
+    "thoughts_tokens": null,
+    "total_tokens": 6958
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety simulation depicting a construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker character is visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person perspective looking at the worker and scaffolding."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on a concrete slab next to a building structure under daylight."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The concrete structure and extensive scaffolding setup suggest a commercial or multi-story building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building shell is being constructed with masonry materials and scaffolding present."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is handling materials near pallets of bricks and blocks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Scaffolding structures are set up across the work area."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "Loose pipes and materials are lying directly on the walking path on the ground."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard shown is tripping over low-lying pipes on the ground level."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is walking directly toward and over the loose pipes on the ground."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible safety signs, barriers, or organized housekeeping controls for the trip hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The animated character is wearing a yellow hard hat and dark boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific PPE-missing rules are triggered for the observed trip hazard."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is walking while carrying a load without paying attention to the trip hazards on the ground.",
+      "behavior_acts": [
+        "Worker | Walking over loose pipes on the ground while carrying a ladder | Creates a severe trip hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training clip showing a worker carrying a ladder and walking through an untidy work area with loose pipes on the ground, illustrating a trip hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 10772,
+    "completion_tokens": 2158,
+    "total_tokens": 12930
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a construction site with workers performing tasks, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any given time in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker and surroundings, not from the worker's point of view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The video takes place inside a building with wooden framing, indicating an indoor work environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure appears to be a single-family home with wooden framing, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building has wooden framing and exposed structural elements, indicating core_shell_work phase."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "A worker is installing ductwork, which is part of the HVAC trade."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A ladder (access equipment) is used, and power tools are visible on the ground."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "A worker is standing on a ladder, which poses a fall risk from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is on a ladder, which is a high-energy hazard as a fall could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the ladder, inside the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "A worker on a ladder is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "A worker is on a ladder (falls_from_height hazard) and is not wearing a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is performing a task on a ladder without proper fall protection.",
+      "behavior_acts": [
+        "WORKER | STANDING ON LADDER WITHOUT FALL ARREST HARNESS | UNSAFE BECAUSE FALLS FROM HEIGHT HAZARD"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site with workers performing tasks, including installing ductwork on a ladder without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

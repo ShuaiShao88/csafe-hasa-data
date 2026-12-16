@@ -1,0 +1,108 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 7380,
+    "completion_tokens": 623,
+    "total_tokens": 8003
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The worker is performing construction tasks outdoors."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is outdoors with visible trees and dirt ground."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be for a residential structure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is assembling wooden structures, likely part of the foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using tools to assemble wooden beams."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power drill."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on an elevated structure without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is at risk of falling from height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the elevated structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or harnesses."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE like hard hats or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker lacks necessary PPE for the task and environment."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing required PPE and is at risk of falling.",
+      "behavior_acts": [
+        "Worker | working on elevated structure | no fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A shirtless worker uses a power drill on an elevated wooden structure without PPE, posing a fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

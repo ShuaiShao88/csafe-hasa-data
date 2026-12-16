@@ -1,0 +1,111 @@
+{
+  "video_id": "7640189981692087565",
+  "folder": "061_7640189981692087565.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 14254,
+    "completion_tokens": 800,
+    "total_tokens": 15054
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a real, uncontrolled collapse of construction equipment at an active site with bystanders and passing cars, indicating authentic footage."
+    },
+    "worker_count": {
+      "label": "unclear",
+      "evidence": "Workers are partially visible on the scaffold and in the background, but their exact number cannot be determined due to occlusion and distance."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the scene from a third-person perspective, not from a worker's point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors on a city street adjacent to a building under construction."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building is a multi-story structure with large windows and modern cladding, typical of commercial or mixed-use development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building has its exterior envelope and windows installed, indicating it is in the core and shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "An equipment operator is implied by the presence of the boom lift, and other trades are likely present on the scaffold and in the background."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large boom lift (access equipment) is visible, and it is attached to or interacting with heavy structural components (heavy machinery)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The scaffold collapses and falls to the ground, posing a struck-by hazard; workers are at height, and heavy machinery is present."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling scaffold and boom lift represent a high-energy hazard capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the scaffold as it collapses, placing them in the direct path of the falling structure."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "A chain-link fence and concrete barriers separate the public from the site, and guardrails are visible on the scaffold structure."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Workers are too distant and occluded to confirm if any PPE is being worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "It is impossible to determine if any required PPE is missing due to poor visibility of the workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The collapse suggests a failure in safe work practices or equipment setup, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Workers | Operating or working on scaffold attached to boom lift | Unsafe setup or operation leading to collapse"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A boom lift and scaffold assembly collapses at a commercial construction site, posing high-energy hazards to nearby workers and the public, with visible engineering controls but unclear worker PPE and behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

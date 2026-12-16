@@ -1,0 +1,109 @@
+{
+  "video_id": "7500115813140073750",
+  "folder": "171_7500115813140073750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 756,
+    "total_tokens": 8102
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The truck is positioned impossibly close to a cliff edge with no guardrails, and workers are standing nearby without apparent concern, suggesting a staged or dramatized scene."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four to five workers are visible standing near the truck throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the entire scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, on a rocky cliffside with open sky and dust in the air."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting appears to be a large-scale earthwork or dam/construction site, typical of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The truck is dumping material into a deep excavation or canyon, consistent with site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker appears to be operating or directing the truck, while others are observing or assisting nearby."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large cement mixer truck is the primary equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near a heavy truck on the edge of a steep drop, exposing them to fall and machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a vehicle falling from height or crushing workers constitutes high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within arm’s reach of the truck and the cliff edge, placing them in the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision is present to mitigate the hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "All visible workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for proximity to machinery and outdoor work; no rule triggers for missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing dangerously close to a heavy vehicle on a cliff edge without protective controls.",
+      "behavior_acts": [
+        "Workers | Standing near edge of cliff with heavy machinery | No guardrails or fall protection; high risk of being struck or falling"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A staged demonstration showing workers and a cement mixer truck dangerously close to a cliff edge, exposing them to falls and machinery hazards with no safety controls in place, despite wearing basic PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

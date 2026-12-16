@@ -1,0 +1,117 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "prompt_tokens": 16071,
+    "completion_tokens": 2244,
+    "total_tokens": 18315
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Ground workers | stand close to the mobile crane and suspended/hoisted equipment | exposed to struck-by and machinery swing/crush zones",
+        "Factory worker | works immediately beside/reaches into large moving machinery and then collapses near it | caught-in-between/entanglement exposure",
+        "Unhelmeted worker | works in an active industrial work area wearing inadequate footwear | missing required head and foot protection"
+      ],
+      "evidence": "Animated workers are shown near a crane and suspended equipment, and one worker is shown close to industrial machinery before ending up on the floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person perspective looking at animated workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some physical safety signs and railings are visible, but no clear exclusion zone is shown around the crane or machinery.",
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A large yellow mobile crane/boom and industrial machinery are visible, with some elevated platform/railing elements.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near a crane/hoisted equipment and industrial machinery where a caught-in incident is depicted.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile crane, suspended load, and large industrial machinery could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip appears to be an animated safety scenario showing workers around a building, a mobile crane, and industrial machinery. It depicts unsafe proximity to hoisted equipment and a machinery-related incident in an industrial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The crane appears to be placing or handling equipment at a building, while other portions are not clearly tied to a construction phase.",
+      "labels": [
+        "mep_fit_out",
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers near the crane are not wearing high-visibility vests, and a worker in the machinery area lacks a hard hat and appears to wear inappropriate footwear.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several blue-uniformed workers are visibly wearing red hard hats, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are shown within the reachable area of the crane/hoisted equipment and directly beside large machinery.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting includes a factory-like building, industrial machinery, and crane operations around industrial equipment.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve crane operation, ground assistance/signaling, and industrial equipment work.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, crane, and factory scenes are computer-rendered rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip shows both interior factory-like spaces and outdoor crane work areas.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At several points, two to three animated workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

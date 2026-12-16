@@ -1,0 +1,112 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 65696,
+    "completion_tokens": 877,
+    "thoughts_tokens": null,
+    "total_tokens": 66573
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers measuring, bending, cutting, and installing electrical conduit on an outdoor brick wall."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible collaborating on the conduit installation task."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from a first-person perspective using a head-mounted or chest-mounted camera worn by one of the workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outside next to a brick building and large mechanical equipment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The brick building structure, large commercial generator unit, and electrical panels indicate a commercial or institutional facility."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing electrical conduit piping along the exterior wall."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are bending, cutting, and mounting EMT electrical conduit, which is standard electrical trade work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers use A-frame ladders, a portable band saw, a conduit bender, a level, and a tape measure."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are climbing and standing on step ladders to mount the conduit high on the wall."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working from ladders presents a fall-from-height hazard that could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing directly on the ladders to perform the installation."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls like barriers or fall protection systems are in place for the ladder work."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, high-visibility safety vests, work gloves, and safety boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "A worker is using a portable band saw to cut metal conduit without wearing safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker cuts metal conduit with a power band saw without eye protection, and workers stand on ladders without securing them or using fall protection.",
+      "behavior_acts": [
+        "Worker | Cutting metal conduit with a portable band saw | No safety glasses worn while cutting metal",
+        "Worker | Standing on the upper steps of an A-frame ladder | Increased risk of fall from height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video capturing two electricians installing exterior electrical conduit. They measure, bend, cut, and mount the conduit using hand tools, a portable band saw, and step ladders. While wearing hard hats, vests, and gloves, one worker operates the power saw without eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

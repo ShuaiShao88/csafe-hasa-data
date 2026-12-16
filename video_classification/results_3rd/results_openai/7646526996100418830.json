@@ -1,0 +1,107 @@
+{
+  "video_id": "7646526996100418830",
+  "folder": "125_7646526996100418830.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 2135,
+    "total_tokens": 7134
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Excavator operator | uses bucket to pull or handle exposed utility cables | could damage cables or create struck-by/caught-in hazards",
+        "Ground worker | stands near operating excavator arm and bucket | within potential machinery strike zone"
+      ],
+      "evidence": "The excavator bucket is operating on exposed bundled cables while a high-visibility worker stands nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from inside or immediately beside the excavator cab looking toward the bucket.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No clear guardrails, barriers, shoring, or other immediate controls are visible around the excavation and operating bucket.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator boom and bucket are actively positioned over the sandy excavation.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is near an operating excavator bucket handling exposed cables in an excavation area.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The active excavator and bucket represent mobile machinery capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows outdoor excavation or utility work with an excavator bucket near a concrete pipe structure and a bundle of exposed colored cables. A high-visibility worker stands near the excavator while the bucket appears to pull or manipulate the cables in sandy soil.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene shows earthwork and exposed utility/concrete pipe work in an excavation.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker wears high-visibility clothing, and no deterministic missing-PPE rule is clearly triggered from the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible worker is clearly wearing a high-visibility vest or shirt.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The ground worker appears close to the excavator arm and bucket while it is operating.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work involves outdoor excavation, utilities, and drainage-type infrastructure rather than building interior work.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The main visible task is excavator operation with a ground worker or spotter nearby.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show unpolished jobsite footage of active excavation work.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation, equipment, and worker are outside under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one ground worker is visibly present at the same time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

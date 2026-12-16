@@ -1,0 +1,110 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 28792,
+    "completion_tokens": 833,
+    "thoughts_tokens": null,
+    "total_tokens": 29625
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The video is a low-resolution archival safety training clip demonstrating trench hazards."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: one inside the trench and one standing near the edge at the top."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint looking down into the excavation."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is performed outdoors in a deep, narrow, un-shored earthen trench."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The deep excavation and heavy rigging indicate utility or infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The workers are performing deep excavation and trenching operations."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker inside the trench is guiding a trench box or shield being lowered by a crane."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane hook and rigging lines are visible lowering a trench shield into the excavation."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is inside an un-shored trench next to a heavy trench shield being lowered by a crane, creating a crushing hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended heavy load of the trench shield and the unstable, un-shored trench walls represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly inside the trench next to the suspended shield and unstable earth walls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No trench shoring, sloping, or edge barriers are present to protect the worker or the trench edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker inside the trench is wearing a white hard hat and a high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest, and no specific rules for missing safety glasses, gloves, or fall harnesses are triggered by the visible tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing directly beneath and beside a heavy suspended load inside an unprotected trench.",
+      "behavior_acts": [
+        "Worker inside trench | Standing directly next to a suspended trench shield being lowered | Risk of being crushed if the load swings or falls"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An archival safety training video showing a worker inside a deep, un-shored excavation guiding a heavy steel trench shield as it is lowered by a crane, demonstrating severe caught-in-between and crushing hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

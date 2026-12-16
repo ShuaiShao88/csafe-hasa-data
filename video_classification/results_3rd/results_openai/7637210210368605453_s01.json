@@ -1,0 +1,109 @@
+{
+  "video_id": "7637210210368605453_s01",
+  "folder": "111_7637210210368605453_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 1122,
+    "total_tokens": 5775
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Crew and bystanders | stand within the drop zone of a suspended statue | exposed to falling load",
+        "Crane/rigging crew | hoist a large statue near an unprotected crowd | inadequate exclusion zone creates struck-by risk"
+      ],
+      "evidence": "People are standing close to the suspended statue as it drops and shatters near them.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a handheld third-person viewpoint looking toward the crane and statue.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear barriers, fencing, or exclusion-zone controls are visible around the crane lift area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A mobile crane is lifting the statue, and a ladder is leaning against the pedestal.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "A large suspended statue falls from the crane near people on the ground.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended statue and crane operation could realistically kill or seriously injure someone if the load falls.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor crane operation is lifting a large statue or monument onto a pedestal while a crowd and workers stand nearby. The rigging or load fails, and the statue falls to the ground and breaks, producing dust close to people in the work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is placement or installation of a monument/statue onto a pedestal.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible people in the active crane work area appear to lack hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, hi-vis vests, harnesses, gloves, or eye protection are clearly worn by visible people.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "People are within the area reached by the falling statue and near the crane operation.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be an outdoor public monument installation rather than a building interior or residence.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task involves operating a crane and ground support for lifting and placing a heavy statue.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an unpolished real outdoor crane lift with a load failure and surrounding people.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The crane, statue pedestal, vehicles, trees, and crowd are all outdoors.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six people are visible around the crane lift area and crowd at the same time.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

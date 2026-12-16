@@ -1,0 +1,108 @@
+{
+  "video_id": "7588726722523139342",
+  "folder": "038_7588726722523139342.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 71120,
+    "completion_tokens": 887,
+    "thoughts_tokens": null,
+    "total_tokens": 72007
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video captures an actual residential construction crew raising a heavy wood-framed wall section on-site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "A crew of approximately five workers is visible lifting the wall frame together."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the entire crew and the structure from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors on an open residential framing deck under a clear blue sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, layout, and surrounding neighborhood indicate a residential home construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are raising the structural wood wall framing of the building shell."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The crew is performing structural wood framing, which is standard carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, access equipment, power tools, or hand tools are actively used or visible during the lift."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are standing near an unprotected edge on an elevated deck, and they are lifting a heavy wall frame that could fall back on them."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy wood wall frame being lifted manually has high potential energy and could cause severe injury or death if it collapses back onto the workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly underneath and holding the heavy wall frame as they lift it, placing them directly in the path of danger."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, bracing, mechanical lifting aids, or barriers in place to secure the wall or protect the workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "None of the visible workers are wearing any personal protective equipment such as hard hats, safety glasses, or high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falling objects (the heavy wall frame) without hard hats, and are working near an unprotected elevated edge without fall arrest systems."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The crew is manually lifting an extremely heavy wall section near an unprotected edge without mechanical assistance, bracing, or personal protective equipment.",
+      "behavior_acts": [
+        "Crew | Manually lifting a heavy wall frame near an unprotected edge | Unsafe because the wall could fall back on them, and they risk falling off the elevated deck"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A residential carpentry crew attempts to manually lift a large, heavy wood wall frame on an elevated deck. The workers are in close proximity to the heavy load without any mechanical lifting aids, temporary bracing, fall protection, or basic PPE like hard hats, presenting severe struck-by and fall hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

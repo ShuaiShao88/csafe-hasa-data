@@ -1,0 +1,110 @@
+{
+  "video_id": "7597758353611230478",
+  "folder": "165_7597758353611230478.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 38516,
+    "completion_tokens": 2426,
+    "total_tokens": 40942
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers performing asphalt paving tasks in various outdoor construction settings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum 4-5 workers visible at the same time in scenes with multiple workers (e.g., wheelbarrow operation)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing workers and their actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place outside with open skies and outdoor construction sites."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Workers are paving roads and pavements, typical of heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers applying asphalt to roads and pavements, part of the finishes phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing labor-intensive asphalt paving tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Workers use hand tools (shovels, trowels) and heavy machinery (asphalt paver) is visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers handle hot asphalt (measured at 286.5°F) emitting steam, posing burn risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Hot asphalt (286.5°F) is a high-energy hazard capable of causing severe burns."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling and working with the hot asphalt, the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers, signage) are apparent in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers are wearing gloves while handling hot asphalt."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers lack hard hats, high-visibility vests, safety glasses, and fall arrest harnesses while exposed to hot asphalt and machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handle hot asphalt without required PPE (hard hats, vests, safety glasses).",
+      "behavior_acts": [
+        "WORKERS | HANDLING HOT ASPHALT | WITHOUT HARD HATS, VESTS, OR SAFETY GLASSES"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers performing asphalt paving tasks outdoors, with some not wearing proper PPE while handling hot materials.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

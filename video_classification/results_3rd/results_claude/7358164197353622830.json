@@ -1,0 +1,122 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "input_tokens": 49117,
+    "output_tokens": 1312,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Clearly 3D-rendered characters with an X-ray skeletal effect showing injury."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers appear, including two on the ladder scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of the animated workers throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes span an outdoor yard, an industrial interior with ladders, and a warehouse."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Cable reels, industrial plant piping, and loading operations depicted."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "Cable spooling, ladder climbing in a plant, and material loading tasks shown."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Worker handles cable on reels; others load bags and climb ladders."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Fixed ladders, cable reel machine, conveyor and truck appear."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is crushed by rotating cable reel; others fall from ladders and platforms."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Rotating machinery crush and falls from height depicted with fatal outcomes."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on/inside the machinery and elevated edges."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A second worker supervises the ladder climb; no guardrails elsewhere."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Ladder and warehouse workers wear hard hats and red harnesses; reel worker wears gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Reel worker wears sandals and no hard hat; the fallen platform worker had no anchored harness protecting the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker climbs on rotating cable reel and works at height without proper protection."
+    },
+    "behavior_acts": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple unsafe acts leading to depicted injuries.",
+      "behavior_acts": [
+        "Reel worker | climbs onto rotating cable reel wearing sandals | caught and crushed by machinery",
+        "Platform worker | works at unguarded edge without secured harness | falls from height",
+        "Worker | stands on stacked bags near conveyor at height | fall risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety-education video depicting industrial accidents: a worker crushed by a rotating cable reel and workers falling from ladders/platforms, illustrating fatal hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

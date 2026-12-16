@@ -1,0 +1,111 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4706,
+    "completion_tokens": 691,
+    "total_tokens": 5397
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show a genuine construction or renovation activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the bathroom."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers and the bathroom from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a bathroom."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work environment appears to be a residential bathroom."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "The workers are renovating or demolishing a wall in the bathroom."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac",
+        "laborer_helper"
+      ],
+      "evidence": "The workers seem to be involved in plumbing or HVAC work, and one appears to be assisting."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The workers are using various tools, including what appears to be a drill and other hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are at risk of being struck by falling objects or debris, and they are handling materials manually."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard energy appears to be relatively low, but still present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the source of the hazard (the wall being demolished)."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There is a red bucket and tools are organized on a ladder and counter."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "One worker is wearing a hard hat and both appear to be wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers do not appear to be wearing high-visibility vests or safety glasses/goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers' behavior appears to be somewhat unsafe due to lack of proper PPE.",
+      "behavior_acts": [
+        "Worker 1 | Handling materials without proper eye protection | Potential for eye injury",
+        "Worker 2 | Not wearing high-visibility vest near potential hazards | Increased risk of being struck"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers are renovating a bathroom, demolishing a wall without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

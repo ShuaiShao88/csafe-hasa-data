@@ -1,0 +1,115 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 8986,
+    "completion_tokens": 866,
+    "total_tokens": 9852
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows unpolished, candid construction activity with workers performing tasks in an unfinished structure, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two distinct workers are visible at different times: one on a ladder working on ductwork and another walking up stairs."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint, capturing the workers and environment from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a wood-framed building under construction with no exposure to outdoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale, wood framing, and interior layout are typical of a single-family home under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The structure has framing and roof sheathing (core shell), and workers are installing ductwork and running wires (MEP fit-out)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac",
+        "carpenter"
+      ],
+      "evidence": "One worker installs ductwork (plumber_hvac), another runs wires (electrician), and a third is seen near stairs (carpenter)."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "An orange ladder (access equipment) is used; a cordless drill (power tool) and tool belt (hand tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "A worker is elevated on a ladder near the ceiling (falls_from_height), and electrical wires are exposed on the floor (exposure_to_electricity)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker on the ladder is at a height that could cause serious injury if they fell, qualifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker on the ladder is directly beneath the ceiling structure and within the fall zone, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or machine guarding are present to mitigate the identified hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing gloves and work boots; no hard hats or vests are clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in an active construction area without hard hats; no hi-vis vest is worn despite proximity to potential hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing tasks at height and near exposed wiring without required PPE or fall protection.",
+      "behavior_acts": [
+        "Worker on ladder | Working at height without fall arrest or guardrail | High risk of fall injury",
+        "Worker near exposed wires | No safety glasses or gloves visible while handling electrical components | Risk of electric shock or eye injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A residential construction site during core shell and MEP fit-out phases, with multiple workers performing tasks at height and near exposed wiring without adequate PPE or fall protection, indicating unsafe behavior and high hazard exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

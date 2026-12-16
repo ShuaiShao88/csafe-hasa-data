@@ -1,0 +1,115 @@
+{
+  "video_id": "7138145171417369861",
+  "folder": "174_7138145171417369861.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 15736,
+    "completion_tokens": 744,
+    "total_tokens": 16480
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is performing a real task with actual equipment in a warehouse setting, not staged or animated."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and captures the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The worker moves between an indoor warehouse and an outdoor loading dock area."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a large warehouse with industrial shelving and equipment, typical of an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is cutting concrete at a threshold, likely for utility access or flooring finish, consistent with fit-out or finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general concrete cutting, a task typically done by laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power concrete saw and handles hoses/cables, which are considered hand tools in this context."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object"
+      ],
+      "evidence": "Dust from cutting concrete creates harmful exposure; the spinning blade poses a struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete saw’s spinning blade and dust generation represent high-energy hazards capable of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly operating the saw, placing them within the zone of potential injury from the blade and dust."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "machine_guarding"
+      ],
+      "evidence": "Red barrier tape is visible (signage), and the saw has a partial blade guard (machine guarding)."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a hard hat, hi-vis vest, safety glasses, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the task and exposure is worn; no missing items per deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker uses proper PPE and equipment correctly without unsafe acts.",
+      "behavior_acts": [
+        "Worker | operates concrete saw with PPE | safe procedure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in an industrial warehouse safely cuts concrete at a threshold using a power saw with full PPE and controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 5723,
+    "completion_tokens": 574,
+    "total_tokens": 6297
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show a real work scenario with a worker on a roof."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's perspective, showing the worker from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done outdoors on a roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work appears to be on a residential roof."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is removing roof tiles, indicating a renovation or demolition phase."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is performing tasks related to roofing."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a hand tool to remove roof tiles."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a roof without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is at risk of falling from a height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the roof, close to the edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls or equipment are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, or fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is on the roof without proper safety equipment.",
+      "behavior_acts": [
+        "Worker | working at height | no fall protection"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is removing roof tiles on a residential roof without proper safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

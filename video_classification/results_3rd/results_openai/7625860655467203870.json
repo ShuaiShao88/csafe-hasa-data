@@ -1,0 +1,109 @@
+{
+  "video_id": "7625860655467203870",
+  "folder": "033_7625860655467203870.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 44,
+  "caption": null,
+  "duration": 44,
+  "usage": {
+    "prompt_tokens": 11400,
+    "completion_tokens": 2709,
+    "total_tokens": 14109
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker outside vehicle | removed hard hat in an active work area | head protection absent around construction equipment"
+      ],
+      "evidence": "A worker in a hi-vis vest is shown taking off his hard hat while standing at a worksite vehicle/jobsite area.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most shots are handheld point-of-view from the worker, including walking around the site and operating equipment from the cab.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Cones/tape barriers and guardrailed stairs/platforms are visible on the outdoor jobsite.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A telehandler/forklift-style machine and other large rental equipment are shown being used around the site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are around and operating mobile lifting equipment with elevated forks and loads.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile telehandler and elevated load/fork attachment could cause severe injury if contact or load failure occurred.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a worker moving through a construction jobsite, reviewing plans, staging materials, and operating or working around a telehandler/forklift. It also includes brief non-work travel/food shots, then returns to the jobsite where a worker wearing a vest removes a hard hat near a vehicle.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Electrical-looking conduits, cable reels, plans, and material staging suggest fit-out/MEP installation work.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker removes his hard hat while still in an active worksite area.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A worker is clearly seen wearing a hard hat, hi-vis vest, safety glasses, and work boots in the clip.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The camera/operator and workers are within the operating zone of the telehandler and its raised fork attachment/load.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a commercial outdoor jobsite with rental equipment, material staging, and parking/utility infrastructure.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The clearest work activity shown is operating a telehandler/forklift to move or position materials.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be casual real jobsite video rather than an animation, ad, or staged training scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip includes an indoor/desk plan-review scene and multiple outdoor jobsite scenes.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one clearly identifiable worker is visible at the same time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

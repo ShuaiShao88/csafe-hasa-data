@@ -1,0 +1,110 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 671,
+    "total_tokens": 13513
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is in an outdoor environment with trees and a blue sky visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The worker is handling large metal coils, suggesting an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is unloading metal coils, which could be part of site preparation or demolition/renovation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing tasks that are typical of a laborer or helper."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a red tool with a long handle, which appears to be a hand tool."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is handling large metal coils, which could pose a risk of being struck by an object."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The metal coils do not appear to have high energy sources associated with them."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the metal coils."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing gloves and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat or proper footwear (wearing blue flip-flops)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is wearing inappropriate footwear (blue flip-flops) and is not wearing a hard hat.",
+      "behavior_acts": [
+        "Worker | walking | unsafe footwear"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker in an outdoor industrial setting is unloading large metal coils from a truck using a hand tool.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

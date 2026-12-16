@@ -1,0 +1,115 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 84032,
+    "completion_tokens": 661,
+    "total_tokens": 84693
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The scene is set outdoors with trees and a blue sky visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The worker is handling large metal coils, suggesting an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The animation does not provide clear context for a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating a truck and handling materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a tool to handle large metal coils and operating a truck."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is close to the metal coils and using a tool to handle them."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard appears to be related to the physical handling of materials rather than high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the metal coils and the truck."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are signs and supervision visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing personal protective equipment including a hard hat, vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing the required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols.",
+      "behavior_acts": [
+        "Worker | handling material | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The animation depicts a worker safely handling large metal coils on a truck in an industrial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

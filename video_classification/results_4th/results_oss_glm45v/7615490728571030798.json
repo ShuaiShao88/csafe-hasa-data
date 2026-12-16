@@ -1,0 +1,109 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 1779,
+    "total_tokens": 9083
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction workers performing tasks in an outdoor work environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four workers visible in the frames: one in the trench, one bending over, one with a shovel, and one in an orange vest."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera shows the operator's feet and controls, indicating a first-person perspective from inside a vehicle."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with natural light and open space."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Trench work and heavy machinery suggest civil infrastructure construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are excavating a trench, which is part of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are using shovels to dig, typical of laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is visible (from the camera perspective) and workers are using shovels."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is in a trench near heavy machinery (excavator)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery and deep trench pose high energy risks that could kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the zone where the excavator's energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers around the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are wearing hard hats, high-visibility vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE (hard hats, vests, boots) with no rules triggering missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is in an unprotected trench near heavy machinery, which is unsafe.",
+      "behavior_acts": [
+        "Worker in trench | working near heavy machinery without shoring | risk of trench collapse or being struck by machinery"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers digging a trench near heavy machinery, with some wearing PPE but the trench is unprotected.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

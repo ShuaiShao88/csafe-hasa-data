@@ -1,0 +1,130 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 23012,
+    "completion_tokens": 821,
+    "total_tokens": 23833
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a series of real-world construction and work activities."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible across different scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the body, capturing third-person views."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Scenes show both outdoor and indoor work environments."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction activities appear to be in a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "Various phases of construction are depicted, including demolition, core work, and finishing."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac",
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "Different tradespeople are shown performing tasks like electrical work, plumbing, carpentry, and laboring."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows the use of heavy machinery, access equipment, power tools, and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Hazards such as falls from height, being struck by objects, electrical exposure, and manual handling risks are present."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The sources of high energy, such as electrical and mechanical hazards, are visible."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown in close proximity to hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "machine_guarding"
+      ],
+      "evidence": "Various controls like signage, supervision, guardrails, barriers, and machine guarding are observed."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing PPE such as hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers lack necessary PPE like vests, safety glasses, gloves, and appropriate footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Unsafe acts such as working at heights without proper protection and handling materials improperly are observed.",
+      "behavior_acts": [
+        "Worker | climbing ladder without proper fall protection | risk of fall",
+        "Worker | handling heavy pipe without gloves | risk of injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video depicts a series of construction activities with various hazards and safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

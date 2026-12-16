@@ -1,0 +1,117 @@
+{
+  "video_id": "7643179468781112609",
+  "folder": "039_7643179468781112609.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 13859,
+    "completion_tokens": 734,
+    "total_tokens": 14593
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a realistic construction site with a large dam, crane, and excavator."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is outdoors, and the dam is a large, confined structure."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows a large dam, which is a type of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows the demolition or renovation of a dam, with a large crane and excavator."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "The video shows an excavator being operated, but no specific trade is clearly visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows a large crane, excavator, and possibly other power tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The video shows a large excavator being lifted, which poses a risk of falling or being struck."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows a large crane and excavator, which are high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator is being lifted close to the workers or the edge of the dam."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The video shows guardrails and possibly signage, but no clear supervision."
+    },
+    "ppe_present": {
+      "labels": [],
+      "evidence": "No PPE is visible on the workers, but there are no workers visible either."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "No workers are visible, so PPE cannot be assessed."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "There are no workers visible, so behavior cannot be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a large dam with a crane and excavator, with no workers visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

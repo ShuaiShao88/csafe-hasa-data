@@ -1,0 +1,108 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 21620,
+    "completion_tokens": 799,
+    "thoughts_tokens": null,
+    "total_tokens": 22419
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety demonstration showing cartoon characters on a construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The demonstration shows one worker in the first scenario and two workers carrying a ladder in the second scenario."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person side-profile view of the construction scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on a concrete slab next to scaffolding and building structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The concrete structure and heavy scaffolding setup are typical of commercial or multi-story building construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building's concrete shell is erected, and scaffolding is set up for exterior masonry or finishing work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing general material handling tasks, specifically carrying a ladder."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Scaffolding structures and a portable ladder are visible in the work area."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object"
+      ],
+      "evidence": "A worker trips over a horizontal scaffolding pipe on the ground, and carrying a ladder horizontally creates a struck-by hazard for others."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is tripping on a pipe on the ground, which represents low-energy impact."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker walks directly into and trips over the pipe lying on the ground."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A safety warning sign is posted on the scaffolding structure."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The animated workers are wearing yellow hard hats and brown work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific PPE missing rules are triggered for the tripping hazard shown."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker carries a long ladder horizontally by himself, blocking his lower field of vision and tripping over a pipe.",
+      "behavior_acts": [
+        "Worker | Carrying a ladder horizontally alone | Blocks lower vision, leading to tripping over ground obstructions"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety video demonstrating the hazard of carrying a ladder horizontally alone, which blocks the worker's view of ground obstructions and causes a trip-and-fall accident, followed by a demonstration of the correct two-person carry method.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

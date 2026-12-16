@@ -1,0 +1,109 @@
+{
+  "video_id": "7610230055926549790",
+  "folder": "006_7610230055926549790.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 42562,
+    "completion_tokens": 1230,
+    "total_tokens": 43792
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction workers performing tasks on steel structures at height"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show 2-5 workers visible at the same time"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most scenes use third-person perspective showing workers and their actions from external viewpoints"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place at outdoor construction sites with no indoor or confined spaces visible"
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large steel structural components and industrial construction methods are visible throughout"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing steel beams and columns, which is core structural construction work"
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are performing steel erection and connection tasks typical of ironworkers"
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Various hand tools and power tools are visible being used by workers on steel structures"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Multiple workers are shown working at height on steel beams and structures without adequate fall protection"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height shown in the video could realistically cause serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly on steel structures at height, within the fall zone"
+    },
+    "controls": {
+      "labels": [],
+      "evidence": "Some workers are wearing fall arrest harnesses, but protection appears inadequate in several scenes"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are consistently wearing hard hats, high-visibility vests, gloves, and some have fall arrest harnesses"
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Several workers are working at height without adequate fall arrest harnesses or guardrails"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing tasks at height with inadequate fall protection in multiple scenes",
+      "behavior_acts": [
+        "Worker | Working at height on steel beam | Without adequate fall protection",
+        "Worker | Climbing steel column | Without fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers performing steel erection tasks at height with varying levels of fall protection, showing both safe and unsafe practices",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

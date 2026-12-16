@@ -1,0 +1,109 @@
+{
+  "video_id": "7329326998512471342",
+  "folder": "141_7329326998512471342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 9436,
+    "completion_tokens": 742,
+    "total_tokens": 10178
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "promotional_ad",
+      "evidence": "Woman in business attire speaking into microphone inside a framed structure, suggesting a staged event or ribbon-cutting, not active construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible throughout the clip, and she is not performing construction tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to capture the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The structure is open-framed with visible exterior trees and sky, indicating both indoor framing and outdoor exposure."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood-framed structure with typical residential trusses and sheathing, consistent with single-family home construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is framed with trusses and sheathing installed, indicating core shell phase, not foundation or finishes."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The person is not performing any trade-specific construction work; she is speaking into a microphone."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "none"
+      ],
+      "evidence": "A green A-frame ladder is visible, qualifying as access equipment; no other tools or machinery are in use."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The person is standing on an elevated, unguarded floor with no fall protection, exposing her to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from height >4ft is a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The person is standing directly on the edge of an unguarded elevated floor, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, supervision, or other controls are visible to mitigate the fall hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The person is not wearing any visible PPE (hard hat, vest, harness, etc.)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker is in an active construction area with fall exposure and no hard hat or fall arrest harness, triggering both rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The person is standing on an unguarded elevated surface without fall protection or hard hat.",
+      "behavior_acts": [
+        "Woman | Standing on unguarded elevated floor | No fall protection or hard hat"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A woman in business attire speaks into a microphone inside an unfinished residential frame, standing on an unguarded elevated floor without PPE, indicating a staged promotional event with clear fall hazards and unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

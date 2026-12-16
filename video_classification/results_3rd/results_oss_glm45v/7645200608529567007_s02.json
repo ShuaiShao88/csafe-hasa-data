@@ -1,0 +1,107 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 2677,
+    "total_tokens": 8825
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker performing construction tasks with a miter saw in an outdoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible in the wider shots (one operating the saw, another in the background)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most frames use third-person perspective to show the worker and equipment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Concrete ground, chain-link fence, and vehicles are visible in the background."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No clear indicators of residential, commercial, industrial, or heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase (e.g., framing, finishing) is identifiable from the frames."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is using a miter saw to cut wood, a core task for carpenters."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A miter saw (a power tool) is the primary equipment used by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Worker is exposed to the rotating blade of the miter saw, a high-risk hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The miter saw blade can cause severe injury or death, classifying it as high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned directly next to the saw blade, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present near the saw."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing red and black gloves while handling the saw and wood."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is not wearing a hard hat (required in active work areas) and safety glasses (required for saw operation)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker operates a miter saw without required PPE (hard hat, safety glasses).",
+      "behavior_acts": [
+        "WORKER | USING MITER SAW WITHOUT SAFETY GLASSES OR HARD HAT | LACK OF EYE AND HEAD PROTECTION"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker uses a miter saw outdoors without safety glasses or a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

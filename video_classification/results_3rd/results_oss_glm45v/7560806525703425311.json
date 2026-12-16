@@ -1,0 +1,110 @@
+{
+  "video_id": "7560806525703425311",
+  "folder": "160_7560806525703425311.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 1735,
+    "total_tokens": 10375
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, equipment, and a trench collapse event."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in the frames throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site in a residential neighborhood."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Residential houses visible in the background, indicating a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers building foundation forms in a deep trench, typical of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing general foundation tasks (handling forms, working in trench)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Excavator (heavy machinery) and wooden forms/tools (hand tools) used by workers."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers in an unprotected trench (falls from height) and near an operating excavator (proximity to machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Trench collapse can cause serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench near the excavator and unstable trench wall."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No shoring, guardrails, or other engineering controls visible in the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers in a trench without fall arrest harnesses, required for falls from height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers working in an unprotected trench without fall protection.",
+      "behavior_acts": [
+        "Workers | working in an unprotected trench without shoring or fall protection | exposing themselves to trench collapse"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers in a residential trench without shoring, leading to a collapse.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

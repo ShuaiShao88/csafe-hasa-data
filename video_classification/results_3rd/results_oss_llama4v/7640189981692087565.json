@@ -1,0 +1,119 @@
+{
+  "video_id": "7640189981692087565",
+  "folder": "061_7640189981692087565.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 27080,
+    "completion_tokens": 692,
+    "total_tokens": 27772
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a collapsing scaffolding."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, capturing the entire scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The construction site is outdoors, but some parts are unclear due to blurring."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a residential building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "unclear"
+      ],
+      "evidence": "The building is under construction, but the exact phase is unclear."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "unclear"
+      ],
+      "evidence": "The video does not clearly show a specific trade being performed."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "unclear"
+      ],
+      "evidence": "A scaffolding and a boom lift are visible, but their usage is unclear."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The scaffolding collapse poses a risk of falls from height and being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsing scaffolding has high energy potential to cause severe injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The scaffolding collapse occurs in close proximity to the street and sidewalk."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "unclear"
+      ],
+      "evidence": "A fence and barriers are present, but their effectiveness is unclear."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible in the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are not visible, but the site appears to lack proper PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The scaffolding collapse indicates unsafe behavior or conditions.",
+      "behavior_acts": [
+        "No workers are visible performing acts."
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A scaffolding collapses at a residential construction site, posing risks of falls from height and being struck by objects.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

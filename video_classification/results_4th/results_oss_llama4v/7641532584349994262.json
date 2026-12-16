@@ -1,0 +1,114 @@
+{
+  "video_id": "7641532584349994262",
+  "folder": "012_7641532584349994262.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 41318,
+    "completion_tokens": 779,
+    "total_tokens": 42097
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a staged demonstration of a construction site with a ladder and scaffolding."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is positioned in a way that suggests it is being held by a person, likely a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video shows a construction site outdoors with a confined area near the ladder."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows a large building with scaffolding, suggesting a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows a building with scaffolding and a ladder, suggesting a site preparation or demolition phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The video shows a person handling a ladder and a large object, suggesting a laborer or equipment operator trade."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The video shows a ladder and a person handling a large object, suggesting access equipment and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The video shows a ladder and scaffolding, suggesting a fall hazard, and a large object being handled, suggesting proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows a large object being handled, suggesting high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The person in the video is handling the large object, suggesting close proximity to the source of the hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "The video shows a sign on the large object, suggesting signage warnings, and a person handling the object, suggesting supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The person in the video is wearing gloves and boots, and a hard hat is not visible but possible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The person in the video is not wearing a hard hat, suggesting it is missing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The person in the video is handling the large object in a way that suggests unsafe behavior.",
+      "behavior_acts": [
+        "WHO | WHAT ACT | WHY UNSAFE: The person is handling the large object without proper safety precautions."
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a staged demonstration of a construction site with a ladder and scaffolding, and a person handling a large object in a way that suggests unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

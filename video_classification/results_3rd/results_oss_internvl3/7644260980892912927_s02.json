@@ -1,0 +1,108 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 45,
+  "caption": null,
+  "duration": 45,
+  "usage": {
+    "prompt_tokens": 14373,
+    "completion_tokens": 538,
+    "total_tokens": 14911
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction work with equipment and workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in the indoor scene."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective with a camera mounted on a hard hat."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Transitions between indoor and outdoor settings."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large equipment and organized work environment suggest commercial setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Focus on electrical and mechanical installations."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Work involves wiring and electrical components."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Wiring and electrical equipment visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handling electrical components."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy exposure."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is close to electrical components."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols.",
+      "behavior_acts": [
+        "Worker | Handling electrical components | Wearing appropriate PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Electrical work in a commercial setting with appropriate PPE and safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

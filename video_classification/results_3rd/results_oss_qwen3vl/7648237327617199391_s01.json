@@ -1,0 +1,110 @@
+{
+  "video_id": "7648237327617199391_s01",
+  "folder": "161_7648237327617199391_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 795,
+    "total_tokens": 5280
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Workers are performing a standardized concrete slump test on marked targets, suggesting a controlled demonstration or training exercise rather than active construction."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible across frames, one handling the slump cone and another observing or assisting."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing third-person views of the workers and equipment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity takes place on exposed dirt and concrete ground under natural daylight, with no enclosing structure visible."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No contextual clues (building type, signage, or scale) are visible to determine whether the site is residential, commercial, industrial, or civil."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete testing is typically performed during structural or core-shell phases to verify material quality before placement."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are handling concrete and performing a slump test, which is a task associated with masons or laborers in concrete work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The only equipment visible is the slump cone and tamping rod, which are classified as hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are lifting and manipulating a heavy metal slump cone filled with concrete, posing an ergonomic risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is manual handling; no high-energy sources like electricity, falling objects, or machinery are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the slump cone and concrete, placing them within the zone of potential ergonomic strain."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing gloves and sturdy work boots; one worker is also wearing a high-visibility vest in later frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "One worker is not wearing a hard hat; another worker in the background is not wearing a high-visibility vest despite being near the work area."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are lifting heavy concrete without proper PPE (hard hat, vest) and potentially without ergonomic aids.",
+      "behavior_acts": [
+        "Worker | lifting heavy slump cone without hard hat | exposed to head injury risk",
+        "Worker | handling concrete without high-vis vest | reduced visibility near work area"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers perform a concrete slump test outdoors during core-shell work; ergonomic hazard from manual handling, missing PPE (hard hat, vest), and no engineering controls observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

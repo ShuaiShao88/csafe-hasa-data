@@ -1,0 +1,110 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "input_tokens": 16357,
+    "output_tokens": 1104,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Rendered 3D game-style characters and environment, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One hard-hatted animated figure is the focus throughout most frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view following the character from behind/side."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Mostly outdoor wind-farm field; final frame shows an indoor warehouse."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Fanciful animated wind-turbine and pasture scene without clear construction context."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No identifiable construction phase in this game-like animation."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Character performs no clear construction task."
+    },
+    "equip": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear construction equipment; a pallet jack appears only in the last indoor frame."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Figure atop a giant elevated turbine blade with flying debris in animated scene."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Character walks along a very high suspended structure with debris flying."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker stands directly on the elevated blade with no edge protection."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other controls visible on the high structure."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness",
+        "boots"
+      ],
+      "evidence": "Animated figure wears orange hard hat, hi-vis vest, harness webbing and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Figure appears to wear harness, hard hat and vest so no PPE rule fires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Character walks unrestrained along a high elevated blade edge."
+    },
+    "your_confidence": "2 - Slightly confident",
+    "behavior_acts": [
+      "Animated worker | walking on top of elevated turbine blade with no edge protection | fall from height risk"
+    ],
+    "overall": {
+      "scene_summary": "A cartoonish 3D animation shows a hard-hatted worker on a giant elevated wind-turbine structure amid flying debris, then bizarre bull scenes and a brief warehouse pallet-jack shot; it is a game/simulation, not real construction footage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

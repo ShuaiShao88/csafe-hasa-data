@@ -1,0 +1,112 @@
+{
+  "video_id": "7569733118538632462",
+  "folder": "115_7569733118538632462.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 58,
+  "usage": {
+    "prompt_tokens": 66720,
+    "completion_tokens": 830,
+    "thoughts_tokens": null,
+    "total_tokens": 67550
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an active heavy civil construction site with real workers and machinery."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are at least six workers visible across the site, including the speaker, workers in the excavation, and workers near the fence line."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective, filming the speaker and the surrounding site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors under an open sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The site involves deep excavation, concrete utility structures, and heavy earthmoving machinery."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are performing excavation and installing underground utility structures."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Laborers are working inside the excavation with grade rods, and an excavator is positioned nearby."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow tracked excavator is parked on the edge of the excavation."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are standing near and inside a deep, unprotected excavation pit with an excavator nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The deep excavation pit and the heavy excavator present high-energy hazards capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the excavation pit and standing right at the unprotected edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, trench shoring, or physical barriers protecting the deep excavation edges where workers are standing."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The speaker and other visible workers are wearing hard hats, high-visibility vests, gloves, and safety boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing the standard required PPE for their tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly at the edge of a deep, un-shored excavation pit without fall protection.",
+      "behavior_acts": [
+        "WORKERS | Standing at the edge of deep excavation | Risk of falling or trench collapse due to lack of shoring and edge protection"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An outdoor heavy civil construction site showing a deep excavation for utility installation. A speaker in full PPE explains the site conditions while workers are visible inside and around the unprotected excavation pit near a parked excavator.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

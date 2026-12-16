@@ -1,0 +1,111 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 1737,
+    "total_tokens": 8463
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show actual construction activities (concrete pouring, tool use) with no signs of staging."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible across frames (one near mixer, one in yellow vest)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing workers and equipment from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with visible sky and outdoor materials."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Concrete work (pouring, smoothing) typical of residential building foundations."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Pouring concrete into a foundation/slab, a key site preparation task."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers performing concrete pouring and smoothing tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Concrete mixer (heavy_machinery) and trowel/roller (hand_tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker stands near a concrete mixer, exposing them to machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Concrete mixer is a heavy machine that could cause serious injury if contact occurs."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is standing immediately next to the concrete mixer."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) in any frame."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "One worker wears a high-visibility vest; another wears blue gloves and black boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker near mixer has no hard hat, high-visibility vest, or safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker near machinery operates without required PPE (hard hat, vest, safety glasses).",
+      "behavior_acts": [
+        "Worker near mixer | not wearing hard hat, vest, or safety glasses | exposure to machinery hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers pouring and smoothing concrete; one worker lacks critical PPE near heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

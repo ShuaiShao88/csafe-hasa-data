@@ -1,0 +1,112 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 36,
+  "caption": null,
+  "duration": 36,
+  "usage": {
+    "prompt_tokens": 12042,
+    "completion_tokens": 632,
+    "total_tokens": 12674
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a computer-generated simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in different scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, showing the environment and workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes show both indoor and outdoor environments."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial construction site."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase is not identifiable."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating machinery and handling materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Dump trucks and other machinery are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near heavy machinery and at risk of falling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery and potential falls indicate high energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to machinery and elevated areas."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers near machinery lack high-visibility vests and fall protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to hazards without adequate PPE.",
+      "behavior_acts": [
+        "Worker | Operating machinery without fall protection | Risk of falling",
+        "Worker | Near heavy machinery without vest | Risk of being struck"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A simulated industrial construction site with workers operating machinery and handling materials, showing safety hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

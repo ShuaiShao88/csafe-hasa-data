@@ -1,0 +1,111 @@
+{
+  "video_id": "7524724398935313694",
+  "folder": "089_7524724398935313694.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5718,
+    "completion_tokens": 2165,
+    "total_tokens": 7883
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on top | remain on a tilting elevated suspended structure | fall/crush exposure during lift or collapse",
+        "Ground workers | walk beneath or beside the unstable structure | exposed to falling debris or collapse zone"
+      ],
+      "evidence": "Workers are visible on the top edge and on the ground while the large elevated concrete/steel structure tilts and releases dust/debris.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint looking at the cranes and structure.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible around parts of the elevated platform, but no ground exclusion barrier is apparent.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Tower cranes and rigging cables are visible lifting or holding the large structure.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are at height and on the ground near a tilting suspended structure with falling dust and debris.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended/tilting structure and tower cranes represent a potentially fatal high-energy source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A large elevated construction structure is being lifted or supported by tower cranes and begins to tilt heavily. Several workers stand on top of it while others walk below amid debris and dust on an outdoor construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves a structural concrete/steel element during building erection.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least some workers near the crane/load area appear to lack high-visibility clothing and possibly hard hats.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Multiple workers are clearly wearing hard hats and orange high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are on the tilting structure and directly below or beside the falling-debris zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site shows tower cranes and a multi-story building frame typical of a large commercial project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "Visible tasks appear related to crane lifting/rigging and general site labor rather than a specific finishing trade.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames appear to show photorealistic construction-site footage rather than graphics or a classroom demonstration.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside among tower cranes and open building structures.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at once on the structure, crane platforms, and ground level.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

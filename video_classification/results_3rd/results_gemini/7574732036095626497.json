@@ -1,0 +1,114 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 81,
+  "usage": {
+    "prompt_tokens": 92020,
+    "completion_tokens": 881,
+    "thoughts_tokens": null,
+    "total_tokens": 92901
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a compilation of real construction and demolition tasks being performed on various jobsites."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple clips show individual workers, with some scenes showing up to two or three workers present on site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person throughout the compilation of clips."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The compilation features indoor demolition and wall cutting, as well as outdoor brick wall cutting on scaffolding."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The tasks are being performed inside apartments, houses, and residential balconies."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The workers are cutting concrete walls, floors, and knocking down structures for renovation."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing demolition tasks using concrete saws, jackhammers, and hand tools."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "access_equipment"
+      ],
+      "evidence": "Workers are using large electric concrete saws, jackhammers, angle grinders, and standing on scaffolding."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are exposed to falls from unprotected floor openings, struck-by hazards from falling concrete slabs, and heavy airborne silica dust."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy concrete slabs falling from heights and unprotected floor openings present high-energy, life-threatening hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly next to falling concrete slabs and at the edge of unprotected floor openings."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, dust suppression, or structural shoring controls are visible during these hazardous tasks."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Some workers are wearing gloves, but most are missing basic protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are cutting concrete and working near open edges without hard hats, eye protection, or fall arrest systems."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing highly dangerous demolition tasks without proper safety gear, fall protection, or safe work practices.",
+      "behavior_acts": [
+        "Worker | Standing next to a heavy concrete slab as it falls | Risk of being crushed or struck by falling debris",
+        "Worker | Cutting concrete floor near an unprotected edge | Risk of falling through the floor opening"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A compilation of highly hazardous residential demolition and concrete cutting activities showing workers operating heavy power saws and jackhammers with severe safety violations, including lack of fall protection near open shafts, missing PPE, and exposure to falling structural elements.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

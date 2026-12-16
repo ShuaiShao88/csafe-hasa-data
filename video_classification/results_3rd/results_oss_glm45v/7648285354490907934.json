@@ -1,0 +1,107 @@
+{
+  "video_id": "7648285354490907934",
+  "folder": "023_7648285354490907934.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 24644,
+    "completion_tokens": 1581,
+    "total_tokens": 26225
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers in safety vests and hard hats at a construction site with portable toilets."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible at different points in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing workers and surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky, gravel ground, and outdoor structures visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Construction site with workers in safety gear, typical of industrial settings."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear construction phase activity (e.g., foundation, framing) visible—only workers near portable toilets."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers handling a bottle and moving around, no specific trade task (e.g., carpentry, electrical) visible."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, access equipment, power tools, or hand tools visible."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hazards (e.g., falls from height, struck by objects) present."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazards present to assess energy level."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazards present to assess proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., signage, guardrails, supervision) present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers visible wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have hard hats and vests; no rules for missing PPE (e.g., proximity to machinery, cutting/grinding) apply."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are seen drinking from a bottle, which is an unsafe act in a work environment.",
+      "behavior_acts": [
+        "Worker | drinking from a bottle | potential ingestion of unknown substance"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers in safety gear near portable toilets, with one worker drinking from a bottle.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

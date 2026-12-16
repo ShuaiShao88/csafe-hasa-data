@@ -1,0 +1,111 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 6037,
+    "completion_tokens": 1669,
+    "total_tokens": 7706
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on ladder | uses a power tool overhead without visible eye or head protection | debris or fasteners could injure her and a fall could occur",
+        "Worker on ladder | stands high on a step ladder and reaches overhead | fall-from-height exposure",
+        "Worker on ladder | wears athletic shoes on the ladder/work area | inadequate foot protection"
+      ],
+      "evidence": "The worker drills or fastens overhead while standing high on a step ladder with no visible hard hat or eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint outside the structure.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other safety controls are visible around the ladder work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A step ladder and rolling scaffold are visible, and the worker uses a cordless power tool.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is elevated on a ladder using a power tool overhead and handling wire mesh/framing materials.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated ladder work could result in a serious fall from several feet above the ground.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor residential-style framed structure is being worked on, with a worker standing on a step ladder fastening material near the roof framing. A second person briefly assists from the ground while a rolling scaffold and unfinished wood framing are visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure is still framed with exposed studs, rafters, sheathing, and wrap.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in the active work area lack hard hats, the ladder worker lacks eye protection while using a power tool, wears sneakers, and has no fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No controlled-vocabulary PPE items are clearly worn by the visible workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder and using the tool at the overhead work face.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The small wood-framed building resembles a residential outbuilding or home-related structure.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task involves fastening material to wood framing.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show ordinary on-site construction work rather than an animation or formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside in an open-sided framed structure with trees visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time when a second person assists at the ladder.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 605,
+    "total_tokens": 4358
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The scene appears to be a demonstration rather than real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with trees and a driveway visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential area."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction phase is evident."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "A worker is operating a piece of equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A lawn mower is being used."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is near a moving lawn mower."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The machinery involved is a lawn mower, which poses low energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the lawn mower."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible on the workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are near machinery without any visible PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing an unsafe act.",
+      "behavior_acts": [
+        "Worker | Riding a lawn mower on a ramp | Risk of tipping over"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker is riding a lawn mower on a ramp, posing a safety hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

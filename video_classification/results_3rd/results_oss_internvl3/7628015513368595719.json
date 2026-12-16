@@ -1,0 +1,106 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 8157,
+    "completion_tokens": 588,
+    "total_tokens": 8745
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a person demonstrating a tool in a controlled environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting appears to be a garage or workshop."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The environment does not clearly indicate a construction sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction phases are evident."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The person is using a table saw, typical of carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A table saw is being used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The person is using a saw without visible safety measures."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The table saw poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The person's hands are close to the saw blade."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like guards are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE is worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The person is using a saw without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The person operates the saw without proper safety measures.",
+      "behavior_acts": [
+        "Person | Operating saw without safety glasses | Risk of eye injury"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A person demonstrates using a table saw in a garage without safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

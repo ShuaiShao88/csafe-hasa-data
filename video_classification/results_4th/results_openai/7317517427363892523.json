@@ -1,0 +1,110 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 14860,
+    "completion_tokens": 2607,
+    "total_tokens": 17467
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | leans and reaches into the lathe chuck/rotating work area | body and clothing are exposed to entanglement and crush points",
+        "Worker | operates or stands under the drill press spindle/head while close to moving parts | caught-in/struck-by hazard",
+        "Worker | machines and hammers metal parts without visible eye protection | flying chips or fragments could injure eyes"
+      ],
+      "evidence": "The animation shows workers repeatedly placing hands and bodies close to lathe and drill press moving parts and being pulled or struck by machinery.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from external third-person angles around the shop machines.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Warning decals are visible on some machines, but no effective guarding is shown around the lathe chuck or drill spindle.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "Large powered shop machines and a hand hammer or similar tool are visible.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are shown close to rotating chucks, drill spindles, moving machine heads, and smoke from equipment.",
+      "labels": [
+        "caught_in_between",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The rotating lathe and drill press could realistically maim a worker through entanglement or crushing.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is an animated industrial shop safety scenario showing workers using a lathe and a large drill press. Multiple sequences depict unsafe proximity to rotating or moving machine parts, including simulated entanglement and impact incidents.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows machine operation in a shop rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers in the active machine area are not wearing hard hats or visible eye protection while machining and striking metal.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some workers are visibly wearing gloves and brown work boots.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers place hands, arms, and bodies directly inside the reach of rotating and moving machine parts.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be an indoor industrial workshop with large stationary machinery.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task is machine-tool operation and maintenance rather than a listed construction trade.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, machines, and motion are computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "All scenes occur inside a high-bay workshop or factory building.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible in the same frame.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

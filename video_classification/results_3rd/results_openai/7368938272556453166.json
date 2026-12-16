@@ -1,0 +1,109 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 14168,
+    "completion_tokens": 2607,
+    "total_tokens": 16775
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "male exterior worker | works on a suspended platform without wearing the available fall-arrest harness | unsecured fall protection at height"
+      ],
+      "evidence": "One exterior worker is shown on the suspended platform without the orange harness that is lying on the deck, and he later falls from height.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from third-person angles outside and inside the building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The suspended work platform has yellow guardrails around its perimeter.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A suspended access platform and long window-cleaning poles/squeegees are visible.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are on a high suspended platform that swings into the glass facade, shattering glass and causing a worker to fall.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The work occurs many stories above ground with a falling worker and a swinging suspended platform.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated safety scenario shows two exterior workers cleaning a high-rise glass facade from a suspended platform. The platform swings into the building, breaks glass, injures an indoor occupant, and one exterior worker falls from height while another remains tied off.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task shown is exterior facade/window cleaning or finishing work on a completed glass building.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker at height is not wearing the available fall-arrest harness while working from the suspended platform.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The exterior workers wear hard hats, gloves, boots, and one worker is visibly wearing an orange fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The workers are directly on the suspended platform and within the fall and impact zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on a multi-story glass office-style building.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task is exterior window/facade cleaning, which is not one of the listed construction trades.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip is fully computer-generated with animated workers and effects.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "Most work is outdoors on the facade, and the clip also shows an indoor room behind the glass.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to two exterior workers and one indoor person are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

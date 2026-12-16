@@ -1,0 +1,111 @@
+{
+  "video_id": "7569733118538632462",
+  "folder": "115_7569733118538632462.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 58,
+  "caption": null,
+  "duration": 58,
+  "usage": {
+    "prompt_tokens": 13822,
+    "completion_tokens": 2675,
+    "total_tokens": 16497
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers at excavation edge | stand near a deep unguarded excavation | fall hazard without guardrail or fall protection",
+        "Workers in excavation | work below steep soil walls without visible shoring | potential cave-in/caught-in hazard"
+      ],
+      "evidence": "Workers are visible at the edge of and inside a deep excavation with only a rope barrier and no visible guardrail or trench protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint facing the workers and excavation.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A red rope barrier and perimeter fencing are visible around the excavation area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked excavator, a red ladder/access item, and hand tools or poles are visible at the excavation.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are in and near a deep excavation with a tracked excavator nearby.",
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The deep excavation and mobile excavator are high-energy sources that could seriously injure or kill a worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor excavation site is shown with several workers in hard hats and high-visibility vests. A tracked excavator sits beside a deep trench or pit while workers stand both at the edge and down inside the excavation.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves earthmoving and excavation around underground structures.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are exposed to a fall from the excavation edge without visible harnesses or guardrail edge protection.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers are wearing hard hats, high-visibility vests, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the excavation and close to the excavation edge and excavator operating zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene appears to be outdoor utility or excavation work rather than building interior work.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "Workers appear to be performing general excavation support work around the trench.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real outdoor construction site with active workers and heavy equipment.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place outside under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least six workers are visible at the same time across the foreground, trench, and right side of the site.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

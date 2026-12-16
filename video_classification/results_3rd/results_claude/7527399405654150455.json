@@ -1,0 +1,115 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "input_tokens": 39667,
+    "output_tokens": 1122,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered game-like characters and physics, including a bull-riding sequence and hydraulic press accident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers appear, especially in the factory press scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of characters throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Outdoor wind-turbine/field scenes and indoor factory press hall scenes."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Industrial factory with hydraulic press and material handling, plus turbine infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "Machine operation and installation-type tasks in an industrial facility."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers operating a press machine and handling material by hand and pallet jack."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large hydraulic press machine and a pallet jack are shown."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Worker crushed by hydraulic press, others near/on turbine structures, and falling debris scenes."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Hydraulic press capable of crushing and elevated turbine work are lethal sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is inside the press strike zone and is crushed."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "machine_guarding"
+      ],
+      "evidence": "Warning hazard signs and yellow light-curtain guards on the press are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Outdoor characters wear hard hats and hi-vis vests; press workers wear gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Factory press workers in an active area wear caps, not hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker reaches into an active hydraulic press and gets crushed."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Press operator | reaches into active hydraulic press die | crushing/caught-in fatality",
+      "Turbine worker | walks/works on top of turbine blade at height | fall exposure"
+    ],
+    "overall": {
+      "scene_summary": "Animated safety-simulation clip depicting workers near wind turbines and an industrial hydraulic press, ending in a fatal caught-in-between press accident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

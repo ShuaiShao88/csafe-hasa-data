@@ -1,0 +1,109 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 6037,
+    "completion_tokens": 1628,
+    "total_tokens": 7665
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on ladder | uses a power tool overhead while leaning/reaching from a stepladder | fall risk and no visible eye/head protection"
+      ],
+      "evidence": "The worker reaches overhead with a cordless power tool while standing high on a stepladder without visible PPE.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person view facing the structure.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other clear safety controls are visible around the ladder work.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A stepladder and wheeled scaffold are visible, and the worker uses a cordless power tool.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on a ladder, reaching with a power tool, and working around uneven ground and materials.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the ladder height could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A small crew works on an open wood-framed residential structure outdoors. One worker stands on a stepladder using a cordless power tool overhead near wire mesh and framing, then climbs down while another person briefly assists.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure is still framed and sheathed, with roof and wall framing exposed.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The elevated worker in the active work area lacks a hard hat, eye protection, work boots, gloves, and fall-arrest harness while using a tool from the ladder.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No controlled PPE items are clearly worn by the visible workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder and within the fall zone while using the tool.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The small wood-framed outbuilding appears to be on a residential property.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task involves fastening material to wood framing with a power tool.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary on-site construction activity rather than an animation or staged training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is performed in an open-air partially built structure with trees and dirt ground visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time when one person assists the worker on the ladder.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

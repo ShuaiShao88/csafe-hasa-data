@@ -1,0 +1,111 @@
+{
+  "video_id": "7633756324160949518",
+  "folder": "016_7633756324160949518.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 6735,
+    "completion_tokens": 843,
+    "total_tokens": 7578
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a residential house with a ladder setup and a worker on the ground, appearing to be engaged in actual construction or repair work under natural daylight."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible on the ground throughout the frames; no other workers are seen on the roof or nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire scene from a distance, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place outside under a clear sky, with trees, grass, and a driveway visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building is a single-family house with brick siding and a shingled roof, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ],
+      "evidence": "The ladder is set up against the roofline, suggesting roof or eave work, which could involve renovation or finishing tasks."
+    },
+    "trade": {
+      "labels": [
+        "roofer",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is near a ladder positioned at the roofline, suggesting roofing or related helper tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A large A-frame ladder is used for access, and a tool (possibly a hammer or pry bar) is visible on the ground near the worker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The ladder reaches the roof, posing a fall hazard; a worker is near the base, and the ladder itself is a piece of equipment that could be considered machinery in context."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the roof height (approx. 10-15 ft) could result in serious injury or death, qualifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing near the base of the ladder, which is the source of the fall hazard, placing them within the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, supervision, or machine guarding are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing safety glasses, clearly visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat despite being in an active work area with a fall hazard, and is wearing sandals instead of safety boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing required PPE (hard hat, boots) and is near a fall hazard without adequate controls.",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat or boots near fall hazard | Exposes to head injury and foot injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker performs roof-related work at a residential house using a ladder, without required PPE (hard hat, boots) and without safety controls, creating a high-risk fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

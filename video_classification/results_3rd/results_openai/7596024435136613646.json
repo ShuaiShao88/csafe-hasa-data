@@ -1,0 +1,107 @@
+{
+  "video_id": "7596024435136613646",
+  "folder": "139_7596024435136613646.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 1102,
+    "total_tokens": 6274
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | stands very close to heavy equipment while focused on displaying wristwatch | close proximity to machinery components creates struck-by/caught-in exposure"
+      ],
+      "evidence": "The worker is standing immediately beside the visible heavy machine structure while showing his wristwatch.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint looking at the worker from near the machine.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, guards, signage, supervision, or other site controls are clearly visible around the worker and machine.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Heavy construction machinery is visible in the foreground beside the worker.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is in close proximity to heavy machinery components on an outdoor dirt work area.",
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Heavy machinery could realistically cause severe injury if it moved or caught the worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction worker wearing a hard hat, high-visibility vest, safety glasses, and boots stands next to heavy equipment on a dirt worksite. The clip mainly shows him presenting a wristwatch while standing close to the machine.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible dirt surface, tracks, and heavy equipment suggest earthwork or site-preparation activity.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker near machinery is wearing a hard hat and high-visibility vest, and no deterministic missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a hard hat, high-visibility vest, safety glasses, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly adjacent to the machine structure, within the area it could affect if it moved.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The rural outdoor dirt work area with heavy equipment suggests civil/site work rather than building interior work.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "Heavy equipment is present, but the worker is not clearly performing an identifiable trade task.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real worker on an outdoor jobsite rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker and equipment are outdoors on a dirt worksite under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at the same time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

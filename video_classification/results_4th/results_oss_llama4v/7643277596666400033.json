@@ -1,0 +1,133 @@
+{
+  "video_id": "7643277596666400033",
+  "folder": "135_7643277596666400033.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 64709,
+    "completion_tokens": 831,
+    "total_tokens": 65540
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are multiple workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the body, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are building a structure outdoors, but also working in a somewhat confined space."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be for a residential building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video shows various phases of construction, including site preparation, demolition, core work, and finishing."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing carpentry and laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using various equipment and tools, including heavy machinery, access equipment, power tools, and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are exposed to various hazards, including falls from height, being struck by objects, and proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are working with heavy machinery and at heights, indicating high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the hazards and energy sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "shoring_trench_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The workers are using various controls, including signage, supervision, housekeeping, guardrails, barriers, shoring, and machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are wearing PPE, including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are not wearing required PPE, including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols and behaving safely.",
+      "behavior_acts": [
+        "Worker is using proper lifting techniques.",
+        "Worker is wearing required PPE."
+      ]
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "",
+    "overall": {
+      "safety_outcome": "unsafe"
+    }
+  }
+}

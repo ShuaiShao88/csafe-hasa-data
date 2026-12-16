@@ -1,0 +1,107 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 2635,
+    "total_tokens": 8153
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Suspended worker | hangs below an elevated slab without a hard hat | head injury exposure in an active work area at height"
+      ],
+      "evidence": "A worker is suspended by a lifeline below the slab while visibly not wearing a hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking across the construction deck.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary perimeter posts, rails, and rope barriers are visible around the elevated deck area.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A tower crane is visible in the background of the active construction site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is suspended over an open elevated edge with a significant drop below.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated slab opening/drop could cause fatal or severe injury if the fall-arrest system failed.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an active multi-story concrete construction site with workers on an elevated deck. One worker wearing a fall-arrest harness is suspended below the slab edge while other workers stand nearby observing or managing the setup.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure shows concrete columns, slab edges, rebar, and shoring typical of shell construction.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The suspended worker is in an active work area and is not wearing a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers wear hard hats and hi-vis vests, and the suspended worker is clearly wearing a fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The suspended worker is directly within the fall zone below the elevated slab edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The large concrete frame and tower crane suggest a commercial building construction site.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible activity appears to be a fall-protection or suspension setup rather than a specific construction trade task.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The worker appears intentionally suspended while a crew observes, suggesting a controlled demonstration on a real site.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The elevated deck and surrounding site are exposed to the outdoors.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible at the same time on and around the deck.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

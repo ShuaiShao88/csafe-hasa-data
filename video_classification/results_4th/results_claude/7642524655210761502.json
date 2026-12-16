@@ -1,0 +1,113 @@
+{
+  "video_id": "7642524655210761502",
+  "folder": "068_7642524655210761502.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "input_tokens": 16987,
+    "output_tokens": 1102,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers performing genuine electrical wiring and panel installation on site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two different workers visible across frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Many frames are worn/POV style close to the worker's own body and tasks."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Open parking structure and enclosed plywood rooms shown."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-level parking structure and large electrical panels suggest commercial build."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical panel wiring, cable pulling, and conduit installation."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers pulling wire and terminating breaker panels."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Cordless drills, hand strippers/knives, and a step ladder are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Open electrical panel wiring and worker standing on a ladder."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Live/large service panel with heavy feeders being worked on."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker's hands are inside the open panel among conductors."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guarding, signage, or edge protection visible during panel work."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wear white hard hats, hi-vis vests, work gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker strips/cuts wire without visible eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker terminates energized-looking panel and works on a ladder without eye protection."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Electrician | working inside open service panel among conductors | possible electrical shock/arc",
+      "Electrician | standing on step ladder pulling wire | fall risk from height"
+    ],
+    "overall": {
+      "scene_summary": "Electricians perform MEP fit-out on a commercial site, pulling wire and terminating large electrical panels while wearing hard hats and hi-vis but with hands in open panels and no eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

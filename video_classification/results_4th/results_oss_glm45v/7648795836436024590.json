@@ -1,0 +1,110 @@
+{
+  "video_id": "7648795836436024590",
+  "folder": "119_7648795836436024590.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 38516,
+    "completion_tokens": 1805,
+    "total_tokens": 40321
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers performing concrete finishing tasks in real outdoor construction settings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in several frames, e.g., two workers smoothing concrete together."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "View is from a distance, showing workers and actions from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place in open, outdoor areas with grass, dirt, or paved surfaces."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Most scenes show concrete work on sidewalks adjacent to residential houses."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "Workers are pouring and smoothing concrete, which are part of site preparation and finishes phases."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are smoothing and finishing concrete slabs, typical of masonry/concrete work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers use long-handled brooms and trowels to smooth concrete, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers perform repetitive physical tasks with tools, and wet concrete poses slip/trip risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Hazards (manual handling, slips) are low energy, not involving high-risk sources like machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand on and work directly on wet concrete, the source of slip/trip hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage in scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing gloves and boots while handling tools and working on concrete."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Visible workers in active work areas are not wearing hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers use appropriate tools and techniques for concrete finishing, which is safe behavior.",
+      "behavior_acts": [
+        "WORKER | SMOOTHING CONCRETE WITH BROOM | USING APPROPRIATE TOOL FOR TASK"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers performing concrete finishing tasks on outdoor sidewalks, including smoothing and edging, with some using hand tools and wearing gloves and boots.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

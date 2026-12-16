@@ -1,0 +1,112 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 9791,
+    "completion_tokens": 609,
+    "total_tokens": 10400
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a worker performing a task in a controlled environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is outside, with a cloudy sky in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The worker is performing a task on electrical equipment."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "The task appears to be maintenance or repair work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker is using a drill and is elevated in a bucket."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is working with electrical equipment and is elevated."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is working with live electrical equipment."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly interacting with the electrical equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "There are no visible controls in the video, but the worker appears to be following safety procedures."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat, gloves, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker appears to be wearing all necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety procedures.",
+      "behavior_acts": [
+        "Worker | performing task | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is performing electrical maintenance or repair work at height, wearing necessary PPE and following safety procedures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

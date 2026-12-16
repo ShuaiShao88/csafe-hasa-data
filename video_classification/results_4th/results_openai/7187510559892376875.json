@@ -1,0 +1,124 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 6556,
+    "completion_tokens": 2845,
+    "total_tokens": 9401
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Outdoor utility worker | works close to an excavator bucket/heavy equipment without clear high-visibility PPE | exposed to mobile machinery zone",
+        "Indoor electrical worker | reaches into open electrical panels/service equipment | exposure to electrical components without visible electrical PPE or lockout controls",
+        "Worker on stepladder | works at height while reaching overhead and one appears to wear socks/no work boots | fall exposure and inappropriate footwear"
+      ],
+      "evidence": "Workers are shown near heavy equipment, inside open electrical panels, and on ladders without consistent visible protective controls.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint observing workers in each scene.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "An orange cone is visible near the utility pole, but no other clear barriers, guardrails, or lockout controls are shown.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "The frames show an excavator bucket, ladders, shovels/hand tools, and apparent powered tools during interior work.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to heavy machinery, open electrical equipment, ladder fall hazards, uneven muddy ground, and awkward working postures.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open electrical service equipment, heavy machinery, and ladder work represent potentially severe energy sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of construction and service tasks including outdoor utility work near a pole and excavator bucket, indoor electrical panel work, ladder work, and kitchen/cabinet work. Multiple workers appear across residential-style and utility settings with inconsistent PPE and limited visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows outdoor digging/utility setup, renovation-type interior work, MEP/electrical work, and finish/cabinet work.",
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "mep_fit_out",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Several active workers lack hard hats, a worker near machinery lacks high-vis, a ladder worker appears to wear socks, and ladder work lacks harness or guardrail protection.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one outdoor worker wears a hard hat and high-visibility vest, and some workers wear work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers place themselves within reach of open electrical panels and near the excavator bucket/work zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Most indoor scenes appear to be in home bathrooms, living areas, panels, and a kitchen.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "Tasks shown include electrical panel/service work, utility digging, overhead/vent or cabinet work, and general labor activities.",
+      "labels": [
+        "electrician",
+        "plumber_hvac",
+        "carpenter",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to show real workers performing actual construction/service tasks in multiple locations.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip includes exterior utility/digging scenes and interior electrical, ladder, bathroom, and kitchen scenes.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The outdoor utility scene shows several workers at once, with about three to four visible simultaneously.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

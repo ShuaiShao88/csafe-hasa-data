@@ -1,0 +1,113 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 101920,
+    "completion_tokens": 800,
+    "thoughts_tokens": null,
+    "total_tokens": 102720
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video consists of 3D computer-animated safety training reconstructions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are shown in the different simulated accident scenarios."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person perspective throughout the animated clips."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The simulations depict both indoor factory/workshop environments and outdoor material handling sites."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes focus heavily on manufacturing, factory machinery, and industrial processing plants."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The activities are industrial operations and manufacturing tasks rather than standard construction phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown operating heavy industrial machinery, conveyor belts, and handling materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The video features industrial conveyor systems, heavy manufacturing machinery, and pneumatic nail guns."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The simulations depict workers getting caught in moving machinery parts and struck by flying fasteners from a nail gun."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy moving machinery and high-pressure pneumatic tools represent high-energy hazards capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly interacting with and touching active machinery parts and tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, machine guards, or administrative controls are shown preventing the simulated accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The animated workers are wearing hard hats and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "A worker is shown operating a pneumatic nail gun without wearing eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are depicted engaging in highly dangerous acts, such as reaching into moving machinery and operating tools unsafely.",
+      "behavior_acts": [
+        "Worker | Reaching into active machinery | Caught in moving parts",
+        "Worker | Operating pneumatic nail gun without eye protection | Risk of eye injury from flying fasteners"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational safety animation compiling multiple industrial accident reconstructions, highlighting hazards such as machinery entanglement, struck-by incidents, and the importance of proper tool safety and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

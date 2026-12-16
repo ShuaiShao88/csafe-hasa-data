@@ -1,0 +1,107 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 2058,
+    "total_tokens": 10518
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Frames show animated characters and environments, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Trees and open sky are visible in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large steel coils and industrial truck indicate an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Worker handling materials for construction site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Manual handling of heavy materials, typical of laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker using red hand tools to handle steel coils."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker lifting heavy steel coils, creating ergonomic hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Manual handling is a low-energy hazard compared to high-energy sources like machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is close to the steel coils, inside the zone where they could be struck."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker wearing gloves in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Worker not wearing a hard hat and wearing flip-flops instead of boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker handling heavy materials without required PPE (hard hat, boots).",
+      "behavior_acts": [
+        "WORKER | HANDLING HEAVY STEEL COILS | WITHOUT HARD HAT AND INAPPROPRIATE FOOTWEAR"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker handling large steel coils on a truck, wearing gloves but no hard hat and flip-flops, in an outdoor industrial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

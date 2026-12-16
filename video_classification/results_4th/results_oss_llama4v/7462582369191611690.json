@@ -1,0 +1,115 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 25046,
+    "completion_tokens": 680,
+    "total_tokens": 25726
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world construction or electrical work scenario."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being done indoors."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The sector appears to be industrial due to the presence of large electrical equipment."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The phase of construction appears to be MEP (Mechanical, Electrical, Plumbing) fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker appears to be an electrician based on the task being performed."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The worker is using a ladder (access equipment) and appears to be handling electrical components (power tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is at risk of falls from height, exposure to electricity, and proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical equipment poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the electrical source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "There are warnings and supervision present, and guardrails are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, vest, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not missing any PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be performing the task safely.",
+      "behavior_acts": [
+        "Worker | Climbing ladder | No issues observed"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is performing electrical work on a ladder in an industrial setting, wearing appropriate PPE and following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

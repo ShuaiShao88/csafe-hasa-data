@@ -1,0 +1,108 @@
+{
+  "video_id": "7580375024733916427",
+  "folder": "149_7580375024733916427.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 9616,
+    "completion_tokens": 1629,
+    "total_tokens": 11245
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with a tower crane collapsing, workers present, and typical site elements (fencing, building structure)."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in the frames (one in white hard hat, one in orange hard hat)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the construction site, crane, and workers from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open construction site under a cloudy sky, no indoor elements visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction, typical of commercial construction projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Building has a concrete structural framework with exposed floors and framing, no finishes or MEP installed."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are present but not performing a specific trade task (e.g., carpentry, electrical); they appear to be general site workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large tower crane is prominently visible and central to the incident."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Collapsing tower crane poses a risk of workers being struck by falling structure, and workers are in close proximity to the heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Collapsing tower crane is a high-energy hazard that could realistically kill or maim workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the danger zone of the collapsing crane, inside the area where the energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Blue fencing is present around the construction site, serving as a barrier."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats (white and orange) and high-visibility vests (yellow and orange)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE (hard hats and vests); no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing in close proximity to a collapsing tower crane, which is unsafe.",
+      "behavior_acts": [
+        "Workers | standing near collapsing crane | in close proximity to a high-energy hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Tower crane collapses at a commercial construction site, with workers nearby observing the incident; workers are wearing PPE but in unsafe proximity to the hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

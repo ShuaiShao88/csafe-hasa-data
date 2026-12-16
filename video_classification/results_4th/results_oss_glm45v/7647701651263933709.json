@@ -1,0 +1,107 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4416,
+    "completion_tokens": 1768,
+    "total_tokens": 6184
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing electrical installation in a construction setting with exposed framing and wiring."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible in all frames, handling a light fixture."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from below, looking up at the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Enclosed space with exposed ceilings and wooden framing, typical of indoor construction."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Interior space under construction, consistent with commercial building renovation."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker installing an electrical light fixture, part of mechanical/electrical/plumbing fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Performing electrical work (installing a light fixture with exposed wires)."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker using tools to secure the light fixture to the ceiling."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handling electrical components with exposed wires, creating electrical hazard exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electricity can cause severe injury or death, qualifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is near the electrical source (light fixture and wires), within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., signage, guardrails, barriers) in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker clearly wearing a hard hat and safety glasses while working."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules triggered (no proximity to machinery/traffic, no falls from height, etc.)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker performing electrical installation without observed unsafe acts.",
+      "behavior_acts": [
+        "WORKER | HANDLING ELECTRICAL COMPONENTS | NO UNSAFE ACT OBSERVED"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker installs a light fixture in an indoor commercial site, wearing PPE and exposed to electrical hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

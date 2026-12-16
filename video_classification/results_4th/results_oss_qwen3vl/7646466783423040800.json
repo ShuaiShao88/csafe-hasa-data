@@ -1,0 +1,113 @@
+{
+  "video_id": "7646466783423040800",
+  "folder": "106_7646466783423040800.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 879,
+    "total_tokens": 8065
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a real roadside recovery operation with heavy machinery, a stuck dump truck, and workers in a natural outdoor setting under daylight, consistent with actual field work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: one in the foreground observing and at least one more near the cranes in the background, suggesting a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint, capturing the entire scene from a distance, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire operation takes place outdoors on a dirt road next to a waterway under a clear sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves roadside recovery and earthwork near a waterway, typical of civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The scene involves earthmoving and recovery of a vehicle from a collapsed embankment, which aligns with site preparation or post-demolition stabilization."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Operators are running cranes, and other workers are present on-site assisting or observing the recovery operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Two large mobile cranes are actively lifting a dump truck, qualifying as heavy machinery and access equipment for recovery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are near operating cranes and a collapsing embankment; the unstable soil and water create a harmful environment, and manual labor is implied."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended dump truck and collapsing embankment represent high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the potential fall zone of the suspended load and the collapsing embankment, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision are present to mitigate the hazards during the recovery operation."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visibly wearing hard hats, vests, gloves, or other PPE; the observer in the foreground is in casual clothing."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are near heavy machinery without hard hats or high-visibility vests; the observer wears sandals, indicating missing boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near high-energy hazards without required PPE or controls, and the embankment collapse occurs during the operation.",
+      "behavior_acts": [
+        "Worker | Standing near collapsing embankment and suspended load | No PPE or barriers, high risk of being struck or buried"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A roadside recovery operation using two cranes to extract a dump truck from a collapsed embankment next to a waterway; workers are present without PPE or safety controls, exposing them to high-energy hazards including proximity to machinery and unstable ground.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

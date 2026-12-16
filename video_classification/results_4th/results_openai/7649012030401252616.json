@@ -1,0 +1,109 @@
+{
+  "video_id": "7649012030401252616",
+  "folder": "189_7649012030401252616.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 10189,
+    "completion_tokens": 2534,
+    "total_tokens": 12723
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on truck | stands/works on an elevated truck bed without visible fall protection | fall from height exposure",
+        "Workers in active work zone | stand and walk near trucks/heavy equipment without hard hats or hi-vis | exposure to vehicle/machinery hazards"
+      ],
+      "evidence": "A worker is visible on the truck bed while other people move around vehicles and equipment in the active outdoor work zone.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The footage is shot from a third-person viewpoint looking across the site.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Portable construction barriers/fencing are set up around parts of the work area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A yellow excavator and multiple work trucks are visible on the site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near trucks/heavy equipment, one is elevated on a truck bed, and the ground is uneven with rubble and debris.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile equipment/trucks and an elevated truck bed present potentially severe injury sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor construction or demolition area with barricades, rubble, trucks, and a yellow excavator. Several people are present around the work zone, including at least one person in a hi-vis vest and one worker on a truck bed.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Rubble, broken ground, and a partially demolished-looking area are visible around the site.",
+      "labels": [
+        "demolition_renovation",
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in the active zone lack hard hats, some near vehicles lack hi-vis, and the elevated worker has no visible harness.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one person is clearly wearing a high-visibility vest.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "People are within the work area close to trucks and the excavator/vehicle zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site is adjacent to commercial-looking buildings and storefronts rather than a residence.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible work appears to involve general site activity around barriers, trucks, and demolition debris.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real people, vehicles, and a live outdoor construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible activity occurs outside on an open construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple people are visible in the work area at the same time, including more than five in some frames.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

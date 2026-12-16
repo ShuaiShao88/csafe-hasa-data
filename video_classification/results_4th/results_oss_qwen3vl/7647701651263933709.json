@@ -1,0 +1,108 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4037,
+    "completion_tokens": 756,
+    "total_tokens": 4793
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is performing actual electrical installation on an exposed ceiling in a partially framed building, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible in all frames, standing on a ladder and working on the ceiling fixture."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera angle is from below, looking up at the worker, consistent with a first-person perspective from someone standing on the floor or holding the camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building under construction with exposed wooden framing and ceiling structure."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of framing and ceiling infrastructure suggests a commercial building rather than residential or industrial."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical fixtures, which is part of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing a ceiling light fixture, which is a task performed by an electrician."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No power tools or heavy equipment are visible; the worker appears to be using hand tools or none at all for the fixture installation."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on a ladder at height, exposing them to fall risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is falls from height, which is low-energy compared to high-energy sources like suspended loads or live electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the ladder, within the fall zone, with no guardrail or fall arrest system visible."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or machine guarding is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls from height and is not wearing a fall arrest harness, nor is there guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working at height without fall protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Standing on ladder at height without fall arrest harness | Exposed to fall risk with no protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician working indoors on a commercial MEP fit-out, installing a ceiling light while standing on a ladder at height without fall protection, wearing hard hat and safety glasses. The scene shows unsafe behavior due to lack of fall arrest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

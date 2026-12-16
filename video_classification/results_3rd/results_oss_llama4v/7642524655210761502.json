@@ -1,0 +1,113 @@
+{
+  "video_id": "7642524655210761502",
+  "folder": "068_7642524655210761502.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 28097,
+    "completion_tokens": 672,
+    "total_tokens": 28769
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world construction site with workers performing electrical work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera appears to be worn by the worker, providing a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The worker is in a confined indoor space, likely an electrical room or closet."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is performing electrical work, which is part of the MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical work, indicating they are an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using power tools and hand tools to perform electrical work."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is handling electrical wires and equipment, posing a risk of electrical shock."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is working with live electrical wires, indicating a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the electrical wires and equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs present, and a supervisor may be present (though not visible)."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat, vest, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing the required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols and wearing required PPE.",
+      "behavior_acts": [
+        "Worker | handling wires | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is performing electrical work in a residential construction site, wearing required PPE and following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

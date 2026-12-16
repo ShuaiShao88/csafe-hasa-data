@@ -1,0 +1,108 @@
+{
+  "video_id": "7589402143593860407",
+  "folder": "102_7589402143593860407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 15396,
+    "completion_tokens": 2191,
+    "total_tokens": 17587
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real workers handling a large concrete wall panel in an indoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing both workers and the wall panel."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Interior of a building with unfinished walls and concrete floors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Looks like a residential construction site (house interior)."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Handling structural wall panels, part of building the core structure."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers handling large concrete wall panels, typical of masonry work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No tools or equipment (e.g., machinery, power tools) are visible; workers use only their hands."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Risk of being struck by the falling wall panel and ergonomic strain from handling heavy material."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy concrete panel could cause serious injury if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in immediate contact with the heavy wall panel."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers, supervision)."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are not wearing any PPE (hard hats, vests, safety glasses, gloves, boots, harnesses)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers in active work area without hard hats; wearing sandals (inappropriate footwear)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handle heavy material without PPE and proper equipment, exposing themselves to hazards.",
+      "behavior_acts": [
+        "Worker | Handling heavy wall panel without PPE | Risk of being struck by falling panel and lack of foot protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two workers in an indoor residential construction site handling a large concrete wall panel without PPE, exposing themselves to struck-by and ergonomic hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

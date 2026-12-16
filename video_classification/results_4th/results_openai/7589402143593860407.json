@@ -1,0 +1,112 @@
+{
+  "video_id": "7589402143593860407",
+  "folder": "102_7589402143593860407.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 7594,
+    "completion_tokens": 1162,
+    "total_tokens": 8756
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Two workers | Manually push and catch a large masonry wall section | Uncontrolled collapse could strike or crush them",
+        "Worker in doorway | Stands in the fall path of the wall slab | Could be pinned or struck as the slab drops",
+        "Visible workers | Work in sandals and without basic PPE | Feet and body are exposed to rubble and sharp masonry"
+      ],
+      "evidence": "Two shirtless workers in sandals manually topple a large wall section while standing close to the falling slab and debris.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint facing the workers and wall openings.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, shoring, guardrails, signage, or organized exclusion zone are visible around the demolition area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "No machinery, access equipment, or tools are visible; the wall section is moved by hand.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "A heavy wall slab is being toppled by hand amid loose rubble, creating strike, crush, handling, trip, and dust exposures.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic",
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The large masonry wall section could seriously injure or kill a worker if it fell onto them.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Two shirtless men inside an unfinished building manually demolish or remove a large masonry partition section. They push and guide the slab until it collapses onto the floor, creating dust and debris around them.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The workers are removing an existing interior wall section.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers are in an active demolition area with no hard hats, bare hands on rough masonry, and sandals instead of protective boots.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, eye protection, gloves, boots, vests, or harnesses are clearly worn by the workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Both workers are within arm's reach of the unstable wall slab as it falls.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished interior could be a building unit, but the exact project type is not visually certain.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is manual removal of a masonry wall section.",
+      "labels": [
+        "demolition",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows apparent real workers performing actual demolition in an unfinished interior space.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is occurring inside an unfinished room with interior door openings and plastered walls.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time during the wall removal.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

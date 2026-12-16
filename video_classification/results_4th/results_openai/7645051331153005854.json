@@ -1,0 +1,107 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 9497,
+    "completion_tokens": 1624,
+    "total_tokens": 11121
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | drills and works at electrical boxes without visible eye protection | eye injury risk from drilling debris",
+        "Worker | works with hands close to exposed electrical panel and wiring | shock/electrocution risk if energized"
+      ],
+      "evidence": "The worker drills and handles wiring at open electrical boxes and an open service panel without visible eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is mostly filmed from a third-person handheld view showing the worker from outside his body.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No lockout, barriers, warning signage, guardrails, or other listed controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill/driver and electrical testing/hand tools are visible during the wiring work.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker places his hands and tools near open electrical panels, wiring, and receptacle boxes.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open electrical service panel and receptacle work present potentially lethal electrical energy.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker performs residential-looking electrical work at an exterior service panel and inside an open wall area with exposed studs and conduit. He installs or tests wiring and receptacles using a drill, hand tools, and a clamp meter.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity shown is installation and testing of electrical wiring and receptacles in open wall cavities and a panel.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and drills without visible safety glasses.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, safety glasses, gloves, boots, or fall harness are clearly visible as worn PPE.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and tools are directly inside or immediately next to the exposed electrical components.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be on a house or residential garage exterior and interior wall area.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The worker is opening panels, pulling wires, installing receptacles, and testing circuits.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows a real person performing actual electrical work in a residential setting.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip shows both an exterior service panel and an interior wall/storage area.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

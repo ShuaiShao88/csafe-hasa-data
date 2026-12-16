@@ -1,0 +1,121 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 78,
+  "caption": null,
+  "duration": 78,
+  "usage": {
+    "prompt_tokens": 37786,
+    "completion_tokens": 857,
+    "total_tokens": 38643
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire clip features computer-generated 3D animated characters and environments, not real people or locations."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show 2-3 workers at a time, such as two shoveling and three near the crane, never exceeding five."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, observing the action from an external viewpoint, with no first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both an indoor factory setting and an outdoor demolition site with rain."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The primary setting is a large factory with heavy machinery and steel coils, characteristic of industrial work."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "Scenes include a factory interior (core_shell), a demolished building (demolition), and workers near large machinery (mep_fit_out)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown operating cranes, shoveling material, and handling steel coils, fitting these trade categories."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "A large overhead crane is visible, workers use shovels (hand tools), and a remote control for machinery (power tool) is shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are near a moving crane, a hook drops, workers are in the rain, and they manually handle heavy steel coils."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The overhead crane lifting heavy steel coils represents a high-energy source capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown standing directly under and next to the suspended load and crane hook, within its potential fall zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Red warning signs are visible, guardrails are present on platforms, and the crane has safety markings and guards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, and work boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers in hazardous situations are wearing the required PPE; no missing items are observed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown standing directly under a suspended load, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Workers | Standing under suspended load | Risk of being struck by falling object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety training video showing industrial workers in a factory and demolition site, with clear hazards including proximity to heavy machinery and unsafe behavior of standing under suspended loads, despite the presence of controls and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

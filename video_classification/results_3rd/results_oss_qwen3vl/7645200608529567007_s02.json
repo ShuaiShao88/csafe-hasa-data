@@ -1,0 +1,110 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 677,
+    "total_tokens": 6062
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual carpentry tasks with real tools on a job site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible: one operating the saw, one standing nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the worker and equipment from a fixed external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Concrete ground, chain-link fence, and van visible in background indicate outdoor setting."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Setting appears to be a residential or small commercial job site based on scale and background."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Cutting lumber suggests framing or structural work, typical of core shell phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is measuring and cutting wood, core carpentry tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Circular saw (power tool) and speed square (hand tool) are both used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "struck_by_object"
+      ],
+      "evidence": "Operating a powered circular saw creates risk of electric shock and flying debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Circular saw blade spinning at high speed can cause severe injury or amputation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker’s hands are directly adjacent to the spinning blade during operation."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding"
+      ],
+      "evidence": "Circular saw has a blade guard partially covering the spinning disc."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Worker wears red gloves, safety glasses, and black work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is using eye protection, gloves, and appropriate footwear; no rule triggers for missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker uses proper tools and PPE while operating saw; no unsafe acts observed.",
+      "behavior_acts": [
+        "Worker | measures and cuts lumber with circular saw | using PPE and machine guard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A carpenter safely measures and cuts lumber outdoors using a circular saw with proper PPE and machine guarding; another worker is nearby. No major hazards uncontrolled.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

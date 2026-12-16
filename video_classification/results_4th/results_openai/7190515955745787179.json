@@ -1,0 +1,104 @@
+{
+  "video_id": "7190515955745787179",
+  "folder": "097_7190515955745787179.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 8113,
+    "completion_tokens": 2160,
+    "total_tokens": 10273
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker with gloved hand | has a protruding metal nail or pin through a damaged glove while others manipulate it with pliers | puncture/laceration exposure to the hand"
+      ],
+      "evidence": "A metal fastener is visibly protruding through a worn glove while a helper uses pliers close to the worker's hand.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is shot from a handheld third-person close-up looking down at workers' hands and feet.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other safety controls are visible in the close-up work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Rusty pliers are used near the gloved hand, and no powered equipment is operating.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker's hand is in direct contact with a protruding sharp metal fastener through the glove.",
+      "labels": [
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard is a sharp fastener that could puncture or cut but is not a high-energy source.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows several people on an OSB/plywood construction floor around a gloved hand that has a sharp metal fastener protruding through it. A helper uses pliers to pull or manipulate the fastener while lumber and small tools are scattered nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The OSB subfloor and dimensional lumber suggest framing or structural shell work is underway.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The exposed worker is wearing gloves, and no deterministic missing-PPE rule is clearly triggered by the visible task.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A black work glove is clearly worn, and work-style footwear is visible on the floor.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The sharp metal fastener is in direct contact with the worker's gloved hand.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Wood framing materials and OSB subflooring suggest a residential building project.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is manual assistance/removal of a fastener rather than a specialized trade operation.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be an unscripted close-up of a real construction-site incident or task.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is shown on an enclosed-looking OSB floor surface with framing materials, but no exterior conditions are clearly visible.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple hands and at least several sets of feet are visible around the gloved worker.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

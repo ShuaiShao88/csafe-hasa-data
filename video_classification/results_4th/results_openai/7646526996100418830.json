@@ -1,0 +1,107 @@
+{
+  "video_id": "7646526996100418830",
+  "folder": "125_7646526996100418830.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 1080,
+    "total_tokens": 6079
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Visible worker | stands near an operating excavator bucket/arm | close proximity to mobile machinery and potential struck-by or caught-in-between zone"
+      ],
+      "evidence": "A worker in a hi-vis vest stands near the excavator arm and bucket while it is working in the excavation.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view appears to be from inside or immediately beside the excavator cab looking down at the bucket and excavation.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No clear machine barriers, trench protection, guardrails, or warning signage are visible around the work zone.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator bucket and arm are actively positioned in the excavation.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The visible worker is close to the excavator bucket/arm and the uneven excavation area.",
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "caught_in_between",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The excavator is a high-energy mobile machine capable of causing severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor excavation or utility work area viewed from an excavator cab. An excavator bucket is near exposed pipes or bundled utility lines, with one worker standing nearby in a hi-vis vest.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene shows earthwork and exposed utility or drainage components in an excavation.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker appears to wear a hi-vis vest near the machinery, and no other deterministic missing-PPE rule is clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible worker is clearly wearing a high-visibility vest.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is within the operating area of the excavator arm and bucket.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work involves outdoor excavation with utility or drainage infrastructure rather than a building interior.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The task shown is excavation using heavy equipment with a nearby ground worker.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames look like real jobsite footage of active excavation work.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation, equipment, and worker are outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at the same time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 717,
+    "total_tokens": 11525
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows an animated simulation of a construction site with miniaturized workers."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are numerous small worker figures visible on multiple levels of the buildings."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the scene from an external, third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The scene is set outdoors between two large buildings, with a clear blue sky visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, possibly a high-rise building or bridge."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The scene depicts the demolition or renovation of a large structure."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers appear to be involved in demolition or construction tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A crane is visible, lifting a large concrete slab, and workers are on various levels of the buildings."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to falling debris and are working at heights."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling concrete slab and debris pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the falling debris and hazardous areas."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Some workers appear to be supervised, and there are visible safety measures such as guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Many workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers are not wearing safety glasses or gloves while handling debris."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in hazardous positions, and some are not wearing proper PPE.",
+      "behavior_acts": [
+        "Worker | climbing | WHY UNSAFE: exposed to falling debris",
+        "Worker | handling debris bare-handed | WHY UNSAFE: no gloves"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The animation simulation shows a large-scale construction or demolition project with many workers and heavy machinery, highlighting various safety hazards and exposures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

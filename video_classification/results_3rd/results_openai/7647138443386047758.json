@@ -1,0 +1,105 @@
+{
+  "video_id": "7647138443386047758",
+  "folder": "015_7647138443386047758.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 6210,
+    "completion_tokens": 1076,
+    "total_tokens": 7286
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | operates a power drill on the wall/window frame without visible safety glasses or hard hat | eye and head injury exposure"
+      ],
+      "evidence": "The worker is using a yellow power drill near the wall opening while wearing no visible safety-rated eye or head protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint looking at the worker from nearby.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other visible controls are shown around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A yellow handheld power drill is visible against the wall/window frame.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is drilling into the wall/frame, creating potential flying debris or dust exposure close to the face.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard source is a handheld drill producing localized debris or dust rather than high-energy machinery or height exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is inside near a large window or opening, using a handheld power drill on the surrounding wall or frame. The worker later adjusts novelty pink glasses/headwear and continues working close to the drilled area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve work on an existing wall/window opening rather than structural framing or site preparation.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and is drilling without visible safety-rated eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No clearly safety-rated PPE is visibly worn by the worker.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's face and hands are immediately adjacent to the drilling point.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows interior work around a window opening, but the project type is not visually clear.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is general drilling/installation work and does not clearly identify a specific trade.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows a real person performing a construction-related drilling task in an actual building opening.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker is inside the building next to a window/opening with daylight outside.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

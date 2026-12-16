@@ -1,0 +1,111 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 4789,
+    "completion_tokens": 601,
+    "total_tokens": 5390
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows animated construction workers and buildings."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple animated workers are visible on the buildings."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction is taking place outside."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The buildings appear to be large commercial structures."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The buildings are in the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are handling large structural elements."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane is lifting a large concrete slab."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Debris is falling from the slab being lifted."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling debris poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the falling debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE on the animated workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are not wearing any visible PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are exposed to falling debris without safety measures.",
+      "behavior_acts": [
+        "Workers | standing near falling debris | risk of being struck"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Animated construction site with workers exposed to falling debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

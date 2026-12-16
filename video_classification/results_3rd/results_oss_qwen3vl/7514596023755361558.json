@@ -1,0 +1,116 @@
+{
+  "video_id": "7514596023755361558",
+  "folder": "166_7514596023755361558.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 30136,
+    "completion_tokens": 890,
+    "total_tokens": 31026
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple distinct construction sites with workers performing real tasks like pouring concrete and installing roofing, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple frames show more than six workers simultaneously on site, especially during concrete pouring and roofing activities."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, showing the workers and site from an external viewpoint, with no first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are outdoors under open sky, with trees, buildings, and natural light visible in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structures are multi-story buildings with concrete slabs and steel framing, typical of commercial construction, not residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "Concrete slab pouring indicates core/shell work; metal roofing installation indicates finishing phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "roofer",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen pouring and finishing concrete (mason_concrete_worker), installing metal roofing (roofer), and assisting (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Tractors and cranes are visible (heavy_machinery); scaffolding is used (access_equipment); workers use shovels and trowels (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are on elevated slabs without guardrails (falls_from_height); falling concrete and debris pose struck_by_object risk; tractors and cranes are nearby (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling concrete from height and proximity to heavy machinery represent high-energy hazards capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly under and adjacent to falling concrete and operating near heavy machinery, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; housekeeping is poor with debris and unsecured materials."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and work boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on elevated slabs with no guardrails are not wearing fall arrest harnesses, triggering the rule for falls_from_height exposure."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are on elevated slabs without fall protection and near falling concrete without adequate shielding or distancing.",
+      "behavior_acts": [
+        "Workers | Standing on elevated slab without guardrails or fall arrest | Exposed to falls_from_height",
+        "Workers | Working under falling concrete | Exposed to struck_by_object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Multiple scenes of commercial construction showing large crews pouring concrete and installing roofing on elevated structures. Workers are exposed to high-energy hazards including falls from height and struck-by-object from falling debris, with no engineering controls and missing fall arrest harnesses, despite wearing basic PPE like hard hats and vests.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

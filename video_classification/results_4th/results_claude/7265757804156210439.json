@@ -1,0 +1,109 @@
+{
+  "video_id": "7265757804156210439",
+  "folder": "133_7265757804156210439.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "input_tokens": 3127,
+    "output_tokens": 1045,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Characters and scene are clearly 3D-rendered CGI, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Foreground worker plus two or three others visible in background."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing workers from behind and around."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air rebar and concrete structure under a visible sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large multi-column concrete frame structure suggests a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Rebar cages and formwork indicate structural/foundation work."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "Workers around rebar and cement bags in a structural area."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No tools or machinery clearly visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "An open floor hole/opening and exposed rebar create fall and impalement risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Open floor opening with a worker standing at its edge poses fatal fall risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker in final frame stands right at the edge of an open floor hole."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, covers, or barriers around the open hole or rebar."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wear yellow hard hats and hi-vis vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker at open floor opening has no harness and no guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker stands at edge of unprotected floor opening near exposed rebar."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction scene with hard-hatted, hi-vis workers around rebar cages; a worker stands at an unprotected open floor hole posing a fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "behavior_acts": [
+      "Worker | standing at edge of open floor opening | unprotected fall hazard"
+    ],
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

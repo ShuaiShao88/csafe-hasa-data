@@ -1,0 +1,109 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 885,
+    "total_tokens": 6270
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The clip opens with a person in PPE directly addressing the camera, followed by a clearly staged, non-work activity involving a riding lawnmower on ramps, suggesting a demonstration or skit rather than real work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two individuals are visible in multiple frames: one operating the lawnmower and another standing nearby observing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person, fixed viewpoint throughout the clip, capturing the action from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors on a residential driveway with trees and a house visible in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a private home driveway with a garage, indicating residential property."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction phase is evident; the activity involves loading a lawnmower, which is unrelated to construction phases."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The activity involves moving a lawnmower, which does not align with any standard construction trade; it is best categorized as 'other'."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No power tools or heavy/access equipment are visible; the lawnmower is not construction equipment, and no hand tools are clearly in use. 'none' is included as no construction tools are present."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "A worker is operating a lawnmower on ramps, creating exposure to proximity to machinery; the wet driveway surface and ramp setup also create a slip/trip hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The lawnmower and ramps pose a low-energy hazard; while a fall or tip-over could cause injury, it is unlikely to be fatal or cause major trauma."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is directly on and controlling the lawnmower, placing them within the zone where the machinery’s energy (movement, tipping) could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, supervision, guardrails, barriers, shoring, or machine guarding are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are not wearing any visible PPE; the first frame shows a person in PPE, but they are not engaged in the hazardous activity shown in the rest of the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots",
+        "gloves"
+      ],
+      "evidence": "The operator is wearing sneakers, which are inappropriate for handling equipment on ramps (boots missing); no gloves are worn while operating the lawnmower on unstable ramps (gloves missing)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is using a lawnmower on ramps without proper PPE or stabilization, creating preventable hazards.",
+      "behavior_acts": [
+        "Operator | Driving lawnmower down ramps without gloves or boots | Increases risk of losing control or slipping"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A staged demonstration shows two people loading a lawnmower onto a pickup truck using ramps on a wet driveway; the operator exhibits unsafe behavior by lacking gloves and proper footwear, creating proximity and slip hazards in a residential setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "prompt_tokens": 81020,
+    "completion_tokens": 894,
+    "thoughts_tokens": null,
+    "total_tokens": 81914
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D animated simulation demonstrating various industrial and construction accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show small groups of animated workers, with up to three visible in some segments."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, viewing the animated characters and machinery from the outside."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The simulation transitions between indoor factory environments and outdoor construction/excavation sites."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings depict industrial manufacturing plants, warehouses, and heavy machinery operations."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The scenes depict structural work, material handling, and machinery operations associated with industrial phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The animated characters are shown operating heavy machinery like cranes and excavators, and performing manual labor."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Heavy machinery including mobile cranes, excavators, and industrial manufacturing rollers are featured."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The simulation depicts workers falling from heights, getting caught in rotating machinery rollers, and being struck/crushed by heavy equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards involve high-energy sources such as heavy rotating machinery, falls from significant heights, and heavy mobile equipment."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The animated workers are shown directly inside the danger zones, leading to simulated accidents."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The simulation highlights accidents occurring due to a complete lack of physical or administrative safety controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some animated workers are depicted wearing red hard hats during the outdoor sequences."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are shown working at heights without fall arrest harnesses, and operating machinery without eye protection, gloves, or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animation explicitly demonstrates unsafe behaviors, such as standing under suspended loads and reaching into active machinery.",
+      "behavior_acts": [
+        "Worker | Reaching into moving machinery rollers | Caught in between rollers",
+        "Worker | Standing near a crane load without fall protection | Falls from height",
+        "Worker | Standing in the blind spot of an excavator | Struck by machinery"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation compiling multiple simulated industrial accidents, demonstrating the consequences of falling from heights, getting caught in moving machinery, and standing in heavy equipment blind spots.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

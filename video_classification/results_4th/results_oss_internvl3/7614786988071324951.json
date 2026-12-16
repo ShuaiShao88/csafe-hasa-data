@@ -1,0 +1,108 @@
+{
+  "video_id": "7614786988071324951",
+  "folder": "029_7614786988071324951.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4271,
+    "completion_tokens": 586,
+    "total_tokens": 4857
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Workers are reacting to a staged event with pipes falling."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site is outdoors with visible dirt and scaffolding."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Scaffolding and large construction site suggest commercial work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Pipes and groundwork indicate early site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers handling materials and operating a forklift."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Forklift is visible."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Pipes falling pose a striking hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling pipes could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the falling pipes."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers react to falling pipes without proper precautions.",
+      "behavior_acts": [
+        "Worker | Reacts to falling pipes | Unsafe proximity to falling objects"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers react to falling pipes at a construction site, indicating a staged hazard demonstration.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

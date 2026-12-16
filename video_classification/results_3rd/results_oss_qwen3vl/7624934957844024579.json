@@ -1,0 +1,111 @@
+{
+  "video_id": "7624934957844024579",
+  "folder": "018_7624934957844024579.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 47,
+  "caption": null,
+  "duration": 47,
+  "usage": {
+    "prompt_tokens": 23836,
+    "completion_tokens": 752,
+    "total_tokens": 24588
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated characters and machinery with uniform, stylized textures and movements, not real-world footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three workers are visible simultaneously in multiple frames, wearing identical red uniforms."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and equipment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open, arid landscape under a blue sky with clouds, with no indoor structures visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of an oil pumpjack and associated industrial piping indicates an industrial oil/gas extraction site."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Workers are shown interacting with and operating the pumpjack machinery, suggesting startup or maintenance phase."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "Workers are performing tasks related to oil extraction equipment, which does not map to standard construction trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large oil pumpjack is central to the scene, and a worker is seen using a wrench on a pipe fitting."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are in close proximity to the large, moving pumpjack, and the outdoor, arid environment may pose environmental hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The pumpjack is a large, heavy, moving machine capable of causing serious injury if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown standing on or directly beside the pumpjack structure while it is operating or being serviced."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Yellow warning signs and yellow safety barriers are visible around the equipment base."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers wear red hard hats, high-visibility red uniforms, and dark work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing appropriate PPE for the visible tasks and exposures; no missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are shown following procedures, using tools correctly, and wearing full PPE; no unsafe acts are visible.",
+      "behavior_acts": [
+        "Worker | uses wrench on pipe fitting | safe procedure"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated simulation of three workers in full PPE performing maintenance on an outdoor oil pumpjack, with safety controls in place and no observed unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

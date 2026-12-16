@@ -1,0 +1,113 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 37938,
+    "completion_tokens": 2728,
+    "total_tokens": 40666
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features stylized animated characters and environments, not real-world footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in different scenes, including at least two in the wind turbine and industrial scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera mostly shows characters from a third-person perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The video includes outdoor scenes with wind turbines and open fields, as well as indoor scenes in an industrial workshop."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The video features scenes in an industrial workshop with heavy machinery, characteristic of the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows wind turbine installation (site preparation) and industrial equipment work (mep fit-out)."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "equipment_operator"
+      ],
+      "evidence": "Workers perform tasks related to wind turbine installation (ironworker/welder) and operating industrial machinery (equipment operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The video shows a wind turbine and an industrial press, both classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between"
+      ],
+      "evidence": "Workers are exposed to falls from height (wind turbine) and caught in between (industrial press)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The wind turbine fall and industrial press pose high energy risks that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the wind turbine edge and industrial press, within the danger zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like guardrails, barriers, or machine guarding are visible in the scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Workers are seen wearing hard hats, high-visibility vests, and gloves in the scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE (hard hats, vests, gloves, boots), so no PPE is missing based on the rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are exposed to falls from height without visible fall arrest harnesses and are in close proximity to industrial machinery, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Workers on wind turbine exposed to falls from height without visible fall arrest harnesses",
+        "Workers near industrial press in close proximity to machinery"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction workers perform tasks on a wind turbine and in an industrial workshop, with visible safety hazards and PPE usage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

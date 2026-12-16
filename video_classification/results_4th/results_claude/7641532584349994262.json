@@ -1,0 +1,108 @@
+{
+  "video_id": "7641532584349994262",
+  "folder": "012_7641532584349994262.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "input_tokens": 25177,
+    "output_tokens": 1152,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Handheld egocentric footage of a worker handling a large board along a ladder against scaffolding."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the gloved hands/feet of the camera-wearing worker are visible."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person view showing the wearer's own gloved hands and boots."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Exterior scaffolding on a brick building with hedges and sky visible throughout."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Multi-unit brick building with domestic windows and scaffolding, typical residential facade work."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Facade cladding/board handling on scaffolded exterior, consistent with finishing work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker carrying and maneuvering a large board along the ladder and scaffold."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Orange fibreglass ladder and scaffolding are the primary access equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic",
+        "struck_by_object"
+      ],
+      "evidence": "Worker moves a large board on a ladder up scaffolding, exposing to falls, awkward handling, and dropped-object risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Ladder/scaffold height of multiple stories poses a potentially fatal fall."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on/at the ladder and scaffold edge handling the board."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A 'DANGER! DO NOT CLIMB' sign is affixed to the board/ladder."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker wears black gloves and heavy work boots visible in frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Falls_from_height exposure with no visible harness and no edge guardrail protecting the worker."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker manually handling a large unwieldy board on a ladder at height without fall protection."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Camera-wearing worker | manually maneuvers large board along ladder at height | fall and dropped-object risk without harness"
+    ],
+    "overall": {
+      "scene_summary": "Egocentric footage of a lone worker handling a large marked board along an orange ladder against multi-story residential scaffolding, wearing gloves and boots but no harness.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

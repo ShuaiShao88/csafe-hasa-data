@@ -1,0 +1,114 @@
+{
+  "video_id": "7575889468276624695",
+  "folder": "109_7575889468276624695.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 676,
+    "total_tokens": 13518
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above the workers, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors with a building under construction in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The site is being prepared and core work is being done."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "equipment_operator"
+      ],
+      "evidence": "The workers appear to be handling metal beams and operating a crane."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A crane is being used to lift metal beams."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are near the crane and metal beams being lifted."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane is lifting heavy metal beams."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are close to the metal beams being lifted."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs and a supervisor present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The workers do not appear to be wearing safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers appear to be guiding the metal beam without proper safety precautions.",
+      "behavior_acts": [
+        "Worker 1 | guiding metal beam | no safety glasses or gloves",
+        "Worker 2 | guiding metal beam | no safety glasses or gloves"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Two workers are guiding a metal beam being lifted by a crane on a construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

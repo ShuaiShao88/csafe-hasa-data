@@ -1,0 +1,114 @@
+{
+  "video_id": "7648437000122436884",
+  "folder": "173_7648437000122436884.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 52,
+  "caption": null,
+  "duration": 52,
+  "usage": {
+    "prompt_tokens": 26086,
+    "completion_tokens": 872,
+    "total_tokens": 26958
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing actual construction tasks like cutting wood, leveling, and pouring gravel in a residential yard setting, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible performing all tasks throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from various third-person angles, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors in a yard with plants, dirt, and natural lighting."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting includes a house, garden, and small-scale wooden structure typical of a residential backyard project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is building a wooden frame and filling it with gravel, which is foundational site preparation work."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is cutting, leveling, and assembling wooden frames (carpenter) and moving materials like gravel (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a circular saw and angle grinder (power tools) and a hammer and shovel (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is on uneven dirt ground (slips/trips), exposed to dust and debris (harmful environment), and lifting heavy materials (manual handling)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards involve minor physical strain and environmental exposure, not high-energy sources like falling from height or heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling tools and materials, placing them in close proximity to potential hazards like dust and uneven ground."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing gloves, work boots, and safety glasses/goggles throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the tasks shown; no missing PPE is evident based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker uses tools correctly, wears PPE, and follows standard procedures for framing and leveling.",
+      "behavior_acts": [
+        "Worker | uses circular saw with gloves and eye protection | safe act",
+        "Worker | levels wooden frame with spirit level | safe act",
+        "Worker | pours gravel from wheelbarrow | safe act"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a residential yard performs site preparation, including cutting, leveling, and gravel filling, using power and hand tools while wearing appropriate PPE; hazards are low-energy and managed safely.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

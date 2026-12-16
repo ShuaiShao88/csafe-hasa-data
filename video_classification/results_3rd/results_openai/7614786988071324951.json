@@ -1,0 +1,111 @@
+{
+  "video_id": "7614786988071324951",
+  "folder": "029_7614786988071324951.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 1509,
+    "total_tokens": 6335
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Forklift operator | moves or lowers an unsecured pipe bundle near pedestrians | pipes spill and roll into the workers' area",
+        "Ground workers | stand in the drop and roll zone of the forklift load | exposed to falling or rolling pipes and nearby machinery"
+      ],
+      "evidence": "Workers remain close to a forklift load as multiple metal pipes fall and roll onto the ground.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint facing the forklift and workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, exclusion zone, spotter control, or other clear control around the forklift load is visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A forklift is carrying pipe bundles, and scaffolding is visible in the background.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Metal pipes spill from the forklift near workers, creating rolling/falling object and machinery proximity exposure with dust in the area.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A forklift and heavy metal pipe bundle could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction site shows a forklift carrying a bundle of metal pipes while two ground workers stand nearby. The pipe bundle drops or spills from the forklift, creating a dust cloud and causing the workers to react and move around the rolling pipes.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Materials are being moved around an active structure with scaffolding present.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers near the machinery appear to be wearing hard hats, high-visibility vests, and work boots, and no deterministic missing-PPE rule fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The two ground workers clearly wear hard hats, high-visibility vests, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The ground workers are inside the area where the forklift load and rolling pipes can reach them.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site appears to be a larger building project with scaffolding rather than a single-family residential setting.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is forklift material handling with ground workers assisting or standing nearby.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show a staged or dramatized construction incident with workers reacting to a pipe spill.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The work takes place outside on an open construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two ground workers and a forklift operator are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "video_id": "7625860655467203870",
+  "folder": "033_7625860655467203870.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 41,
+  "caption": null,
+  "duration": 41,
+  "usage": {
+    "prompt_tokens": 21136,
+    "completion_tokens": 782,
+    "total_tokens": 21918
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows authentic construction site elements like hard hats, blueprints, heavy machinery, and workers in PPE, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible at a time, primarily seen entering a vehicle and adjusting his PPE."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is consistently from inside a vehicle or equipment cab, suggesting a first-person, worn-camera viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are set outdoors on a construction site with dirt ground, open sky, and no enclosed structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The site features large-scale infrastructure, heavy equipment, and organized work areas typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The presence of excavated ground, concrete structures, and material handling suggests both site prep and early shell work phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is seen operating or preparing to operate machinery and handling materials, consistent with these trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "An orange telehandler, forklift, and hand tools like shovels are visible throughout the clip."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near heavy machinery and elevated equipment, indicating exposure to these hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery and elevated work implies potential for high-energy incidents like crushing or falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are seen near operating machinery and elevated platforms, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning signs, guardrails on elevated platforms, and fencing are visible, indicating active controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; the worker is fully equipped for the observed hazards."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is seen properly donning PPE and operating equipment without unsafe acts.",
+      "behavior_acts": [
+        "Worker | Adjusting hard hat and vest | Ensuring proper PPE before work"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker on a commercial construction site prepares for work, donning PPE and operating heavy machinery, with visible safety controls and no unsafe acts observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

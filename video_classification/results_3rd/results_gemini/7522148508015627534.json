@@ -1,0 +1,111 @@
+{
+  "video_id": "7522148508015627534",
+  "folder": "101_7522148508015627534.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 171,
+  "usage": {
+    "prompt_tokens": 101920,
+    "completion_tokens": 834,
+    "thoughts_tokens": null,
+    "total_tokens": 102754
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows security camera footage of an industrial manufacturing facility with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three workers are visible in the shop area during the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is captured from a fixed, high-angle security camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is inside a large industrial manufacturing or fabrication shop."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The facility is a factory or industrial workshop dedicated to heavy equipment assembly or fabrication."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are engaged in fabricating and assembling heavy metal structures."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen handling heavy metal components and operating overhead rigging/hoists."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An overhead hoist or crane system is used to lift and position a large metal structure."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker stands directly under and next to a suspended, swinging heavy metal load that suddenly falls."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended heavy metal structure represents a high-energy gravity hazard capable of causing fatal injuries if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is standing directly underneath and touching the suspended load when the rigging fails."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, warning signs, or administrative controls are active to keep workers out of the fall zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing hard hats, and no specific rules for missing PPE are triggered by the visible tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker stands directly beneath a suspended load and guides it manually without taglines, leading to them being crushed when it falls.",
+      "behavior_acts": [
+        "Worker | Standing directly under and manually guiding a suspended heavy load | Unsafe because the rigging can fail, causing the load to fall and crush the worker"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "In an industrial workshop, workers are using an overhead hoist to lift a large, heavy octagonal metal structure. One worker stands directly underneath and beside the suspended load to guide it manually. The rigging suddenly fails, causing the heavy structure to fall directly onto the worker, crushing them.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

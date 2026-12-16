@@ -1,0 +1,109 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 5691,
+    "completion_tokens": 1648,
+    "total_tokens": 7339
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on high steel beam | stands and moves along a narrow unguarded beam | no visible fall protection at extreme height",
+        "Worker by suspended steel member | guides or reaches toward the beam while positioned on a column | exposed to fall and struck-by hazards without visible controls",
+        "Crew on elevated steel | sits/works on open steel framing | no visible guardrails or harnesses"
+      ],
+      "evidence": "Workers are shown on open high-rise steel framing with a suspended beam and no visible edge protection or fall arrest.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a separate viewpoint looking at the workers and skyline.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fall-arrest systems, or other visible controls are shown around the exposed steel edges.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A suspended steel beam and hoisting cable/rigging are visible near the workers.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are positioned on narrow high-rise steel members and near a suspended steel beam.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the high-rise structure or contact with suspended steel could be fatal.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Black-and-white footage shows ironworkers on high-rise structural steel above a city. One worker moves along exposed beams and interacts with a suspended steel member, and later a larger crew is visible seated or gathered on the elevated framing.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves erecting structural steel framing for a high-rise building.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Exposed workers on active elevated steel work lack visible hard hats, hi-vis vests near hoisting activity, and fall-arrest harnesses.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly identifiable as being worn in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A worker is immediately adjacent to the exposed edge and the suspended steel member.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be structural steel erection on a high-rise urban building.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is positioning and working on structural steel members.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames appear to show archival real workers on a high-rise steel construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is outdoors on exposed high-rise steel framing above a city.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The final frames show more than six workers together on the structure.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 7380,
+    "completion_tokens": 617,
+    "total_tokens": 7997
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The worker is performing a construction task outdoors."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is outdoors with visible trees and dirt ground."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be for a residential structure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is assembling wooden structures, likely part of the foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using tools to assemble wooden beams."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power drill."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is handling wooden beams without visible support."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is manual handling, which is low energy."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is not in close proximity to any high-energy sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE like hard hats or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat or safety glasses while using power tools."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing necessary PPE while using power tools.",
+      "behavior_acts": [
+        "Worker | Using power tools | Without safety glasses"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A shirtless worker is assembling wooden beams using a power drill without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

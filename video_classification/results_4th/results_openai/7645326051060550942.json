@@ -1,0 +1,104 @@
+{
+  "video_id": "7645326051060550942",
+  "folder": "014_7645326051060550942.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 5345,
+    "completion_tokens": 1036,
+    "total_tokens": 6381
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | stands near wall-mounted electrical conduit with PPE visible"
+      ],
+      "evidence": "No unsafe action is visible; the worker is simply beside installed conduit on an interior wall.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is a handheld third-person shot looking at the wall and worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No safety signs, barriers, guardrails, machine guarding, or other listed controls are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "No tools or construction equipment are clearly being used in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The frames show conduit and a worker but no clear exposure such as open energized conductors, falls, machinery, or struck-by hazards.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "No active hazardous energy source is clearly visible.",
+      "label": "none"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an indoor unfinished work area with wall-mounted electrical conduit, boxes, and plastic sheeting. One worker in high-visibility gear and a hard hat is partially visible near the wall, with no active tool use or unsafe action apparent.",
+      "safety_outcome": "safe"
+    },
+    "phase": {
+      "evidence": "The visible work consists of installed electrical conduit and boxes during interior fit-out.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker appears to have a hard hat and high-visibility clothing, and no deterministic missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The partially visible worker is wearing a hard hat and high-visibility clothing.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "No clear hazard source is visible, so worker proximity to a source does not apply.",
+      "label": "none"
+    },
+    "sector": {
+      "evidence": "The interior unfinished wall with exposed conduit suggests a non-residential building, but the exact sector is not fully certain.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task context is wall-mounted electrical conduit and boxes.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be a real handheld recording of an active interior work area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All frames show an interior wall and enclosed work area.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one partially visible worker appears at the same time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "none",
+    "safety_outcome": "safe",
+    "adjudication_flag": ""
+  }
+}

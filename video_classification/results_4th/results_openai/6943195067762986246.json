@@ -1,0 +1,106 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 1052,
+    "total_tokens": 6051
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | walks and works at an unprotected elevated edge | fall exposure with no visible guardrail or fall-arrest tie-off"
+      ],
+      "evidence": "The worker is beside an open edge on an elevated deck and is shown falling off the side.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view follows the worker from an external third-person perspective.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, or other visible edge-protection controls are present at the open side where the worker falls.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker is holding a hammer-like hand tool while on the deck.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to an unprotected elevated edge and falls from the deck.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated deck could realistically cause severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated or simulated construction worker stands and moves on a rebar/formwork deck at height while holding a hand tool. The worker approaches an unprotected edge and falls off the structure.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible rebar grid and wood formwork indicate structural deck or core/shell construction work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The fall-exposed worker has no clearly visible fall-arrest harness or guardrail protecting the edge.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker visibly wears a blue hard hat, high-visibility vest, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly at the unprotected edge and within the fall zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The elevated structural deck resembles a larger building project rather than residential work.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is moving on formwork/rebar with a hammer-like hand tool, consistent with carpentry/formwork activity.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The scene has computer-rendered graphics and an avatar-like worker rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The deck is open to the sky and exterior surroundings.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

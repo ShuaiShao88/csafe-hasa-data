@@ -1,0 +1,108 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4134,
+    "completion_tokens": 1090,
+    "total_tokens": 5224
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | uses a cordless drill/driver while wearing visible basic PPE"
+      ],
+      "evidence": "The worker operates the drill/driver at the wall-mounted electrical box while wearing a hard hat, vest, gloves, and eyewear.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker is filmed from a fixed third-person viewpoint across the work table.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, shoring, or other formal controls are visible in the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless power drill/driver is in use and hand tools are visible on the work surface.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is drilling/fastening at close range, creating potential exposure to tool contact or debris.",
+      "labels": [
+        "struck_by_object",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main visible hazard is a handheld drill/driver rather than mobile machinery, height, or energized equipment.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An indoor construction worker is installing or fastening an electrical box/conduit assembly beside metal ductwork and exposed ceiling utilities. The worker uses a cordless drill/driver at close range while wearing several visible PPE items.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve installing electrical conduit or a junction box inside an unfinished interior space.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is visible with required hard hat, hi-vis vest, eyewear, and gloves for the observed drilling task, and no missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a hard hat, high-visibility vest, safety eyewear, and gloves.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face are close to the active drill/driver and work point.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished interior with exposed ceiling systems and MEP installation appears to be a commercial building space.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is fastening an electrical box/conduit assembly.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real worker performing an actual installation task in an unfinished building interior.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs inside a building with exposed ceiling utilities and wall framing.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in both sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

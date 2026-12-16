@@ -1,0 +1,115 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 2195,
+    "total_tokens": 8921
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers performing tasks in a construction-like setting with visible equipment and actions, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in both scenes, with a maximum of around 3-4 workers at a time."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The latter frames show a first-person perspective with a hand visible, indicating egocentric camera use for most of the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Both scenes show open air with natural light and outdoor elements like trees and sky."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Workers are performing tasks related to electrical equipment and structural work, typical of the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "core_shell_work"
+      ],
+      "evidence": "The first scene involves electrical equipment (mep_fit_out), and the second scene shows structural work on a platform (core_shell_work)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "ironworker_welder"
+      ],
+      "evidence": "The first scene shows electrical work (electrician), and the second scene shows structural or electrical work (ironworker_welder)."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Long tools are used in the first scene (hand_tools), and a platform is used in the second scene (access_equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "The first scene has workers near electrical equipment, and the second scene has workers at height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and electrical exposure are high-energy hazards that can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the electrical source and the height hazard."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The platform in the second scene has edge protection (guardrails)."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are wearing hard hats, high-visibility vests, safety glasses, gloves, and fall arrest harnesses in both scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE for their tasks, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using proper PPE and working in a controlled manner, with no unsafe acts observed.",
+      "behavior_acts": [
+        "Workers | Using long tools to handle electrical equipment | None",
+        "Workers | Working on platform with fall arrest harness | None"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows workers performing electrical and structural tasks in an outdoor industrial setting, using proper PPE and safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

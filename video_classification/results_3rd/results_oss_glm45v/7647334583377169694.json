@@ -1,0 +1,107 @@
+{
+  "video_id": "7647334583377169694",
+  "folder": "121_7647334583377169694.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 13964,
+    "completion_tokens": 2416,
+    "total_tokens": 16380
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker using a nail gun at a construction site with visible building materials and other workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers visible (the person filming and another in orange in frame 9)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective showing the worker’s hands and the nail gun throughout most of the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Gravel ground, trees, and construction materials visible, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction site with foundation work and scattered building materials, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Foundation blocks and excavation visible in frame 26, indicating site preparation phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker using a nail gun, a tool commonly associated with carpentry."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Red nail gun (a power tool) being used by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Worker using a nail gun, which poses a risk of being struck by a fastener if mishandled."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Nail gun is a high-energy tool that can cause serious injury if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is holding the nail gun, placing them in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (signage, supervision, guardrails, etc.) in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker is wearing orange gloves while handling the nail gun."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is not wearing a hard hat or safety glasses while using a nail gun in an active work area."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is using a nail gun without required PPE (hard hat, safety glasses).",
+      "behavior_acts": [
+        "The worker (filming) is using a nail gun without safety glasses or hard hat."
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "First-person view of a construction worker using a nail gun at an outdoor residential site, with visible safety hazards due to missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

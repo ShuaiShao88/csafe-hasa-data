@@ -1,0 +1,109 @@
+{
+  "video_id": "7611364195245821197",
+  "folder": "076_7611364195245821197.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 36782,
+    "completion_tokens": 1789,
+    "total_tokens": 38571
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker performing electrical installation in a real construction site with visible wooden framing and OSB."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker, showing their actions from the side."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Setting includes wooden framing and oriented strand board (OSB), typical of indoor construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Residential construction site (house framing) with electrical work being performed."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is installing electrical boxes and wiring, which is part of mechanical, electrical, and plumbing (MEP) fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is performing electrical tasks (installing boxes, handling wiring)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Uses a power drill (power tool) and tape measure, screwdriver (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handles electrical components (boxes, wiring), exposing them to electrical hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electricity is a high-energy hazard that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in close contact with electrical components (boxes, wiring)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, or engineering controls (e.g., guardrails) in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker wears red safety glasses, gloves, and boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker in an active work area without a hard hat (required for construction site safety)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker follows safety protocols by wearing appropriate PPE and using tools correctly.",
+      "behavior_acts": [
+        "WORKER | USING POWER DRILL FOR ELECTRICAL WORK | WEARING SAFETY GLASSES AND GLOVES"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker installs electrical components in a residential site, wearing safety glasses, gloves, and boots while using power and hand tools.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

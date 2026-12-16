@@ -1,0 +1,51 @@
+feature,a,b,note
+mean frames per clip,35.1,26.6,
+"mean frames, trimmed clips",39.7,14.0,
+clips with <=2 frames,0,10,
+self-agreement openai (control / trimmed),91.9,76.2,"control clips are identical video, so this is run-to-run noise"
+self-agreement claude (control / trimmed),90.9,75.1,"control clips are identical video, so this is run-to-run noise"
+self-agreement gemini (control / trimmed),93.5,79.8,"control clips are identical video, so this is run-to-run noise"
+self-agreement qwen3vl (control / trimmed),93.6,77.1,"control clips are identical video, so this is run-to-run noise"
+self-agreement internvl3 (control / trimmed),97.6,76.1,"control clips are identical video, so this is run-to-run noise"
+self-agreement llama4v (control / trimmed),99.8,68.0,"control clips are identical video, so this is run-to-run noise"
+self-agreement glm45v (control / trimmed),88.2,73.6,"control clips are identical video, so this is run-to-run noise"
+noise floor (mean control self-agreement),93.6,,
+"inter-model agreement, all clips",70.2,70.2,"delta +0.1 CI [-0.6,+0.8]"
+"inter-model agreement, trimmed clips",69.5,69.5,"delta -0.0 CI [-1.9,+1.9]"
+"inter-model agreement, control clips",70.5,70.6,"delta +0.1 CI [-0.4,+0.6]"
+parity openai,78.4,78.4,
+parity claude,78.0,77.5,
+parity gemini,78.2,78.4,
+parity qwen3vl,76.2,76.1,
+parity internvl3,70.4,70.5,
+parity llama4v,57.6,57.8,
+parity glm45v,74.8,74.9,
+kappa video_authenticity,0.612,0.602,modal share 0.75->0.77
+kappa worker_count,0.67,0.715,modal share 0.52->0.47
+kappa camera,0.67,0.647,modal share 0.83->0.84
+kappa sector,0.686,0.675,modal share 0.31->0.31
+kappa hazard_energy,0.461,0.476,modal share 0.79->0.76
+kappa proximity_to_source,0.252,0.305,modal share 0.89->0.86
+kappa behavior,0.33,0.346,modal share 0.63->0.62
+kappa safety_outcome,0.157,0.249,modal share 0.95->0.93
+mean Fleiss kappa (nominal),0.48,0.502,
+mean Krippendorff alpha (nominal),0.48,0.502,
+mean Gwet AC1 (nominal),0.794,0.787,
+macro kappa workenv,0.451,0.456,
+macro kappa phase,0.417,0.44,
+macro kappa trade,0.529,0.54,
+macro kappa equip,0.546,0.563,
+macro kappa hazard,0.363,0.361,
+macro kappa controls,0.152,0.128,
+macro kappa ppe_present,0.532,0.528,
+macro kappa ppe_missing,0.241,0.256,
+mean macro kappa (multi-label),0.404,0.409,
+confidence Fleiss kappa,-0.02,-0.012,at or below chance in both runs
+mean confidence openai,3.5,3.5,
+mean confidence claude,3.21,3.15,
+mean confidence gemini,4.96,4.96,
+mean confidence qwen3vl,4.22,4.21,
+mean confidence internvl3,3.67,3.58,
+mean confidence llama4v,3.95,3.95,
+mean confidence glm45v,3.32,3.34,
+unanimous safety_outcome,152,147,of 200 clips

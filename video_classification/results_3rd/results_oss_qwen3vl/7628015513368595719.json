@@ -1,0 +1,111 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 12136,
+    "completion_tokens": 808,
+    "total_tokens": 12944
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Man performs exaggerated actions with table saw and fake fingers, holds up cooked meat, and uses cartoon graphics, indicating a staged or comedic demonstration rather than real work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one man is visible performing all actions throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to capture the worker from a third-person perspective, not from a first-person or body-worn view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes occur inside a garage or workshop with shelves, tools, and appliances visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a home garage with household items and tools, suggesting residential-scale work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is installing trim and using power tools for finishing tasks, consistent with fit-out and finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is cutting wood and installing trim, typical carpentry tasks, and also performs general helper-type actions."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A table saw and drill are used, which are power tools; hand tools are implied by manual handling of materials."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "caught_in_between"
+      ],
+      "evidence": "The table saw blade is exposed and active, posing electrical and entanglement hazards; fake fingers placed near the blade illustrate the risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The table saw blade is spinning and capable of causing severe injury or death, qualifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are near the spinning blade, and fake fingers are placed directly beside it, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE such as hard hat, vest, safety glasses, gloves, boots, or harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is operating a table saw without eye protection or gloves, triggering the PPE missing rules for those items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates a table saw without PPE and places hands/fingers near the blade, demonstrating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Operating table saw without safety glasses or gloves | Exposed to eye and hand injury risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A staged demonstration showing a worker performing unsafe acts with a table saw and other tools in a residential garage, lacking PPE and controls, with comedic elements like fake fingers and cartoon graphics.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7264183097938283794",
+  "folder": "010_7264183097938283794.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 837,
+    "total_tokens": 5772
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Footage appears to be from a vehicle-mounted camera at an active construction site with workers and machinery performing real tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 workers are visible in the trench and on the bank across multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a vehicle-mounted camera looking down into the trench, not a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under daylight with open sky and earthworks visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large trench and heavy machinery suggest infrastructure work like utility or road construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation of a deep trench is characteristic of site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers in trench are manually shoveling (laborer/helper); excavator operator is visible on bank."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Yellow excavator is present (heavy_machinery); workers are using shovels (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in an unshored trench (exposure_to_harmful_environment) and near an excavator (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Unshored trench poses risk of collapse (high energy); excavator nearby adds mechanical hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench, directly exposed to potential collapse and near the excavator’s swing radius."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible shoring, guardrails, barriers, signage, or supervision; trench walls are unsupported."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "Trench is unshored, which is an engineering control, not PPE — but per rules, PPE missing is deterministic and tied to exposures. Since no rule fires for PPE items (workers have hard hats, vests, boots), and shoring is not PPE, ppe_missing should be 'none'. Correction: ppe_missing is only for PPE items, not controls. So: no PPE item rule fires — workers have required PPE for visible exposures. Therefore, ppe_missing = 'none'."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in an unshored trench, which is a clear safety violation.",
+      "behavior_acts": [
+        "Workers | standing in unshored trench | risk of collapse"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers in an unshored trench near heavy machinery, wearing required PPE but exposed to high-energy hazards with no engineering controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "video_id": "7598715419578404109",
+  "folder": "150_7598715419578404109.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 11350,
+    "completion_tokens": 1961,
+    "total_tokens": 13311
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Raw footage of a construction site showing a house frame collapsing."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site and collapsing structure."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction site with exposed earth and framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family home under construction, typical of residential sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "House framing is part of core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Framing work being performed, which is a carpentry task."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, power tools, or hand tools visible; only the house frame."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Collapsing house frame creates exposure to falls and being struck by falling structure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Collapsing structure could cause serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No workers present, so no worker-to-source proximity relationship."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible, so no PPE is present."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers visible, so behavior cannot be determined.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A residential construction site where the house frame collapses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

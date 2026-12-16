@@ -1,0 +1,109 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 810,
+    "thoughts_tokens": null,
+    "total_tokens": 9230
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing actual ceiling installation tasks inside a building under construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frame, standing on the elevated platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside an office or commercial building with drywall and ceiling grids."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The layout, suspended ceiling grid, and wide doorways suggest a commercial office space."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is installing ceiling tiles, which is part of the interior finishes phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is installing ceiling tiles and using a framing square to align materials."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a mobile scaffold and an A-frame ladder placed on top of it, along with a hand square."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on a ladder that is placed on top of a rolling scaffold platform, creating a severe fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the combined height of the scaffold and ladder could easily exceed 4 feet and cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly standing on the unstable elevated setup."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, fall arrest systems, or safety barriers in place to prevent a fall."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots, but no other PPE is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall hazard without a harness or guardrails, and is working under an open ceiling grid without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker has set up a step ladder on top of a rolling scaffold platform to gain extra height, which is an extremely unstable and unsafe practice.",
+      "behavior_acts": [
+        "Worker | Standing on a step ladder placed on top of a rolling scaffold | Extremely unstable setup creates a severe fall hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An interior commercial construction scene showing a worker performing ceiling tile installation while standing on an A-frame ladder that has been unsafely placed on top of a rolling scaffold platform.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1414,
+    "total_tokens": 5894
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works/stands at the base of a ladder while an object appears to fall from above | exposed to struck-by hazard without visible head protection"
+      ],
+      "evidence": "A worker is directly below or beside the ladder as a blurred object drops along the ladder area.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person overhead angle.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other visible controls are present around the ladder area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A ladder is clearly visible on the outdoor pavement.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "An object appears to fall near the ladder with a worker positioned below or close to it.",
+      "labels": [
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible falling object appears small and not a major high-energy source.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor area beside a building with a ladder positioned on pavement. A worker is near the base of the ladder while an object appears to fall or move downward along the ladder area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task or construction stage is not clear from the sampled frames.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker appears to be in an active ladder work area without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE is clearly visible on the worker in the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is positioned directly near the falling-object path at the base of the ladder.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a house-side driveway or patio area.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The worker's specific task cannot be determined from the frames.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real camera footage of a worker and ladder rather than animation or a staged graphic.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The ladder and worker are outside on pavement near a building wall.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at the base of the ladder.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

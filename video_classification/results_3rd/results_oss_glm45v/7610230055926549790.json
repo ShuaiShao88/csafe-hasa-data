@@ -1,0 +1,110 @@
+{
+  "video_id": "7610230055926549790",
+  "folder": "006_7610230055926549790.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 42562,
+    "completion_tokens": 1701,
+    "total_tokens": 44263
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows multiple workers performing actual construction tasks on steel structures at height."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show 2-5 workers performing construction tasks simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera captures wide shots of workers on steel structures, indicating a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place outdoors at construction sites."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction involves large steel structures typical of commercial building projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are connecting steel beams and columns, which is characteristic of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are performing steel erection and connection tasks typical of ironworkers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools",
+        "access_equipment"
+      ],
+      "evidence": "Workers are using hand tools (wrenches, chisels) and appear to have harnesses for fall protection."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are on steel beams at height, and there are heavy steel components being lifted and positioned."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and struck-by incidents involving heavy steel pose significant risk of death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly on steel beams and near heavy components being lifted."
+    },
+    "controls": {
+      "labels": [],
+      "evidence": "Several workers are shown wearing fall protection harnesses."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Multiple workers are consistently shown wearing hard hats, high-visibility vests, gloves, and fall protection harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers appear to be wearing appropriate PPE including hard hats, vests, gloves, and harnesses."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using fall protection and wearing required PPE while working at height.",
+      "behavior_acts": [
+        "Workers | Using fall protection harnesses | While working at height on steel structures"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows ironworkers performing steel erection and connection tasks on a commercial construction site, with proper use of fall protection and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

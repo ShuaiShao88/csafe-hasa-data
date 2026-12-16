@@ -1,0 +1,108 @@
+{
+  "video_id": "7575889468276624695",
+  "folder": "109_7575889468276624695.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1116,
+    "total_tokens": 6634
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Two workers | stand and work within the drop/swing zone of a crane hook and steel beam | exposed to struck-by or caught-between injury from suspended/unstable load",
+        "Worker in orange vest | steps over/onto the steel beam among protruding rebar | trip/impalement and line-of-fire exposure"
+      ],
+      "evidence": "The workers guide and step around a steel beam directly under a crane hook with protruding rebar nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed elevated third-person angle over the jobsite.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, exclusion zone, taglines, or other visible controls separate the workers from the crane hook and steel beam.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A large crane boom and hook are visible handling a steel beam.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to a crane hook and steel beam and move among protruding rebar on the ground.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "slips_trips_same_level",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The crane hook and steel beam create a high-energy struck-by/crushing hazard.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers in hard hats and orange vests are on an outdoor building construction site near a crane hook and a long steel beam. They guide and step around the beam beside protruding rebar while the crane hook hangs immediately overhead.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows structural steel/material handling around an unfinished building frame.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers wear hard hats and high-visibility vests, and no deterministic missing-PPE rule clearly applies.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Both workers are visibly wearing hard hats and orange high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The workers are directly beside and under the crane hook/steel beam zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished multi-story structural frame appears to be a commercial building project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task involves positioning or rigging a steel beam at a structural frame site.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be real surveillance-style video of an active construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside on an open gravel construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

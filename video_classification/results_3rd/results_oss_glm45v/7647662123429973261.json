@@ -1,0 +1,107 @@
+{
+  "video_id": "7647662123429973261",
+  "folder": "138_7647662123429973261.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 11928,
+    "completion_tokens": 2158,
+    "total_tokens": 14086
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction site with workers and heavy machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in different frames, with a maximum of 2-5 at any time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All frames depict an outdoor construction environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Building under construction appears to be a commercial structure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "Shows excavation (site preparation) and debris from demolition activities."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "General labor tasks like site preparation and debris handling are visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Yellow loader (heavy machinery) is visible in multiple frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near heavy machinery (loader) without clear separation."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (loader) poses high energy risk (could cause serious injury)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where machinery could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., barriers, guardrails) are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "At least one worker is wearing a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Visible workers in active work areas are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing required hard hats in an active work area with machinery.",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat | In active work area with heavy machinery"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with heavy machinery, workers present, some wearing hi-vis vests but not hard hats, showing site preparation and demolition activities.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7590893364506103095",
+  "folder": "099_7590893364506103095.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 48,
+  "caption": null,
+  "duration": 48,
+  "usage": {
+    "input_tokens": 31477,
+    "output_tokens": 1043,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "A worker performs actual electrical wiring/conduit installation on site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only a single worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person framing showing the worker from the side."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Interior framing with metal studs and ceiling MEP rough-in."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Metal-stud framing, drop-ceiling ductwork and bundled wiring suggest a commercial fit-out."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker runs conduit and terminates wiring at boxes during MEP rough-in."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker strips, cuts and connects electrical wires and conduit."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Milwaukee impact driver and lineman's pliers/wire strippers are used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handles electrical wiring in an energized-panel/conduit area."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Live electrical wiring can kill; energization state unknown."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker directly handles the wires and conduit."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, guarding or supervision visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is in a t-shirt with no visible hard hat, gloves or glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Working overhead/active area with no hard hat and handling stripped wires bare-handed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker handles electrical wiring without gloves, eye protection or hard hat.",
+      "behavior_acts": [
+        "Electrician | strips and connects wiring bare-handed with no PPE | risk of electric shock and cuts"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A lone electrician performs conduit and wiring work at a commercial interior fit-out using an impact driver and hand tools, wearing no visible PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

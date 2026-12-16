@@ -1,0 +1,118 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 79964,
+    "completion_tokens": 672,
+    "total_tokens": 80636
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the simulation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The worker is in a large indoor space with machinery."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The sector appears to be industrial due to the presence of heavy machinery."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The simulation shows site preparation and possible demolition or renovation activities."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is operating or interacting with heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The worker is using or near heavy machinery and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is near heavy machinery and in a potentially harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery and environment pose a high energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "There are visible controls such as signage, supervision, and guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing PPE including a hard hat, vest, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be performing safe acts.",
+      "behavior_acts": [
+        "Worker | operating machinery | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The simulation shows a worker safely operating heavy machinery in an industrial setting while wearing proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

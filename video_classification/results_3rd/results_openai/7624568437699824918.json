@@ -1,0 +1,108 @@
+{
+  "video_id": "7624568437699824918",
+  "folder": "187_7624568437699824918.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 7594,
+    "completion_tokens": 1619,
+    "total_tokens": 9213
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works and moves on a narrow elevated plank without guardrail protection and with apparent loss of tie-off/control | fall hazard and potential contact with overhead power lines"
+      ],
+      "evidence": "The worker is shown standing on an exposed elevated plank, then falling off and landing across energized overhead lines.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from an external third-person perspective throughout.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Yellow caution tape and striped barricade-like edge markings are visible around parts of the construction area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker stands on a scaffold-like plank platform and uses hand trowels while working on the wall.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to a fall from height and then contacts overhead electrical lines during the fall.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated platform and contact with overhead power lines are both high-energy hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated construction worker applies material to an exterior concrete wall while standing on a narrow elevated plank. The worker loses footing or falls from the platform and lands on overhead electrical lines, producing an electrocution effect.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is applying or smoothing material on a concrete wall surface.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is visibly wearing a hard hat, gloves, boots, and a fall-arrest harness, and no deterministic missing-PPE rule fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a red hard hat, gloves, boots, and a full-body harness with lanyards.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker falls directly into the overhead electrical lines and is within the fall zone from the plank.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a multi-story concrete building construction site rather than a single-family residence.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is using trowels to apply or smooth cementitious material on a wall.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The figures, environment, and electric effects are clearly computer-generated animation.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The work occurs outside on the exterior of a building with sky and trees visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

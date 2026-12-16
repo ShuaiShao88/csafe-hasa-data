@@ -1,0 +1,110 @@
+{
+  "video_id": "7611248006184062222",
+  "folder": "131_7611248006184062222.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 798,
+    "total_tokens": 7083
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are actively removing large icicles from a high-rise building using a boom lift, indicating real-world maintenance work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three to four workers are visible on the boom lift platform across multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the entire scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed on the exterior of a building in an urban environment with visible sky and weather conditions."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a multi-story commercial structure with large windows and storefronts at street level."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The work involves post-construction maintenance (ice removal) on a completed building facade."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing general maintenance tasks (ice removal) using manual tools, consistent with laborer duties."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A boom lift (access equipment) is used to reach height, and workers are using long-handled tools (hand tools) to knock down ice."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are elevated on a boom lift (falls_from_height) and are dislodging large ice masses that could fall and strike them or others (struck_by_object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling ice from height and the elevated work platform represent potentially lethal energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly adjacent to the falling ice and are positioned on the lift directly beneath the ice removal zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The boom lift platform has guardrails, providing edge protection for the workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and sturdy work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are wearing required PPE for the hazards present (hard hats, vests, boots); no missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are positioned directly under falling ice without adequate overhead protection or exclusion zone below.",
+      "behavior_acts": [
+        "Workers | Standing under falling ice | Risk of being struck by large falling ice chunks"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A small crew of laborers on a boom lift is removing large icicles from a commercial high-rise building facade. They are exposed to falls from height and struck-by-object hazards from falling ice, despite wearing hard hats, vests, and boots. The work is being performed without adequate overhead protection or ground exclusion, constituting unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

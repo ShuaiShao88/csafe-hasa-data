@@ -1,0 +1,113 @@
+{
+  "video_id": "7526778865952279839",
+  "folder": "177_7526778865952279839.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 8536,
+    "completion_tokens": 837,
+    "total_tokens": 9373
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a large-scale, uncontrolled structural collapse at a real construction site with multiple cranes, workers, and debris, consistent with actual incident footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible on different levels of the structure and on the ground, easily exceeding six individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing a wide third-person view of the entire structure and surrounding area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an open sky, with no indication of an indoor or confined space."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure appears to be a multi-story building under construction, typical of commercial development, not residential, industrial, or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The work involves structural concrete columns and steel framing, indicating the core and shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are engaged in concrete structure work, operating heavy machinery, and assisting on the ground."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Multiple large cranes (heavy machinery) and scaffolding/platforms (access equipment) are visible and in use."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at height on an unstable structure, debris is falling, and large cranes are operating nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsing structure and falling debris represent a high-energy hazard capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the structure as it collapses, placing them directly within the zone of falling debris and structural failure."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow guardrails are visible around the working platforms, though they are insufficient to prevent the collapse."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers at height on the collapsing structure are not wearing fall arrest harnesses, and no guardrails fully protect the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are on a structure that is actively collapsing, indicating a failure to evacuate or recognize imminent danger.",
+      "behavior_acts": [
+        "Workers | Standing on collapsing structure | Exposed to falling debris and structural failure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A large-scale structural collapse at a commercial construction site with multiple workers at height and on the ground, exposed to high-energy hazards including falling debris and proximity to heavy machinery, with inadequate fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

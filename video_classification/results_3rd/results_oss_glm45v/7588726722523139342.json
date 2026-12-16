@@ -1,0 +1,106 @@
+{
+  "video_id": "7588726722523139342",
+  "folder": "038_7588726722523139342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 38516,
+    "completion_tokens": 1615,
+    "total_tokens": 40131
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real workers on a construction site handling roof trusses."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers (5-6) visible working together on the roof."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers from a distance, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Outdoor setting with clear sky and trees in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction of a single-family house, indicated by the roof structure and framing."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural work on roof trusses, part of the building's core and shell."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers installing roof trusses, a key roofing task."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers using manual tools to lift and position roof trusses."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers on an elevated roof without fall protection, exposed to height-related risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft can cause serious injury or death, classifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the roof, directly exposed to the fall hazard (close to the edge)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, harnesses, or other fall protection visible on the roof."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are clearly wearing hard hats or other PPE in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers at height (falls_from_height hazard) without hard hats, triggering the rule for missing hard_hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers performing high-risk tasks (working at height) without required fall protection.",
+      "behavior_acts": [
+        "Workers | working at height without fall protection | no guardrails or harnesses"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers on a residential construction site lifting roof trusses without fall protection or hard hats.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

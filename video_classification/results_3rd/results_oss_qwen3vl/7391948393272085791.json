@@ -1,0 +1,114 @@
+{
+  "video_id": "7391948393272085791",
+  "folder": "051_7391948393272085791.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 29686,
+    "completion_tokens": 856,
+    "total_tokens": 30542
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple scenes show a worker performing different construction tasks in various settings (warehouse, attic, interior wall) with authentic tools and PPE, suggesting actual work rather than staging."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one primary worker is consistently visible and performing tasks throughout the clip; another person is briefly seen in the background but not actively working."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video begins with a selfie-style shot and continues with a first-person perspective, indicating the camera is likely worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The worker is shown in a warehouse, an attic space, and inside a building under construction, all of which are indoor environments; the attic is a confined space."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work involves interior electrical installation and attic work, typical of residential construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is installing electrical components and measuring for fixtures, which falls under MEP fit-out, and the interior wall work suggests finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wiring, using a drill for outlets, and installing electrical boxes, which are tasks performed by an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill and a tape measure, which are classified as power tools and hand tools, respectively."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is handling live electrical components, exposing them to electricity, and performing tasks in awkward positions (kneeling, bending), indicating ergonomic strain."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The exposure to electricity, especially when working with live wires, represents a high-energy hazard that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components and tools, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The worker uses tools with safety features (machine guarding), and the workspace appears organized with tools stored in a tool belt (housekeeping)."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat, safety glasses, gloves, and work boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE for the tasks shown, with no missing items based on the deterministic rules provided."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using appropriate tools and PPE, and performing tasks in a controlled manner without any clearly unsafe acts.",
+      "behavior_acts": [
+        "Worker | Measuring and marking pipe | Safe, using proper tools and PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker performs various electrical installation tasks in residential settings, wearing full PPE and using appropriate tools, with no observed unsafe behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

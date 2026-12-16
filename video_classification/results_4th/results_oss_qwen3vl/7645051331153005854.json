@@ -1,0 +1,111 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 17536,
+    "completion_tokens": 770,
+    "total_tokens": 18306
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual electrical tasks on a live panel and installing conduit in a real residential setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The worker starts outside near an electrical panel and moves inside a garage or utility space with shelving and exposed framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting includes a house exterior, garage, and residential-style electrical panel with labels like 'Garage Plugs' and 'Pool'."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing and wiring electrical components, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing electrical panels, conduits, and outlets, which are tasks specific to an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless drill and is seen with pliers and other hand tools in his tool belt."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is working on an open electrical panel with exposed wires and live components."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical panel contains live circuits capable of causing severe injury or death if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling wires and components inside the open electrical panel, within the zone of potential electrical hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, gloves, or a vest; no PPE is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is handling live electrical components without eye protection or gloves, and is in an active work area without a hard hat or hi-vis vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical work without required PPE and appears to be working on live circuits without lockout/tagout.",
+      "behavior_acts": [
+        "Worker | Handling live electrical wires and components | No eye protection, gloves, or lockout/tagout procedure observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician performs unsafe electrical work on a live residential panel and installs conduit without required PPE, exposing himself to high-energy electrical hazards in both indoor and outdoor settings.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

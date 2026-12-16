@@ -1,0 +1,113 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 852,
+    "thoughts_tokens": null,
+    "total_tokens": 11472
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers discharging concrete from a mixer and performing a concrete slump test."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible across the different clips, including the operator at the mixer and the technician performing the slump test."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective observing the workers and equipment."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The concrete mixing occurs outdoors, while the slump test is performed indoors on a finished floor."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The concrete testing and construction activities are consistent with a commercial building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete mixing, pouring, and quality testing are typical of the core and shell structural phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are mixing concrete, preparing samples, and performing a standard concrete slump test."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A portable concrete mixer is used, along with a slump cone, tamping rod, and trowels."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "A worker stands directly next to the rotating gears and drum of the concrete mixer, and workers handle wet concrete which is highly alkaline."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating mechanical parts and heavy drum of the concrete mixer represent a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker operating the mixer stands directly adjacent to the exposed rotating gears and discharge wheel."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering controls like machine guards on the mixer gears or administrative controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "One worker wears a high-visibility vest, and the testing technician wears protective gloves and rubber boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker operating the concrete mixer lacks a hard hat and a high-visibility vest while working near active machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker operates a concrete mixer with exposed gears without wearing standard protective equipment like a hard hat or safety boots.",
+      "behavior_acts": [
+        "Worker | Operating concrete mixer without hard hat or safety shoes | Risk of head injury or foot injury from falling materials or machinery contact"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video shows concrete preparation and quality control, starting with a worker discharging wet concrete from a portable mixer, followed by a technician performing a standard slump test to measure the concrete's workability.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

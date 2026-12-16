@@ -1,0 +1,109 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 702,
+    "total_tokens": 7888
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment exhibit unnatural physics and rendering artifacts, including a sudden fall with no visible cause or safety system, indicating a simulated or game-like scenario."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person, fixed overhead perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, with open sky and daylight visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure appears to be a multi-story building under construction, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing structural elements (rebar and decking) on an upper floor, consistent with core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general material handling and placement tasks, not specialized trade work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is seen holding a hammer, a hand tool, and no other equipment is visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker falls from an elevated structure with no visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from height presents a high-energy hazard capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly exposed to the fall hazard by being on the edge of the elevated structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, signage, supervision, or other controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat, high-visibility vest, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls from height and is not wearing a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working at height without fall protection and subsequently falls.",
+      "behavior_acts": [
+        "Worker | Working at height without fall protection | Exposed to fatal fall hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in a simulated environment performs material handling at height without fall protection, resulting in a fall. The scene clearly depicts an unsafe act with high-energy hazard and missing critical PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

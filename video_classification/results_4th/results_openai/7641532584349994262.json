@@ -1,0 +1,106 @@
+{
+  "video_id": "7641532584349994262",
+  "folder": "012_7641532584349994262.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 10362,
+    "completion_tokens": 2679,
+    "total_tokens": 13041
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | handles the hoist/chain and large panel while standing beside the ladder hoist | within potential drop and pinch zone"
+      ],
+      "evidence": "The gloved worker is close to a large panel attached to a ladder/hoist assembly and manipulates the chain/hook at its base.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's perspective with gloved hands and boots appearing at the bottom of the frame.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Scaffold rails are visible along the elevated work platforms, but no exclusion zone is shown around the hoist area.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Scaffolding and an orange ladder/hoist setup are visible along the exterior wall.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "A large panel is attached to a ladder/hoist assembly while the worker stands close to the load and hardware.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The large panel and ladder/hoist extend up multiple stories, so a falling or shifting load could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker is outside a brick building with scaffolding, handling a large panel attached to an orange ladder/hoist. The worker adjusts chain or hook hardware near the base while the panel extends upward toward the scaffold.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work occurs on an existing brick building with exterior scaffolding in place.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker's hands and boots are visible, but no deterministic missing-PPE rule clearly fires from the visible frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing black gloves and visible work boots.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly on the hook/chain at the base of the panel and ladder hoist.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scaffold is erected along a brick building with residential-style windows and landscaping.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is moving or guiding material at a scaffold/ladder hoist rather than a specialized installation task.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show actual outdoor work activity at a scaffolded building.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The scene is outside beside a brick building with grass, shrubs, and sky visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the camera worker's hands and boots are visible, with no other workers shown.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

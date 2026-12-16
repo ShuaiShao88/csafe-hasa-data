@@ -1,0 +1,110 @@
+{
+  "video_id": "7264183097938283794",
+  "folder": "010_7264183097938283794.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 1589,
+    "total_tokens": 7159
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, heavy machinery, and a trench."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible in the trench and around the site."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View from a vehicle with visible side mirror and door."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "Outdoor construction site with a deep trench (confined space)."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large trench and heavy machinery suggest heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers in a deep trench, likely for foundation or utility installation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers using shovels in a trench, typical of laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Yellow excavator (heavy machinery) and workers using shovels (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers in a deep trench (fall hazard) and excavator nearby (proximity to machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Deep trench and heavy machinery present, both high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench, close to the excavator and trench walls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible shoring, guardrails, or barriers in the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers in the trench wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers wear hard hats and vests; no other PPE rules apply."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers in a deep trench without visible shoring, creating a collapse hazard.",
+      "behavior_acts": [
+        "Workers | working in a trench without shoring | trench collapse hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers in a deep trench with an excavator nearby, wearing hard hats and vests but without shoring.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

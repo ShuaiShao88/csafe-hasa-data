@@ -1,0 +1,110 @@
+{
+  "video_id": "7545676822399159574",
+  "folder": "158_7545676822399159574.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 2253,
+    "total_tokens": 7823
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with workers, heavy machinery, and demolition activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible (at least 4) across frames, but not a large crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with no indoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Building being demolished with debris falling and structural collapse."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Workers involved in demolition activities (e.g., near falling debris and machinery)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane and dump truck (heavy machinery) visible in all frames."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers exposed to falling dump truck (struck_by), debris (caught_in), and heavy machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling dump truck and debris could realistically kill or maim workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the zone where falling truck and debris could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers clearly wearing hard hats, high-visibility vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE (rules for hard_hat, vest, etc., do not fire as workers are protected)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are exposed to hazards from falling truck and debris without adequate separation.",
+      "behavior_acts": [
+        "Workers | standing near falling dump truck and debris | exposed to struck-by and caught-in hazards"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction site where a dump truck is lifted by a crane and falls, causing debris to collapse, with workers nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

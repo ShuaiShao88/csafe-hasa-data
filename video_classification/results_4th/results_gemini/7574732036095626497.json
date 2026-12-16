@@ -1,0 +1,110 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 810,
+    "thoughts_tokens": null,
+    "total_tokens": 5930
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker operating a wall saw to cut a concrete block wall inside a building."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible operating the saw."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned behind and to the side of the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building with concrete block walls and a ceiling structure visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the concrete block wall and interior space suggests a commercial or institutional building."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is cutting a large opening or joint into an existing concrete block wall."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is performing concrete/masonry wall sawing."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A large, specialized track-mounted or hand-guided concrete wall saw is being used."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is exposed to flying concrete debris, silica dust from dry/semi-wet cutting, and potential blade failure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large high-speed rotating diamond blade represents a high-energy hazard capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly next to the active cutting blade, guiding the equipment."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls like local exhaust ventilation, wet dust suppression, or physical barriers are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility safety vest and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a baseball cap backward instead of a hard hat, and has no eye protection while cutting concrete."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating heavy cutting machinery without essential PPE.",
+      "behavior_acts": [
+        "Worker | Operating concrete wall saw without a hard hat or safety glasses | Exposed to flying debris and head injury hazards"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An indoor construction scene showing a worker using a large concrete saw to cut a block wall. The worker is wearing a high-visibility vest but lacks a hard hat and eye protection, representing a significant safety violation during a high-hazard cutting operation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7394176393673723169",
+  "folder": "182_7394176393673723169.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 39672,
+    "completion_tokens": 2457,
+    "total_tokens": 42129
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker in a construction environment with tools and materials, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible throughout the clip, performing work in the construction site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker and surroundings from a third-person perspective, not from the worker's point of view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set inside a building with concrete block walls and a ceiling, indicating an indoor work environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The presence of electrical panels and the type of construction suggest a commercial building under development."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or inspecting electrical components (panels, conduit), which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker's vest displays 'Electrical Contractor' and they are working on electrical equipment, indicating an electrician trade."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Various power tools (drills) and hand tools (screwdrivers, pliers) are visible on the floor."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is near electrical panels and conduit, which are sources of electrical hazard exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panels and conduit pose a high risk of electrocution, which can be lethal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly next to the electrical panel, within the zone where electrical energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., signage, barriers, guardrails) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE (hard hat, vest, boots) is worn, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing all required PPE and not engaging in any unsafe acts.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker in a commercial building's MEP fit-out phase, wearing PPE, working near electrical panels and conduit.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

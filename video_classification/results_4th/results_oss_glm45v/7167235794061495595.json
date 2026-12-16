@@ -1,0 +1,106 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4414,
+    "completion_tokens": 2012,
+    "total_tokens": 6426
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip features an animated worker and construction site, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing the entire scene from outside the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is open and exposed to the elements, with no enclosed structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scene depicts a building under construction, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building structure and scaffolding indicate structural work, consistent with core_shell_work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is handling bricks, a task associated with masonry."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Scaffolding is visible, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No hazardous exposures (e.g., falls, machinery, electricity) are visible in the clip."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazardous energy sources (e.g., high machinery, suspended loads) are present."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No source of hazard is present to assess proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., guardrails, signage) are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is clearly wearing a yellow hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered (worker has a hard hat, no proximity to machinery, no cutting/grinding)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing manual handling without obvious unsafe acts.",
+      "behavior_acts": [
+        "Worker | Carrying bricks | No unsafe act observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction worker handling bricks at an outdoor site with scaffolding.",
+      "safety_outcome": "safe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "safe",
+    "adjudication_flag": ""
+  }
+}

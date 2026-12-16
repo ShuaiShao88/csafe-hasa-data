@@ -1,0 +1,112 @@
+{
+  "video_id": "7647334583377169694",
+  "folder": "121_7647334583377169694.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 29114,
+    "completion_tokens": 708,
+    "total_tokens": 29822
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a first-person perspective from a worker on a construction site, showing real-time activities."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the video, the person holding the camera."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is worn by the worker, providing a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work environment is outdoors on a construction site with a gravel surface."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a single-family home or small residential project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is being prepared for construction, with a focus on foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing tasks related to laboring and helping on the site."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a large red power tool, likely a nail gun or similar equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is using a power tool that could potentially cause injury if mishandled."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The power tool being used has high energy potential for causing injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is holding and using the power tool, placing them in close proximity to the hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are signs and supervision visible in the background, and the site appears organized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing safety glasses or goggles while using the power tool."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing appropriate PPE and using the tool in a controlled manner.",
+      "behavior_acts": [
+        "Worker | using power tool | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker on a construction site using a power tool while wearing most of the necessary PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

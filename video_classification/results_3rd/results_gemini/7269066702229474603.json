@@ -1,0 +1,109 @@
+{
+  "video_id": "7269066702229474603",
+  "folder": "164_7269066702229474603.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 61220,
+    "completion_tokens": 853,
+    "thoughts_tokens": null,
+    "total_tokens": 62073
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an electrician pulling and securing Romex wiring inside a residential wood-framed building."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one male worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by another person filming the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed entirely inside a wood-framed residential structure under construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood-frame framing, layout, and Romex wiring are characteristic of a single-family residential home."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring (rough-in phase) through the wooden framing."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is pulling yellow Romex electrical cables and securing them to the wooden joists."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses an A-frame stepladder to reach the ceiling joists and a hammer to secure cable staples."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker climbs and stands on the upper steps of an A-frame ladder to work on ceiling joists."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working from an elevated ladder presents a fall hazard of over 4 feet to a hard subfloor."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the ladder while performing manual tasks."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are present to mitigate the fall hazard from the ladder."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing dark safety glasses and protective work gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active construction zone with overhead hazards but is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands on the top cap/step of the stepladder and carries it on his shoulder while moving around.",
+      "behavior_acts": [
+        "Worker | Standing on the top step of a stepladder | Unstable footing and high risk of falling",
+        "Worker | Carrying an open stepladder on his shoulder while walking | Risk of tripping or striking objects/walls"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician is shown pulling yellow Romex electrical wire through wood framing inside a residential home under construction. He uses an A-frame stepladder to reach the ceiling joists, standing unsafely on the top steps and carrying the open ladder on his shoulder between tasks. He wears safety glasses and gloves but lacks a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

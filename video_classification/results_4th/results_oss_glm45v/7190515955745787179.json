@@ -1,0 +1,106 @@
+{
+  "video_id": "7190515955745787179",
+  "folder": "097_7190515955745787179.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 17130,
+    "completion_tokens": 1372,
+    "total_tokens": 18502
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Close-up of hands working with pliers and a nail, typical of construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple hands visible, indicating at least two workers."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View is from the worker's perspective, showing their hands and the work area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Background shows an outdoor construction site with wood sheathing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work involves wood framing, common in residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Wooden structural elements being worked on, typical of core shell construction."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Handling wood and using tools for construction, typical of carpentry."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Pliers are visible, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A nail is embedded in a worker's glove, indicating a struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is a nail, which is a low-energy source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The nail is embedded in the worker's glove, showing close proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like signage or barriers are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing black gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules apply (worker is wearing gloves, no other required PPE visible)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A nail is embedded in the worker's glove, indicating unsafe handling.",
+      "behavior_acts": [
+        "Worker | Handling a nail embedded in their glove | Risk of injury from the nail"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker has a nail embedded in their glove while another worker uses pliers to remove it, showing an unsafe situation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

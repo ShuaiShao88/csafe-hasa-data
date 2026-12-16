@@ -1,0 +1,103 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1063,
+    "total_tokens": 5543
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Camera operator | stands or walks on a sloped roof near the eave | fall-from-height exposure with no visible edge protection or tie-off"
+      ],
+      "evidence": "The camera view and shadow show a person on a sloped roof approaching the roof edge without visible fall protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the person's own position on the roof, with their shadow and hand visible in the frame.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other protective controls are visible along the roof edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "No construction equipment or tools are visible on the roof besides a roof vent/pipe.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The person is on a sloped roof near an unprotected edge, creating a fall exposure.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the roof edge could cause serious injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a first-person view on a residential shingle roof in daylight. The camera operator's shadow is visible as they move near an unprotected roof edge overlooking a yard or lower area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "No clear construction task or project phase is shown, only a person on an existing roof surface.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The roof edge has no guardrail and no fall-arrest harness or tie-off is visible for the exposed person.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly visible on the person, only their shadow is shown.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The person is close enough to the unprotected roof edge to be within the fall hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene appears to be a house roof with a yard and residential fencing nearby.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "No specific construction task is visible beyond being on a roof.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real footage filmed on an actual roof rather than an animation or staged graphic.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The roof and yard are outdoors in daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the camera operator's shadow is visible, indicating one person present.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

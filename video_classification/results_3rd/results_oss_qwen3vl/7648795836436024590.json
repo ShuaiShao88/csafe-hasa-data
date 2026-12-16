@@ -1,0 +1,111 @@
+{
+  "video_id": "7648795836436024590",
+  "folder": "119_7648795836436024590.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 30586,
+    "completion_tokens": 869,
+    "total_tokens": 31455
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing concrete finishing tasks on different job sites with real tools and equipment, showing natural lighting and unscripted movement."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three workers are visible simultaneously in different segments, performing coordinated tasks on concrete slabs."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective throughout, capturing workers and their environment from a fixed or moving external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are set outdoors on dirt, grass, or gravel ground with visible sky, trees, and buildings in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is being performed on sidewalks and patios adjacent to single-family homes and small commercial buildings with residential-style architecture."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are finishing freshly poured concrete slabs for walkways and patios, which is part of site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are using concrete floats and brooms to finish wet concrete, which is the primary task of mason/concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Workers use hand tools (brooms, floats) for finishing; heavy machinery (a skid steer or small loader) is visible in the background in one segment."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are bending and pushing tools over wet concrete, creating ergonomic strain; uneven ground and wet surfaces pose slip/trip hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are ergonomic strain and slips/trips; no high-energy sources like electricity, falling objects, or heavy moving machinery are actively engaged near workers."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are not in immediate danger from machinery or falling objects; they maintain safe distances from any potential energy sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; no organized storage or machine guarding is apparent in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing gloves and work boots throughout the video; no hard hats, vests, or eye protection are worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in an active work area with heavy machinery nearby and no hard hats or high-visibility vests, triggering the IF-rules for ppe_missing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing required PPE (hard hats, vests) in an active work zone with machinery, and are performing repetitive bending without ergonomic controls.",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat or vest near heavy machinery | Exposed to head strike and visibility hazard",
+        "Worker | Bending repeatedly without ergonomic aid | Risk of back strain"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Multiple workers are finishing concrete sidewalks and patios in residential settings, using hand tools and working near heavy machinery without required PPE, exhibiting unsafe behavior related to PPE non-compliance and ergonomic strain.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

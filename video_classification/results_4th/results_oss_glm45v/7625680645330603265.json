@@ -1,0 +1,104 @@
+{
+  "video_id": "7625680645330603265",
+  "folder": "049_7625680645330603265.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 13084,
+    "completion_tokens": 1919,
+    "total_tokens": 15003
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a parking lot with vehicles, a barrier arm, and a building under construction, typical of real-world footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are clearly visible in any frame; only bystanders or drivers are present."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing the entire parking lot and barrier from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is an open parking lot with grass and sky, clearly an outdoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Background shows a multi-story building under construction, typical of commercial sector development."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The building under construction is visible, but the specific construction phase (e.g., site prep, core shell) is not clearly identifiable from the frames."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade work (e.g., carpentry, electrical) is visible; the scene focuses on vehicles and a parking barrier."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools being used for construction work are visible; the scene shows a parking barrier and vehicles."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A parking barrier arm is visible, which could potentially strike vehicles or pedestrians if it moves unexpectedly."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The barrier arm is a mechanical device that could cause minor injury but not serious harm, indicating low energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The barrier arm is in close proximity to the vehicles, within the zone where it could strike."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "The parking lot has barriers (the arm and bollards) which serve as a form of barrier fencing."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible in any frame, so no PPE is present."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible performing any actions, so behavior cannot be determined.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A parking lot with a barrier arm, multiple vehicles, and a building under construction in the background.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

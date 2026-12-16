@@ -1,0 +1,124 @@
+{
+  "video_id": "7526778865952279839",
+  "folder": "177_7526778865952279839.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 15893,
+    "completion_tokens": 780,
+    "total_tokens": 16673
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and heavy machinery."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are many workers visible on the site, both on the ground and on the structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the site, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The site is outdoors, but some areas are enclosed or have limited space."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction appears to be for a large infrastructure project, possibly a bridge or high-rise."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The site is being prepared and some demolition work is being done."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating heavy machinery and performing labor-intensive tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Cranes, excavators, and other heavy machinery are being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at risk of falling from heights and being struck by objects or machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The cranes and heavy machinery pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Some workers are in close proximity to the hazardous machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "There are safety signs, supervisors present, and guardrails around the structure."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Most workers are wearing hard hats, vests, and some have safety glasses or gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers near machinery or on the ground are not wearing vests or safety glasses."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety procedures and using proper gear.",
+      "behavior_acts": [
+        "Worker on ground | walking |  following safety zone",
+        "Crane operator | operating crane |  moving load safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction site with multiple cranes, workers, and heavy machinery, with a focus on demolition and site preparation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "video_id": "7601108605160426807",
+  "folder": "180_7601108605160426807.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 31486,
+    "completion_tokens": 965,
+    "total_tokens": 32451
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers in full PPE performing complex, hazardous tasks in a muddy, active construction site with heavy machinery, consistent with real-world conditions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible simultaneously in several frames, including those operating equipment, assisting, and observing, with a maximum of 4-5 individuals in view at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing third-person views of the workers and equipment from various angles, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors on a muddy construction site with visible sky, vegetation, and distant buildings."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves large-scale excavation and foundation work near a bridge/overpass structure, characteristic of heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are engaged in drilling and excavating deep, large-diameter holes, which is a core activity during the site preparation and foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating heavy drilling equipment and assisting with tasks like handling hoses and ropes, fitting the roles of equipment operators and laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Large drilling rigs and cranes are visible (heavy_machinery), workers use ropes and ladders for access (access_equipment), and some use hand tools like hoses."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are suspended over deep holes (falls_from_height), submerged in mud/water (exposure_to_harmful_environment), handling heavy ropes and equipment (manual_handling_ergonomic), and working near large machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The primary hazard is the potential for a fall into a deep, muddy hole from height, which could cause serious injury or death, qualifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly inside or suspended over the deep excavation holes, placing them within the zone where the fall hazard can reach them."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "shoring_trench_protection"
+      ],
+      "evidence": "Supervisors are visible observing work, equipment is organized around the site, concrete walls act as edge protection, and the hole appears shored with steel casing."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, rubber boots, and full-body harnesses for fall protection."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers in active, exposed roles are wearing the required PPE for the hazards present; no missing items are observed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is seen jumping into a deep, muddy hole without a clear safety line or controlled descent, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Jumping into deep, muddy excavation hole | No controlled descent or safety line visible"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew performs hazardous foundation drilling in a muddy, outdoor heavy civil infrastructure site, using heavy machinery and PPE, with one worker exhibiting unsafe behavior by jumping into a deep hole.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

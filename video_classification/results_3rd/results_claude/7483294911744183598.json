@@ -1,0 +1,120 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "input_tokens": 45967,
+    "output_tokens": 1326,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Rendered 3D-animated characters and equipment with a burned-in 'Safety First' banner indicate a simulated safety video."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers appear together in corridor and site scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of workers throughout, with occasional close-ups."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes span indoor corridors/warehouses and outdoor sites with cranes and roads."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Warehouse/factory-style interiors and heavy machinery suggest an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "unclear"
+      ],
+      "evidence": "Structural buildings and lifting operations are shown but the phase is ambiguous across scenes."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Animated figures operate cranes/excavators and walk about the site as generic workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Cranes, an excavator, aerial lift/platform and yellow machinery are depicted."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "Animation shows falls, suspended loads, workers near cranes/excavators and being struck/run over."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Suspended loads, mobile heavy machinery and falls depict potentially fatal energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand directly under loads and beside moving machinery, shown being struck."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "Warning signs and the 'Safety First' banner appear, but no physical guarding is visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Several animated workers wear red hard hats and blue coveralls with reflective stripes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some casual figures near machinery wear no hard hat in active areas."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers stand under suspended loads and near moving machinery, resulting in depicted strikes/falls."
+    },
+    "behavior_acts": {
+      "label": "unsafe_behavior",
+      "evidence": "The animation dramatizes multiple accident sequences.",
+      "behavior_acts": [
+        "Worker | standing directly under suspended crane load | risk of struck-by",
+        "Worker | working near/beside operating heavy machinery | caught-in/struck-by",
+        "Worker | falling from height / being run over | serious injury depicted"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A heavily blurred 3D-animated construction safety awareness video showing workers around cranes, excavators and platforms, depicting several accident scenarios (struck-by, falls, run-over) to illustrate unsafe practices.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

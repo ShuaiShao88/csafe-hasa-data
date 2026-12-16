@@ -1,0 +1,118 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 15893,
+    "completion_tokens": 721,
+    "total_tokens": 16614
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a person working on a small wooden structure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the structure, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is located outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure appears to be a small residential building or shed."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The structure is being built from the ground up, and some demolition or renovation work is being done."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing carpentry tasks and handling materials."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker is using a power tool and standing on a ladder."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is at risk of falling from the ladder and being struck by objects or tools."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is using power tools and is at risk of falling from a height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the power tool and the edge of the structure."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ]
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, or gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing required PPE, including a hard hat, safety glasses, gloves, and boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing on a ladder and using a power tool without proper safety equipment.",
+      "behavior_acts": [
+        "Worker | standing on ladder | unsecured position"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A person is working on a small wooden structure, using power tools and standing on a ladder without proper safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

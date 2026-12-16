@@ -1,0 +1,107 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 19294,
+    "completion_tokens": 526,
+    "total_tokens": 19820
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows animated characters and machinery in a factory setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is an indoor factory."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment is an industrial factory."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase is not identifiable."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large industrial machines are present."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between"
+      ],
+      "evidence": "Workers are shown in close proximity to machinery, risking entanglement."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Machinery poses high-energy risks."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the machinery."
+    },
+    "controls": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Workers are wearing hard hats and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is evident based on visible rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in unsafe positions near machinery.",
+      "behavior_acts": [
+        "Worker | Operating machinery without proper safety measures | Risk of entanglement"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Animated workers operate machinery in an industrial setting with safety risks.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

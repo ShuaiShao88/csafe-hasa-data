@@ -1,0 +1,107 @@
+{
+  "video_id": "7591124671781686542",
+  "folder": "083_7591124671781686542.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 1479,
+    "total_tokens": 10119
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with heavy machinery (excavator) operating and workers present."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible, including at least two in later frames near the structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the excavator and workers from a distance, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open field and sky visible, no indoor structures present."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale construction with heavy machinery and infrastructure elements (concrete walls, pipes)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation and earthmoving activities typical of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers operating a large excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large yellow excavator operating on the site."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near a large excavator operating on a steep slope."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (excavator) operating in a hazardous position (steep slope) capable of causing serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the excavator, which is the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible effective engineering or administrative controls (e.g., barriers, supervision) preventing the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers visible wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing hard hats and high-visibility vests; no rules for missing PPE apply."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Excavator positioned on a steep, unstable slope, creating a tip-over risk.",
+      "behavior_acts": [
+        "Operator | Operating excavator on steep slope | Risk of tip-over"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An excavator operating on a steep slope near workers, leading to a tip-over incident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

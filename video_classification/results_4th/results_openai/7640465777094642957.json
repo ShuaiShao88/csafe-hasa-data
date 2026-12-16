@@ -1,0 +1,120 @@
+{
+  "video_id": "7640465777094642957",
+  "folder": "043_7640465777094642957.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 16417,
+    "completion_tokens": 3468,
+    "total_tokens": 19885
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Outdoor worker | stands within the swing/strike zone of a suspended load and mobile crane | exposed to struck-by and crush hazards",
+        "Outdoor elevated worker | works at an open high-rise platform edge without visible fall arrest | exposed to a fall from height",
+        "Indoor crew | manually handles a large flexible sheet/panel in an unstable posture | loss of control can strike or knock a worker down"
+      ],
+      "evidence": "The animation shows workers close to a crane/load and later losing control of a large sheet while handling it.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are filmed from third-person viewpoints rather than from a worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Visible controls include warning signs, red/green barriers or racks, organized material storage, and guarded elevated platforms.",
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A crane or mobile machine, construction hoist/scaffold structure, and material racks are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are shown at height, near a suspended load and machine tire, and handling a large sheet that can knock someone down.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated work, mobile machinery, and suspended load are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is an animated construction/industrial safety scenario. It first shows workers around a high-rise hoist/crane area and then an indoor crew handling a large green sheet or panel in a factory-like space.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The exterior high-rise work suggests core/shell activity, while the panel handling resembles finish-material handling.",
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some indoor workers in the active handling area have no hard hats, and elevated workers do not show fall-arrest harnesses at exposed edges.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Hard hats and a hi-vis vest are visible outdoors, and blue gloves are visible on indoor handlers.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly next to the suspended load, machine, and unstable panel.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Much of the clip takes place in a factory-like industrial interior with material racks and handling equipment.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks are mainly material handling and assisting around equipment rather than a specific skilled installation.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The people, equipment, and environment are clearly computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes an outdoor high-rise construction scene and an indoor industrial workspace.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible together in the indoor handling scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

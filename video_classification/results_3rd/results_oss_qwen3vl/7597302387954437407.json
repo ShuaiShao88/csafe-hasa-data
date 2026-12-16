@@ -1,0 +1,111 @@
+{
+  "video_id": "7597302387954437407",
+  "folder": "144_7597302387954437407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 140,
+  "usage": {
+    "prompt_tokens": 33106,
+    "completion_tokens": 843,
+    "total_tokens": 33949
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker performing tasks like measuring and handling tools in an unfinished interior space, consistent with authentic on-site work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's hands, arms, and feet are visible throughout the clip; no other workers are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker's own hands and tools, indicating a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a building with exposed wooden framing, finished flooring, and interior walls."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting features wood-framed walls, hardwood floors, and a window style typical of a single-family home under renovation or construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or measuring framing and running electrical conduit, which occurs during core/shell and MEP fit-out phases."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "electrician"
+      ],
+      "evidence": "The worker is handling lumber and framing (carpenter) and installing electrical boxes and conduit (electrician)."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "A tape measure (hand tool) and a power drill/driver (power tool) are clearly visible and used by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is lifting and positioning heavy lumber (manual handling) and working near exposed electrical wiring and boxes (exposure to electricity)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are ergonomic strain and low-voltage electrical work; no high-energy sources like heavy machinery or falls from height are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling lumber and working within arm's reach of live electrical components, placing them in close proximity to the hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing work gloves and brown work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules: no hard hat needed for this indoor task, no hi-vis required, no eye protection needed for measuring, and no fall harness required for ground-level work."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing standard construction tasks without any clearly unsafe acts.",
+      "behavior_acts": [
+        "Worker | Measuring and installing framing | Safe, standard procedure"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A first-person view of a single worker in a residential interior, performing carpentry and electrical fit-out tasks using hand and power tools. The worker is wearing gloves and boots, with no visible safety controls. Hazards include manual handling and exposure to electricity, but no unsafe behavior is observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "video_id": "7641401606906416397",
+  "folder": "004_7641401606906416397.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 13995,
+    "completion_tokens": 2377,
+    "total_tokens": 16372
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Cuts wood with a powered saw without visible eye protection | flying debris and blade injury risk",
+        "Worker | Uses a nail gun/hammer overhead without a hard hat and with inconsistent eye protection | projectile or falling-object head/eye injury risk"
+      ],
+      "evidence": "The worker performs cutting and overhead fastening in a framed structure while some PPE is absent in several frames.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most construction shots are recorded from a stationary third-person phone/camera position.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, shoring, or other site controls are clearly visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A circular saw or nailer, hammer/tape, and a ladder are visible during the framing work.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker uses powered cutting/fastening tools near his hands, works around debris/wet flooring, and repeatedly bends/reaches overhead.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "manual_handling_ergonomic",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered saw and nail gun could cause serious injury at close range.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a single worker doing wood framing tasks inside an unfinished residential-style structure, including cutting lumber, fastening framing members, and hammering overhead. Intercut scenes show him loading tools into a vehicle and other non-construction moments, but the construction activity is primarily interior carpentry/framing work.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building is in exposed wood framing with structural studs and ceiling framing being installed or adjusted.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active framed work area without a hard hat and is seen cutting/nailing without visible eye protection in some frames.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Red work gloves, work boots, and safety glasses in later framing frames are visible.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker’s hands and face are close to the saw, nailer, and overhead fastening points.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site appears to be a wood-framed house or small residential structure.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible work consists of measuring, cutting, nailing, and hammering wood framing members.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live-action work at an actual framed construction site rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip includes interior framing work and brief outdoor/vehicle loading scenes.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one construction worker is clearly visible at a time throughout the clip.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

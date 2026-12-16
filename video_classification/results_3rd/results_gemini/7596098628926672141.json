@@ -1,0 +1,110 @@
+{
+  "video_id": "7596098628926672141",
+  "folder": "093_7596098628926672141.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 40,
+  "usage": {
+    "prompt_tokens": 46920,
+    "completion_tokens": 789,
+    "thoughts_tokens": null,
+    "total_tokens": 47709
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers on a scissor lift inside an industrial facility performing installation tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible on the scissor lift platform."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from the first-person perspective of one of the workers on the lift."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside an industrial building with exposed ceiling structures and utility piping."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The building features heavy steel framing, overhead cable trays, and industrial piping systems."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing or adjusting cable trays and electrical support structures near the ceiling."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are handling electrical cable trays, conduits, and associated mounting hardware."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using a scissor lift, a cordless impact driver, and a socket wrench set."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The workers are elevated on a scissor lift near the ceiling structure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The elevated position on the scissor lift presents a fall hazard of more than 4 feet."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing directly on the elevated platform of the scissor lift."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The scissor lift is equipped with standard perimeter guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Both workers are wearing hard hats, safety glasses, work gloves, safety boots, and full-body harnesses with lanyards."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for working on an elevated scissor lift is present and correctly worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are utilizing their personal protective equipment and fall arrest systems correctly while working from the scissor lift.",
+      "behavior_acts": []
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video showing two electricians working from an elevated scissor lift inside an industrial facility. They are wearing full PPE, including fall arrest harnesses, and are using hand and power tools to install overhead cable trays.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

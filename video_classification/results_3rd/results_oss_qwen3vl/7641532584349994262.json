@@ -1,0 +1,111 @@
+{
+  "video_id": "7641532584349994262",
+  "folder": "012_7641532584349994262.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 19786,
+    "completion_tokens": 837,
+    "total_tokens": 20623
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a first-person view of a worker interacting with scaffolding and equipment on a real construction site with a brick building and greenery, suggesting authentic work activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker’s hands and feet are visible throughout the clip; no other workers are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is mounted on the worker, showing their hands, feet, and tools from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors, with visible sky, grass, bushes, and a brick building under construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building is a multi-story brick structure with windows typical of residential housing."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding is erected around the building, indicating work on the building’s exterior shell."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is handling materials and equipment (ladder, panel) near scaffolding, consistent with general laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Scaffolding and a ladder are visible (access equipment); the worker uses a padlock and chain (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is near scaffolding (falls_from_height risk) and interacts with a ladder and scaffolding structure (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The scaffolding and ladder pose a high-energy risk due to potential falls from height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the ladder and scaffolding, placing them within the zone where a fall or collapse could occur."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "A 'DANGER! DO NOT CLIMB' sign is visible on the panel, and scaffolding has guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing black gloves and work boots, visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is in an active work area with scaffolding and no visible hard hat; no fall arrest harness is worn despite exposure to falls_from_height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is near scaffolding without a hard hat or fall arrest harness, and interacts with a 'DO NOT CLIMB' sign, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Handling ladder near scaffolding without hard hat or fall arrest harness | Exposed to falls_from_height without PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in an egocentric view handles a ladder and panel near scaffolding on a residential construction site, wearing gloves and boots but missing a hard hat and fall arrest harness, with signage warnings present. The scene indicates unsafe behavior with high-energy fall hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

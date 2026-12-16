@@ -1,0 +1,106 @@
+{
+  "video_id": "7647138443386047758",
+  "folder": "015_7647138443386047758.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 6210,
+    "completion_tokens": 1865,
+    "total_tokens": 8075
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | drills near the wall/opening without safety glasses or hard hat | exposed to flying debris and overhead contact hazards",
+        "Worker | works with loose hair close to a rotating drill | hair could become entangled in the tool"
+      ],
+      "evidence": "The worker operates a power drill at the wall/ceiling corner with no visible hard hat or safety eyewear and loose hair near the tool.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker is filmed from a nearby third-person viewpoint rather than from the worker's own perspective.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guards, or other site controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A handheld power drill is visible being used against the wall near the opening.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Drilling at close range creates potential flying debris and the worker's loose hair is close to the rotating tool.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard source is a handheld drill and small debris rather than mobile equipment, fall height, or energized systems.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is inside or at the interior side of a building opening using a power drill near the upper wall or frame. The worker has no visible hard hat or safety eyewear and appears to be working very close to the tool with loose hair.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work appears to involve drilling or installing/adjusting material at a finished wall or opening.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker in an active work area is not wearing a hard hat and is drilling without safety glasses or goggles.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No recognizable construction PPE is clearly worn by the worker; the pink novelty glasses are not safety eyewear.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's face, hands, and hair are directly next to the drill and wall surface being drilled.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The wall opening and stucco-like finish suggest a building job, but the exact project type is not fully clear.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is drilling or fastening around a wall/opening, consistent with carpentry or installation work.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows a person actively using a real power tool in a building work area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker is positioned under a ceiling/soffit at the interior side of a wall opening.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

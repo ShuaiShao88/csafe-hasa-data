@@ -1,0 +1,109 @@
+{
+  "video_id": "7644161978574834958",
+  "folder": "028_7644161978574834958.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 26062,
+    "completion_tokens": 771,
+    "thoughts_tokens": null,
+    "total_tokens": 26833
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an active commercial demolition or renovation site with a worker standing next to an excavator."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the foreground talking to the camera."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by another person filming the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors under a clear sky with a dumpster and excavator visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The background shows commercial buildings and a large waste management dumpster."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Debris, a large dumpster, and an excavator indicate demolition or renovation work is occurring."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is standing next to demolition equipment and debris piles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A compact excavator is parked directly next to the worker."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is standing directly adjacent to the tracks and body of an excavator."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is heavy machinery capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is leaning against and standing directly next to the excavator."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, signs, or administrative controls are active around the machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a long-sleeve shirt and sunglasses on his head, but no safety gear."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is in close proximity to heavy machinery without a hard hat or a high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing in an active work zone next to heavy machinery without any required PPE.",
+      "behavior_acts": [
+        "Worker | Standing next to heavy machinery without PPE | Exposed to struck-by hazards without a hard hat or high-visibility vest"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker is filmed standing outdoors next to a compact excavator on a commercial demolition site. He is wearing casual clothing and sunglasses on his head, completely lacking a hard hat and high-visibility vest despite his close proximity to heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

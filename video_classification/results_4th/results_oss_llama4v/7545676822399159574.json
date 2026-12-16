@@ -1,0 +1,109 @@
+{
+  "video_id": "7545676822399159574",
+  "folder": "158_7545676822399159574.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 7757,
+    "completion_tokens": 614,
+    "total_tokens": 8371
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and heavy machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are multiple workers visible across the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, capturing the workers and machinery from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is outdoors, but some areas are confined or enclosed."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large building or infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows a building being demolished."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The workers are engaged in demolition activities."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A large truck and other heavy machinery are visible."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at risk of being struck by falling objects or machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The demolition process involves high-energy sources like heavy machinery and falling objects."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the demolition site and heavy machinery."
+    },
+    "controls": {
+      "labels": [],
+      "evidence": "Some workers are wearing hard hats and vests."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers appear to be missing safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to heavy machinery and falling objects.",
+      "behavior_acts": [
+        "Worker | walking under falling debris | potentially unsafe"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Demolition of a building with heavy machinery and workers present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

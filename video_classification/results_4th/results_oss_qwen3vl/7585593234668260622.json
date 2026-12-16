@@ -1,0 +1,108 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 7636,
+    "completion_tokens": 740,
+    "total_tokens": 8376
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Black-and-white archival footage showing workers on steel beams at height with city skyline below, consistent with historical construction documentation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple frames show groups of workers, including a clear shot of at least six men sitting together on a beam."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, showing workers from a distance or from another structure, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Entire scene is outdoors with open sky and cityscape visible in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "High-rise steel frame construction over a dense urban skyline suggests commercial building development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are erecting structural steel beams, indicating the core and shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are handling and positioning large steel beams at height, characteristic of ironworkers."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Workers are on steel beams (access equipment) and appear to be using hand tools for bolting or positioning."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on unprotected steel beams hundreds of feet above ground with no visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from extreme height with no protection constitutes a high-energy hazard capable of causing death or maiming."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the edge of beams with no guardrails or safety systems, placing them inside the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, harnesses, signage, supervision, or other safety controls are present in any frame."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No hard hats, vests, gloves, or fall arrest harnesses are visibly worn by any worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height and have no hard hats or fall arrest harnesses, triggering both rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing high-risk tasks at extreme height without any fall protection or PPE.",
+      "behavior_acts": [
+        "Ironworkers | Working on unprotected steel beams at height | No fall arrest or guardrails present"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Historic black-and-white footage of ironworkers constructing a high-rise steel frame without any fall protection or PPE, exposing them to extreme fall hazards in an outdoor commercial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

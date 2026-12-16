@@ -1,0 +1,110 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7320,
+    "completion_tokens": 821,
+    "thoughts_tokens": null,
+    "total_tokens": 8141
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers attempting to navigate a skid steer loader over wooden beams in an outdoor yard."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There is one operator inside the skid steer cab and one spotter standing nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is recorded from a third-person perspective by a bystander."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity takes place in an open-air dirt yard with vehicles and buildings in the background."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The location appears to be a storage yard or staging area, making the specific construction sector unclear."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No active building construction phase is visible; they are moving equipment over materials."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker operates the tracked skid steer while another acts as a helper or spotter on the ground."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A tracked Kubota skid steer loader is being operated."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "The ground worker stands close to a tipping heavy machine, and the operator is at risk of being crushed or caught inside the cab during the rollover."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy tracked loader tips over completely, representing a high-energy rollover hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the tipping machine, and the spotter is standing within a few feet of it as it falls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls, barriers, or proper ramps are used to stabilize the machine."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither the operator nor the ground worker is wearing any visible personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The ground worker is in close proximity to active heavy machinery without a hard hat or high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator attempts to drive a heavy skid steer over loose, elevated wooden beams, resulting in a rollover.",
+      "behavior_acts": [
+        "OPERATOR | Driving skid steer over unstable wooden beams | Causes the heavy machinery to tip over"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An operator attempts to drive a tracked skid steer loader over a stack of wooden beams. The unstable setup causes the machine to lose balance and tip over completely onto its side, while a nearby spotter runs away to avoid being crushed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

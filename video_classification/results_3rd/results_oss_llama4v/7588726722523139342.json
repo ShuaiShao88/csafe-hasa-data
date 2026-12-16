@@ -1,0 +1,124 @@
+{
+  "video_id": "7588726722523139342",
+  "folder": "038_7588726722523139342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 65726,
+    "completion_tokens": 764,
+    "total_tokens": 66490
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a staged demonstration of construction workers lifting a roof."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors and the building is unfinished."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work",
+        "mep_fit_out",
+        "startup_energization",
+        "finishes"
+      ],
+      "evidence": "The video shows the construction phase of the building, specifically the installation of the roof."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing carpentry tasks, specifically installing a roof."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The workers are using a crane to lift the roof into place."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are at risk of falling from the roof and being struck by the heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The roof being lifted by the crane poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the roof being lifted."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There is supervision present on the site, and the workers appear to be following safety protocols."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are not wearing hard hats, vests, safety glasses, gloves, or boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are lifting a heavy roof without proper safety equipment or protocols.",
+      "behavior_acts": [
+        "Worker 1 | lifting roof | no safety equipment",
+        "Worker 2 | holding roof | no safety equipment"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a staged demonstration of construction workers lifting a roof without proper safety equipment or protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

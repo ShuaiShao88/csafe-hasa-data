@@ -1,0 +1,107 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 1996,
+    "total_tokens": 8144
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The scene shows a worker riding a lawnmower onto truck ramps in a residential driveway, which is not typical work footage and appears staged."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the lawnmower frames: one riding the lawnmower and one standing nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing both workers and the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in a driveway with trees and open sky, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a residential house driveway, typical of residential sector work."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction phase (e.g., site preparation, demolition) is evident; the task is loading a lawnmower, which does not fit standard construction phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are handling a lawnmower, a task typically performed by laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Ramps are being used to load the lawnmower, which are classified as hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker riding the lawnmower is at risk of being struck if the lawnmower falls or shifts during loading."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "A lawnmower falling is not a high-energy hazard (e.g., it would not likely cause severe injury or death)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the lawnmower, which is the source of the potential hazard, placing them inside the risk zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., barriers, signage, supervision) are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing casual clothing (sweatshirts, jeans) with no hard hats, vests, or other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in an active work area (loading equipment) without hard hats or high-visibility vests, triggering the missing PPE rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is riding a lawnmower onto truck ramps, which is an unsafe act with risk of falling or being struck.",
+      "behavior_acts": [
+        "Worker on lawnmower | Riding lawnmower onto truck ramps | Risk of falling or being struck by lawnmower"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two workers in a residential driveway load a lawnmower onto a truck using ramps, with one worker riding the lawnmower—an unsafe situation with visible hazards and missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

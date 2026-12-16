@@ -1,0 +1,114 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 7421,
+    "completion_tokens": 2993,
+    "total_tokens": 10414
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "workers | operate angle grinders/cut-off wheels with hands and body close to the rotating disc | laceration, caught-in, and kickback hazards",
+        "some workers | cut or grind without clearly visible eye protection | flying sparks, dust, or disc fragments could strike the eyes",
+        "one worker | holds material bare-handed while grinding sparks | hot/sharp debris exposure"
+      ],
+      "evidence": "Several scenes show workers cutting or grinding with angle grinders near hands, arms, and faces, with some PPE absent.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most scenes are third-person close-ups of people using grinders, despite a few first-person shots.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Several angle grinders have visible wheel guards around part of the disc.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "Multiple handheld angle grinders and cut-off tools are used throughout the clip.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Rotating grinder discs create flying sparks/debris and close hand/body contact hazards during cutting and grinding.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A high-speed abrasive wheel can cause severe injury from kickback, contact, or disc fragments.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of angle-grinder and cut-off wheel use in different indoor and outdoor settings. Some shots appear staged or demonstrative, including close-ups and a mannequin, while others show workers grinding metal or surface material.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows isolated cutting and grinding demonstrations rather than a clear construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some active grinding/cutting scenes show no hard hats, no clear eye protection, and bare hands near sparks or material.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some workers are visibly wearing gloves, a hi-vis vest, dark eye protection, and work boots.",
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers' hands, arms, and faces are within the immediate reach of rotating grinder discs and flying debris.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The montage includes mixed demo/work locations without a clearly identifiable project type.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible tasks include grinding or cutting metal and hard surface materials.",
+      "labels": [
+        "ironworker_welder",
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The montage includes staged close-up tool demonstrations and a mannequin rather than continuous jobsite footage.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "Some scenes occur outside near vegetation or vehicles, while others occur indoors in shop or display areas.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At several points one operator is foregrounded with a few other people visible in the area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

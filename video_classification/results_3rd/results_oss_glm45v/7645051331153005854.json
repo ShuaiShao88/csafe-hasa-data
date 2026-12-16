@@ -1,0 +1,110 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 21754,
+    "completion_tokens": 1685,
+    "total_tokens": 23439
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The worker is performing electrical tasks (working on a breaker panel, installing outlets) that appear to be real work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible in all frames throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer, showing the worker’s actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Some frames show the worker outside near the building (outdoor), while others show work inside a garage or workshop (indoor)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential garage or small structure, not a commercial or industrial site."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is performing electrical wiring (mep_fit_out) and installing outlets (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical panels, running wires, and installing outlets—tasks specific to an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill (power_tools) and has tools in their belt (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling live electrical components (breaker panel, wiring), exposing themselves to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy sources that can cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components (inside the breaker panel, touching wires), placing them in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers, signage) are shown in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE (hard hat, vest, safety glasses, gloves, fall arrest harness)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is handling electrical components and using a power drill without a hard hat (required for active work areas) and safety glasses (required for drilling tasks)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical and drilling tasks without required PPE, creating unsafe conditions.",
+      "behavior_acts": [
+        "WORKER | HANDLING ELECTRICAL COMPONENTS AND USING A POWER DRILL WITHOUT HARD HAT OR SAFETY GLASSES | EXPOSURE TO ELECTRICITY AND FLYING DEBRIS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker performs electrical installation (breaker panel, wiring) and outlet installation in a residential garage, without wearing required PPE (hard hat, safety glasses) while exposed to electrical hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

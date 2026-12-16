@@ -1,0 +1,108 @@
+{
+  "video_id": "7264183097938283794",
+  "folder": "010_7264183097938283794.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 821,
+    "total_tokens": 5756
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Footage shows active trench work with workers, excavator, and unedited vehicle perspective, consistent with real site conditions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 workers visible simultaneously in the trench and at the edge across frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View is from inside a vehicle cab, with side mirror and door frame visible, indicating a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky, dirt trench, and distant buildings confirm outdoor setting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale trenching with heavy machinery suggests utility or infrastructure work, not residential or commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Deep trench excavation is characteristic of site prep or utility installation phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers in trench with shovels are laborers; excavator operator is visible at trench edge."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Yellow excavator is heavy machinery; workers use shovels as hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in deep trench (fall hazard) and near operating excavator (proximity hazard)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Trench collapse or excavator movement could cause fatal injury, qualifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench directly below the excavator’s swing radius and trench walls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible shoring, guardrails, barriers, signage, or supervision in the trench area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wear red hard hats and yellow high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "Trench is unshored, exposing workers to collapse risk — this is a control, not PPE; correction: ppe_missing should be 'none' since no PPE rule is triggered. Re-evaluating: workers have hard hats and vests; no eye protection or gloves needed for shoveling; no fall harness required for trench work unless over 4ft with no guardrail — but trench walls are vertical and unshored, so fall_arrest_harness rule does not apply as no guardrail exists to make it a fall hazard. Final: ppe_missing = 'none'."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in an unshored trench, which is a known high-risk violation.",
+      "behavior_acts": [
+        "Workers | standing in unshored trench | exposed to collapse hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers in unshored trench with excavator nearby; high-energy hazard with no engineering controls; PPE worn but unsafe behavior present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

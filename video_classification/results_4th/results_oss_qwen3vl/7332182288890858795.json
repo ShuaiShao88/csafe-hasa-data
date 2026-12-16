@@ -1,0 +1,110 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 6735,
+    "completion_tokens": 709,
+    "total_tokens": 7444
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment are rendered in 3D animation with stylized physics and no real-world textures or lighting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place in an enclosed concrete structure with no visible sky or outdoor elements."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting resembles an industrial facility with concrete walls, warning tape, and safety equipment like a life ring."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is in a pit-like structure with exposed concrete and safety barriers, consistent with foundation or excavation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general site work without specialized tools or tasks indicating a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No tools or equipment are visible in the worker’s hands or immediate vicinity."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker falls into water in a pit, indicating exposure to both fall and environmental hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall into water from a height and potential drowning risk constitute a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly in the pit and falls into the water, placing them inside the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow-black hazard tape and a life ring are visible, indicating warning signage and edge protection controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered; the worker is appropriately equipped for the visible hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker loses balance and falls into water, indicating an unsafe act.",
+      "behavior_acts": [
+        "Worker | loses balance near edge of pit | fails to maintain stability"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated worker in full PPE falls into water in an industrial pit despite visible hazard controls, demonstrating an unsafe act with high-energy exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

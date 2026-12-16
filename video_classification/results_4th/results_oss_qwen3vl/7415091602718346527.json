@@ -1,0 +1,108 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 8536,
+    "completion_tokens": 722,
+    "total_tokens": 9258
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a worker performing a real construction task on a partially built structure with natural lighting and un-staged surroundings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible: one on the ladder and another briefly assisting from below."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire scene without any first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors, with visible trees, dirt ground, and natural daylight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure appears to be a small shed or outbuilding, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing wire mesh on the frame of a wooden structure, which is part of the core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general framing and installation tasks consistent with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A ladder is being used for access, and a power drill is being operated by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on a ladder at an elevated height, creating a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from the ladder poses a high-energy hazard that could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the ladder, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, safety harnesses, or other fall protection controls are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing sturdy footwear, likely work boots, suitable for the environment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is not wearing a hard hat or a fall arrest harness, which are required for this type of elevated work."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing elevated work without required PPE or fall protection.",
+      "behavior_acts": [
+        "Worker | Standing on ladder without fall arrest harness | Exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker on a ladder performs elevated construction work on a small wooden structure without required fall protection or hard hat, while another worker briefly assists from below in an outdoor residential setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

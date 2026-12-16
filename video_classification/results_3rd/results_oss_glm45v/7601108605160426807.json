@@ -1,0 +1,110 @@
+{
+  "video_id": "7601108605160426807",
+  "folder": "180_7601108605160426807.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 39672,
+    "completion_tokens": 1809,
+    "total_tokens": 41481
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers performing tasks in a work environment with real equipment and settings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in various frames, but never more than 5 at the same time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing workers and equipment from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are outdoors with open skies and natural light, no indoor settings visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction involves large structures like bridge piers and deep foundations, typical of heavy civil projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are pouring concrete into deep excavations, which is part of site preparation and foundation construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing manual tasks like mixing concrete and operating equipment, typical of laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Frames show cranes (heavy machinery) and concrete mixers (power tools) being used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in deep, muddy water pits and near heavy machinery like cranes, exposing them to hazardous conditions."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The deep water and heavy machinery present high-risk energy sources that could cause fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the pits with water and near the machinery, within the danger zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers around the deep pits."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing hard hats, gloves, and boots in various frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Some workers near heavy machinery are not wearing high-visibility vests, as required for proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are entering deep, muddy water pits without visible fall protection systems.",
+      "behavior_acts": [
+        "Worker | Entering deep water pit without visible fall protection | Risk of drowning or injury"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers performing tasks in deep, muddy water pits, using heavy machinery and concrete, with exposure to hazardous environments.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

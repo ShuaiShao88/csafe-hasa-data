@@ -1,0 +1,110 @@
+{
+  "video_id": "7560800849660874014",
+  "folder": "009_7560800849660874014.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 832,
+    "thoughts_tokens": null,
+    "total_tokens": 14552
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is an AI-generated simulation of a concrete pump truck failure, as indicated by the 'Sora' watermark and the physically impossible morphing behavior of the concrete hose and fluid."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers wearing high-visibility vests and hard hats are visible near the concrete pouring area."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at an elevated, static third-person perspective overlooking the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene takes place outdoors on a dirt and gravel ground surface next to a concrete wall formwork."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The presence of large-scale concrete formwork, scaffolding, and heavy machinery suggests a commercial or civil construction site."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are engaged in pouring concrete for structural walls or foundations."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are handling a concrete pump hose to pour concrete, and a concrete pump truck is present."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large red concrete pump truck with an articulating boom is parked next to the pour site."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are standing directly beneath and holding a pressurized concrete pump hose attached to a heavy mechanical boom."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The pressurized concrete pump and heavy articulating boom represent high-energy hazards capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct physical contact with the concrete hose and standing directly under the boom."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, guardrails, or administrative controls are visible protecting the workers from the immediate machinery hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, high-visibility safety vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers handling wet concrete and pressurized hoses are not wearing visible eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers remain directly under a malfunctioning, whipping concrete hose during a simulated blowout.",
+      "behavior_acts": [
+        "Workers | Standing directly under a whipping concrete hose | Exposure to high-pressure concrete blowout and heavy hose impact"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An AI-generated simulation (Sora) depicting a concrete pump truck hose failure, where the hose whips wildly and sprays concrete while three workers stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

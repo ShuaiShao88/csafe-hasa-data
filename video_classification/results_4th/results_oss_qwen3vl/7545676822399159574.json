@@ -1,0 +1,111 @@
+{
+  "video_id": "7545676822399159574",
+  "folder": "158_7545676822399159574.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 788,
+    "total_tokens": 5723
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a real demolition event with a crane, falling debris, and workers in a high-rise construction setting under daylight."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible across different floors during the demolition, with at least 3-4 clearly seen in various frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing a wide third-person view of the entire demolition event."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition occurs on an open-air high-rise structure under clear sky, with no enclosed or confined space visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building under demolition is a multi-story concrete structure with steel rebar and formwork, typical of commercial high-rise construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The clip shows active demolition of a concrete structure with heavy machinery and falling debris, indicating demolition_renovation phase."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are present during structural demolition; some appear to be laborers assisting or observing the demolition process."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A large crane and a dump truck are visible; power tools may be implied by the demolition activity, though not clearly seen."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near falling concrete debris and heavy machinery, creating exposure to struck-by and harmful environment hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling concrete slabs and heavy machinery pose a high-energy hazard capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are visible on adjacent floors and near the falling debris zone, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; workers appear unprotected from falling debris and machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; workers near machinery wear vests and hard hats, no eye protection or gloves required for observed tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are positioned too close to falling debris and active demolition without adequate protection or barriers.",
+      "behavior_acts": [
+        "Workers | Standing near falling concrete debris | Exposed to struck-by hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A commercial high-rise demolition scene with workers in close proximity to falling debris and heavy machinery; PPE is worn but no engineering controls are visible, indicating high risk.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

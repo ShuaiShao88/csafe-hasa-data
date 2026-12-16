@@ -1,0 +1,111 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 22720,
+    "completion_tokens": 857,
+    "thoughts_tokens": null,
+    "total_tokens": 23577
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker actively assembling wooden roof trusses on an outdoor residential construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one shirtless worker is visible in the frame throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in front of the worker, capturing his actions from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows trees, dirt ground, and a clear blue sky, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wooden framing and roof truss installation are characteristic of residential home construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing roof trusses, which is part of the structural framing phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is performing wood framing, aligning trusses, and using a power drill and hand tools."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless impact driver/drill and a hand hammer to secure the wooden structures."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is sitting directly on top of open roof trusses with a significant drop visible below him."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the roof trusses to the ground level represents a high-energy hazard that could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned directly on top of the hazard source, sitting on the narrow wooden trusses."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety nets, or administrative controls visible to prevent or mitigate a fall."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is shirtless, wearing shorts, sunglasses, and a cap, with no safety equipment worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls from height without a harness, and is drilling/hammering without safety glasses or a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working at height without fall protection, proper clothing, or basic personal protective equipment.",
+      "behavior_acts": [
+        "Worker | Working on roof trusses without fall protection | High risk of falling from height",
+        "Worker | Operating power tools without safety glasses or shirt | Risk of eye injury and skin abrasions"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A shirtless worker is shown sitting on top of open wooden roof trusses on a residential construction site, using an impact driver and a hammer to secure the framing. He is working at height without any fall arrest systems, hard hat, or safety glasses, representing a severe fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

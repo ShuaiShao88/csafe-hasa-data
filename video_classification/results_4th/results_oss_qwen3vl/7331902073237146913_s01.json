@@ -1,0 +1,110 @@
+{
+  "video_id": "7331902073237146913_s01",
+  "folder": "042_7331902073237146913_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 6735,
+    "completion_tokens": 714,
+    "total_tokens": 7449
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Outdoor construction site with active machinery and workers performing a real task, no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible standing near the excavator and open trench."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view, camera is stationary and not worn by any worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Clear blue sky, trees, and open ground indicate an outdoor setting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Brick building and paved area suggest a commercial property, not residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavator is placing or removing a large concrete block near an open trench, consistent with foundation or site prep work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker appears to be operating or directing the excavator; others are observing or assisting nearby."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Red tracked excavator is present (heavy_machinery); a hammer or pry bar is visible on the ground (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are standing near an active excavator (proximity_to_machinery) and next to an open trench (falls_from_height)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator arm and bucket moving near workers and trench edge poses potential for serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within arm’s reach of the excavator’s bucket and the open trench edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; trench edge is unprotected."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers are near heavy machinery and have no visible high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing too close to active machinery and an unprotected trench edge.",
+      "behavior_acts": [
+        "Workers | Standing in close proximity to moving excavator bucket and open trench | Risk of being struck or falling in"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Three workers near an active excavator and open trench without high-vis vests or edge protection; unsafe behavior observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

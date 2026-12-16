@@ -1,0 +1,106 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "input_tokens": 3757,
+    "output_tokens": 1106,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Two workers operating an insulated hot-stick at an outdoor electrical switchgear cabinet, appears to be real field work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible working together at the electrical cabinet."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing both workers from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Scene is outdoors near a fence with trees and open sky."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Pad-mounted electrical switchgear cabinet indicates power distribution/industrial work."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Workers operating electrical switchgear with an insulated stick, consistent with energization/switching."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers manipulating electrical switchgear with an insulated hot-stick."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "An insulated operating stick (hand tool) is used on the cabinet."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are operating an open live electrical switchgear cabinet."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Open medium/high-voltage switchgear can kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker stands directly in front of the open energized cabinet."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, barriers, or guarding visible around the open cabinet."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "One worker wears a red hard hat with face shield and gloves; both appear to wear gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker in the grey hoodie at the cabinet wears no hard hat, only a hood."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker at the open live cabinet lacks a hard hat while handling electrical equipment.",
+      "behavior_acts": [
+        "Hooded worker | operating open live switchgear without hard hat | electrical/arc exposure without proper head protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two electrical workers use an insulated operating stick on an open pad-mounted switchgear cabinet outdoors; one wears a hard hat and face shield while the other has no hard hat, exposing them to high-energy electrical hazards with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

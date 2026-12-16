@@ -1,0 +1,110 @@
+{
+  "video_id": "7468418343222054190",
+  "folder": "118_7468418343222054190.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 11686,
+    "completion_tokens": 779,
+    "total_tokens": 12465
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker performing a task on a metal structure with visible tools and materials, consistent with actual construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker’s legs and feet are visible in the egocentric view; no other workers are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker’s legs and the tool in use, indicating a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with walls, metal framing, and no visible sky or outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The interior metal framing and finish work suggest a commercial building under construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is installing or adjusting metal components near finished walls, consistent with MEP fit-out and finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is handling metal framing components, which aligns with ironworker tasks; the general nature of the work also fits laborer/helper duties."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker is using a hand tool (possibly a wrench or clamp) and is positioned on scaffolding or a ladder (access equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is elevated on access equipment, creating fall risk; handling metal components poses ergonomic strain."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is from working at height and manual handling, which are low-energy risks compared to machinery or electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly interacting with the metal structure and is elevated, placing them in close proximity to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or other controls are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots, visible in the egocentric view."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is at height without a visible fall arrest harness, and no guardrail is present to protect the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is at height without fall protection, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker | Working at height without fall arrest harness | Exposed to fall risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in an indoor commercial setting performs metal framing work at height using hand tools and access equipment, without fall protection, indicating unsafe behavior and exposure to fall and ergonomic hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

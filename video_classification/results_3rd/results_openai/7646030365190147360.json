@@ -1,0 +1,104 @@
+{
+  "video_id": "7646030365190147360",
+  "folder": "199_7646030365190147360.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1565,
+    "total_tokens": 7083
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "ground worker | walks near an operating excavator without visible hard hat or high-visibility vest | exposed to mobile heavy equipment"
+      ],
+      "evidence": "A person on foot is visible near the moving excavator while wearing no obvious hard hat or hi-vis vest.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint beside a building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, spotter controls, signage, or other protective controls are clearly visible around the moving excavator.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked excavator is operating and moving along the dirt work area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A ground worker is near an operating excavator traveling with its bucket raised.",
+      "labels": [
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The operating excavator is high-energy mobile equipment capable of causing severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An excavator moves forward along a dirt area beside a partially roofed building or yard structure. A ground worker walks nearby while the machine approaches and passes close to the camera side of the structure.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible activity is heavy equipment movement on an unpaved site area consistent with early site work.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible ground worker in the active machinery area lacks a hard hat and high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly worn by the visible ground worker.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The ground worker is within the operating area of the moving excavator.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site type is not clearly identifiable from the frames beyond an outdoor work area with heavy equipment.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The only clear work activity is operation of a tracked excavator.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary outdoor footage of real machinery operating on a work site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The machinery and worker are outdoors under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "One ground worker is clearly visible, while any operator inside the cab is not clearly seen.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

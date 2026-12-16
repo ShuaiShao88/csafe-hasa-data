@@ -1,0 +1,119 @@
+{
+  "video_id": "7623476573135490335",
+  "folder": "195_7623476573135490335.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 121,
+  "usage": {
+    "prompt_tokens": 94202,
+    "completion_tokens": 723,
+    "total_tokens": 94925
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing tasks in a construction setting with a first-person perspective."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is worn by the worker, providing a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The worker is in a confined indoor space with pipes and equipment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial or industrial building site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows the worker handling pipes and equipment, indicating site preparation and MEP fit-out phases."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac",
+        "equipment_operator"
+      ],
+      "evidence": "The worker is performing tasks related to plumbing and HVAC, and operating equipment."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The worker is using power tools, hand tools, and is near heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is near machinery and handling materials, posing risks of proximity to machinery and manual handling."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The machinery and tools used do not appear to have high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the machinery and tools."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are warnings and supervision present, and the workspace appears organized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, vest, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols.",
+      "behavior_acts": [
+        "Worker | handling materials | safely",
+        "Worker | using tools | properly"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker in a commercial setting performing tasks related to plumbing and HVAC, with a focus on safety protocols and proper equipment use.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

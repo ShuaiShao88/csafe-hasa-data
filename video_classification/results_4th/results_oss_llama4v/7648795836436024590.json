@@ -1,0 +1,118 @@
+{
+  "video_id": "7648795836436024590",
+  "folder": "119_7648795836436024590.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 65726,
+    "completion_tokens": 726,
+    "total_tokens": 66452
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers pouring concrete."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is outdoors with a confined area for the concrete pouring."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, such as a road or building foundation."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The site is being prepared for construction, with concrete pouring taking place."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers are laborers/helpers and equipment operators, responsible for pouring and smoothing concrete."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Heavy machinery and power tools are present on the site, being used for concrete pouring and smoothing."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are in proximity to machinery and are manually handling heavy equipment and materials."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete pouring and smoothing process involves high-energy equipment and manual handling."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the concrete source and machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are signage warnings, supervision present, and organized storage on the site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing hard hats, vests, safety glasses/goggles, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are wearing required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing tasks safely, with no observed unsafe behavior.",
+      "behavior_acts": [
+        "Worker 1 | pouring concrete | safe",
+        "Worker 2 | smoothing concrete | safe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with workers safely pouring and smoothing concrete.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7639892899219590421",
+  "folder": "124_7639892899219590421.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 16120,
+    "completion_tokens": 850,
+    "thoughts_tokens": null,
+    "total_tokens": 16970
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers plastering a concrete block wall on a residential building."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers are visible on different levels of the wooden scaffolding structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, filming the workers on the scaffolding from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed on the exterior facade of a building under construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building is a multi-story residential house situated near a coastal area."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "A worker is applying plaster finish to the exterior concrete block wall."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The primary worker shown is mixing and applying mortar/plaster to the wall."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using a wooden scaffolding system and hand trowels to apply the plaster."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on a high, narrow wooden scaffold platform without proper guardrails."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the top level of the scaffolding to the ground below would likely result in severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the edge of the elevated, unguarded scaffold platform."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety nets, or proper fall protection systems installed on the scaffolding."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a colorful long-sleeve shirt, shorts, and is barefoot, with no standard PPE visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is barefoot, lacks a hard hat, and is not wearing a functional fall arrest harness connected to an anchor point, despite working at a height with fall hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing masonry work at a significant height while barefoot on a makeshift wooden scaffold with no fall protection.",
+      "behavior_acts": [
+        "Worker | Plastering wall barefoot on high wooden scaffolding | Risk of falling from height due to lack of fall protection and proper footwear"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker is filmed plastering the exterior wall of a multi-story residential building while standing barefoot on a high, makeshift wooden scaffold. He has a rope tied around his waist that mimics a harness but is not a certified fall arrest system, and he lacks basic PPE such as a hard hat and safety boots.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

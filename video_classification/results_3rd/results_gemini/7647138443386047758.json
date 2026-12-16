@@ -1,0 +1,106 @@
+{
+  "video_id": "7647138443386047758",
+  "folder": "015_7647138443386047758.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 18320,
+    "completion_tokens": 762,
+    "thoughts_tokens": null,
+    "total_tokens": 19082
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker using a power tool on a real construction/renovation site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible performing the task."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by another person filming the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is working inside a building near a window frame."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building interior and window frame resemble a residential home renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is drilling or chipping away material around a window frame during a renovation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general preparation or demolition work on the wall/window frame."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is operating a DeWalt rotary hammer drill."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The drilling action generates airborne dust and debris close to the worker's face."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is localized dust and flying particles from the handheld power tool."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's face and eyes are directly adjacent to the drilling point."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are active in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any standard personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is drilling concrete/stucco without safety glasses, instead wearing novelty pink bunny glasses on his head."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a rotary hammer drill without wearing eye protection, using novelty glasses as a joke.",
+      "behavior_acts": [
+        "Worker | Operating a rotary hammer drill without eye protection | Risk of eye injury from flying concrete debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker is filmed using a DeWalt rotary hammer drill on a wall next to a window frame. Instead of wearing safety glasses, he has novelty pink bunny glasses pushed up on his head, which he briefly pulls down to pose for the camera, demonstrating a lack of eye protection during a hazardous task.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

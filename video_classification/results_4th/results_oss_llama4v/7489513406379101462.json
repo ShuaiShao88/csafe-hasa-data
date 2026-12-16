@@ -1,0 +1,107 @@
+{
+  "video_id": "7489513406379101462",
+  "folder": "120_7489513406379101462.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4706,
+    "completion_tokens": 696,
+    "total_tokens": 5402
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show a real construction site with scaffolding and workers' tools."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in the provided frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, showing the scaffolding and building from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The site is outdoors, but partially enclosed by the building structure and scaffolding."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction site appears to be for a commercial building based on its size and structure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The presence of scaffolding and the state of the building suggest it is in the core and shell work or MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "The work being done appears to involve concrete or masonry work, and laborers are often involved in such tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Scaffolding is prominently featured, and hand tools are likely being used for various tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The scaffolding and construction materials pose a risk of falls from height and being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for falls from height and being struck by falling objects represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Although hazards are present, workers are not shown in close proximity to the sources of these hazards."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The scaffolding itself acts as a form of edge protection, and barriers are present to restrict access."
+    },
+    "ppe_present": {
+      "labels": [],
+      "evidence": "No personal protective equipment (PPE) is visible being worn by workers, but no workers are present."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "Since no workers are visible, there is no PPE to assess as missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No worker behavior is observable as there are no workers visible in the frames.",
+      "behavior_acts": []
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with scaffolding around a commercial building during the core and shell work or MEP fit-out phase. No workers are visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

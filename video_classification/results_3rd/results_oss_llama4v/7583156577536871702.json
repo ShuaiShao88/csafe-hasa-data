@@ -1,0 +1,118 @@
+{
+  "video_id": "7583156577536871702",
+  "folder": "145_7583156577536871702.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 735,
+    "total_tokens": 11543
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of a bridge construction process, likely for educational or promotional purposes."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are numerous workers visible on the bridge and road."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, capturing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is taking place outdoors on a bridge, with some confined spaces visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project involves constructing a bridge, which is a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The video shows the placement of large concrete sections, indicating core and shell work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating a crane and assisting with the placement of concrete sections."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A large crane is being used to lift and place concrete sections."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at risk of falling from heights and being struck by objects or machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and falling concrete sections pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the crane and falling concrete sections."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "There are signs and supervisors present, and some guardrails are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Many workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers may not be wearing safety glasses, gloves, or appropriate boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Some workers appear to be in unsafe positions or not wearing proper PPE.",
+      "behavior_acts": [
+        "Worker | standing under suspended load | WHY UNSAFE: potential for being struck by falling object"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a large crew working on a bridge construction project, using heavy machinery and equipment to place concrete sections.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

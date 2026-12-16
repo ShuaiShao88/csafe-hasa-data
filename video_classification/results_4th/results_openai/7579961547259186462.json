@@ -1,0 +1,108 @@
+{
+  "video_id": "7579961547259186462",
+  "folder": "185_7579961547259186462.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 6556,
+    "completion_tokens": 1073,
+    "total_tokens": 7629
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | drills holes in metal electrical cabinet while wearing visible PPE"
+      ],
+      "evidence": "The worker operates a cordless drill on a metal cabinet while wearing a hard hat, vest, glasses, gloves, and work boots.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is a third-person handheld perspective looking at the worker and cabinet.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, shoring, or other listed controls are clearly visible around the task.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill and a small level are visible during the work.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is drilling metal, creating potential exposure to flying chips or debris at close range.",
+      "labels": [
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The drilling debris hazard is localized and low energy compared with mobile equipment or fall hazards.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is drilling holes in a metal electrical cabinet or enclosure inside an unfinished building area. The worker appears to be performing electrical fit-out work with standard PPE visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work involves installing or modifying an electrical enclosure and conduit area during interior fit-out.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is visible with required hard hat, hi-vis vest, eye protection, gloves, and work boots for the observed drilling task.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a hard hat, high-visibility vest, safety glasses, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face are close to the drill point and possible metal chips.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting shows metal framing, conduit, and an electrical cabinet in an unfinished interior, but the exact project type is not fully shown.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task is drilling and fitting an electrical cabinet with conduit below it.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows a worker performing an actual installation task on a jobsite.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker is inside an unfinished interior space with metal framing and conduit.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

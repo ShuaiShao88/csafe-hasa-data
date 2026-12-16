@@ -1,0 +1,116 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 24029,
+    "completion_tokens": 830,
+    "total_tokens": 24859
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a man performing various tasks in a workshop and kitchen, with some scenes appearing staged."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible throughout the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The video takes place in a workshop and kitchen, both of which are indoor environments."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The tasks performed and the environment suggest a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is shown performing tasks such as sanding and installing trim, which are typical of the finishes phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is shown performing tasks such as sawing, sanding, and installing trim, which are typical of carpentry and laborer/helper trades."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a table saw and other power tools, as well as hand tools like a putty knife."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is shown operating a table saw and handling materials, which poses a risk of being struck by an object or injuring themselves through manual handling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The table saw and other power tools pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is shown operating the table saw and handling materials in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The video shows some controls such as signage and organized storage, but it is unclear if there is direct supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not shown wearing any personal protective equipment (PPE) such as hard hats, safety glasses, or gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is shown operating power tools and handling materials without proper PPE, such as a hard hat, safety glasses, gloves, or boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is shown performing tasks in an unsafe manner, such as operating the table saw with inadequate protection and handling materials without proper PPE.",
+      "behavior_acts": [
+        "Worker | operating table saw with fingers near blade | unprotected",
+        "Worker | handling materials bare-handed | no gloves"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker performing various tasks in a workshop and kitchen, including operating a table saw, handling materials, and installing trim, with some scenes appearing staged and a focus on demonstrating tasks rather than following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

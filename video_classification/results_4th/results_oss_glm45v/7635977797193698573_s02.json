@@ -1,0 +1,107 @@
+{
+  "video_id": "7635977797193698573_s02",
+  "folder": "175_7635977797193698573_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 2257,
+    "total_tokens": 7827
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a concrete slump test, a common real-world construction activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible at different times (e.g., hands handling concrete, legs/feet in background), but not a large crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers and the concrete test, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Some frames show an outdoor area with a vehicle, while others show a covered indoor-like setting."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No clear indication of the specific construction project sector (e.g., residential, commercial)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Concrete work is part of site preparation or foundation activities."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers handling concrete, typical of masons or concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Using a concrete cone, a hand tool for the slump test."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers handling heavy concrete, a manual handling hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Manual handling of concrete is a low-risk activity (not high-energy like machinery or falls)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close contact with the concrete source during the test."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers are wearing safety boots in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers handling rough concrete without gloves, violating the gloves rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Handling concrete without gloves is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Handling concrete without gloves | Risk of skin irritation or injury from concrete"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker performs a concrete slump test with other workers nearby in an outdoor/indoor work environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

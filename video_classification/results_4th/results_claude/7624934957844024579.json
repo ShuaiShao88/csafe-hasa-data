@@ -1,0 +1,113 @@
+{
+  "video_id": "7624934957844024579",
+  "folder": "018_7624934957844024579.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 47,
+  "caption": null,
+  "duration": 47,
+  "usage": {
+    "input_tokens": 30847,
+    "output_tokens": 1123,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered characters and oil pumpjack with CGI textures throughout."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple red-coverall workers visible together around the pumpjack."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of workers and equipment predominate."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open desert oil field under sky in every frame."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Oil well pumpjack site is industrial energy infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers servicing/handling the pumpjack rod and wellhead equipment."
+    },
+    "trade": {
+      "labels": [
+        "other",
+        "laborer_helper"
+      ],
+      "evidence": "Oil field operators servicing a pumpjack, not a standard building trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Large pumpjack machinery plus workers handling tools on the wellhead."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between",
+        "falls_from_height"
+      ],
+      "evidence": "Workers stand close to moving pumpjack and climb its structure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large moving pumpjack with counterweights and elevated positions."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are right against the pumpjack mechanism and belts."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning signs, guardrails on platform, and yellow fencing visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers wear red hard hats and boots with coveralls."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker climbs elevated pumpjack structure without visible harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker climbs/works on moving pumpjack in close proximity to hazards."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Worker | climbing pumpjack structure without fall protection | fall from height risk",
+      "Worker | standing close to moving machinery/belts | caught-in/struck hazard"
+    ],
+    "overall": {
+      "scene_summary": "Animated oil-field simulation showing red-coverall workers servicing a large pumpjack, standing close to moving machinery and climbing the structure without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7500115813140073750",
+  "folder": "171_7500115813140073750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 2153,
+    "total_tokens": 10793
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real cement mixer truck and workers in a construction setting."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers in orange vests and hard hats are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the scene, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open outdoor environment with a cliff."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Construction in a mountainous/quarry area, typical of heavy civil work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Truck pouring material, likely for foundation or road base."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers operating a cement mixer truck."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Cement mixer truck is heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Truck on cliff edge (falls_from_height) and workers near heavy machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Cement mixer truck could fall, causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the truck on the cliff edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, or other controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No rules for missing PPE are triggered—workers have hard hats and vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in a high-risk situation near a truck on a cliff edge.",
+      "behavior_acts": [
+        "Workers | standing near a cement mixer truck on the edge of a cliff | risk of falling from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A cement mixer truck is positioned on the edge of a cliff with workers nearby, creating a high-risk construction scenario.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

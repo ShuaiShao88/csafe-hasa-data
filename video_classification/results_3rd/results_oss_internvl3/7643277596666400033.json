@@ -1,0 +1,113 @@
+{
+  "video_id": "7643277596666400033",
+  "folder": "135_7643277596666400033.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 18517,
+    "completion_tokens": 604,
+    "total_tokens": 19121
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction activities and tools."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in different frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction is taking place outside with visible sky and surroundings."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction of a house or similar structure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Wooden framework and roofing activities."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "roofer"
+      ],
+      "evidence": "Workers handling wooden beams and roofing materials."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Use of saws, drills, and hammers."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers on elevated structures and handling heavy materials."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Potential for falls from height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near elevated structures and tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wearing safety gear."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on heights without visible harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers on roofs without visible fall protection.",
+      "behavior_acts": [
+        "Worker | Working on roof without harness | Risk of fall"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Residential construction with multiple workers handling wooden structures and roofing, some safety hazards present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

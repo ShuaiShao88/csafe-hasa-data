@@ -1,0 +1,106 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4271,
+    "completion_tokens": 572,
+    "total_tokens": 4843
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Work is being done outside on a concrete surface."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Not enough context to determine the project sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear indication of construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is using a miter saw, typical of carpentry tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Miter saw is a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is using an electric miter saw."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electric miter saw poses high energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly operating the miter saw."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is using a power tool without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is operating a power tool without safety glasses.",
+      "behavior_acts": [
+        "Worker | Operating miter saw | Without eye protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Worker using a miter saw outdoors without safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

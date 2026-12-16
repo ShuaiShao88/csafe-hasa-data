@@ -1,0 +1,108 @@
+{
+  "video_id": "7649073239230139656",
+  "folder": "048_7649073239230139656.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 43620,
+    "completion_tokens": 774,
+    "thoughts_tokens": null,
+    "total_tokens": 44394
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual field footage of an excavator demolishing a multi-story concrete building."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the operator inside the cab of the excavator is visible working on the site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a third-person perspective, observing the demolition from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition work is taking place outside in an open area."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The multi-story concrete structure being demolished appears to be a commercial or multi-family residential building."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator is actively tearing down the structural walls of the building."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "An equipment operator is using a heavy excavator to perform structural demolition."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tracked excavator is being used to demolish the concrete building."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The operator is working directly beneath a collapsing concrete structure, creating a severe struck-by hazard from falling debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsing concrete floors and walls carry massive gravitational energy capable of crushing the excavator cab."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator is positioned directly adjacent to and underneath the falling concrete slabs."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No protective barriers, exclusion zones, or structural shoring are present to control the falling debris."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No personal protective equipment is visible on the operator inside the cab."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The operator is working in an active demolition zone with overhead hazards and is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is positioning the machine directly under unsupported concrete structures during demolition.",
+      "behavior_acts": [
+        "OPERATOR | Demolishing structural columns directly above the machine | Causes the upper floors to collapse directly onto or dangerously close to the excavator cab"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An excavator operator performs extremely hazardous demolition work on a multi-story concrete building, causing structural elements to collapse directly adjacent to the machine without adequate safety zones or overhead protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

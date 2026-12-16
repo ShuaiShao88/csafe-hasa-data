@@ -1,0 +1,110 @@
+{
+  "video_id": "7559950428545338654",
+  "folder": "019_7559950428545338654.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 773,
+    "total_tokens": 8119
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows an active construction site with a crane lifting a beam, workers on the ground, and scaffolding, consistent with real work activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers (at least 3-4) are visible on the ground near the crane and scaffolding throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a distance, providing a third-person view of the entire scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under a clear sky, with no indoor structures enclosing the work area."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the building under construction, with multiple floors and extensive scaffolding, suggests a commercial project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The structure is in the framing and structural steel phase, with rebar and columns visible, indicating core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A crane operator is implied by the moving load, and ground workers are present to guide or assist with the lift."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large tower crane is operating, and hand tools are visible on the ground near workers."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are on the ground beneath a suspended steel beam being moved by a crane, exposing them to struck-by and machinery proximity hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended steel beam, if dropped, could cause severe injury or death, indicating high-energy hazard potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly under or very near the path of the suspended load, placing them in the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision is present to mitigate the hazard of the suspended load."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for proximity to machinery; no deterministic missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing under a suspended load, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Workers | Standing under suspended load | Risk of being struck by falling object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction site with a crane lifting a steel beam over workers who are standing too close, creating a high-risk struck-by hazard; workers are wearing hard hats and vests but no other controls are visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

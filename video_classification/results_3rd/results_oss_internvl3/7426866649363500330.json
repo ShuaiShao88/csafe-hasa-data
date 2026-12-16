@@ -1,0 +1,108 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 11006,
+    "completion_tokens": 607,
+    "total_tokens": 11613
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing roofing tasks on a rooftop."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible on the roof."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place on a rooftop with visible outdoor surroundings."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential rooftop."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "Workers are removing old tiles and preparing the roof surface."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are engaged in roofing activities."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using hand tools to remove tiles."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on a roof without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can result in severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the edge of the roof."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or harnesses."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE like hard hats or safety harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are on a roof without hard hats or fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are on the roof without fall protection.",
+      "behavior_acts": [
+        "Worker | standing near roof edge | risk of falling"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers are removing roof tiles without fall protection on a residential rooftop.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7625680645330603265",
+  "folder": "049_7625680645330603265.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 10786,
+    "completion_tokens": 758,
+    "total_tokens": 11544
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "No clear indicators of whether the footage is real, staged, or promotional; context is ambiguous."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple individuals are visible in some frames, including people standing near vehicles and walking nearby, suggesting a small group."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective, capturing the scene from a fixed or moving external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors, with visible pavement, grass, parked cars, and a construction site in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The background shows a multi-story building under construction, typical of commercial development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building in the background is in the structural framing phase, consistent with core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "People appear to be observing or walking around the site; no specific trade activity is clearly visible, but general labor or site presence is implied."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No construction equipment or tools are visible; only parked and moving vehicles are present."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "Vehicles are parked and moving near pedestrians; a metal pole is embedded in a vehicle bumper, suggesting a collision hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of vehicles and a potential collision with a metal pole suggests a high-energy hazard capable of causing serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Pedestrians are walking near vehicles and the damaged pole, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision to mitigate the hazards present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are clearly visible wearing any PPE; individuals appear to be in casual clothing."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are engaged in tasks requiring PPE, and no exposure triggers the deterministic rules for missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Pedestrians are walking near moving vehicles and a damaged pole without any apparent safety precautions.",
+      "behavior_acts": [
+        "Pedestrians | walking near moving vehicles and damaged pole | no safety precautions or PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Outdoor commercial construction site with vehicles and pedestrians; a red SUV has a metal pole embedded in its bumper, suggesting a collision. Pedestrians are near vehicles without safety controls or PPE, indicating unsafe behavior and high-energy hazard exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7647138443386047758",
+  "folder": "015_7647138443386047758.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 10772,
+    "completion_tokens": 1705,
+    "total_tokens": 12477
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker using a power tool in a construction-like setting, with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera is positioned behind the worker, capturing third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Setting includes walls and a window, indicating an indoor environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No clear indicators of residential, commercial, industrial, or heavy civil infrastructure sectors."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase (e.g., site preparation, finishes) is identifiable from the frames."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Worker is using a power tool, but no specific trade (e.g., carpenter, electrician) is clearly defined."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker is using a DeWalt cordless drill, a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Worker is drilling, which creates risk of debris (e.g., dust, fragments) striking the worker."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Power tool (drill) is low-energy compared to high-risk sources like heavy machinery or electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in direct contact with the power tool, within the zone where debris could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is not wearing any visible PPE (hard hat, vest, safety glasses, gloves, boots, fall arrest harness)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is in an active work area (drilling) without a hard hat and without safety glasses while using a power tool."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing a task (drilling) without required PPE (hard hat, safety glasses).",
+      "behavior_acts": [
+        "WORKER | USING POWER TOOL (DRILL) | NO SAFETY GLASSES OR HARD HAT"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in an indoor construction setting uses a power drill without safety glasses or a hard hat, wearing playful accessories like pink bunny ears.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

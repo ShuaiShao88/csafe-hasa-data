@@ -1,0 +1,112 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 73320,
+    "completion_tokens": 846,
+    "thoughts_tokens": null,
+    "total_tokens": 74166
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D animated simulation demonstrating workshop machine safety hazards."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to two animated workers are shown in the workshop scenes at the same time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera uses a third-person perspective to capture the workers and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The simulation is set inside an industrial manufacturing workshop."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a factory machine shop containing industrial lathe and drill press machinery."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The machinery is being operated to machine and finish metal parts."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The workers are operating industrial machine tools including a lathe and a radial drill press."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large stationary industrial machine tools (lathe and drill press) are present and active."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown getting caught in the rotating spindles of the lathe and drill press."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating spindles of the industrial lathe and drill press possess high kinetic energy capable of causing fatal entanglement."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with the rotating parts of the machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical guards, barriers, or administrative controls are active to prevent entanglement in the rotating parts."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The animated workers are wearing work uniforms, gloves, and safety boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing standard uniforms; however, wearing gloves near rotating machinery is actually a hazard rather than missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The simulation depicts multiple extremely unsafe acts that lead to severe entanglement accidents.",
+      "behavior_acts": [
+        "Worker | Operating a lathe with a wrench left in the chuck | The wrench is thrown or causes entanglement when the machine starts",
+        "Worker | Reaching over a rotating lathe spindle | Loose clothing or body parts get caught in the rotating spindle",
+        "Worker | Operating a drill press with gloves and loose clothing | The glove gets caught in the rotating drill bit, pulling the arm in",
+        "Worker | Using a file or sandpaper by hand on a rotating workpiece without proper support | The hand or abrasive gets wrapped around the rotating workpiece"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training video demonstrating several common and extremely dangerous machine shop hazards, specifically focusing on entanglement risks with rotating lathe chucks, spindles, and drill press bits.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

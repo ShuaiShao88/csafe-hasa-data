@@ -1,0 +1,110 @@
+{
+  "video_id": "7608327120326085901",
+  "folder": "090_7608327120326085901.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 77,
+  "caption": null,
+  "duration": 77,
+  "usage": {
+    "prompt_tokens": 47186,
+    "completion_tokens": 1238,
+    "total_tokens": 48424
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a construction worker performing electrical tasks in various indoor settings"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most shots are third-person views showing the worker from outside perspectives"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place in indoor construction sites and interview settings"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Electrical work in what appears to be a residential construction setting"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker performing electrical installation and wiring tasks"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker handling electrical wires, circuit breakers, and outlets"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Worker using electrical tools and hand tools for installation work"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handling electrical components and working near live circuits"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work presents high-energy hazard potential"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in direct contact with electrical sources while performing tasks"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific engineering or administrative controls are clearly visible"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker consistently wears hard hat, safety glasses, gloves, and work boots"
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker not wearing high-visibility vest while performing electrical work"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker follows safety protocols and uses proper PPE while performing electrical tasks",
+      "behavior_acts": [
+        "WORKER | USING PPE | HARD HAT, SAFETY GLASSES, GLOVES, AND BOOTS WHILE PERFORMING ELECTRICAL WORK"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction electrician performing various electrical installation tasks in indoor residential construction settings while wearing appropriate PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

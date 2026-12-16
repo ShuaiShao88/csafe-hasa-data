@@ -1,0 +1,111 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 35216,
+    "completion_tokens": 646,
+    "total_tokens": 35862
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are multiple workers visible on the roof and in the background."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, capturing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors under a clear blue sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work appears to be on a residential roof."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The roof is being renovated, with old tiles being removed."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The workers are removing and handling roof tiles."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Workers are using hand tools and power tools for tile removal."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are on a roof, exposed to fall hazards, and handling heavy tiles."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazard of falling from height is high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the edge of the roof."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers are wearing hard hats and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers near machinery or handling materials lack hi-vis vests, gloves, and appropriate boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is shown falling off the roof.",
+      "behavior_acts": [
+        "Worker | falling | from height | WHY UNSAFE: lack of fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a residential roof renovation with multiple workers, highlighting fall hazards and insufficient PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

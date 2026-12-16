@@ -1,0 +1,110 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 2188,
+    "total_tokens": 7360
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on the suspended slab | stand on and guide a crane-lifted concrete panel | exposed to fall, crush, and struck-by hazards",
+        "Workers on floors and at ground level | remain in the drop zone while the suspended load breaks apart | exposed to falling debris and load impact",
+        "Workers on open high-rise floor edges | stand near unguarded edges without visible harnesses | fall-from-height exposure"
+      ],
+      "evidence": "Workers are on or near a swinging suspended concrete slab as it hits the structures and sheds debris.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person perspective looking between two towers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barricades, exclusion zone, or other visible controls are shown around the lift or open edges.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A crane hook and rigging are lifting a large concrete panel between the buildings.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The crane-suspended slab strikes the buildings, debris falls, and workers are near open elevated edges and the load path.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended concrete slab, crane lift, falling debris, and high-rise edges could cause fatal injuries.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated or simulated high-rise construction scene shows a crane lifting a large concrete slab between two unfinished towers. The load collides with the structures, breaks apart, and drops debris while many workers are positioned on floors, edges, the load, and the ground below.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The buildings are unfinished concrete structural frames with open floors.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are exposed at unguarded high-rise edges with no visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers appear to be wearing hard hats and high-visibility orange/yellow clothing.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly on the suspended load, beside the impact area, and underneath the falling debris zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished towers do not clearly show whether the project is residential, commercial, industrial, or infrastructure.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is a crane-rigging/lifting operation with workers guiding or standing near the load.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The scene has a stylized CGI appearance with unrealistic worker distribution and catastrophic motion.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The tower construction and crane lift are shown outside in open air.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Dozens of workers are visible across the two towers and on the ground at the same time.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "video_id": "7649053632456936735",
+  "folder": "105_7649053632456936735.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5294,
+    "completion_tokens": 694,
+    "total_tokens": 5988
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world highway construction scene with workers and vehicles."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are numerous workers visible across the highway."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above the scene, providing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is taking place outdoors on a highway, with a controlled section."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction is occurring on a major highway."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The scene suggests initial stages of construction with equipment and workers setting up."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are seen directing traffic and operating heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Heavy machinery and vehicles are present, along with possible power tools being used by workers."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are near heavy machinery and vehicles, and there is potential for being struck by moving objects or tripping."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery and moving vehicles poses high energy risks."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the heavy machinery and moving vehicles."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing",
+        "shoring_trench_protection"
+      ],
+      "evidence": "There are visible signs, supervisors, barriers, and traffic control measures in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Many workers are wearing high-visibility vests, hard hats, and some appear to have safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Some workers appear to be handling materials bare-handed."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers seem to be following safety protocols, with proper PPE and traffic control in place.",
+      "behavior_acts": [
+        "Worker | Directing Traffic | Ensuring Safety"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A highway construction scene with a large crew, heavy machinery, and vehicles. Workers are directing traffic and setting up for construction.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

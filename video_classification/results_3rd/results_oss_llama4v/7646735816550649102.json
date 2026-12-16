@@ -1,0 +1,128 @@
+{
+  "video_id": "7646735816550649102",
+  "folder": "001_7646735816550649102.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 65726,
+    "completion_tokens": 819,
+    "total_tokens": 66545
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of road construction and repair."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video shows outdoor construction work in a confined area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows construction work on a highway, which is a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work",
+        "mep_fit_out",
+        "startup_energization",
+        "finishes"
+      ],
+      "evidence": "The video shows various phases of construction, including site preparation, demolition, core shell work, and finishes."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The video shows equipment operators and laborers/helpers working on the construction site."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows heavy machinery, access equipment, power tools, and hand tools being used on the construction site."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The video shows workers in proximity to machinery and in a harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows high-energy hazards, such as heavy machinery and construction equipment."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The video shows workers in close proximity to the hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "shoring_trench_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The video shows various controls, including signage, supervision, housekeeping, guardrails, barriers, shoring, and machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The video shows workers wearing hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The video shows safe behavior, with workers following safety protocols.",
+      "behavior_acts": [
+        "Worker | operating | machinery | safely",
+        "Worker | wearing | PPE | correctly"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a staged demonstration of road construction and repair, with a small crew working on a highway. The workers are wearing PPE and following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

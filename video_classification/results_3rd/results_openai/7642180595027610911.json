@@ -1,0 +1,113 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 112,
+  "usage": {
+    "prompt_tokens": 17648,
+    "completion_tokens": 2195,
+    "total_tokens": 19843
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker in trench | stands in a deep excavation beside unstable vertical soil walls | cave-in/caught-between exposure",
+        "worker at trench edge | works/walks next to an unguarded excavation edge | fall-from-height exposure",
+        "worker in trench | stands near a suspended pipe/load and rigging | struck-by-object exposure"
+      ],
+      "evidence": "Workers are shown inside and beside deep trenches with unstable walls, unguarded edges, and suspended materials.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are filmed from outside the work area by a separate camera rather than from a worker's viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some scenes show surface barricades and a yellow trench shield with cross braces, though many trench sections appear unprotected.",
+      "labels": [
+        "barriers_fencing",
+        "shoring_trench_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator, rigging/load equipment, and a ladder into the trench are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The clip shows workers exposed to deep trench edges, cave-in conditions, suspended materials, and an excavator near excavation work.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Deep trench collapse, suspended loads, and mobile excavation equipment are high-energy hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a compilation of outdoor trench excavation and utility work scenes. Workers and equipment appear around deep trenches, with several shots emphasizing unstable trench walls, collapses, suspended pipe handling, and limited or inconsistent trench protection.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work centers on trench excavation and utility pipe placement.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are exposed at unguarded trench edges without visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one worker in the trench clearly wears a white hard hat and orange high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the trench and directly next to the unstable soil walls and suspended load path.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work involves trenching and underground utility pipe installation.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The tasks shown include excavation equipment operation, trench labor, and pipe/utility placement.",
+      "labels": [
+        "plumber_hvac",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live-action construction excavation footage rather than animation or a product advertisement.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible scenes are outside in open excavation areas.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several frames show a worker in the trench with additional workers standing at the surface nearby.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "prompt_tokens": 26028,
+    "completion_tokens": 564,
+    "total_tokens": 26592
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a computer-generated simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible, likely between 2 and 5."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, showing the scene from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is an outdoor construction site."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of heavy machinery and large materials suggests heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The activities involve lifting and positioning large materials, typical of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating cranes and heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Cranes and other heavy machinery are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near operating cranes and heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and heavy machinery pose high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the crane and machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "Signage indicating no alcohol is visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is evident based on visible workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols.",
+      "behavior_acts": [
+        "Workers | Operating machinery | Following safety protocols"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A simulated construction site with workers operating cranes and heavy machinery, wearing hard hats, and following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

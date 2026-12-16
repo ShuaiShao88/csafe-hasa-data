@@ -1,0 +1,108 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 18258,
+    "completion_tokens": 586,
+    "total_tokens": 18844
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows animated characters and unrealistic physics."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible on the platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene includes both indoor and outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building with large glass windows."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are cleaning windows, which is part of the finishing phase."
+    },
+    "trade": {
+      "labels": [
+        "painter"
+      ],
+      "evidence": "Workers are engaged in window cleaning, a task typically performed by painters or window cleaners."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Workers are using a suspended platform for window cleaning."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are at risk of falling from the suspended platform."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from height could result in severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly exposed to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The platform has guardrails for protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are wearing hard hats and fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE is present."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not properly secured with fall arrest harnesses while on the platform.",
+      "behavior_acts": [
+        "Worker | Not properly secured with fall arrest harness | Risk of falling"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Animated workers on a suspended platform cleaning windows, with fall hazards and improper use of safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

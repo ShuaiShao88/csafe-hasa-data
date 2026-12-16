@@ -1,0 +1,105 @@
+{
+  "video_id": "7617050953887386910_s01",
+  "folder": "057_7617050953887386910_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 7757,
+    "completion_tokens": 697,
+    "total_tokens": 8454
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world scenario of a skid-steer loader operating near a residential building."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the skid-steer loader and the building from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The video is set outdoors in a residential area, with a house and plants visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work is being done in a residential setting, likely involving landscaping or yard work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The skid-steer loader is being used to clear or prepare the site, possibly for foundation work or landscaping."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The video focuses on the operation of a skid-steer loader, indicating the trade involved is likely equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A skid-steer loader, a type of heavy machinery, is being used in the video."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The skid-steer loader poses a hazard to individuals who might be in close proximity to it."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The skid-steer loader, while potentially hazardous, does not appear to be a high-energy source like electrical or high-impact machinery."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The video does not show any workers within close proximity to the loader; it appears to be operated in a relatively open space."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are no visible controls like signage, supervision, or safety gear being used by the operator or nearby individuals."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The operator is wearing a hard hat, indicating some level of PPE usage."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "Given the operator has a hard hat, and no other PPE violations are noted, no PPE is missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The operator appears to be handling the machinery safely, with no observed unsafe acts.",
+      "behavior_acts": [
+        "OPERATOR | maneuvering skid-steer loader | safely operating"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a skid-steer loader being safely operated near a residential building, likely for landscaping or site preparation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

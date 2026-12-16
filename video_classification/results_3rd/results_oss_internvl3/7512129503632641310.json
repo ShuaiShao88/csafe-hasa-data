@@ -1,0 +1,113 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 11265,
+    "completion_tokens": 620,
+    "total_tokens": 11885
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing construction tasks in a real environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible performing tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes show both indoor and outdoor environments."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Construction activities appear to be in a commercial setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are installing mechanical and electrical components."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "equipment_operator"
+      ],
+      "evidence": "Tasks involve electrical work and equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "access_equipment"
+      ],
+      "evidence": "Power tools and a lift are being used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are exposed to electrical components and heights."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work and elevated tasks pose high energy risks."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to electrical and elevated hazards."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Guardrails are present on the lift platform."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing hard hats, vests, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE is visible."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using appropriate PPE and equipment.",
+      "behavior_acts": [
+        "Worker | Using power tools | Proper PPE worn"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers are performing electrical and mechanical tasks in a commercial setting with appropriate safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

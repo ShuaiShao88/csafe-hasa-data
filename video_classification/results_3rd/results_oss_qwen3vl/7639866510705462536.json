@@ -1,0 +1,112 @@
+{
+  "video_id": "7639866510705462536",
+  "folder": "183_7639866510705462536.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 9784,
+    "completion_tokens": 835,
+    "total_tokens": 10619
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker handling equipment on a residential street with utility markings and traffic cones, consistent with actual field work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: the camera wearer and another person’s legs/boots near the pipe in multiple frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker’s hands, arms, and feet throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on a paved residential street with grass, trees, and open sky visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The background shows single-family homes, a quiet street, and a utility truck, indicating residential infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The work involves underground utility pipes and markings, suggesting site prep or MEP installation phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker is handling a large pipe and debris, consistent with laborer tasks; the specific trade is not clearly identifiable beyond that."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow excavator or drilling rig is present (heavy_machinery); the worker uses hands to clear debris (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is standing very close to heavy machinery and manually clearing debris from a pipe, creating exposure to both hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery (excavator/drill) is capable of causing serious injury or death if contacted, qualifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is within arm’s reach of the machinery’s moving parts and the pipe being manipulated, placing them inside the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Orange traffic cones and spray-painted utility markings are visible, serving as warnings and barriers to delineate the work zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest and sturdy work boots, clearly visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules: no fall hazard, no eye protection required for this task, and gloves are not mandated for handling debris."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing routine tasks without any clearly unsafe acts; no rule for unsafe behavior is triggered.",
+      "behavior_acts": [
+        "Worker | Handles pipe debris with bare hands | No sharp/hot material, so gloves not required"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Egocentric view of a worker in a residential area assisting with underground utility work near heavy machinery, wearing appropriate PPE, with visible controls like traffic cones and spray markings. No unsafe acts observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

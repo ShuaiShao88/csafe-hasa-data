@@ -1,0 +1,106 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 3753,
+    "completion_tokens": 565,
+    "total_tokens": 4318
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The frames are too dark to determine the video type."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible near the ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with a visible vehicle and pavement."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Not enough context to determine the project sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not identifiable."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade is not identifiable."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools are clearly visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The ladder poses a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is a fall from a ladder, which is low energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the ladder."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is clearly visible on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active area without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is near a ladder without visible safety measures.",
+      "behavior_acts": [
+        "Worker | Near ladder | Fall hazard"
+      ]
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A worker is near a ladder outdoors with a fall hazard and no visible PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

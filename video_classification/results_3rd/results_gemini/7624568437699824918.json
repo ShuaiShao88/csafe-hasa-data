@@ -1,0 +1,110 @@
+{
+  "video_id": "7624568437699824918",
+  "folder": "187_7624568437699824918.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 27120,
+    "completion_tokens": 810,
+    "thoughts_tokens": null,
+    "total_tokens": 27930
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D computer-generated safety animation showing a worker falling from a scaffold."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is depicted on the scaffold."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the worker from a third-person perspective, rotating around him."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work takes place on the exterior wall of a building under a blue sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The concrete structure resembles a multi-story commercial or residential building."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is applying plaster or stucco finish to the exterior concrete wall."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using hand trowels to apply plaster/cement finish to the wall."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker stands on a scaffold platform and uses hand trowels."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker falls backward off the scaffold platform and lands directly on live overhead power lines."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from a high scaffold and contact with high-voltage overhead power lines represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker falls directly onto the power lines, making direct physical contact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails on the scaffold, and the safety harness is unhooked from the lifeline before the fall."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "gloves"
+      ],
+      "evidence": "The worker wears a red hard hat, a full-body safety harness, and white gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a harness, hard hat, and gloves; the fall occurred because he unhooked his lanyard, not due to missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker unhooks his safety lanyard from the lifeline while still standing on the narrow scaffold board, leading to his fall.",
+      "behavior_acts": [
+        "Worker | Unhooking safety harness lanyard from the lifeline | Left unprotected against falls while working at height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animation demonstrating a construction safety incident where a plasterer on a scaffold unhooks his safety harness, loses his balance, falls backward, and is electrocuted by contacting nearby overhead power lines.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

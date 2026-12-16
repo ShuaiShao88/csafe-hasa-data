@@ -1,0 +1,110 @@
+{
+  "video_id": "7472829928447249695",
+  "folder": "024_7472829928447249695.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 122,
+  "usage": {
+    "prompt_tokens": 26028,
+    "completion_tokens": 546,
+    "total_tokens": 26574
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction activities and workers."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible across the site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site is outdoors with visible sky and buildings."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large-scale construction with multiple workers and equipment."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete floor and rebar structures indicate core/shell work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are handling concrete and rebar."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Cranes and concrete tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers on elevated concrete floor with machinery nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Cranes and elevated work area present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near cranes and machinery."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Visible guardrails around the site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers wearing hard hats, vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible PPE requirements are met."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using tools and equipment appropriately.",
+      "behavior_acts": [
+        "Workers | Spreading concrete | Proper use of tools"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Construction site with workers handling concrete and rebar, using safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

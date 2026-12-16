@@ -1,0 +1,106 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 5048,
+    "completion_tokens": 575,
+    "total_tokens": 5623
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The scene appears to be computer-generated with a tank and smoke."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible near the tank."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting appears to be an indoor facility."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of a large tank suggests an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not identifiable."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade is not identifiable."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tank is visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Smoke is visible, indicating a potential hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Smoke suggests a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the tank emitting smoke."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is clearly visible on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is near a potential hazard without visible PPE.",
+      "behavior_acts": [
+        "Worker | standing near tank emitting smoke | potential exposure to harmful environment"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker is near a tank emitting smoke in an industrial setting, indicating potential exposure to a harmful environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

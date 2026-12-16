@@ -1,0 +1,106 @@
+{
+  "video_id": "7644161978574834958",
+  "folder": "028_7644161978574834958.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 11038,
+    "completion_tokens": 1614,
+    "total_tokens": 12652
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Ground worker | stands in the operating area between/next to heavy equipment and a container | close crush/strike zone and no hard hat or hi-vis vest"
+      ],
+      "evidence": "A ground worker remains very close to an excavator and container while an operator is visible in the cab.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker and excavator are filmed from an external handheld viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear barriers, guardrails, spotter controls, or warning signage are visible around the machine interaction area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator/compact heavy machine is visible beside the worker.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The ground worker is positioned close to the excavator and container where he could be struck or crushed if the machine moves.",
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile heavy machinery in close range could cause severe or fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor construction or demolition area with dumpsters, debris, and a compact excavator. A ground worker stands beside a black container and near the excavator while another worker/operator is visible in the cab.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene includes debris, dumpsters, and equipment consistent with demolition or renovation work.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The ground worker in the active work area is not wearing a hard hat or hi-vis vest while near heavy machinery.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, gloves, boots, harness, or properly worn eye protection are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is inside the immediate operating/crush zone of the excavator and adjacent container.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be taking place at a nonresidential site with large dumpsters and heavy equipment.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "One person is operating the excavator while the ground worker appears to assist around the equipment and container.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real people and machinery on an active outdoor worksite.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire scene is outside under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at once: the ground worker and the excavator operator.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

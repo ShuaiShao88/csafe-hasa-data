@@ -1,0 +1,112 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 26020,
+    "completion_tokens": 840,
+    "thoughts_tokens": null,
+    "total_tokens": 26860
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The video compiles multiple demonstrations showing safe and unsafe practices with angle grinders, including a dummy test."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple individuals are shown performing tasks or demonstrating tool usage across different segments of the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is primarily third-person, showing the workers and tools from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between outdoor work areas and indoor workshop or training environments."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The video focuses on tool safety demonstrations rather than a specific construction project sector."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ],
+      "evidence": "The tasks shown involve cutting metal pipes, grinding surfaces, and preparing materials."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The individuals are demonstrating general tool handling and safety practices applicable to multiple trades."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Handheld electric angle grinders are the primary tools featured throughout the video."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "other_hazard"
+      ],
+      "evidence": "The video highlights the risk of kickback, flying sparks, and exploding grinding discs striking the operator."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "High-speed rotating grinding discs can shatter or kick back with enough force to cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Operators are holding and operating the high-speed grinders directly in their hands."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding"
+      ],
+      "evidence": "The video explicitly demonstrates the importance of using safety guards on angle grinders to deflect debris."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some operators are shown wearing protective gloves and safety glasses during the demonstrations."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "In one segment, an operator is shown cutting metal with sparks flying near his face without wearing safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple segments demonstrate highly unsafe behaviors, such as operating a grinder without a guard or using the wrong type of disc.",
+      "behavior_acts": [
+        "OPERATOR | Operating angle grinder without a safety guard | Extremely high risk of severe injury from disc breakage or kickback",
+        "OPERATOR | Using a cutting disc to grind flat surfaces | Side pressure can cause the thin cutting disc to shatter violently"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational compilation demonstrating the hazards of improper angle grinder use, including the dangers of removing safety guards, using incorrect discs, and the resulting consequences shown via a dummy test.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

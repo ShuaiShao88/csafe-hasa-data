@@ -1,0 +1,107 @@
+{
+  "video_id": "7468881787188530475",
+  "folder": "192_7468881787188530475.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 85,
+  "caption": null,
+  "duration": 85,
+  "usage": {
+    "prompt_tokens": 40936,
+    "completion_tokens": 800,
+    "total_tokens": 41736
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker drilling into wall framing on a construction site with visible OSB sheathing and PVC pipe, consistent with actual work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's hands, arms, and legs are visible throughout the clip; no other workers are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker’s hands operating the drill, indicating a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is entirely inside a building under construction, with framed walls, OSB sheathing, and a window, confirming an indoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The framing, window style, and scale of the interior suggest a single-family home under construction, typical of residential work."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing or modifying wall framing, which is part of the core shell construction phase before MEP or finishes."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is drilling into wood framing, a primary task of a carpenter during structural framing."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a yellow cordless drill, which is a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Drilling generates wood dust, which is a harmful airborne contaminant, constituting exposure to a harmful environment."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is from wood dust (low-energy particulate exposure), not from high-energy sources like falling, electricity, or machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly operating the drill and is in the immediate zone where wood dust is being generated, indicating close proximity to the source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering or administrative controls (e.g., dust collection, signage, supervision) are present to mitigate the dust hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing dark work boots and appears to have gloves on their hands while operating the drill."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is drilling without visible eye protection, which is required for this task to prevent injury from flying debris or dust."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is drilling without eye protection, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Drilling without eye protection | Risk of eye injury from flying wood dust and debris"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single carpenter, viewed egocentrically, drills into wall framing indoors during core shell work on a residential site. The worker wears boots and gloves but lacks eye protection, creating an unsafe act and exposure to harmful dust with no controls present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

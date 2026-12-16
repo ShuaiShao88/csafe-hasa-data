@@ -1,0 +1,113 @@
+{
+  "video_id": "7645326051060550942",
+  "folder": "014_7645326051060550942.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 179,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 830,
+    "total_tokens": 44016
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a worker performing tasks in a real, un-staged construction environment with visible tools, PPE, and unfinished walls."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible and active throughout the clip; no other workers are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, with the worker’s hands and tools often in the foreground, suggesting a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a building with walls, ceilings, and interior fixtures visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building under construction, indicated by the scale, materials, and presence of an emergency exit sign."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or working on electrical conduits and boxes, which is characteristic of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical conduits, boxes, and tools, consistent with the tasks of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The worker uses a hammer (hand tool) and appears to use a power tool for drilling or driving fasteners."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is installing electrical conduits (exposure to electricity) and performing repetitive bending and lifting (manual handling ergonomic hazard)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is electrical work, which is low-energy compared to falls or heavy machinery; no high-energy sources like suspended loads or trench collapses are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical conduits and boxes, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "An 'EMERGENCY EXIT ONLY' sign is visible, and tools are organized in a tool belt, indicating some housekeeping and signage controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, safety glasses, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed tasks and hazards is present; no PPE is missing based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using appropriate PPE and tools correctly, with no observed unsafe acts.",
+      "behavior_acts": [
+        "Worker | Installing electrical conduit | Safe use of PPE and tools"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician in a commercial building under construction performs MEP fit-out work, installing electrical conduits while wearing full PPE. The environment is indoors, and the worker exhibits safe behavior with no missing controls or PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7640470859022470413",
+  "folder": "116_7640470859022470413.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 37938,
+    "completion_tokens": 1457,
+    "total_tokens": 39395
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction workers performing tasks on a bridge project with real equipment and environment."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible throughout the clip, including those on the lift, climbing the column, and on the ground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Wide view of the construction site showing multiple workers and equipment from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open air construction site with natural lighting and outdoor elements visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large concrete columns and bridge structure under construction indicating heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Construction of bridge columns and superstructure elements."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing structural tasks on bridge columns and assisting with construction activities."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Mobile elevated work platform and other heavy construction equipment visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers on elevated platforms and near heavy machinery creating fall and machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and proximity to heavy machinery represent significant risk of serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers on lifts and near machinery are within the immediate hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Concrete barriers visible and workers appear to be supervised during operations."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers visible wearing high-visibility safety vests and hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers appear to be wearing appropriate PPE with no obvious missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers using proper equipment and following safety procedures.",
+      "behavior_acts": [
+        "WORKERS | USING LIFT FOR ELEVATED WORK | FOLLOWING SAFETY PROTOCOLS"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers performing tasks on a bridge project with proper safety equipment and procedures in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

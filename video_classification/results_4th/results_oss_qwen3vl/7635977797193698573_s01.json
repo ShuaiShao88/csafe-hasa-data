@@ -1,0 +1,107 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 782,
+    "total_tokens": 7067
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The worker is performing a standardized concrete slump test on a marked board, suggesting a controlled demonstration or training setting rather than active construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker’s hands and lower body are visible performing the test; no other workers are clearly present in any frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above and to the side, capturing the worker and test setup from a third-person perspective throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The wet concrete floor and background structures suggest an indoor workshop or lab environment, not an outdoor jobsite."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting resembles a materials testing lab or industrial facility, not residential or commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Concrete testing is typically performed during foundation or structural work phases to verify material quality."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing a material test, a task typically assigned to laborers or helpers under supervision, not a specialized trade."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a slump cone and trowel, which are hand tools; no power tools, heavy machinery, or access equipment are visible."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Lifting and inverting the concrete-filled slump cone poses an ergonomic risk due to weight and awkward posture."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is ergonomic (manual handling), not involving high-energy sources like falls, electricity, or machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the slump cone and concrete, placing them in immediate contact with the ergonomic hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present to mitigate the ergonomic hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing gloves and work boots; no hard hat, vest, or eye protection is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rule is triggered: no height exposure (no fall harness needed), no machinery/traffic (no vest needed), no cutting/grinding (no eye protection needed), and footwear is appropriate."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker performs the slump test correctly without obvious unsafe acts; no unsafe behavior is observed.",
+      "behavior_acts": [
+        "Worker | Performs concrete slump test | No unsafe act observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in an indoor industrial setting performs a concrete slump test using hand tools, wearing gloves and boots. The task involves manual handling ergonomic hazard with no engineering controls, but no unsafe behavior is observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

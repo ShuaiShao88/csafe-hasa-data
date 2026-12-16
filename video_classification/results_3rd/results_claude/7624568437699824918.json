@@ -1,0 +1,115 @@
+{
+  "video_id": "7624568437699824918",
+  "folder": "187_7624568437699824918.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "input_tokens": 15097,
+    "output_tokens": 1166,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip is entirely 3D-rendered CGI with stylized electric-shock effects."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker plasters a wall on a scaffold plank."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views orbit around the worker throughout."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is on an exterior wall with sky, trees and power lines visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "A large concrete-panel building under construction with wide site."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Worker is plastering/rendering an exterior concrete wall."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Worker uses a trowel and hawk to apply plaster to the wall."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Trowel/hawk hand tools used on a plank-and-pipe scaffold platform."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker on an elevated plank with an unprotected edge; later depicted falling near power lines with electric-shock effect."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from height and depicted electrocution are potentially fatal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker stands at the very edge of an unguarded elevated plank."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "Yellow caution tape/barriers appear on the deck behind the wall."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker wears a red hard hat, white gloves, boots and an orange body harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Harness is worn and anchored via lanyard; no missing-PPE rule fires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker works on a narrow plank at the edge and ultimately falls; lanyard detachment leads to the fall."
+    },
+    "behavior_acts": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker unclips/loses anchorage and works at an unprotected edge.",
+      "behavior_acts": [
+        "Plasterer | works on narrow scaffold plank at unguarded edge | fall exposure",
+        "Plasterer | disconnects/loses lanyard anchorage | leads to fall from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated safety-simulation of a harnessed plasterer working on an elevated scaffold plank who loses his fall-arrest anchorage, falls, and is depicted being electrocuted near power lines.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

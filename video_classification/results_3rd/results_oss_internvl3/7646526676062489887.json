@@ -1,0 +1,108 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4012,
+    "completion_tokens": 609,
+    "total_tokens": 4621
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker performing a task in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Construction is taking place inside a building."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Interior construction with unfinished ceilings and walls."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is working on the ceiling, likely related to MEP installation."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is using a tool on the wall, typical of carpentry tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Worker is using a ladder and scaffolding."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is elevated on a ladder without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Risk of fall from height, but no high-energy sources visible."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly on the ladder, close to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or harnesses."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a hard hat, vest, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker is at height without a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is on a ladder without fall protection.",
+      "behavior_acts": [
+        "Worker | standing on ladder without harness | risk of fall"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is performing tasks on a ladder in an indoor commercial setting without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

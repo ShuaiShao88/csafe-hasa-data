@@ -1,0 +1,111 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "prompt_tokens": 101920,
+    "completion_tokens": 784,
+    "thoughts_tokens": null,
+    "total_tokens": 102704
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The video is a 3D animation demonstrating correct and incorrect crane rigging and lifting procedures."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated construction workers are shown coordinating the crane lifts."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the animated scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The animated scene takes place in an open outdoor construction yard."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting features large concrete structures and heavy industrial rigging operations."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The background shows concrete columns and structural frameworks under construction."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The animation depicts crane operators and riggers/helpers handling taglines."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A mobile crane is used to lift and move heavy steel beams and pipes."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to suspended loads and are standing near active mobile cranes."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy suspended loads and mobile crane operations present high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly beneath or adjacent to the suspended loads during the demonstration."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Red and white safety barriers are visible around the crane's swing radius."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The animated characters are depicted wearing hard hats, safety vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers in the active work zones are wearing the required basic PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The educational video demonstrates several unsafe practices, including single-point lifts and operating under the influence, marked with red 'X' signs.",
+      "behavior_acts": [
+        "OPERATOR | Operating crane with single-point rigging | Unbalanced load can slip and fall",
+        "OPERATOR | Operating machinery under the influence of alcohol | Impairs judgment and coordination"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "This is a 3D animated safety training video demonstrating safe and unsafe crane lifting operations, highlighting hazards such as unbalanced loads, single-point rigging, and operating under the influence.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

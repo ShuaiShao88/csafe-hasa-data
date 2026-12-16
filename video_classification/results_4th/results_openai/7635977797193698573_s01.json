@@ -1,0 +1,106 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 1634,
+    "total_tokens": 6806
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | handles a wet concrete-coated slump cone with bare hands | skin exposure to caustic cement slurry",
+        "Worker | stands beside wet concrete/slurry wearing sneakers | inadequate foot protection in a wet concrete work area"
+      ],
+      "evidence": "A worker lifts a concrete-covered cone with bare hands while another worker's sneaker is visible on the wet slurry-covered floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from an outside viewpoint looking down at the concrete test setup.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other visible controls are shown around the wet work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A bucket/slump cone setup and small hand implements are used for handling wet concrete.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to wet concrete and a wet floor surface that could cause skin exposure and slipping.",
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are wet concrete contact and same-level slip exposure rather than high-energy machinery or height hazards.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an indoor concrete slump or consistency test using a bucket/cone and wet concrete placed on a floor plate. Workers' hands and feet are visible around the wet slurry, including one worker lifting the cone and leaving a mound of concrete.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows concrete material testing but no clear project stage or construction phase is visible.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker is visibly wearing sneakers in the wet concrete work area, while heads and eye protection needs are not shown.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Gloves are clearly worn by the worker holding the bucket in the early frames, and a work boot is visible nearby.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers' hands and shoes are immediately adjacent to the wet concrete and wet floor surface.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Only a concrete testing activity is shown, with no visible building or infrastructure context.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task involves handling and testing wet concrete.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show a deliberate concrete slump demonstration rather than an active jobsite operation.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The activity takes place on a smooth interior floor with indoor surroundings visible.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple workers' hands and feet are visible around the test setup at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "7472829928447249695",
+  "folder": "024_7472829928447249695.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 122,
+  "usage": {
+    "prompt_tokens": 94202,
+    "completion_tokens": 712,
+    "total_tokens": 94914
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a construction site with workers and equipment, appearing to be a genuine construction setting."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are multiple workers visible on the construction site, more than 6."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the construction site from a third-person perspective, not from a worker's first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors with an unfinished structure."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, such as a building or a bridge."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The site is being prepared for construction, with workers and equipment visible."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are visible operating equipment and performing labor-intensive tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Heavy machinery and power tools are visible on the construction site."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are in close proximity to heavy machinery and equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery and equipment on site pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the heavy machinery and equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "Signage and warnings are visible, and supervision appears to be present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers visible are wearing appropriate PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols and behaving safely.",
+      "behavior_acts": [
+        "Worker | using | machinery | safely",
+        "Worker | wearing | PPE | correctly"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with workers and equipment, with a focus on safety protocols and behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "video_id": "7647662123429973261",
+  "folder": "138_7647662123429973261.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 9886,
+    "completion_tokens": 799,
+    "total_tokens": 10685
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows unscripted, real-world construction activity with workers, machinery, and site conditions without staging or educational overlays."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible across frames, including one walking near machinery and another in a safety vest, suggesting a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing third-person views of the site and workers, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are outdoors, with open sky, dirt ground, and visible trees and buildings in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The presence of a multi-story brick building under construction and organized site layout suggests a commercial project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows exposed dirt, rebar, and concrete footings (site prep) and a demolished structure with debris (demolition)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "Workers are seen walking and observing; heavy machinery is operated; specific trade tasks are not clearly identifiable beyond general labor."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A yellow skid steer and green excavator are visible (heavy machinery); rebar and other materials suggest hand tool use."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are near operating machinery; dusty, uneven ground creates slip/trip hazards and environmental exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery and potential for moving equipment near workers constitute high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are walking within a few feet of heavy machinery, placing them in the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, barriers, or supervision; site appears uncontrolled."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "One worker is clearly wearing a high-visibility vest in later frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Workers near machinery are not wearing hard hats or safety glasses; footwear appears to be casual sneakers or similar."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near heavy machinery without required PPE and without clear safety controls.",
+      "behavior_acts": [
+        "Worker | walking near operating skid steer | no hard hat or safety glasses, close proximity to machinery"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An outdoor commercial construction site during site prep and demolition phases, with a small crew working near heavy machinery without adequate PPE or controls, creating high-risk exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

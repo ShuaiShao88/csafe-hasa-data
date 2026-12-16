@@ -1,0 +1,110 @@
+{
+  "video_id": "7647132258641497377",
+  "folder": "169_7647132258641497377.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 702,
+    "total_tokens": 13544
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a highly posed and unlikely scenario with an excavator precariously positioned on a cliff edge."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible on the cliff edge."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, capturing them and the excavator from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is taking place outdoors on a cliff edge, which could be considered a confined or restricted access area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The excavator and cliff edge suggest heavy construction or mining work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of an excavator on a cliff edge suggests site preparation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The workers appear to be operating or guiding the excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large red excavator is prominently featured."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near the edge of a cliff and close to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator's position on the cliff edge poses a significant risk of falling."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing very close to the cliff edge and the operating excavator."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "No clear guardrails or edge protection are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are not wearing safety glasses or goggles while near the excavator."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to the cliff edge and heavy machinery without adequate safety measures.",
+      "behavior_acts": [
+        "Worker 1 | standing at edge | potentially unsafe due to proximity to cliff and machinery",
+        "Worker 2 | guiding excavator | potentially unsafe due to proximity to machinery"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "An excavator is precariously positioned on a cliff edge with two workers nearby, highlighting potential safety hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

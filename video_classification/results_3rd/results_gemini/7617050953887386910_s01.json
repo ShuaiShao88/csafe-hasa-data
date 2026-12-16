@@ -1,0 +1,107 @@
+{
+  "video_id": "7617050953887386910_s01",
+  "folder": "057_7617050953887386910_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 761,
+    "thoughts_tokens": null,
+    "total_tokens": 9181
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real compact track loader operating on a residential driveway."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the operator inside the cab of the track loader is present."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, filming the loader from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity takes place on an outdoor concrete driveway next to a house."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work is occurring directly adjacent to a single-family residential home."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The loader is being used to clear landscaping or perform light demolition near the house facade."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "An operator is driving a compact track loader."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A yellow compact track loader with a front bucket is active."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The operator is in close proximity to active heavy machinery, and the bucket strikes and breaks the window frame of the house."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy track loader possesses high kinetic energy capable of causing structural damage and severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the active machine, and the machine itself is directly contacting the building structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, warning signs, or spotters are visible to manage the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No personal protective equipment is visible on the operator inside the cab."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The operator is inside an enclosed or semi-enclosed cab, and no external ground workers are present to trigger specific PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator drives the loader bucket directly into the window frame of the house, causing structural damage.",
+      "behavior_acts": [
+        "OPERATOR | driving loader bucket into window frame | causing structural damage due to lack of clearance control"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An operator of a compact track loader accidentally drives the machine's bucket into a residential window frame while working close to the house, causing the window frame to buckle and break.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

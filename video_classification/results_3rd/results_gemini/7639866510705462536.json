@@ -1,0 +1,109 @@
+{
+  "video_id": "7639866510705462536",
+  "folder": "183_7639866510705462536.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 26062,
+    "completion_tokens": 806,
+    "thoughts_tokens": null,
+    "total_tokens": 26868
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual horizontal directional drilling utility work on a residential street."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible, including the camera operator and another worker standing nearby."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective of a worker looking down at their hands and feet."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is performed outdoors on a public residential street and sidewalk area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The crew is performing underground utility installation using directional boring equipment."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing or pulling underground utility lines/conduits."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are operating and assisting with a horizontal directional drilling rig."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A horizontal directional drilling rig and a vacuum truck are present on site."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are standing directly next to the rotating drill string and reamer head of the boring machine."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating drill string and reamer head possess high mechanical rotational energy capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker touches the drill rod and pulls debris directly off the drill string with bare hands."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "Traffic cones are set up on the street to mark the work zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility safety jacket and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is handling rough, dirty utility wires and debris bare-handed without safety gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker uses bare hands to pull tangled wires and debris off a drill string directly adjacent to heavy machinery.",
+      "behavior_acts": [
+        "Worker | Pulling tangled wires and debris off the drill string bare-handed | Risk of hand injury, cuts, or entanglement from the machinery"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video shows a utility worker assisting with horizontal directional drilling on a residential street. The worker uses their bare hands to clear tangled wires and debris from the drill string near the reamer head, presenting an entanglement and laceration hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

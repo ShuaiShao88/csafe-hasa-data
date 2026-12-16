@@ -1,0 +1,131 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 16910,
+    "completion_tokens": 867,
+    "total_tokens": 17777
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the body, showing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The video shows a construction site with indoor and confined spaces."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows various phases of construction, including site preparation, demolition, core shell work, and MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers in the video appear to be electricians, plumbers/HVAC technicians, equipment operators, and laborers/helpers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows heavy machinery, access equipment, power tools, and hand tools being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The workers are at risk of falls from height, proximity to machinery, and exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are exposed to high-energy sources, such as electrical and mechanical hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the hazardous energy sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "machine_guarding"
+      ],
+      "evidence": "The video shows some controls in place, such as signage, supervision, guardrails, barriers, and machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are wearing PPE, including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are not wearing required PPE, including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Some workers are performing tasks without proper safety precautions.",
+      "behavior_acts": [
+        "Worker 1 | climbing ladder without proper fall protection | potentially unsafe",
+        "Worker 2 | handling electrical equipment without proper PPE | potentially unsafe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with workers performing various tasks, including electrical and HVAC work, while exposed to potential hazards such as falls from height and electrical shock.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 19035,
+    "completion_tokens": 656,
+    "total_tokens": 19691
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows animated characters and scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include both indoor and outdoor settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment suggests industrial activities."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not clearly depicted."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown operating machinery and handling electrical equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A loader and electrical tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to falls, electricity, and machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Scenarios involve high-energy hazards like electricity and machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to hazardous sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Workers wear hard hats, vests, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are at height without fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in unsafe acts like being near machinery and electricity without proper safety measures.",
+      "behavior_acts": [
+        "Worker | Pushing cart into molten material | Unsafe proximity to high heat",
+        "Worker | Operating machinery without clear safety measures | Unsafe machinery operation",
+        "Worker | Handling electrical equipment without precautions | Exposure to electricity"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Animated depiction of construction hazards including falls, machinery, and electrical exposure with inadequate safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

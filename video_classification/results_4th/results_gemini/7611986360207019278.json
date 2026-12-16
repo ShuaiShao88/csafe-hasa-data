@@ -1,0 +1,111 @@
+{
+  "video_id": "7611986360207019278",
+  "folder": "036_7611986360207019278.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 828,
+    "thoughts_tokens": null,
+    "total_tokens": 14548
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers and heavy machinery operating on an active job site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the background and foreground near the crane and bulldozer."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective observing the workers and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed in an open, unpaved outdoor field."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of a large crawler crane, bulldozer, and large-diameter steel piping indicates heavy civil utility or pipeline work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is in an early earthmoving and utility installation phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are acting as ground crew/laborers guiding the load, and operators are present for the heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crawler crane and a bulldozer are actively present in the frame."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A heavy steel pipe is suspended by a crane rigging system directly adjacent to a bulldozer and ground workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended heavy steel pipe represents a high-energy gravity hazard capable of causing fatal injuries if dropped."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is standing directly underneath or immediately adjacent to the suspended load holding a tag line."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, exclusion zones, or engineering controls are visible to prevent workers from entering the fall zone of the suspended load."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker in the foreground is wearing a hard hat, high-visibility safety vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker is wearing standard required PPE for the observed exposures."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The rigging fails, causing the heavy steel pipe to fall directly to the ground near the worker.",
+      "behavior_acts": [
+        "Worker | Standing in the immediate drop zone of a suspended load | Unsafe because the rigging failed and the pipe fell where the worker was standing"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A crawler crane is lifting a large steel pipe near a bulldozer when the rigging fails, causing the pipe to crash to the ground. A worker standing nearby is forced to run to avoid being struck.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

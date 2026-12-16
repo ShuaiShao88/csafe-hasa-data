@@ -1,0 +1,109 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 765,
+    "thoughts_tokens": null,
+    "total_tokens": 14685
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety simulation depicting a worker and falling tools."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is shown in the simulation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open-air industrial yard environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting features large industrial storage tanks and piping structures."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific phase of work cannot be determined from the generic industrial yard setting."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general tasks and walking around the industrial site."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A pair of hand pliers is shown falling from the elevated platform."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A pair of pliers falls from the elevated platform, posing a struck-by hazard to the worker below."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "An object falling from a significant height has the potential to cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The falling pliers land directly next to the worker standing at the base of the tank."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow guardrails are installed on the elevated platform, though they lack toe-boards to prevent falling objects."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The animated worker is wearing a yellow hard hat, a high-visibility vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all standard required PPE for walking through the yard."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "An object was left unsecured near an open edge on an elevated platform, leading to it falling.",
+      "behavior_acts": [
+        "Worker | Leaving tools unsecured near platform edge | Creates a falling object hazard for anyone below"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "This animated safety simulation demonstrates a struck-by hazard where a pair of pliers is kicked or falls from an elevated platform edge due to a lack of toe-boards or tool tethering, nearly striking a worker walking below.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

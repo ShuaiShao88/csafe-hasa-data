@@ -1,0 +1,104 @@
+{
+  "video_id": "7618291361456049422",
+  "folder": "186_7618291361456049422.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 8113,
+    "completion_tokens": 2202,
+    "total_tokens": 10315
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | stands high on a step ladder | fall-from-height exposure with no visible fall protection"
+      ],
+      "evidence": "A worker's legs and boots are visible near the top of a tall step ladder.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker and ladder are filmed from a separate handheld viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Yellow fixed barriers line the aisle and the floor area appears organized.",
+      "labels": [
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A red step ladder is being used for access to the wall area.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated several feet on a ladder with a potential fall to the floor below.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the ladder height could realistically cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an indoor industrial or warehouse-like area with a worker standing near the top of a red step ladder by a wall. The worker's upper body and task are mostly cropped or obscured, but the elevation hazard is visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The specific construction activity or phase is not clearly visible.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "No fall-arrest harness or guardrail protection is visible for the elevated worker on the ladder.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker appears to be wearing dark work boots while standing on the ladder.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated ladder, inside the fall hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting resembles an industrial facility with racks, exposed utilities, and protected aisles.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The worker's actual task is obscured and no tool use is visible.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames appear to show real footage of a worker in an active facility rather than animation or a formal demo.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The ladder and worker are inside a building with walls, ceiling utilities, and warehouse fixtures.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

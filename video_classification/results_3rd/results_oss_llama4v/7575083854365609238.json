@@ -1,0 +1,118 @@
+{
+  "video_id": "7575083854365609238",
+  "folder": "082_7575083854365609238.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 764,
+    "total_tokens": 13606
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and scaffolding."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 4 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers and scaffolding from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video shows a construction site outdoors with scaffolding and a confined area where workers are standing."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a commercial or office building under renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows a building under demolition or renovation with scaffolding and workers present."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers appear to be laborers or helpers, and one worker is operating equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The video shows scaffolding (access equipment), and workers using hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are standing near scaffolding and a collapsed structure, posing a risk of falls from height and being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsed structure and scaffolding pose a high-energy hazard to the workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing close to the collapsed structure and scaffolding."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The video shows workers wearing high-visibility jackets, and there are barriers and guardrails present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers are not wearing safety glasses or goggles while working with power tools or near hazards."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be behaving safely, wearing PPE and standing near a supervisor.",
+      "behavior_acts": [
+        "Worker 1 | observing | structure collapse",
+        "Worker 2 | discussing | with supervisor"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a construction site with workers and scaffolding, where a structure has collapsed, and workers are observing the scene.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

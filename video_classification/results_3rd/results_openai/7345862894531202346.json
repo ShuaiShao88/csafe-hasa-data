@@ -1,0 +1,112 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 68,
+  "caption": null,
+  "duration": 68,
+  "usage": {
+    "prompt_tokens": 15552,
+    "completion_tokens": 2180,
+    "total_tokens": 17732
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | holds and cuts metal close to rotating saw blade | hands are in the danger zone and no gloves are visible",
+        "Worker | uses corded power tool/electrical setup that produces shock/sparks | exposed to electrical energy at close range"
+      ],
+      "evidence": "The animated workers operate cutting/grinding/drilling tools with hands close to blades and a corded tool scene ends with an electrical shock/fall.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person perspective rather than from the worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A partial blade guard is visible on the cutoff saw, but no other clear site controls are shown.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows a cutoff saw, grinder or drill, and other corded power tools being used.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to rotating cutting tools, flying sparks/fragments, and an electrical shock from a corded tool setup.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Rotating saw blades and electrical shock sources could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A 3D animated construction-safety clip shows workers cutting or grinding metal and using corded power tools inside a building under construction. The sequence highlights unsafe tool use and an apparent electrical shock incident.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The setting shows structural framing and metal/pipe work consistent with shell and fit-out activities.",
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker handles metal stock bare-handed and another uses a drilling/grinding tool without clear eye protection.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are clearly wearing hard hats, and some scenes show work boots and eye/hand protection on at least one worker.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers place their hands and bodies immediately next to the rotating tools and energized corded equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site appears to be a nonresidential building with steel framing and large interior work areas.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve cutting/grinding metal and general powered-tool work.",
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, tools, and site are computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The work occurs inside a partially constructed building or workshop-like interior.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any one time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7591124671781686542",
+  "folder": "083_7591124671781686542.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 806,
+    "total_tokens": 8152
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, unpolished outdoor construction activity with workers and machinery in a natural setting, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers are visible at various points: one directing near cones, and two observing from behind the wall."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the entire scene from a third-person perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place in an open field with no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large earthmoving equipment, concrete structures, and open field suggests civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The excavator is grading earth near concrete structures, consistent with site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker operates the excavator; others are observing or directing, consistent with equipment operator and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large excavator is the primary equipment; no power tools are visible, but hand tools may be implied by laborer presence."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near a large excavator on a slope, and the machine itself is at risk of falling from the embankment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is large, heavy, and on a slope — capable of causing serious injury or death if it falls or tips."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the potential fall zone of the excavator and near its operating radius."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Orange cones are placed as warnings, a concrete wall acts as a barrier, and workers are observing/supervising the operation."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing required PPE for the hazards present (hard hat, vest); no rule triggers for missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The excavator is operating dangerously close to the edge of a steep slope, risking a tip-over.",
+      "behavior_acts": [
+        "Equipment Operator | Operating excavator on unstable slope near edge | Risk of machine tipping and crushing workers or structures"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An excavator operates dangerously close to the edge of a steep embankment on a civil infrastructure site, with workers nearby wearing PPE but exposed to high-energy hazards from potential machinery tip-over.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

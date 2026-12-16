@@ -1,0 +1,107 @@
+{
+  "video_id": "7639892899219590421",
+  "folder": "124_7639892899219590421.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5826,
+    "completion_tokens": 572,
+    "total_tokens": 6398
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Construction site with workers and scaffolding."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible on the scaffolding."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site outdoors with visible trees and sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Residential building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Building structure and roof visible, indicating core/shell work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Worker applying mortar to the wall."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker using hand tools on the scaffolding."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on elevated scaffolding without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Potential fall from height on scaffolding."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker close to the edge of the scaffolding."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE worn by the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on scaffolding without hard hat or fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker on scaffolding without safety gear.",
+      "behavior_acts": [
+        "Worker | working on scaffolding | no fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Worker on scaffolding without safety gear, potential fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

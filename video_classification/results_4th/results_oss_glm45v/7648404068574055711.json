@@ -1,0 +1,107 @@
+{
+  "video_id": "7648404068574055711",
+  "folder": "035_7648404068574055711.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 8776,
+    "completion_tokens": 1581,
+    "total_tokens": 10357
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a residential roof under construction with workers and materials, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible on the roof in several frames, indicating a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire roof and workers from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Scene is set outside with trees and sky visible, no indoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction work on a single-family house roof, typical of residential sector."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Roofing work is part of the finishes phase in construction."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are performing roofing tasks (installing shingles/materials on the roof)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Roofing work typically involves power tools (e.g., nail guns) and hand tools (e.g., hammers)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on an elevated roof without visible fall protection, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (>4ft) can result in serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the roof surface, inside the zone where fall energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering controls to prevent falls from the roof."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are clearly wearing hard hats, vests, or other PPE in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are on a roof (falls_from_height hazard) and no hard hats are visible, triggering the hard_hat rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing roofing tasks without fall protection, a clear unsafe act.",
+      "behavior_acts": [
+        "WORKERS | WORKING ON ROOF WITHOUT FALL PROTECTION | EXPOSED TO FALLS FROM HEIGHT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Residential roof construction with workers exposed to fall hazards due to lack of fall protection and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

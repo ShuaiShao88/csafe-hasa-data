@@ -1,0 +1,106 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1440,
+    "total_tokens": 5920
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Two workers | handled a large glass shower panel without visible gloves or head protection | the panel shattered in close proximity, exposing them to sharp glass and struck-by hazards"
+      ],
+      "evidence": "Two workers are handling a large glass panel in a bathroom when it suddenly shatters around them.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint inside the bathroom.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible barriers, guarding, or organized control measures are apparent around the glass-handling area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A ladder/work platform and hand tools are visible in the bathroom work area.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The large glass panel breaks next to the workers, creating struck-by and sharp-material handling exposure.",
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A large glass panel shattering beside workers could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are inside a bathroom handling or installing a large glass shower panel. The panel shatters while they are standing close to it, scattering glass in the work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work appears to involve installing a bathroom/shower finish component.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The workers are in an active work area without hard hats and appear to handle glass without visible gloves.",
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, gloves, hi-vis vests, eye protection, harnesses, or clearly identifiable safety boots are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Both workers are immediately next to the glass panel when it shatters.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is occurring in a finished bathroom that appears residential in scale and layout.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task is installing or handling a glass shower panel, which does not fit the listed specialty trades.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows apparent real workers in a bathroom with a real glass panel failure.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work takes place inside a bathroom.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7639865304041966862",
+  "folder": "017_7639865304041966862.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 27,
+  "caption": null,
+  "duration": 27,
+  "usage": {
+    "prompt_tokens": 14836,
+    "completion_tokens": 822,
+    "total_tokens": 15658
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a real, unscripted construction site with workers in standard PPE and active work being performed, viewed from a passing vehicle."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 workers are visible simultaneously: one on the ground in a yellow jacket, two near scaffolding, and one higher up on the building facade."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective, likely from a moving car, observing the site from the outside."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an overcast sky, with no indoor environments visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building is a multi-story structure with large windows and modern cladding, typical of commercial or mixed-use development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building’s exterior envelope is being worked on, with scaffolding and facade installation visible, indicating core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are performing general site tasks; one appears to be handling materials, and another is on the facade, possibly installing cladding or windows."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Scaffolding is present for access, and workers appear to be using hand tools for installation or adjustment tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is positioned high on the building facade without visible fall protection, and machinery/equipment is present near ground workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker at height presents a high-energy hazard (potential fall from elevation), which could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker on the facade is directly exposed to the fall hazard, and ground workers are near equipment and materials."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "A chain-link fence surrounds the site, and orange traffic cones and signage are visible, indicating perimeter controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker at height is not wearing a fall arrest harness, and no guardrail is visible at the edge, triggering the fall_arrest_harness rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is performing tasks at height without fall protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker on facade | Working at height without fall arrest harness | Exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A commercial building under construction with workers performing facade work; one worker is at height without fall protection, constituting a high-risk unsafe behavior despite visible PPE and perimeter controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

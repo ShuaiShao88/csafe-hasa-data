@@ -1,0 +1,112 @@
+{
+  "video_id": "7637210210368605453_s01",
+  "folder": "111_7637210210368605453_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 783,
+    "total_tokens": 5718
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a real-world outdoor demolition of a statue with a crane, workers, and bystanders, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers and bystanders are visible around the statue and crane throughout the clip, exceeding six individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective, capturing the scene from a distance, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors, with trees, sky, and open ground visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The demolition of a large public statue using heavy machinery aligns with civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The clip shows the active demolition of a statue, which falls under demolition/renovation phase."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are engaged in demolition using a crane, indicating demolition trade and equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A crane is clearly visible as heavy machinery; a ladder is present, which is a hand tool."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The falling statue creates a struck-by-object hazard; workers are near the crane, indicating proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling statue and crane operation represent high-energy sources capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers and bystanders are within the potential impact zone of the falling statue and crane operations."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present to mitigate the hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visibly wearing hard hats, vests, gloves, or other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are near heavy machinery and falling objects without hard hats or hi-vis vests; some appear to wear inappropriate footwear and no gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers and bystanders are in close proximity to a falling heavy object without PPE or controls.",
+      "behavior_acts": [
+        "Workers | Standing near falling statue and crane | Exposed to struck-by-object and proximity-to-machinery hazards without PPE or controls"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A large outdoor statue is being demolished by crane with multiple workers and bystanders nearby; no PPE or safety controls are visible, creating high-risk exposure to struck-by-object and proximity-to-machinery hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

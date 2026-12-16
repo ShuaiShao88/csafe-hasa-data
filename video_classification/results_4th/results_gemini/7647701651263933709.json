@@ -1,0 +1,109 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7176,
+    "completion_tokens": 791,
+    "thoughts_tokens": null,
+    "total_tokens": 7967
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a staged, humorous scenario where a worker on a ladder is assisted by a camera operator to screw in a lightbulb."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible: one standing on the ladder and the camera operator whose arm is shown."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from the first-person perspective of the second worker assisting."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set inside a building under construction with exposed wooden framing and concrete ceiling."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The exposed concrete ceiling with utility pipes and metal conduits suggests a commercial or multi-family residential build."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing electrical fixtures and wiring."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are installing a lightbulb into an electrical junction box."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame stepladder is used to reach the ceiling fixture."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "A worker is standing on a ladder near an open electrical junction box with exposed wires."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working on electrical wiring and standing on a ladder presents risks of electric shock and falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the ladder and touching the electrical fixture area."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker on the ladder is wearing a white hard hat and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is handling electrical components and wiring bare-handed without gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker on the ladder relies on the camera operator to screw in the lightbulb while holding onto the framing, demonstrating unsafe coordination.",
+      "behavior_acts": [
+        "WORKER ON LADDER | Standing on ladder while another person reaches up to screw in the bulb | Unsafe coordination and lack of focus on task"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An indoor commercial construction scene where an electrician on a ladder is assisted by a first-person camera operator to screw a lightbulb into an exposed ceiling fixture.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

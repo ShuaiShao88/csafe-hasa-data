@@ -1,0 +1,110 @@
+{
+  "video_id": "7640189981692087565",
+  "folder": "061_7640189981692087565.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 14254,
+    "completion_tokens": 763,
+    "total_tokens": 15017
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows an unscripted, real-time collapse of construction scaffolding with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "unclear",
+      "evidence": "Workers are partially visible on the scaffolding and building, but their exact number cannot be determined due to occlusion and distance."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the scene from a third-person perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors on a city street adjacent to a building under construction."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building is a multi-story structure with large windows and modern cladding, typical of commercial or mixed-use development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building has its exterior envelope and structural frame in place, with scaffolding indicating ongoing facade or envelope work."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The specific trade is unclear, but the presence of scaffolding and heavy equipment suggests general construction or facade work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large boom lift (access equipment) is visible, and the scaffolding structure being moved qualifies as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The collapsing scaffolding creates a falling object hazard, and workers are exposed to the machinery during its failure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling scaffolding structure has significant mass and height, capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are visible on or near the scaffolding as it collapses, placing them within the zone of impact."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "A chain-link fence and concrete barriers separate the public street from the site; scaffolding has guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Workers are too distant and partially obscured to confirm if any PPE is being worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Cannot determine if workers are missing required PPE due to poor visibility and distance."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The scaffolding collapse suggests a failure in safe setup or operation, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Workers | Operating or working on unstable scaffolding | Risk of collapse and falling"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A large scaffolding structure collapses during construction on a commercial building, exposing workers to high-energy falling object and fall hazards despite perimeter controls; worker PPE and exact behavior are unclear due to distance.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

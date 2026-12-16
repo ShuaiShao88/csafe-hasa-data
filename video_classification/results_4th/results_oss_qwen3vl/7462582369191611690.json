@@ -1,0 +1,110 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 12586,
+    "completion_tokens": 695,
+    "total_tokens": 13281
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual electrical panel work in a real facility setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to view the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with cinder block walls and industrial electrical equipment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building’s electrical room, not residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or routing wiring in an electrical panel, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wiring and working on a panel, consistent with an electrician’s task."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A ladder is used for access, and the worker is handling cables by hand, indicating hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is directly handling live or potentially live electrical components inside an open panel."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panels can contain high-energy circuits capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands and body are directly inside the electrical panel, within the zone of potential electrical hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Warning labels are visible on the panel, and the workspace is organized with tools and materials stored neatly."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing a hard hat, high-visibility vest, and gloves while working."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing all required PPE for the task; no missing items per deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is using proper PPE and equipment, and no unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | climbing ladder and handling wires | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician in full PPE safely installs wiring in an electrical panel indoors using a ladder, with clear hazard controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

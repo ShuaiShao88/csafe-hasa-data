@@ -1,0 +1,109 @@
+{
+  "video_id": "7528782997307411726",
+  "folder": "070_7528782997307411726.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 6383,
+    "completion_tokens": 1584,
+    "total_tokens": 7967
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | chip and scrape a doorway opening while wearing hard hats, gloves, boots, and apparent eye protection"
+      ],
+      "evidence": "The workers are using hand tools on the doorway while wearing visible PPE and no clearly unsafe act is shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a third-person position looking into the work area.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, machine guarding, or other clear safety controls are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The workers use handheld scraping or sawing tools on the doorway opening.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Chipping and scraping the doorway creates dust and small debris close to the workers.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are small debris and dust from hand-tool work rather than high-energy equipment or fall exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are inside a building working on a doorway or wall opening. They appear to be scraping, chipping, or trimming the opening with hand tools while wearing hard hats and other PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The interior walls are installed and the workers are modifying or finishing a doorway opening.",
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers have hard hats, gloves, boots, and apparent eye protection, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Both workers wear hard hats and gloves, with work boots and apparent eye protection visible.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The workers are directly next to the doorway surface being chipped and scraped.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be an interior room in a residential-style building.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task involves trimming or preparing a doorway opening using hand tools.",
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show workers performing an actual interior construction task on site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs inside an unfinished interior space.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

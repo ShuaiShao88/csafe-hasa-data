@@ -1,0 +1,109 @@
+{
+  "video_id": "7594566534329011487",
+  "folder": "005_7594566534329011487.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 30420,
+    "completion_tokens": 885,
+    "thoughts_tokens": null,
+    "total_tokens": 31305
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers attempting to manually raise a heavy framed wall on a residential job site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are five workers visible on the upper deck attempting to lift the wall frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, third-person perspective looking at the building from an adjacent structure."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place on an open-air upper level of a house under construction under a clear blue sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood-frame structure and surrounding neighborhood houses indicate residential home construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are framing the walls of the structure, which is part of the core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The workers are performing wood framing tasks, which is standard carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, power tools, hand tools, or access equipment are actively used in the clip; the lift is done entirely by hand."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are standing near an unprotected edge on an upper level, and the heavy wall frame collapses directly on top of them."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy wooden wall frame has significant mass and falls from an upright position directly onto the workers, representing a high-energy impact hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly underneath the falling wall frame when it collapses."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, bracing, mechanical lifting aids, or other safety controls in place to prevent the wall from falling or to protect the workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "None of the workers are wearing visible personal protective equipment such as hard hats or safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The workers are exposed to falls from height (upper level with no guardrails) and struck-by hazards (falling wall) without wearing hard hats or fall protection harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The crew attempts to manually lift a wall frame that is too heavy for them without mechanical assistance or bracing, leading to a collapse.",
+      "behavior_acts": [
+        "Workers | Manually lifting an oversized wall frame without bracing or mechanical assistance | The wall frame is too heavy, loses stability, and collapses directly onto the workers"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A crew of five residential carpenters attempts to manually raise a large, heavy wood-framed wall on an upper deck. The wall becomes too heavy to control, loses stability, and collapses backward, crushing the workers underneath it as they stand near an unprotected edge.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

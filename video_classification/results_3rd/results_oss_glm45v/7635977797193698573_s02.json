@@ -1,0 +1,108 @@
+{
+  "video_id": "7635977797193698573_s02",
+  "folder": "175_7635977797193698573_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 2227,
+    "total_tokens": 7797
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The video shows a step-by-step process of pouring concrete using a mold, typical of instructional content."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in multiple frames, handling the concrete mold and standing near the result."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing the worker and the concrete mold from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background includes an outdoor area with a vehicle and open space, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The specific construction sector (residential, commercial, etc.) is not identifiable from the frames."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase (e.g., site preparation, masonry) is not clearly defined from the demonstration."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is handling concrete, a task associated with masonry or concrete work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A concrete mold, a hand-held tool, is used to shape the concrete."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is manually handling heavy concrete, posing ergonomic risks."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Manual handling of concrete is a low-energy hazard, unlikely to cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in direct contact with the concrete, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., signage, barriers) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing safety boots in all visible frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "The worker has no hard hat and is handling concrete bare-handed, violating PPE rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is missing required PPE (hard hat, gloves) while performing a hazardous task.",
+      "behavior_acts": [
+        "Worker | Handling concrete bare-handed | No gloves worn",
+        "Worker | No hard hat worn in active work area | Hard hat missing"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker demonstrates concrete pouring using a mold, showing the process from filling to the result, with visible safety boots but missing hard hat and gloves.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

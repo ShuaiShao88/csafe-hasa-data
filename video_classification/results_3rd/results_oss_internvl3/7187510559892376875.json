@@ -1,0 +1,113 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 7898,
+    "completion_tokens": 603,
+    "total_tokens": 8501
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction activities."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in different scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes both inside a building and outside."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work appears to be on a residential property."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Excavation and electrical work visible."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "electrician"
+      ],
+      "evidence": "Tasks include digging and electrical work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Use of shovels and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Electrical work and ladder use."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work and ladder height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near electrical panels and ladders."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wearing gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on ladders without harnesses and no hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers on ladders without harnesses.",
+      "behavior_acts": [
+        "Worker | standing on ladder without harness | risk of fall"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction activities including excavation and electrical work with safety concerns.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

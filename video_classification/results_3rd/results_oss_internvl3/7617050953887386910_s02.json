@@ -1,0 +1,106 @@
+{
+  "video_id": "7617050953887386910_s02",
+  "folder": "110_7617050953887386910_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4530,
+    "completion_tokens": 553,
+    "total_tokens": 5083
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual demolition work with machinery."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible operating machinery."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Work is taking place outside with trees and a pile of debris."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Demolition of a small residential structure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Demolition activity is visible."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Worker operating an excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Excavator is present."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is operating heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery involved in demolition."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Worker is inside the machinery, not directly exposed."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker operating machinery without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker operating machinery without visible PPE.",
+      "behavior_acts": [
+        "Worker | operating machinery | without hard hat"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Demolition of a residential structure with a worker operating heavy machinery without visible PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7648272868085599518_s01",
+  "folder": "092_7648272868085599518_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1125,
+    "total_tokens": 5605
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker handling sheet | Leans and steps on/over wet floor material while moving a board | Loses footing and falls on the same level",
+        "Visible workers | Work in an active construction area without hard hats or proper work boots | Head and foot protection absent"
+      ],
+      "evidence": "One worker slips or falls while leaning over a board on a wet floor area, and neither visible worker is wearing hard hats or work boots.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking at the workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other visible safety controls are shown around the wet work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Buckets and construction materials are visible, but no powered tools, hand tools, heavy machinery, or access equipment are being used.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker falls on the same level while moving across or near wet floor material.",
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The primary visible hazard is a same-level fall and awkward material handling rather than high-energy machinery or height exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are inside an unfinished room with wet floor material, buckets, and boards. One worker bends over a sheet or board near the wet area and then loses balance, ending up seated on the floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The indoor floor and wall surfaces appear to be undergoing finishing work with wet material and panels present.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in an active work area have no hard hats, and their footwear appears to be sneakers or sandals rather than work boots.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, vests, gloves, eye protection, boots, or harnesses are clearly worn by the visible workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly in the wet floor work zone where he slips or falls.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The interior building type is not clear enough to distinguish residential from commercial construction.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task involves handling flooring or cement-like material rather than a clearly identifiable specialty trade.",
+      "labels": [
+        "laborer_helper",
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent real workers and materials at an active indoor construction area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All frames show the workers inside an unfinished room.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 78,
+  "caption": null,
+  "duration": 78,
+  "usage": {
+    "input_tokens": 50377,
+    "output_tokens": 1219,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "All frames are 3D-rendered CGI depicting industrial accident scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show 2-4 workers together in factory and dig sites."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Mostly third-person views of workers, with brief close-ups of a control pendant."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include an industrial hall/foundry and outdoor rainy/dig areas."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Overhead cranes, steel coils, foundry ladles indicate industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "unclear"
+      ],
+      "evidence": "Material handling and machinery operation rather than clear construction phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers operate crane controls and manually handle/shovel materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Overhead cranes with hooks lift steel coils; workers use shovels."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "Suspended crane loads/coils near workers, plus vehicle submerged in flood."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Suspended heavy coils and overhead crane loads could kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand directly beneath and beside suspended coils and hooks."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Warning banners and railings appear in some factory frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Factory workers wear yellow hard hats, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near crane machinery lack hi-vis vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers stand under suspended loads and in hazardous positions near coils."
+    },
+    "behavior_acts": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers positioned in crane load zone.",
+      "behavior_acts": [
+        "Factory workers | standing beneath/beside suspended steel coils | struck-by/caught-in if load swings or drops",
+        "Worker | operating crane pendant while others in load path | no clear zone"
+      ]
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "Animated safety-awareness clip depicting several industrial accident scenarios: crane coil handling, foundry, flooding vehicle, and a hospital aftermath scene.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

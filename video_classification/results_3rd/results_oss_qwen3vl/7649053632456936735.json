@@ -1,0 +1,113 @@
+{
+  "video_id": "7649053632456936735",
+  "folder": "105_7649053632456936735.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 3561,
+    "completion_tokens": 772,
+    "total_tokens": 4333
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Aerial view of active highway construction with workers, traffic, and machinery, consistent with real-world work conditions."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "More than six workers are visible across multiple lanes, directing traffic and working near equipment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The clip is shot from a high, third-person aerial perspective, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors on a multi-lane highway with trees and open sky visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Work is taking place on a major highway, which falls under heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are managing traffic and operating machinery on the roadway, suggesting site prep and possibly utility or pavement work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are directing traffic and operating heavy machinery like loaders and dump trucks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Yellow loaders and dump trucks are present (heavy_machinery); some workers hold stop/slow paddles (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near operating heavy machinery and moving vehicles, creating exposure to being struck or caught near equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Mobile heavy machinery and high-speed traffic represent a high-energy hazard capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within a few feet of moving vehicles and operating machinery, inside the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Traffic cones and signs are used to channel vehicles; equipment and materials are organized along the work zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "Workers are visibly wearing high-visibility vests and hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers near machinery and traffic are wearing vests and hard hats; no PPE rule triggers for missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are positioned behind cones, directing traffic with paddles, and maintaining distance from moving vehicles.",
+      "behavior_acts": [
+        "Workers | Directing traffic with stop/slow paddles | Following traffic control plan"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Aerial view of a highway construction zone with a large crew managing traffic and operating heavy machinery; workers are wearing PPE and using traffic controls, indicating safe behavior despite high-energy hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

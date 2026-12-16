@@ -1,0 +1,110 @@
+{
+  "video_id": "7514596023755361558",
+  "folder": "166_7514596023755361558.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 37938,
+    "completion_tokens": 1282,
+    "total_tokens": 39220
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction workers performing tasks on a building site"
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible throughout the clip, with at least 6 workers visible in several frames"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire construction site and workers from above"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction work taking place in an open-air environment with natural lighting"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction, indicating commercial construction project"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Workers pouring and finishing concrete slabs, indicating foundation and structural work"
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers engaged in concrete pouring, finishing, and related tasks"
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Workers using shovels and trowels (hand tools) with heavy equipment visible in background"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers on elevated surfaces without visible fall protection, and concrete/debris falling from above"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Height of work and potential for serious injury from falls and falling debris"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers positioned directly on elevated concrete surfaces with collapse hazard"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering controls on elevated work areas"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "All visible workers wearing hard hats for head protection"
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness",
+        "vest"
+      ],
+      "evidence": "Workers at height without fall arrest harnesses; no high-visibility vests visible near machinery"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers on elevated surfaces without proper fall protection",
+      "behavior_acts": [
+        "WORKERS | working on elevated concrete surfaces | without fall arrest harnesses or guardrails"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers pouring and finishing concrete on elevated surfaces, with sections of the concrete slab collapsing and falling, creating fall and struck-by hazards",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

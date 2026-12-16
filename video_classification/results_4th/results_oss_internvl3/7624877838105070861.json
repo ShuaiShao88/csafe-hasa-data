@@ -1,0 +1,110 @@
+{
+  "video_id": "7624877838105070861",
+  "folder": "065_7624877838105070861.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 12301,
+    "completion_tokens": 611,
+    "total_tokens": 12912
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are actively engaged in construction tasks at night."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible performing various tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to capture the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with visible construction equipment and vehicles."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale concrete work and heavy machinery are present."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Concrete is being poured and leveled, indicating foundation work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are handling concrete and operating machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Concrete mixer and hand tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are on uneven surfaces and using power tools."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Concrete mixer and power tools are in use."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near heavy machinery and power tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing hard hats, vests, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE appears to be worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using tools and equipment appropriately.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Nighttime concrete work with a large crew using heavy machinery and hand tools.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

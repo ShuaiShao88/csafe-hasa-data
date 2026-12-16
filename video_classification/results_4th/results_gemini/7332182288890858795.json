@@ -1,0 +1,109 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 12820,
+    "completion_tokens": 809,
+    "thoughts_tokens": null,
+    "total_tokens": 13629
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D digital animation depicting a worker falling into a tank of water."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker character is shown in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint overlooking the tank."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The setting appears to be an indoor industrial treatment tank or confined pit."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The concrete tank structure with mechanical components suggests an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The exact construction phase is unclear as the video depicts an operational or maintenance scenario in a simulated facility."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general inspection or movement near the tank edge."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, power tools, hand tools, or access equipment are actively used by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker falls from the edge of the tank into deep water, presenting drowning and fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from height into deep water represents a high-energy hazard with life-threatening potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is walking directly along the unprotected edge of the water tank."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "A lifebuoy is mounted on the wall, and yellow-and-black hazard striping is present on the perimeter walls, but no physical guardrails protect the immediate fall edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The animated worker is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall from height into water without a safety harness or personal flotation device."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker walks along a narrow, wet, and slippery ledge without fall protection, loses balance, and falls in.",
+      "behavior_acts": [
+        "Worker | Walking along narrow, unprotected tank ledge | Unsafe because there is no guardrail or fall arrest system, leading to a slip and fall into the water."
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation demonstrating the hazard of falling into an industrial tank. A worker wearing a hard hat walks along an unprotected wet ledge, slips, and falls into the deep water below.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

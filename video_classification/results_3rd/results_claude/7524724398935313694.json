@@ -1,0 +1,112 @@
+{
+  "video_id": "7524724398935313694",
+  "folder": "089_7524724398935313694.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "input_tokens": 7537,
+    "output_tokens": 1121,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The collapsing elevated structure and physics look AI-generated/simulated rather than real footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Workers are visible atop the structure and multiple more on the ground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Wide third-person view of the entire scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with cranes and sky visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large multi-story concrete building under construction with tower cranes."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural concrete elements being lifted and erected on columns."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers rigging a lifted structure with cranes and ground laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Multiple tower cranes lifting a large concrete module."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "Workers stand atop an unstable suspended structure that tips over toward ground crew."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Massive suspended concrete structure collapsing, plus workers at height near cranes."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on and directly beneath the failing suspended load."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Some railing visible around the elevated platform edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wear hard hats and hi-vis vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers at height on the tipping structure have no visible harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers stand on a suspended structure being lifted and workers walk directly beneath it."
+    },
+    "your_confidence": "2 - Slightly confident",
+    "behavior_acts": [
+      "Workers atop structure | standing on suspended lifted module | fall/collapse risk with no fall protection",
+      "Ground crew | walking under suspended load | struck-by/crush risk"
+    ],
+    "overall": {
+      "scene_summary": "A large concrete structure suspended by multiple cranes tips and collapses while workers stand on top and others walk beneath, appearing to be an AI-generated simulation of a catastrophic lift failure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

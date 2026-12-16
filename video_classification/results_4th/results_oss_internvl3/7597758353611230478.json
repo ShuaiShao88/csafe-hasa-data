@@ -1,0 +1,109 @@
+{
+  "video_id": "7597758353611230478",
+  "folder": "165_7597758353611230478.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 18776,
+    "completion_tokens": 623,
+    "total_tokens": 19399
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are actively engaged in construction tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible, but not more than five."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place outside, on a road."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves road construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are laying asphalt, which is part of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing manual labor tasks such as spreading asphalt."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using hand tools to spread and level the asphalt."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are exposed to hot asphalt and smoke."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Hot asphalt and machinery present high energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling hot asphalt."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers are wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Workers are not wearing hard hats, high-visibility vests, safety glasses, or appropriate footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shirtless and not wearing proper PPE.",
+      "behavior_acts": [
+        "Worker | Handling hot asphalt without proper PPE | Risk of burns and injuries"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Workers are laying asphalt without adequate PPE, posing safety risks.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

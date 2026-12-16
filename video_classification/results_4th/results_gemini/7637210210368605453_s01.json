@@ -1,0 +1,112 @@
+{
+  "video_id": "7637210210368605453_s01",
+  "folder": "111_7637210210368605453_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 842,
+    "thoughts_tokens": null,
+    "total_tokens": 9262
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video captures a real-world public works operation to dismantle a monument using a mobile crane."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "A crane operator and several ground workers are visible managing the rigging and work area."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third-person observer standing on the ground near the work area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The operation takes place in an open public square outdoors."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves public space demolition and municipal infrastructure modification."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The crew is removing and dismantling an existing stone monument."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "Workers are operating a mobile crane and executing the demolition of a public statue."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A truck-mounted mobile crane is lifting the statue, and a wooden ladder is leaning against the pedestal."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The heavy stone statue slips from its rigging, falling directly to the ground near workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A massive stone statue suspended high in the air represents a high-energy gravity hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Ground workers are standing directly within the fall zone of the suspended heavy load."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, exclusion zones, or proper rigging controls are implemented to secure the load or protect bystanders."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible workers are wearing standard winter street clothes without any protective gear."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in close proximity to heavy machinery and suspended loads without hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The rigging is improperly secured, and workers stand directly underneath a suspended heavy load.",
+      "behavior_acts": [
+        "Rigging crew | Failed to secure the statue properly with appropriate slings | The statue slipped out of the rigging and crashed to the ground",
+        "Ground workers | Stood directly inside the fall zone of a suspended load | Exposed themselves to fatal struck-by hazards when the load dropped"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A mobile crane attempts to lift a heavy stone statue of Lenin from its pedestal. Due to improper rigging, the statue slips completely out of the harness, falls from height, and smashes into the ground, creating a massive dust cloud near unprotected workers and onlookers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

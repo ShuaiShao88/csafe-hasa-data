@@ -1,0 +1,107 @@
+{
+  "video_id": "7624934957844024579",
+  "folder": "018_7624934957844024579.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 47,
+  "caption": null,
+  "duration": 47,
+  "usage": {
+    "prompt_tokens": 29846,
+    "completion_tokens": 1741,
+    "total_tokens": 31587
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized, computer-generated characters and environment indicate an animation or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in several frames (e.g., three workers in the second frame)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views showing workers and equipment from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky, dirt ground, and no indoor structures visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Oilfield with heavy machinery (pumpjack) typical of industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers performing maintenance/operation on equipment, consistent with mechanical/electrical/plumbing fit-out tasks."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers operating and maintaining heavy machinery (pumpjack)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Pumpjack is heavy machinery; workers may use hand tools for maintenance."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near the pumpjack, a heavy machinery source of hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Pumpjack is heavy machinery capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the hazard zone of the pumpjack (close to the machinery)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are wearing red hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have hard hats; no other PPE rules apply (no exposure to triggers for missing PPE)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to follow procedures with no unsafe acts observed.",
+      "behavior_acts": [
+        "Workers | Following procedures near heavy machinery | No unsafe acts observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers in red coveralls and hard hats operating and maintaining a pumpjack in an outdoor industrial oilfield setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

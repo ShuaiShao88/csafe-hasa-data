@@ -1,0 +1,110 @@
+{
+  "video_id": "7500115813140073750",
+  "folder": "171_7500115813140073750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 795,
+    "total_tokens": 8141
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The truck is positioned impossibly close to a cliff edge while dumping material, with workers standing nearby in a way that suggests a controlled, non-realistic setup for visual effect."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four to five workers are visible standing near the truck throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, on a rocky cliffside with open sky and dust clouds."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scale of the work, involving a large truck on a cliff edge, suggests heavy civil infrastructure like road or dam construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The truck is dumping material over a cliff, consistent with earthwork or foundation preparation in early construction phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker appears to be operating or directing the truck, while others are observing or assisting nearby."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A large cement mixer truck is present (heavy machinery), and the truck’s chute is actively dispensing material (power tool function)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near a large truck on a cliff edge, exposing them to fall risk and proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The truck is dumping material from a significant height, and its position near the cliff edge presents a high-energy fall or rollover hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within arm’s reach of the truck and the cliff edge, placing them in the zone where falling material or vehicle movement could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision are present to mitigate the hazards shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "All visible workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for proximity to machinery and outdoor work; no deterministic missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing too close to a large vehicle operating at a cliff edge without any fall protection or barriers.",
+      "behavior_acts": [
+        "Workers | Standing near a truck at cliff edge | High risk of fall or being struck by vehicle/material"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A staged demonstration shows a cement mixer truck dumping material over a cliff edge with workers standing dangerously close, exposing them to falls and machinery hazards despite wearing hard hats and vests.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

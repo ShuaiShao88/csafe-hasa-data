@@ -1,0 +1,110 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 14876,
+    "completion_tokens": 704,
+    "total_tokens": 15580
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a controlled and repetitive demonstration of an excavator operating on a slope."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is visible operating the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the excavator, capturing its operation from various angles."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The scene is set outdoors with a snowy and muddy environment, but some details are unclear due to blurring."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The excavator is working on a slope, likely for construction or excavation purposes."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "unclear"
+      ],
+      "evidence": "The excavator appears to be involved in site preparation, but the exact phase is not clearly defined."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating heavy machinery, specifically an excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The primary equipment in use is an excavator."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "The worker is operating the excavator on a slope, posing risks of falls from height and proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator's movement and the worker's position on the slope indicate a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the operating excavator."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear safety controls or barriers are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest while operating the excavator."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing safety glasses or goggles while operating the excavator."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker's actions on the slope with the excavator appear unsafe.",
+      "behavior_acts": [
+        "Worker | operating excavator on slope | potentially unsafe due to risk of falls and machinery instability"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a worker operating an excavator on a snowy slope, with potential safety hazards related to falls from height and proximity to machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7596098628926672141",
+  "folder": "093_7596098628926672141.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 40,
+  "caption": null,
+  "duration": 40,
+  "usage": {
+    "prompt_tokens": 25800,
+    "completion_tokens": 1690,
+    "total_tokens": 27490
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers, tools, and a construction environment with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Maximum one worker visible at any given time across frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective, likely worn by the worker, showing their view of the work area."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Enclosed space with walls, ceiling, and industrial structures visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large industrial structures and equipment suggest an industrial construction site."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker appears to be performing installation or maintenance tasks on mechanical/electrical systems."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker using general tools (wrenches, power drill) for maintenance tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Visible power drill and wrench sets on the work platform."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is elevated on a platform, requiring fall protection (harness visible)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can result in serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly exposed to the fall hazard (elevated position)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, or other engineering/administrative controls for the fall hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker is clearly wearing a hard hat, safety glasses, gloves, boots, and a fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the fall hazard is worn; no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is using fall protection and wearing all required PPE for the task.",
+      "behavior_acts": [
+        "WORKER | WEARING FALL ARREST HARNESS | PREVENTS FALLS FROM HEIGHT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in an indoor industrial setting uses fall arrest equipment and tools while performing maintenance tasks at height.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

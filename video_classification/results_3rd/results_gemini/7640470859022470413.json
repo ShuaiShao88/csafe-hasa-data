@@ -1,0 +1,111 @@
+{
+  "video_id": "7640470859022470413",
+  "folder": "116_7640470859022470413.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 70020,
+    "completion_tokens": 853,
+    "thoughts_tokens": null,
+    "total_tokens": 70873
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers on an active highway bridge construction site."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are at least six workers visible on the ground and operating equipment near the bridge piers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a third-person perspective inside a passing vehicle."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is located outdoors next to an active highway under a clear sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project involves building concrete piers and support structures for a highway bridge or overpass."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are constructing the main concrete columns and structural supports of the bridge."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are seen guiding a suspended worker on the ground, and an operator is managing the boom lift."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A JLG boom lift is being used to suspend a worker, and a front loader is parked nearby."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is suspended high in the air from a boom lift line, and multiple workers are on the ground near active heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is suspended at a height of over 15 feet, presenting a severe fall hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The suspended worker is directly exposed to the fall hazard, and ground workers are directly beneath the suspended load."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Concrete Jersey barriers separate the active highway traffic from the construction work zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The workers on the ground are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers in active exposure zones are wearing the required basic PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is being hoisted and suspended directly from the boom lift's load line rather than working from inside the platform basket.",
+      "behavior_acts": [
+        "SUSPENDED WORKER | Riding/hanging from the hoist line of a boom lift | Extremely unsafe method of elevation that bypasses the safety basket"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A passing motorist captures a highly unsafe act at a highway bridge construction site, where a worker is suspended in the air by a line attached to a JLG boom lift instead of standing inside the safety basket, while ground crew members assist from below.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7329326998512471342",
+  "folder": "141_7329326998512471342.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 19420,
+    "completion_tokens": 822,
+    "thoughts_tokens": null,
+    "total_tokens": 20242
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "A woman in formal business attire is speaking into a microphone behind a podium set up inside an active residential framing site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the woman speaking at the podium is visible inside the structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is mounted on a tripod or held by another person looking up at the structure from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The speaker is standing inside a partially framed house that lacks finished walls, exposing the outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood-frame construction style and layout are typical of a single-family residential home."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The house is in the active framing phase with exposed wood studs, trusses, and sheathing."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The individual is a speaker or presenter, not a construction trade worker."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame stepladder is standing open inside the framed room behind the speaker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The speaker is standing on an elevated floor deck with large, unprotected wall openings and no guardrails."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The elevated floor deck presents a fall hazard of over 4 feet to the ground below."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The speaker stands directly adjacent to the open, unprotected window/wall framing edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety netting, or warning signs installed at the open edges of the elevated floor."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The speaker is wearing business attire and has no personal protective equipment on."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The speaker is in an active framing zone without a hard hat, and is exposed to a fall from height without a harness or guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The speaker walks and stands near unprotected floor edges without any fall protection or PPE.",
+      "behavior_acts": [
+        "SPEAKER | Standing and walking near unprotected framing edges | Fall hazard from elevated floor deck without PPE or guardrails"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A woman in a business suit stands behind a podium inside a residential wood-frame house under construction, speaking into a microphone. She is exposed to fall hazards due to the lack of guardrails on the open framing walls and is not wearing any PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

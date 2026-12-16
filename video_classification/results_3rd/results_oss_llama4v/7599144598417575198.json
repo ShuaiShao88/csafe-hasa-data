@@ -1,0 +1,116 @@
+{
+  "video_id": "7599144598417575198",
+  "folder": "022_7599144598417575198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 14876,
+    "completion_tokens": 663,
+    "total_tokens": 15539
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real workers performing roofing work on a house."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 3 workers visible on the roof and 1 in the yard."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside, showing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done in a residential area outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work is being performed on a single-family home."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are installing new roofing material."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The workers are performing roofing tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using a ladder, and hand tools, and there is a pile of roofing materials."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are on the roof and near a ladder, which poses a risk of falls and being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are at risk of falling from the roof, which is a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is very close to the edge of the roof without proper fall protection."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "none"
+      ],
+      "evidence": "There are no visible guardrails or barriers protecting the workers from the edge of the roof."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are not wearing safety glasses, gloves, or proper footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown climbing on the roof and handling materials without proper safety precautions.",
+      "behavior_acts": [
+        "Worker 1 | climbing on roof | no harness",
+        "Worker 2 | handling materials | no gloves"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a small crew of roofers working on a residential house without adequate safety precautions.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

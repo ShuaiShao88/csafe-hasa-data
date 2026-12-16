@@ -1,0 +1,112 @@
+{
+  "video_id": "7611364195245821197",
+  "folder": "076_7611364195245821197.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 29236,
+    "completion_tokens": 800,
+    "total_tokens": 30036
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing standard electrical installation tasks in an unfinished wooden frame structure, consistent with on-site construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, performing all tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective, not from a body-worn device."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a wooden-framed structure with OSB sheathing, clearly an indoor construction environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wooden stud framing and scale of the work are typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical boxes and running wiring, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing electrical boxes and running Romex cable, which are tasks performed by an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A cordless drill is used (power tool), and a tape measure and marker are used (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is handling electrical components and wiring, creating exposure to electricity; the repetitive bending and reaching pose ergonomic risks."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is exposure to electricity from low-voltage wiring, which is classified as low energy compared to high-voltage or heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the electrical wiring and box, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing safety glasses, gloves, and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the tasks shown; no PPE is missing according to the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing tasks methodically and using appropriate tools and PPE; no unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | Measuring and marking wood | Standard procedure for electrical box placement",
+        "Worker | Drilling hole for electrical box | Using power tool correctly with gloves",
+        "Worker | Running and securing electrical cable | Following standard installation practices"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician performs safe, standard MEP fit-out work inside a residential wooden-framed structure, wearing appropriate PPE and using power and hand tools to install an electrical box and run wiring.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 6902,
+    "completion_tokens": 1068,
+    "total_tokens": 7970
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | works on elevated wood framing without fall protection | fall hazard from unguarded height",
+        "worker | uses a power drill/driver on lumber without clearly rated eye protection | eye injury risk"
+      ],
+      "evidence": "The shirtless worker is fastening lumber on elevated framing with no visible guardrail or harness.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker is filmed from an external viewpoint facing him rather than from his own eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, shoring, or other visible controls are present around the elevated framing.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker uses a cordless drill/driver and later a hand tool while working on lumber.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is positioned on open elevated wood framing while operating tools near unprotected edges.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated framing could cause severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is outdoors on a wood-framed residential structure fastening lumber. He uses a cordless drill/driver and hand tool while standing or kneeling on elevated framing with no visible fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene shows exposed wooden structural framing being assembled.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker lacks a hard hat, harness, and clearly rated eye protection while working at height and drilling.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No controlled-vocabulary PPE such as a hard hat, vest, gloves, boots, safety goggles, or harness is clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated unguarded framing where a fall could occur.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The visible wood framing and roof trusses resemble a residential building under construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task is fastening and positioning wood framing members.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show an actual worker performing construction framing outdoors.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker is outside under open sky with trees visible in the background.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

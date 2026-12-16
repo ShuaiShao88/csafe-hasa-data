@@ -1,0 +1,107 @@
+{
+  "video_id": "7224251936466275590",
+  "folder": "032_7224251936466275590.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 6729,
+    "completion_tokens": 1072,
+    "total_tokens": 7801
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | chips an OSB panel with a hammer/hand tool | no visible eye protection against flying wood debris"
+      ],
+      "evidence": "The worker repeatedly hammers and chips at the wood panel while not wearing visible safety glasses.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a third-person angle above and behind the worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other formal controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker uses a hammer and small hand tool on the framed wall opening.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Hammering and chipping the OSB creates potential flying debris near the worker's face and hands.",
+      "labels": [
+        "struck_by_object",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard source is hand-tool chipping of wood, which is low-energy compared with machinery or fall hazards.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is inside a partially framed building wall with exposed studs, wiring, and plumbing. The worker uses hand tools to chip or cut an opening in an OSB panel near an electrical box location.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Exposed wiring, plumbing, and wall framing indicate interior utility fit-out work before finishes.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active framed work area without a hard hat and chips wood without visible eye protection or gloves.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, safety glasses, gloves, hi-vis vest, harness, or safety boots are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's face and hands are directly next to the wood being struck and chipped.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The wood framing and interior rough-in resemble residential building construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task involves cutting/chipping a wall opening around wiring and an electrical box area.",
+      "labels": [
+        "electrician",
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show an actual person performing work in a real framed building interior.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place inside an enclosed framed structure.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

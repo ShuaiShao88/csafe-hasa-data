@@ -1,0 +1,122 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 36233,
+    "completion_tokens": 767,
+    "total_tokens": 37000
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing tasks in various settings, indicating it is real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from different angles, not in a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows work being done both inside a building and outside."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial or industrial site with various equipment and infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows different phases of construction, including site preparation, core and shell work, and MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "equipment_operator"
+      ],
+      "evidence": "The worker is performing electrical tasks and operating equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows the use of heavy machinery, access equipment, power tools, and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is exposed to hazards such as proximity to machinery, electrical exposure, and manual handling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is exposed to high-energy sources such as electrical equipment and heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the hazardous sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The video shows various controls in place, including signage, supervision, guardrails, and machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing PPE such as a hard hat, vest, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols.",
+      "behavior_acts": [
+        "Worker | performing tasks | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a worker performing various tasks in a commercial or industrial setting, with a focus on safety and proper use of equipment and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

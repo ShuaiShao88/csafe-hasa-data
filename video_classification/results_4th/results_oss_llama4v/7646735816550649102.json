@@ -1,0 +1,108 @@
+{
+  "video_id": "7646735816550649102",
+  "folder": "001_7646735816550649102.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 23012,
+    "completion_tokens": 644,
+    "total_tokens": 23656
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a realistic and dynamic construction process on a highway."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video; only heavy machinery is shown."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above the highway, providing a third-person view of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction is taking place on an outdoor highway."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video depicts road repair and maintenance work on a highway."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows the process of repairing a damaged section of the highway."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The video focuses on operating heavy machinery for road repair."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video features various pieces of heavy machinery and equipment used for road construction and repair."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are not present, but the heavy machinery poses a potential hazard if workers were nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery and moving parts pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Since there are no workers visible, the proximity to the source of hazard is not applicable but appears to be at a safe distance."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Concrete barriers are present along the highway to separate the construction zone from the active road."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so PPE is not observed."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, making it not applicable to assess PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The video does not show any unsafe behavior; it focuses on the machinery operation.",
+      "behavior_acts": [
+        ""
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a highway repair process involving heavy machinery, with no workers visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

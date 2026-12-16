@@ -1,0 +1,107 @@
+{
+  "video_id": "7647138443386047758",
+  "folder": "015_7647138443386047758.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 8986,
+    "completion_tokens": 731,
+    "total_tokens": 9717
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is actively using a power tool on a wall in what appears to be a real construction setting, not staged or animated."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is inside a structure with walls and a ceiling, near a window, indicating an indoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a small-scale building with interior walls and windows, consistent with residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is applying or finishing wall material, which is typical of the finishes phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using a power tool on a wall surface, consistent with masonry or stucco finishing work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A yellow DeWalt power tool is clearly visible and being operated by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Dust is visible in the air around the worker, indicating exposure to airborne particles from the work."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is dust exposure from a power tool, which is low-energy compared to falls or electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly operating the tool and is surrounded by the dust it generates."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE such as a hard hat, vest, gloves, or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is using a power tool generating dust without eye protection or gloves, triggering the IF-rules for both."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a dusty power tool without required PPE, which is unsafe.",
+      "behavior_acts": [
+        "Worker | Operating power tool without eye protection or gloves | Exposed to dust and potential eye/hand injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker indoors, likely in residential finishing, uses a power tool on a wall without PPE, creating dust exposure. No controls are visible. Behavior is unsafe due to missing eye and hand protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

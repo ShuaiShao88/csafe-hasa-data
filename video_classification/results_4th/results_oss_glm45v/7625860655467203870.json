@@ -1,0 +1,112 @@
+{
+  "video_id": "7625860655467203870",
+  "folder": "033_7625860655467203870.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 41,
+  "caption": null,
+  "duration": 41,
+  "usage": {
+    "prompt_tokens": 26378,
+    "completion_tokens": 1913,
+    "total_tokens": 28291
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows construction activities, equipment, and workers in a real site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in some frames (e.g., in vehicle)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames are from a first-person perspective (e.g., inside equipment/vehicle)."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "First frames show indoor (plans, hard hats); later frames show outdoor (construction site)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Heavy machinery and industrial equipment present (e.g., cranes, forklifts)."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear construction phase (e.g., foundation, demolition) visible."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers operating heavy machinery (e.g., cranes, forklifts)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery (cranes, forklifts) and hand tools (e.g., in initial frames) visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near heavy machinery (e.g., cranes, forklifts) in danger zones."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery can realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the danger zone of heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear engineering/administrative controls (e.g., guardrails, signage) visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wear hard hats, vests, safety glasses, gloves, and boots in visible frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE is worn by workers; no rules trigger missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers wear appropriate PPE and no unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | Wearing hard hat, vest, safety glasses, gloves, and boots | No unsafe acts observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction site with workers operating heavy machinery, wearing appropriate PPE, and showing safe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 673,
+    "total_tokens": 11481
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 3 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is being done outdoors in a trench."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The workers are digging a trench, likely for a utility line."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The workers are preparing the site by digging a trench."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing manual labor to dig a trench."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The workers are using shovels to dig the trench."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are in a trench, which poses a risk of falls, and are using manual labor to dig."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard posed by the trench is relatively low energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are inside the trench, close to the source of the hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are supervisors present and the work area appears organized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The workers are not wearing safety glasses or proper footwear."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols.",
+      "behavior_acts": [
+        "Worker 1 | digging |  ",
+        "Worker 2 | observing |  ",
+        "Worker 3 | observing |  "
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a small crew of workers digging a trench outdoors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7633756324160949518",
+  "folder": "016_7633756324160949518.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 7882,
+    "completion_tokens": 1585,
+    "total_tokens": 9467
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a worker and construction equipment in a residential setting, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective, showing the worker and ladders from outside."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is outside a house with trees and grass, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction is taking place on a single-family home, which is a residential sector."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The ladders are set up for work on the roof, which is typical of a finishing phase."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is using ladders for roof work, which is characteristic of a roofer."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Ladders are used for accessing heights, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The ladders are set up in an unstable configuration, creating a risk of falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft are considered high energy and can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the unstable ladders, which are the source of the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls such as guardrails, barriers, or signage are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing safety glasses in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active work area without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is using unstable ladders, which is an unsafe act.",
+      "behavior_acts": [
+        "WORKER | USING UNSTABLE LADDERS | RISK OF FALLS FROM HEIGHT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker is using unstable ladders set up against a house, creating a fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

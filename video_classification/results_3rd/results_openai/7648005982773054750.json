@@ -1,0 +1,115 @@
+{
+  "video_id": "7648005982773054750",
+  "folder": "196_7648005982773054750.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 163,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 3201,
+    "total_tokens": 22559
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Roof workers | work on a sloped roof without visible fall arrest or guardrails | fall-from-height hazard",
+        "Ground workers | stand and walk below active roof work with materials and ladders overhead | struck-by exposure",
+        "Crew | leaves hoses, tarps, and debris spread across the lawn and sidewalk | trip hazard"
+      ],
+      "evidence": "Workers are on the roof and on the ground below with no visible exclusion zone or fall-protection system.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a handheld third-person view across the yard and street.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barricades, or fall-arrest controls are visible around the roof or ground work zone.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Extension ladders and a red powered compressor or generator with hoses are visible at the house.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to roof-edge fall hazards, overhead falling-material hazards, scattered trip hazards, manual ladder/material handling, and nearby vehicle traffic.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The roof height, potential falling materials, and vehicle traffic could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A residential house is undergoing roof renovation with materials, ladders, hoses, and tarps spread around the yard. Multiple workers are on the roof and on the ground near the house and street, with several vehicles parked or moving nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The existing residential roof is being removed or replaced, with exposed roof areas and roofing materials visible.",
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Several workers in the active work area lack hard hats, roof workers lack visible harnesses, and some workers near traffic lack hi-vis clothing.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some workers wear neon high-visibility clothing and tan work boots are visible on at least one worker.",
+      "labels": [
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Roof workers are directly on the fall surface and ground workers are beneath the roof work and near vehicles.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is occurring on a single-family house in a residential neighborhood.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "Workers are performing roof replacement tasks while ground crew handle site materials and ladders.",
+      "labels": [
+        "roofer",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows an unscripted-looking active jobsite at a real house.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work takes place outside around the house and street.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least six workers are visible at the same time around the roof, yard, and street-side work area.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

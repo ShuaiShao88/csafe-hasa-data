@@ -1,0 +1,107 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 30,
+  "caption": null,
+  "duration": 30,
+  "usage": {
+    "prompt_tokens": 8978,
+    "completion_tokens": 1763,
+    "total_tokens": 10741
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Excavator operator | operates a tracked excavator on a steep snowy embankment | machine loses stability and rolls down the slope",
+        "Transport/operator crew | transports an excavator on a lowboy in a travel lane | machine falls off the trailer into the roadway",
+        "Equipment operator | maneuvers heavy equipment until a tracked excavator tips onto its side | rollover/crush-zone exposure"
+      ],
+      "evidence": "Multiple heavy machines are shown tipping, rolling, or falling during operation or transport.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are filmed from outside the equipment by a bystander-style camera.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear barriers, spotters, edge protection, or traffic controls are visible around the rollovers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Tracked excavators, a truck/lowboy, and another loader or heavy machine are visible.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Operators or nearby road users are exposed to overturning and falling heavy machinery.",
+      "labels": [
+        "caught_in_between",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The moving excavators and rollovers are high-energy sources capable of severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a compilation of outdoor heavy-equipment incidents involving excavators. Machines tip down an embankment, fall off a transport trailer on a road, and overturn in an equipment yard.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "At least one scene shows excavation/earthmoving activity on a soil embankment.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible equipment operators appear to be in active work areas without clearly visible hard hats.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "One excavator operator appears to be wearing a high-visibility green garment inside the cab.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The visible operators are inside or immediately adjacent to the overturning heavy equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The compilation mixes roadside transport, an equipment yard, and a residential-looking excavation area, making the sector unclear.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible tasks are operating or transporting excavators and other heavy equipment.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to show real heavy-equipment incidents captured outdoors rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All scenes are outside on a road, wooded slope, or equipment yard.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one operator is clearly visible at a time inside a machine cab.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

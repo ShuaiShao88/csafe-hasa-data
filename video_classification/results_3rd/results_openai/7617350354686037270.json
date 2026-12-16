@@ -1,0 +1,108 @@
+{
+  "video_id": "7617350354686037270",
+  "folder": "156_7617350354686037270.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5718,
+    "completion_tokens": 1126,
+    "total_tokens": 6844
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on barge | stand/work under or very near a suspended bridge segment during a lift | exposed to struck-by/crushing if the load falls"
+      ],
+      "evidence": "Multiple workers are visible on the barge below the suspended concrete bridge segment as it breaks loose and falls.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a distant aerial third-person view looking down at the bridge and barge.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible on the bridge/gantry platforms, but no clear exclusion zone is visible below the suspended load.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A large gantry/lifting system and barge are being used to hoist a massive bridge segment.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A suspended concrete bridge segment fails and drops near workers and equipment below.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended bridge segment is a massive high-energy load capable of fatal impact or crushing.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor bridge construction lift is underway over water using a large gantry/crane system and a work barge below. The suspended U-shaped concrete bridge segment breaks loose, rotates, and crashes into the water near the barge, creating a large splash while workers are nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows erection/placement of a major bridge structural segment.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are very small but appear to be wearing high-visibility gear, and no deterministic missing-PPE rule can be confirmed.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers on the barge and platforms appear to be wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the potential drop and swing zone of the suspended segment on the barge below.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work involves construction of a large bridge over water.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is lifting/erecting a large bridge segment with machinery and rigging support.",
+      "labels": [
+        "equipment_operator",
+        "ironworker_welder",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show real bridge construction footage captured by an aerial camera.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The bridge and barge work take place outdoors over a body of water.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at the same time on the barge and bridge platforms.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

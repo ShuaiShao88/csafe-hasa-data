@@ -1,0 +1,109 @@
+{
+  "video_id": "7649012030401252616",
+  "folder": "189_7649012030401252616.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 9414,
+    "completion_tokens": 2118,
+    "total_tokens": 11532
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a construction site with workers, heavy machinery, and barriers, indicating real work activity."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible throughout the clip, including those on trucks, walking, and in groups."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera moves around the site, showing third-person views of workers and equipment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place in an open, outdoor construction area with dirt and exposed ground."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No clear indicators of residential, commercial, industrial, or heavy civil infrastructure sector from the visible content."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Construction activity is visible, but no specific phase (e.g., site preparation, demolition) can be confirmed from the frames."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear trade-specific tasks (e.g., carpentry, electrical) are observable in the video."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Heavy machinery (e.g., trucks, excavators) is visible in the background of multiple frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near heavy machinery (trucks, excavators) without clear separation, exposing them to machinery-related risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (e.g., trucks, excavators) present, which can cause severe injury or death if accidents occur."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned close to heavy machinery, within the zone where energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Police barriers are visible, and supervision (e.g., police officer) is present in some frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "Some workers wear high-visibility vests (e.g., yellow vest), and a worker on a truck wears a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Proximity to machinery is coded, and some workers near machinery do not wear high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near heavy machinery without proper PPE (e.g., missing vests, unclear hard hat use), indicating unsafe acts.",
+      "behavior_acts": [
+        "Worker on truck | not wearing hard hat | near heavy machinery",
+        "Worker near machinery | not wearing vest | proximity to heavy machinery"
+      ]
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A construction site with multiple workers, heavy machinery, and barriers; some workers lack proper PPE near machinery, indicating safety risks.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

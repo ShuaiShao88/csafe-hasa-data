@@ -1,0 +1,108 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 6210,
+    "completion_tokens": 2610,
+    "total_tokens": 8820
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works overhead from a stepladder in an active framed work area without a hard hat | fall and head-injury exposure",
+        "Work crew | leaves loose cords and materials across walking areas | trip hazard"
+      ],
+      "evidence": "A worker is shown working overhead from a stepladder while cords and materials lie across the unfinished floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a handheld third-person viewpoint moving through the building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary railings are visible along the staircase, but most work areas lack other visible barriers or warnings.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A stepladder, ladders, extension cords, and a visible power drill/impact tool are present in the work area.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on a ladder and the floor contains loose cords and materials in walking paths.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the ladder height could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows the interior of a wood-framed residential structure during rough-in work. A worker appears to be installing or adjusting ductwork overhead from a stepladder, with cords, tools, and construction materials scattered through the unfinished space.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building is framed and ductwork/rough-in systems are being installed.",
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker in the active work area is not wearing a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No required PPE items are clearly visible on the worker in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder and within the fall hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The wood framing, staircase, and house-like interior indicate residential construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task involves overhead ductwork or HVAC rough-in installation.",
+      "labels": [
+        "plumber_hvac"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary handheld footage of an active construction interior rather than a staged or animated scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All sampled frames are inside the unfinished structure.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is clearly visible at a time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

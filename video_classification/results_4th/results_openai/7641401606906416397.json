@@ -1,0 +1,113 @@
+{
+  "video_id": "7641401606906416397",
+  "folder": "004_7641401606906416397.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 13995,
+    "completion_tokens": 2497,
+    "total_tokens": 16492
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | uses circular saw/nail gun without visible eye protection in some shots | eye injury risk from debris or fasteners",
+        "worker | works in an active framed structure without a hard hat | overhead strike hazard",
+        "worker | works around wet/debris-covered floor while using tools | slip/trip risk"
+      ],
+      "evidence": "The worker is shown cutting and fastening wood framing with power tools on a cluttered wet floor and no hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most construction shots are filmed from a fixed third-person viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, or clearly organized housekeeping are visible in the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A circular saw or similar power saw, nail gun, hammer, and a ladder are visible during framing work.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to power-tool/fastener hazards and same-level slip/trip conditions from wet flooring and scattered debris.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered saw and nail gun could cause serious injury or maiming at close range.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage that includes a worker doing wood framing inside a partially built structure, with intercut vehicle, gym, and restroom scenes. In the construction portions, the worker cuts and fastens lumber using power and hand tools on a debris-covered floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible construction work involves exposed wood studs, rafters, and framing members.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and uses cutting/fastening tools without visible eye protection in some shots.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears red gloves, work boots, and dark eye protection in some construction shots.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face are close to the saw, nail gun, and fastening point while working.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work area appears to be a wood-framed building interior typical of residential construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The worker is cutting and fastening lumber in wall and ceiling framing.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows real people and tools in an actual framed construction area rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip includes indoor framed construction areas and outdoor vehicle-loading views.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one construction worker is visible at a time in the work area.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

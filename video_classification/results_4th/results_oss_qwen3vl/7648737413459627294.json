@@ -1,0 +1,106 @@
+{
+  "video_id": "7648737413459627294",
+  "folder": "066_7648737413459627294.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 10786,
+    "completion_tokens": 734,
+    "total_tokens": 11520
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Heavy machinery operating in a wooded area with active debris burning, consistent with real land clearing work."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No human workers are visible in any of the frames; only machinery is shown."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a distance, capturing a third-person view of the entire worksite."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is set in a forested, open-air environment with no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scale of land clearing and use of heavy equipment suggests preparation for infrastructure, not residential or commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The activity involves clearing trees and burning debris, which is characteristic of site preparation before foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "Excavator and bulldozer are being used to clear land and move debris, indicating equipment operation and demolition tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A yellow excavator and bulldozer are clearly visible and actively operating in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Machinery is operating near a large, actively burning pile of debris, creating exposure to fire and smoke."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large, uncontrolled burn pile and heavy machinery represent a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The machinery is operating within meters of the active fire, placing it in the zone where fire and smoke can directly affect it."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, barriers, guardrails, supervision, or machine guarding are present to mitigate the fire or machinery hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be observed as being worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE is missing by definition; the deterministic rules for ppe_missing do not trigger."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so no behavior can be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Heavy machinery operates in a forested area during site preparation, pushing debris into a large, actively burning pile with no visible workers, controls, or PPE. High-energy hazard from fire and machinery in close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

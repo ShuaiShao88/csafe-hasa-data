@@ -1,0 +1,108 @@
+{
+  "video_id": "7610528226900839693",
+  "folder": "085_7610528226900839693.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 154,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1240,
+    "total_tokens": 55940
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction site with wooden framing, metal connectors, and a real worker in safety gear"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker visible in the first frame wearing hard hat and safety vest"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames show first-person perspective with visible hand pointing at construction elements"
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Video shows both interior framing work and exterior views through building openings"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction appears to be residential housing with wooden framing typical of home construction"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Video shows structural wooden framing and foundation elements typical of early construction phase"
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Work involves wooden framing and structural carpentry tasks"
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Hands visible working with wood and construction materials, indicating hand tool use"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker at elevation without visible fall protection measures"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Elevation work with potential for serious injury from falls"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is positioned close to the fall hazard without protection"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in the construction area"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker in first frame is wearing hard hat and high-visibility safety vest"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE missing based on visible worker wearing appropriate gear"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is wearing required PPE and appears to be working in a typical construction manner",
+      "behavior_acts": [
+        "WORKER | PERFORMING FRAMING TASKS | USING APPROPRIATE PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site showing wooden framing work with one worker visible wearing hard hat and safety vest; video includes both interior and exterior views of residential construction in foundation phase",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

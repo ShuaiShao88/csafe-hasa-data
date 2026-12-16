@@ -1,0 +1,108 @@
+{
+  "video_id": "7140328020258065710",
+  "folder": "153_7140328020258065710.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 798,
+    "thoughts_tokens": null,
+    "total_tokens": 11418
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real wheel loader operating on an active dirt construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the operator inside the cab of the wheel loader is visible during the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a stationary third-person perspective on the ground."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is an open-air dirt lot with trees and sky visible in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large earthmoving machinery and utility pipes suggests civil infrastructure or site preparation work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The loader is moving earth on an unpaved, graded dirt site."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating a heavy wheel loader."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow CAT wheel loader is shown driving over a traffic cone."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The heavy wheel loader is moving in close proximity to the camera/person filming."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy wheel loader is a massive piece of mobile machinery capable of causing fatal crushing injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The person filming is standing extremely close to the path of the moving wheel loader."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A traffic cone is placed on the ground as a visual warning, though it is run over by the machine."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The operator is inside the enclosed cab, making it impossible to clearly verify worn PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible outside the vehicle cab, so no specific PPE-missing rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator drives directly over a safety cone, and the person filming stands dangerously close to the moving heavy equipment.",
+      "behavior_acts": [
+        "OPERATOR | Drives heavy loader directly over a safety cone | Unsafe operation and failure to maintain situational awareness of ground obstacles",
+        "CAMERA PERSON | Stands extremely close to the path of a moving wheel loader | Risk of being struck or run over by heavy machinery"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A large yellow wheel loader drives forward on a dirt construction site, running directly over an orange traffic cone placed in its path, while a person stands nearby filming the action.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

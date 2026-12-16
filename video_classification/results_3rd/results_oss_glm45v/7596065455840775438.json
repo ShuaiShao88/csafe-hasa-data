@@ -1,0 +1,109 @@
+{
+  "video_id": "7596065455840775438",
+  "folder": "117_7596065455840775438.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 14818,
+    "completion_tokens": 2174,
+    "total_tokens": 16992
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing construction tasks like handling wood and using tools, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible throughout all frames, performing construction tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker's actions from a third-person perspective, not from the worker's point of view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The background shows wooden beams and a dark, enclosed space, indicating an indoor work environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work appears to be on a residential structure, such as framing or finishing, based on the wooden elements and indoor setting."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is working on wooden structural elements, which is part of the core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is performing tasks typical of a carpenter, such as working with wood and using a nail gun."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows a nail gun (power tool) and a hammer (hand tool) being used by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is using a nail gun, which can fire nails that could strike the worker if not handled properly, creating a struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The nail gun is a high-energy tool that can cause serious injury if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is holding and operating the nail gun, which is in close proximity to their body."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like signage, supervision, or engineering controls are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing boots throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is in an active work area without a hard hat and is using a nail gun without safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing unsafe acts by not wearing required PPE and mishandling tools.",
+      "behavior_acts": [
+        "WORKER | OPERATING NAIL GUN WITHOUT SAFETY GLASSES | EYE INJURY RISK FROM FLYING NAILS/DEBRIS",
+        "WORKER | NOT WEARING HARD HAT IN WORK AREA | HEAD INJURY RISK FROM FALLING OBJECTS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in an indoor construction setting uses a nail gun and other tools while not wearing required PPE like a hard hat and safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

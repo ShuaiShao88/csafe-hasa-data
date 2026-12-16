@@ -1,0 +1,109 @@
+{
+  "video_id": "7597302387954437407",
+  "folder": "144_7597302387954437407.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 140,
+  "usage": {
+    "prompt_tokens": 26288,
+    "completion_tokens": 2577,
+    "total_tokens": 28865
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Camera-wearing worker | measures and fastens framing lumber while wearing gloves and work boots"
+      ],
+      "evidence": "The visible worker is measuring and installing wood framing in a controlled indoor area without a clearly unsafe act shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's own hands and feet as they handle tools and materials.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, machine guarding, or other listed controls are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A tape measure, red power tools/tool cases, saws, and a ladder are visible in the work area.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker handles lumber overhead and works close to tools and materials that could drop or strain the body.",
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The clearest hazards involve hand/power-tool and lumber handling rather than mobile machinery, major falls, or confirmed live electricity.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker is inside a wood-framed residential renovation space measuring and fastening lumber around exposed ceiling/wall framing. Electrical boxes, wiring, toolboxes, saws, and a ladder are visible, with the worker wearing gloves and work boots.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The space has exposed studs, joists, and rough wiring while new framing members are being installed.",
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work",
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker's head and eyes are not visible, and no deterministic missing-PPE condition is clearly shown.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Gray work gloves and tan work boots are clearly worn by the visible worker.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly on or beside the lumber and tools being used overhead.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a wood-framed house interior with residential-style flooring and windows.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is measuring and fastening wood framing members.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows first-person real activity in an unfinished interior with actual tools and framing.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All work shown occurs inside an unfinished building interior.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the camera-wearing worker's hands, legs, and boots are visible at one time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

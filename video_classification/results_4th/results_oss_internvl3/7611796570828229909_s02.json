@@ -1,0 +1,107 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 5567,
+    "completion_tokens": 544,
+    "total_tokens": 6111
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction site and emergency response."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several workers visible in high-visibility vests."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction activity on a city street."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Urban setting with high-rise buildings."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase visible."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade activity discernible."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools clearly visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Collapsed scaffolding and debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Collapsed scaffolding poses high risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers near collapsed scaffolding."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers near collapsed scaffolding.",
+      "behavior_acts": [
+        "Workers | standing near collapsed scaffolding | potential exposure to falling debris"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with collapsed scaffolding and emergency response.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 37360,
+    "completion_tokens": 1803,
+    "total_tokens": 39163
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Animated characters and unrealistic movements (e.g., workers floating, exaggerated falls) indicate computer-generated imagery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "2-3 workers visible at various points in the clip, performing tasks on the suspended platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing multiple workers and the entire platform, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Workers are on the exterior of a tall building with open sky and outdoor surroundings visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large building with extensive glass windows, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are cleaning windows, a task associated with the finishing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing window cleaning tasks, which is commonly done by laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Suspended platform (scaffold) used for high-rise work, classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are at height on a suspended platform, with visible falls and lack of fall protection in some cases."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (multiple stories) can realistically cause serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the edge of the platform, directly exposed to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The platform has guardrails, but they are insufficient to prevent falls (as workers still fall)."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, gloves, and boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Some workers are not wearing fall arrest harnesses despite the falls_from_height hazard, triggering the rule for missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in unsafe acts (e.g., not using fall arrest harnesses) leading to falls and injuries.",
+      "behavior_acts": [
+        "WORKERS | NOT USING FALL ARREST HARNESSES | WORKING AT HEIGHT WITHOUT REQUIRED FALL PROTECTION"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated scene of construction workers on a suspended platform cleaning windows, with falls from height hazard due to missing fall arrest harnesses, resulting in workers falling and injuries.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

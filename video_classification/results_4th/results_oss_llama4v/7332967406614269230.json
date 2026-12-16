@@ -1,0 +1,117 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 5723,
+    "completion_tokens": 714,
+    "total_tokens": 6437
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2 workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set in a large industrial building with a high ceiling."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scene appears to be set in an industrial facility, possibly a factory or warehouse."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The scene shows workers interacting with large machinery and equipment, suggesting a phase of construction or installation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be operating or assisting with the operation of heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The scene features a large crane or hoist, as well as other machinery and equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are in close proximity to the heavy machinery, which poses a risk of being struck by an object."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane or hoist appears to be lifting a large and heavy object, posing a risk of high-energy impact."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the heavy machinery and the object being lifted."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The scene features yellow safety fencing and guardrails, as well as what appears to be supervision or safety personnel."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers do not appear to be wearing high-visibility vests, safety glasses or goggles, gloves, or appropriate footwear."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety procedures and wearing required PPE.",
+      "behavior_acts": [
+        "Worker 1 | operating crane | safely",
+        "Worker 2 | assisting | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video simulation depicts workers operating heavy machinery in an industrial setting, with a focus on safety procedures and PPE usage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 11524,
+    "completion_tokens": 555,
+    "total_tokens": 12079
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction work being performed."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being done inside a building."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential construction site."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Involves wall demolition and installation of a utility box."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "electrician"
+      ],
+      "evidence": "Involves wall demolition and installation of an electrical box."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A power drill is used for demolition."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hazards like falls or machinery exposure."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The work involves low-energy tasks like drilling and plastering."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker maintains a safe distance from the work area."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific safety controls like barriers or signage are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker performs tasks safely with appropriate tools.",
+      "behavior_acts": [
+        "Worker | Uses power drill to remove wall | Proper demolition technique"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker uses a power drill to remove a wall section and installs a utility box, performing tasks safely.",
+      "safety_outcome": "safe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "safe",
+    "adjudication_flag": ""
+  }
+}

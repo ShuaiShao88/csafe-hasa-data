@@ -1,0 +1,109 @@
+{
+  "video_id": "7610230055926549790",
+  "folder": "006_7610230055926549790.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 20589,
+    "completion_tokens": 576,
+    "total_tokens": 21165
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing construction tasks on a steel structure."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible performing tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction is taking place outside with visible buildings and sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure and surrounding buildings suggest a commercial construction site."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are assembling steel beams, typical of core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are handling and securing steel beams."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large steel beams and cranes are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are at elevated heights without visible guardrails."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Workers are at significant heights with potential for falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling and securing steel beams."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are wearing hard hats, vests, gloves, and harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE appears to be present."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using safety harnesses and PPE while working at heights.",
+      "behavior_acts": [
+        "Worker | Using safety harness | Ensures fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers are assembling steel beams at height with appropriate PPE and safety measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

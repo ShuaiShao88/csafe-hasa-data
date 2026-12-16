@@ -1,0 +1,120 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "input_tokens": 12229,
+    "output_tokens": 1253,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple candid clips of workers performing electrical/utility tasks on real sites."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "First outdoor scenes show three to four workers together."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person views of workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Clips move between outdoor pole/excavation work and indoor basement/kitchen tasks."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Utility pole with vinyl fences, home basement panels, and residential kitchen."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Excavation near pole, electrical panel work, and finish/cabinet install."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Workers handle electrical meters, panels, and conduit; others dig."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Excavator bucket, step ladders, drills, and shovels are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker on ladder, live meter/panel work, excavator bucket near workers, and heavy pipe lifting."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Live electrical panels and mobile machinery present potentially fatal energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers directly handle live panels and stand beside excavator bucket."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, or machine guarding visible around the exposures."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Outdoor crew wear hard hats, hi-vis vests, and gloves; ladder worker wears boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Indoor electrical and ladder workers wear no hard hats and no eye protection while working panels/ceiling."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker stands high on ladder in socks and works live-looking panels without PPE."
+    },
+    "behavior_acts": [
+      "Ladder worker | standing high on step ladder in socks | poor footing risks fall",
+      "Electrician | working open live panel bare-handed without eye/head protection | shock/arc exposure"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Compilation of residential utility/electrical tasks: outdoor pole excavation near an excavator, indoor live meter and panel work, and ladder/finish work, largely without full PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

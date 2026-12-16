@@ -1,0 +1,109 @@
+{
+  "video_id": "7631070215203196168",
+  "folder": "197_7631070215203196168.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 2108,
+    "total_tokens": 6761
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker seated in active work area | works without a hard hat | head injury exposure",
+        "Crew | leaves electrical cords stretched across the paved work area | trip hazard"
+      ],
+      "evidence": "Workers are kneeling and standing in an outdoor work area with cords on the ground, and one seated worker appears to have no hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking at the workers and building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear barriers, warning signs, guardrails, or organized cord management are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A corded tool and hand tools are visible near the kneeling workers, with ladder/scaffold-like access equipment in the background.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Electrical cords and materials lie across the walking/work surface while workers kneel nearby.",
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are mainly same-level trip and kneeling/ergonomic exposures rather than high-energy machinery or height exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor crew is working beside a multi-story building on a paved area, apparently doing exterior finishing or paving-related work. Several workers wear hi-vis vests and hard hats, while cords and tools are spread on the ground near kneeling workers.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building exterior appears largely complete while workers handle paving or surface finishing outside.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "One visible worker in the active work area appears to be seated without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers clearly wear hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are positioned directly next to and among the cords and tools on the ground.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is occurring at a larger multi-story building site rather than a single-family residence.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The workers appear to be handling exterior paving or concrete-surface work at ground level.",
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show workers at an actual outdoor construction site rather than a simulation or staged classroom scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The workers and building exterior are shown in daylight outside.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to four workers are visible at the same time in the wider frames.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

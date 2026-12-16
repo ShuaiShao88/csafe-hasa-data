@@ -1,0 +1,109 @@
+{
+  "video_id": "7647486305307331872",
+  "folder": "200_7647486305307331872.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1147,
+    "total_tokens": 6665
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on foot | walk and stand within the swing/fall zone of a suspended rebar bundle and mobile crane | struck-by/crush hazard from unstable suspended load",
+        "Rigging/crane crew | lift a long rebar bundle that swings/slips and falls onto the crane/ground | uncontrolled suspended load"
+      ],
+      "evidence": "Several workers approach the crane while the suspended rebar bundle swings/slips and drops near the cab.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a handheld third-person viewpoint outside the equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barricades, spotter controls, signage, or edge/guarding controls are visible around the lifting area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A mobile crane or similar heavy lifting machine is hoisting a bundled rebar load.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near a mobile crane and a suspended bundle of rebar that swings and falls.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended steel rebar bundle and mobile crane could cause fatal crushing or struck-by injuries.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction/material yard shows a mobile crane lifting a large bundle of steel rebar with red slings. The load becomes unstable, swings down toward the crane cab, and drops to the ground while several workers without visible hard hats or hi-vis stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves handling reinforcing steel likely associated with structural concrete work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in the active crane lifting area have no hard hats or high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, vests, safety glasses, gloves, boots, or harnesses are clearly worn by the visible workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand and walk inside the potential fall/swing zone of the suspended rebar and close to the crane.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting is an outdoor construction/material yard, but the project type is not clearly identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task shown is crane operation and handling/rigging of rebar materials.",
+      "labels": [
+        "equipment_operator",
+        "ironworker_welder",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be an unpolished handheld recording of an actual lift incident on a worksite.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire scene is outdoors in an open dirt yard under clear sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible near the crane at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

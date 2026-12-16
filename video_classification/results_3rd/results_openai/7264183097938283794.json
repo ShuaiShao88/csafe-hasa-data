@@ -1,0 +1,110 @@
+{
+  "video_id": "7264183097938283794",
+  "folder": "010_7264183097938283794.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 2673,
+    "total_tokens": 7326
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers in trench | work at the bottom of a deep unshored excavation | exposed to cave-in/caught-in-between hazard",
+        "Worker at trench edge | stands near an unguarded excavation edge | exposed to fall-from-height hazard"
+      ],
+      "evidence": "Workers are visible inside a deep vertical-sided trench with people standing near the unprotected edge.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from inside or immediately beside a machine cab looking down into the trench.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No trench shoring, guardrails, barriers, or other protective controls are visible along the excavation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A machine cab and excavator are visible, and workers in the trench use hand tools such as shovels.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are inside a deep excavation with vertical soil walls, near heavy equipment, and people are close to the unprotected edge.",
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A deep trench collapse or heavy machinery contact could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor excavation site with multiple workers in a long, deep trench. Workers appear to be performing manual work in the trench while heavy equipment is nearby and the trench sides are not visibly protected.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The main activity shown is trench excavation and earthwork.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least one person at the excavation edge appears without a hard hat or fall-arrest protection, and no guardrail protects the edge.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers in the trench are wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the potential cave-in zone and near operating or positioned heavy machinery.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The large trenching operation and earthmoving equipment suggest infrastructure or utility construction.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "Workers are manually working in the trench while excavation equipment is present.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real outdoor construction excavation with workers and machinery.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The trench and surrounding earthwork are outdoors under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers or site personnel are visible across the trench and edges in the clearest frames.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

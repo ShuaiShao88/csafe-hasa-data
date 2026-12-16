@@ -1,0 +1,118 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 74,
+  "caption": null,
+  "duration": 74,
+  "usage": {
+    "prompt_tokens": 77930,
+    "completion_tokens": 719,
+    "total_tokens": 78649
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the simulation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from various angles."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The simulation shows an outdoor setting with a building and natural environment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of a large structure, possibly a bridge or a building, suggests a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The simulation shows site preparation and core work phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "One worker is operating equipment, while the other is performing laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A yellow excavator is visible, and one worker is using a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near the excavator, at heights, and exposed to potential falling objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator and heights suggest high energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the excavator and potential falling hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Signage is visible, a supervisor is present, and guardrails are used."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are wearing required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols.",
+      "behavior_acts": [
+        "Worker 1 | operating excavator | safely",
+        "Worker 2 | performing laborer tasks | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The simulation shows two workers safely operating an excavator and performing laborer tasks on a heavy civil infrastructure project.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

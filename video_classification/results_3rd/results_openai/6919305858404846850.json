@@ -1,0 +1,108 @@
+{
+  "video_id": "6919305858404846850",
+  "folder": "142_6919305858404846850.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 1634,
+    "total_tokens": 7498
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Visible worker | works from a railed elevated platform while wearing apparent hard hat, vest, and harness"
+      ],
+      "evidence": "The clearest worker appears on a railed elevated platform with PPE and no obvious unsafe act is visible.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is filmed by a separate camera/phone looking at a camera body and then out toward a distant building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Railed platform edges and perimeter edge protection/netting are visible on the elevated work areas.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A tower crane is visible beside the high-rise and the worker appears to be on an elevated access platform.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is shown working at elevation on a platform and the building has high elevated work areas.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated work is many stories above ground, so a fall could be fatal.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a camera filming a high-rise building under construction from inside a nearby building. A worker in PPE is visible on the camera screen on an elevated railed platform, and cranes and perimeter protection are visible around the tower.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The high-rise structure is still being built with exposed upper floors and facade work in progress.",
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker appears to have hard hat, hi-vis clothing, and fall protection, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible worker on the camera screen appears to wear a hard hat, hi-vis vest/shirt, and fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is within the fall-exposure zone at height on the elevated platform.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The project is a large urban high-rise building, consistent with commercial construction.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker's specific task is not clear from the distant and screen-mediated view.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual high-rise construction site and real camera equipment rather than animation or a staged setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The construction activity shown is on the exterior of a high-rise building.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers appear simultaneously on the camera display, though details are small.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

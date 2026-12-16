@@ -1,0 +1,112 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 37250,
+    "completion_tokens": 700,
+    "total_tokens": 37950
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a worker performing tasks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being done indoors, within a building."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is installing an electrical box, which is a finishing task."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical work, installing an electrical box."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a drill (power tool) and a trowel (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is exposed to flying debris from drilling and is handling materials that could cause injury."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The drill is a high-energy source that could cause injury if not handled properly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the drill and the materials being handled."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are no visible controls such as signage, supervision, or organized storage in the immediate area, but the worker appears to be following safe practices."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing gloves and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is not wearing a hard hat in an active work area."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safe practices, wearing gloves and safety glasses, and handling materials carefully.",
+      "behavior_acts": [
+        "Worker | using drill | safely",
+        "Worker | wearing gloves | protecting hands"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is installing an electrical box in a residential setting, using a drill and trowel, and following safe practices.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

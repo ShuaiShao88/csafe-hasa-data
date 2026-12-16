@@ -1,0 +1,109 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 42562,
+    "completion_tokens": 2176,
+    "total_tokens": 44738
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized characters and environment typical of animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in several frames, but not more than 5 at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera shows the scene from a third-person perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place inside an industrial or mine-like structure."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Industrial equipment and environment typical of heavy industry or mining."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear construction phase activities are identifiable in the video."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "Workers perform general tasks in a mine, not a specific trade like carpenter or electrician."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are seen using tools like wooden planks and other hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "falls_from_height"
+      ],
+      "evidence": "Explosion occurs, and a worker is on an elevated platform without fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Explosion is a high-energy hazard that could cause severe harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in the immediate area where the explosion occurs."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Chain-link fences are visible in several scenes, acting as barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered; workers have required PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker climbs an elevated platform without fall protection.",
+      "behavior_acts": [
+        "Worker on platform | climbing without fall protection | why unsafe: no harness or guardrail"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated video depicting workers in an industrial/mine environment with hazards like explosions and falls, showing unsafe behaviors such as climbing without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 10336,
+    "completion_tokens": 794,
+    "total_tokens": 11130
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip features cartoon-style animated characters and exaggerated physics, not real people or footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is visible at a time during the unsafe act; two appear later in the correct procedure, but not simultaneously during the hazard."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing the worker and environment from a third-person perspective throughout."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is brightly lit with clear shadows, showing an open construction area with scaffolding and no ceiling or walls enclosing the space."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting features scaffolding and a building facade typical of commercial construction, not residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding and structural elements are present, indicating work on the building’s frame or exterior shell."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is carrying materials (a ladder) and performing general site tasks, consistent with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker carries a ladder (access equipment) and no power tools are visible; the ladder is also a hand tool in this context."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "The worker trips over a misplaced ladder on the ground, resulting in a fall at the same level."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard involves tripping over an object on the ground; no high-energy sources like falling from height or machinery are involved."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly in contact with the hazard source (the ladder on the ground) when he trips and falls."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "A warning sign is visible on the scaffolding, and the correct procedure later shows the ladder stored properly, implying housekeeping controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a yellow hard hat and brown work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the task; no PPE rules are violated for the exposure coded (slips_trips_same_level)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker trips over a ladder left on the ground, indicating poor housekeeping and unsafe movement.",
+      "behavior_acts": [
+        "Worker | Trips over ladder left on ground | Poor housekeeping and inattention to walkway"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training clip shows a worker tripping over a ladder left on the ground, resulting in a fall; the correct procedure is later demonstrated with two workers carrying the ladder properly.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7583156577536871702",
+  "folder": "145_7583156577536871702.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 1685,
+    "total_tokens": 6857
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Multiple workers | Stand and work within the swing/drop zone of a suspended bridge segment | exposed to struck-by/crushing hazards from the high-energy load",
+        "Workers on elevated bridge/segment areas | Work near unprotected edges without visible fall arrest | fall-from-height exposure"
+      ],
+      "evidence": "Workers remain close to the suspended concrete bridge segment as it tilts, drops debris, and crushes vehicles on the elevated bridge deck.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a distant third-person view overlooking the bridge deck and crane operation.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails or edge rails are visible along parts of the elevated bridge deck and scaffold access tower.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A large lattice-boom crane, work trucks, and a scaffold/access tower are visible during the lift.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are on an elevated bridge deck near a suspended concrete segment, moving vehicles, falling debris, and heavy dust from the collapse.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended bridge segment, crane, vehicles, elevated edges, and collapsing debris are high-energy sources capable of fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor elevated bridge construction scene shows a crane lifting or placing a large concrete bridge segment while many workers stand on the deck. The segment tilts and appears to collapse or strike vehicles, producing dust and debris while workers remain nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity involves placing a major bridge structural segment on an elevated structure.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are exposed to elevated unprotected areas around the suspended segment without visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Many workers are visibly wearing orange high-visibility clothing and hard hats on the bridge deck.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly beside and below the suspended and collapsing concrete segment and near work vehicles.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows construction on a large elevated highway bridge structure.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is crane lifting/placement of a large bridge component with workers guiding and supporting the operation.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The collapse and objects have a digitally rendered, unrealistic appearance rather than ordinary real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The work takes place outside on an elevated bridge over roadways and open landscape.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at the same time across the bridge deck and scaffold area.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

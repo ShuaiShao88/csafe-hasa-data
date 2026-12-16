@@ -1,0 +1,109 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 6220,
+    "completion_tokens": 773,
+    "thoughts_tokens": null,
+    "total_tokens": 6993
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety simulation depicting a worker on an industrial structure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker is shown walking on top of the tank."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective observing the worker and the structure."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors at an industrial facility."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting features large storage tanks and piping typical of an industrial process plant."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The animation shows routine operations or maintenance rather than a clear construction phase."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker appears to be an industrial plant operator or maintenance technician."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A pair of hand pliers is shown lying on the edge of the tank before falling."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A pair of pliers is kicked or falls off the edge of the elevated platform, creating a falling object hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "An object falling from a significant height can cause severe injury or death to anyone below."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly adjacent to the tool that falls over the edge."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow guardrails are present around the perimeter of the tank platform, but they lack a proper toe-board to prevent tools from falling."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The animated worker is wearing a yellow hard hat, a high-visibility safety vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing standard PPE, and no specific missing PPE rule is triggered by the actions shown."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker leaves a hand tool loose near an unprotected edge where it is easily knocked off.",
+      "behavior_acts": [
+        "Worker | Leaves pliers loose near the platform edge | Creates a falling object hazard for anyone below"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety simulation demonstrating the hazard of falling objects, where a worker leaves a pair of pliers near the edge of an elevated industrial tank platform, resulting in the tool falling over the side.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

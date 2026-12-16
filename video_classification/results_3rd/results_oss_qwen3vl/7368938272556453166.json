@@ -1,0 +1,111 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 29686,
+    "completion_tokens": 830,
+    "total_tokens": 30516
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip features computer-generated characters and physics, with exaggerated actions like falling through glass and a harness emitting digital signals, indicating it is not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two animated workers are consistently visible on the suspended platform throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing the workers and platform from multiple third-person angles, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set on the exterior of a high-rise building with visible sky, ground, and landscape, confirming an outdoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building is a modern high-rise with large glass panels, typical of commercial office buildings, not residential or industrial facilities."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are cleaning windows, an activity that occurs during the final finishes phase of construction or post-occupancy maintenance."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The workers are performing window cleaning, which is not listed in the trade vocabulary and falls under 'other'."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "The workers are on a suspended platform (cradle), which is classified as access equipment for working at height."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are exposed to falls from height while on the suspended platform, and debris/glass falls and strikes a person inside the building."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for fatal injury from falling from height and being struck by falling objects constitutes high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the suspended platform, which is the source of the fall hazard, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The platform has yellow guardrails, and the harness system is shown with a device that appears to be a safety control, suggesting machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are visibly wearing red hard hats, gloves, boots, and orange fall arrest harnesses while on the platform."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the hazards present (falls, manual handling) is worn; no missing PPE is observed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is shown falling from the platform after the glass breaks, indicating an unsafe act or failure of controls.",
+      "behavior_acts": [
+        "Worker | Falls from suspended platform after glass breaks | Failure to maintain safe position or equipment failure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated simulation of two window cleaners on a suspended platform who experience a fall hazard when glass breaks, resulting in one worker falling to the ground; all required PPE is worn, but controls fail, leading to a high-energy incident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

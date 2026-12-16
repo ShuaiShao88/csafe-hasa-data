@@ -1,0 +1,112 @@
+{
+  "video_id": "7460554488261135621",
+  "folder": "129_7460554488261135621.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 62675,
+    "completion_tokens": 675,
+    "total_tokens": 63350
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a person walking around a construction site with heavy machinery and interacting with workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the person, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video takes place on a construction site with heavy machinery and a fence in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site appears to be in the preparation phase with heavy machinery and dirt."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The person is interacting with heavy machinery and a worker in a high-vis vest."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The video shows a large excavator and other heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The person is walking around heavy machinery and interacting with workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The person is in close proximity to the heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are warning signs and a supervisor present on site."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "The person and workers are wearing high-vis vests and hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The person is not wearing safety glasses or goggles while interacting with heavy machinery."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The person is walking around the site and interacting with workers in a safe manner.",
+      "behavior_acts": [
+        "Person | walking around site | safe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a person walking around a construction site with heavy machinery and interacting with workers in a safe manner.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

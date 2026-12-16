@@ -1,0 +1,113 @@
+{
+  "video_id": "7642893155540421902",
+  "folder": "128_7642893155540421902.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 19248,
+    "completion_tokens": 873,
+    "total_tokens": 20121
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker installing electrical conduit and boxes in an unfinished commercial space with other workers visible, consistent with authentic on-site work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The main worker is visible throughout, and at least two other workers are seen in the background during the allocentric shots."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker's hands and tools, indicating a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All work is performed inside a building with walls, a ceiling, and no exposure to the outdoors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The large, open interior space with exposed ceiling structure and multiple electrical conduits is typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit and boxes, which is a core activity during the MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing electrical boxes and conduit, which is the primary task of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A cordless drill/driver is used for fastening, and hand tools like pliers and a level are also used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is working at height near the ceiling, and the task involves installing electrical components, creating exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working at height with potential for a fall and proximity to electrical systems constitute high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical components and is positioned close to the ceiling structure, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "supervision_present"
+      ],
+      "evidence": "A ladder is visible, implying edge protection is in use, and other workers are present, indicating supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest, gloves, and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat or safety glasses while working at height and handling electrical components, which triggers the IF-rules for these missing PPE items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks at height without a hard hat and without eye protection, which are clear safety violations.",
+      "behavior_acts": [
+        "Worker | Working at height without hard hat | Exposed to falling objects or head impact",
+        "Worker | Handling electrical components without safety glasses | Exposed to flying debris or electrical arc flash"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician, viewed from a first-person perspective, installs conduit and boxes in a commercial building during the MEP fit-out phase. The worker is exposed to falls from height and electrical hazards, is missing required PPE (hard hat, safety glasses), and is working in close proximity to high-energy sources. Other workers are present, suggesting supervision.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

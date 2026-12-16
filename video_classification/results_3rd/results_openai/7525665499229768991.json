@@ -1,0 +1,110 @@
+{
+  "video_id": "7525665499229768991",
+  "folder": "190_7525665499229768991.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 6037,
+    "completion_tokens": 2685,
+    "total_tokens": 8722
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Crew on and below structure | remain inside the drop zone of an unstable suspended/falling load | exposure to struck-by debris and collapse",
+        "Worker on elevated debris/load | is on an unprotected collapsing element | fall-from-height exposure"
+      ],
+      "evidence": "Workers are visible close to a crane lift as a large concrete/metal element collapses down the building.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint across the site.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary guardrails are visible along several slab edges, but no clear exclusion zone is visible below the lift.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A large crane is operating next to the unfinished building.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A suspended or elevated load collapses, producing falling debris and dust around workers on multiple levels and at ground level.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The crane lift and multi-story falling structural debris could realistically kill or maim workers.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor multi-story concrete building is under construction with many workers on the decks and ground. During a crane-related lift or handling operation, a large structural/debris element breaks loose or collapses down the side of the building, creating falling debris and dust near workers.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure is an unfinished concrete frame with open floors and edge protection.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least one worker appears to be on an unprotected elevated collapsing element without visible fall arrest, and some workers near the crane/load are not clearly in hi-vis.",
+      "labels": [
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Multiple workers are clearly wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the area reached by the collapsing load and falling debris.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The final building use is not visually identifiable from the frames.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task involves crane lifting/rigging with workers assisting around the load.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show real construction-site footage of an unplanned collapse event.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The building and crane are outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at the same time on the upper deck, lower floors, and ground.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

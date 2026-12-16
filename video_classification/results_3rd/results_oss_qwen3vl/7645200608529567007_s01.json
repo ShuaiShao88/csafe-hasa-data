@@ -1,0 +1,109 @@
+{
+  "video_id": "7645200608529567007_s01",
+  "folder": "040_7645200608529567007_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 655,
+    "total_tokens": 6940
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The clip appears staged or promotional due to the subject’s direct engagement with the camera and smiling demeanor, but no clear indicators confirm intent."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held at a third-person angle, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors under open sky with trees and a shipping container visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood framing and concrete blocks suggest a residential structure under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Wood framing and foundation blocks indicate core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is near wood framing, suggesting carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "No power tools or heavy machinery visible; gloves suggest hand tool use."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible exposure to falls, machinery, electricity, or other hazards."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazardous energy source is present or implied."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard source exists to measure proximity to."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing safety glasses and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is in an active work area without a hard hat or hi-vis vest; wearing jeans and likely inappropriate footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is in an active construction area without required PPE (hard hat, vest, boots).",
+      "behavior_acts": [
+        "Worker | No hard hat or hi-vis vest in active work area | Exposed to potential head strike or being struck by vehicle/machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "One worker in outdoor residential framing, wearing safety glasses and gloves but missing hard hat, vest, and proper boots; no active hazard exposure but PPE violations present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

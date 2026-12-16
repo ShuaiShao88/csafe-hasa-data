@@ -1,0 +1,115 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 31486,
+    "completion_tokens": 780,
+    "total_tokens": 32266
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated characters and machinery with exaggerated, cartoonish physics and movements, not real-world footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At most two distinct workers are visible at any one time, interacting with machinery in different scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer throughout, never showing a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a large, well-lit factory or workshop with steel framing and windows."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a manufacturing plant with heavy machinery, consistent with industrial production."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are shown operating and interacting with powered machinery, suggesting startup or fit-out activities."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "Workers are operating lathes and drill presses; one scene shows handling materials, which doesn't fit a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Large lathes and drill presses are present, which are classified as heavy machinery and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "Workers are shown being pulled into or struck by rotating machine parts, indicating caught-in-between and proximity hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating machinery has sufficient force to cause severe injury or death, as depicted in the animation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown in direct contact with or being pulled into the moving parts of the machinery."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding",
+        "none"
+      ],
+      "evidence": "Some machines have visible guards, but they are ineffective or absent during the hazardous events shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, gloves, and work boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are operating rotating machinery without eye protection, which is required for such tasks."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown performing actions that result in them being caught in machinery, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Operating lathe without eye protection | Risk of flying debris or contact with rotating parts",
+        "Worker | Reaching into moving machine | Direct exposure to caught-in-between hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training video showing workers in an industrial setting suffering injuries from unsafe interaction with heavy machinery, primarily due to lack of eye protection and improper machine guarding.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 802,
+    "total_tokens": 5287
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, unpolished outdoor work with a skid steer on unstable ground, suggesting authentic field conditions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible: one operating the skid steer and another standing nearby observing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an overcast sky, with dirt ground and industrial buildings in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes heavy equipment, industrial buildings, and open yard space typical of industrial sites."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The skid steer is maneuvering over wooden beams on dirt, consistent with early site prep or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker operates heavy machinery; the other stands nearby, likely assisting or supervising."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A Kubota skid steer (heavy machinery) is central; wooden beams on the ground may be used as hand tools or supports."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "The skid steer is tilting precariously on beams, exposing the operator to falls from height and nearby workers to proximity hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The skid steer’s weight and instability create a high-energy hazard capable of crushing or tipping over."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The standing worker is within the tipping radius of the skid steer, placing them in the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; the ground is uneven and unsecured."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is visibly wearing hard hats, vests, gloves, or safety glasses; footwear is unclear but appears casual."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are near heavy machinery without hard hats or hi-vis vests; one appears to wear sneakers, not safety boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is maneuvering heavy equipment on unstable beams without PPE or controls, and a worker stands too close.",
+      "behavior_acts": [
+        "Operator | Driving skid steer on unstable wooden beams | Risk of tipping and crushing",
+        "Worker | Standing within tipping radius of unstable machinery | No PPE, no safe distance"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An unsafe operation where a skid steer is driven over unstable wooden beams, risking tip-over; two workers are present without required PPE and in close proximity to the hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

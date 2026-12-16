@@ -1,0 +1,111 @@
+{
+  "video_id": "7617350354686037270",
+  "folder": "156_7617350354686037270.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 795,
+    "total_tokens": 7981
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Large-scale bridge construction with heavy machinery and workers on a barge, consistent with real infrastructure work."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible on the barge and bridge structure across frames, easily exceeding six individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "High-angle, third-person aerial view showing the entire operation, not from a worker’s perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Entire scene is outdoors over water with open sky and natural lighting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Bridge construction over a large body of water is characteristic of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Installation of large precast concrete segments for the bridge superstructure is part of core shell work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are assisting with heavy lifting operations and operating machinery on the barge."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Large yellow gantry crane and barge-mounted equipment are visible; access equipment includes the crane structure and barge."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near large suspended concrete segments and heavy lifting equipment; some are on elevated structures without visible edge protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Suspended multi-ton concrete segment and heavy machinery pose potential for fatal injury if failure occurs."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly beneath and adjacent to the suspended concrete segment during lifting and placement."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, or machine guarding; workers are in the direct path of the suspended load."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers on the barge and structure are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on elevated surfaces near the edge of the bridge segment have no visible fall arrest harnesses, and no guardrails are present."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are positioned directly under a suspended load and on unprotected edges without fall protection.",
+      "behavior_acts": [
+        "Workers | standing under suspended concrete segment | risk of being struck by falling object",
+        "Workers | working at height without fall arrest harness | risk of fatal fall"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Large-scale bridge construction with workers in close proximity to heavy machinery and suspended loads; unsafe behaviors include working under suspended loads and at height without fall protection, despite visible PPE like hard hats and vests.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 840,
+    "thoughts_tokens": null,
+    "total_tokens": 12560
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers digging a trench on an active job site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are four workers visible on the ground and one operator inside the cab."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is from the first-person view of an excavator operator inside the cab, looking out at the trench."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outside in an open dirt area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The excavation of trenches for utilities or infrastructure indicates heavy civil work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The crew is performing trench excavation and site preparation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "A laborer is digging with a shovel inside the trench while an equipment operator controls the excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is being operated, and a worker is using a manual shovel."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "A worker is inside an unprotected trench directly in front of the active excavator bucket, creating a severe caught-in-between and machinery proximity hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator bucket and the potential for trench collapse represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly inside the trench within the immediate swing radius of the excavator bucket."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no trench shields, shoring, or physical barriers protecting the worker inside the excavation."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker in the trench is wearing a hard hat, a high-visibility safety vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker in the trench is wearing a hard hat, a high-visibility vest, and boots, satisfying the basic PPE requirements for this exposure."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is actively digging inside an unshielded trench directly in the path of an operating excavator bucket.",
+      "behavior_acts": [
+        "Worker in trench | Digging directly in front of active excavator bucket | High risk of being struck by the heavy machinery or caught in a trench collapse"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric view from an excavator cab shows a worker standing inside an unprotected trench, manually shoveling dirt directly in front of the active excavator bucket while other crew members watch from above.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

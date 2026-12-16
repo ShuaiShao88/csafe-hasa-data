@@ -1,0 +1,108 @@
+{
+  "video_id": "7599144598417575198",
+  "folder": "022_7599144598417575198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 8086,
+    "completion_tokens": 754,
+    "total_tokens": 8840
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual roofing tasks on a residential house with real tools and materials, and the fall appears unscripted."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers are visible on the roof and ground during the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a bystander or placed at a distance, showing a third-person view of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outside under a clear sky, with grass, trees, and a house visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure is a single-family home with siding, a garage, and a pitched roof typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are installing roofing materials, which is a finishing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are on the roof installing shingles or underlayment, which is the primary task of roofers."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A ladder is used for roof access, and workers are handling roofing materials by hand."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "A worker falls from the roof, and the stack of roofing materials he lands on collapses, posing a struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from the roof and impact with the ground/materials represents a high-energy event capable of serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the roof edge and falls to the ground, placing him in the zone of the falling hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety nets, or other fall protection systems are visible on the roof edge or around the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The falling worker is wearing a high-visibility vest while on the roof."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker falling from height has no visible fall arrest harness and no guardrail is present to protect the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is on a roof without fall protection and performs a risky maneuver that leads to a fall.",
+      "behavior_acts": [
+        "Worker | Descending ladder while carrying material | No fall protection, unstable posture"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A roofer falls from a residential roof while descending a ladder without fall protection, landing on a stack of materials; other workers are present but no safety controls are visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

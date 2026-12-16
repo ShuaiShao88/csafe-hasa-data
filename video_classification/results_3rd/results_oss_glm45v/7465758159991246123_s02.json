@@ -1,0 +1,106 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 30,
+  "caption": null,
+  "duration": 30,
+  "usage": {
+    "prompt_tokens": 20020,
+    "completion_tokens": 2246,
+    "total_tokens": 22266
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction equipment (excavators, trucks) in operational settings with visible workers."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible in excavator cabs across multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of construction equipment and scenes from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes show outdoor environments with snow, dirt, and open skies."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Heavy machinery (excavators) and construction activities indicate industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavators working on slopes and transporting equipment suggest site preparation phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers operating excavators and other heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Multiple excavators and heavy trucks visible in frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near heavy excavators in unstable positions, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy excavators in unstable positions pose high risk of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside excavators, which are the hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in the scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Blurry frames make it unclear if workers are wearing PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Blurry frames prevent determining if PPE is missing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers operating excavators in unstable positions leading to tipping.",
+      "behavior_acts": [
+        "Operator | Operating excavator on unstable slope | Risk of machine tipping"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Compilation of construction equipment (excavators, trucks) in various unsafe scenarios, including tipping on slopes and during transport.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

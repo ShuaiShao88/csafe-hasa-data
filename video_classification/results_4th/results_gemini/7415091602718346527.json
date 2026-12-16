@@ -1,0 +1,109 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 17220,
+    "completion_tokens": 802,
+    "thoughts_tokens": null,
+    "total_tokens": 18022
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real residential DIY construction project of a wooden shed structure."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the video: a female worker on the ladder and a male helper who briefly appears to support her."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a fixed third-person perspective on a tripod or stand."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction is taking place outdoors in a wooded residential yard."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The project is a small backyard storage shed or outbuilding."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are installing wire mesh/fencing material along the front framing of the shed."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing light framing and finishing tasks on a wooden structure using a power drill."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "An aluminum A-frame stepladder is used for access, and a cordless power drill is used to secure the mesh."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing near the top steps of an A-frame ladder, creating a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The fall height from the ladder is under 4 feet, representing a low-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is actively standing on the ladder, directly exposed to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are present to mitigate the fall hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is wearing any personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is operating a power drill to fasten materials above eye level without safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands on the top cap/very top steps of the stepladder and loses her balance, requiring assistance.",
+      "behavior_acts": [
+        "Worker | Standing on the top cap of a stepladder while drilling | Unsafe because it causes instability and leads to a loss of balance"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A female worker stands on the top steps of an A-frame ladder to secure wire mesh to a wooden shed frame using a power drill. She loses her balance and is caught by a male helper before stepping down.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

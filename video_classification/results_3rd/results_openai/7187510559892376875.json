@@ -1,0 +1,117 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 7248,
+    "completion_tokens": 3013,
+    "total_tokens": 10261
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker near utility work area | works close to a loader bucket and utility equipment without high-visibility clothing or a hard hat | exposed to machinery/electrical work zone hazards",
+        "Worker on step ladder | reaches overhead from an elevated ladder without visible fall protection | fall-from-height exposure"
+      ],
+      "evidence": "Several workers perform electrical and overhead tasks near machinery, open panels, and ladders with inconsistent PPE.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most work scenes are filmed from a third-person viewpoint rather than a wearable camera.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "An orange cone is visible near the outdoor utility pole work area, but other controls are not clearly shown.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows a loader bucket or utility equipment, ladders, and hand tools such as a shovel and wiring tools.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are shown on ladders, near machinery, handling cables/conduit, and working inside open electrical panels.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open electrical equipment, mobile machinery, and ladder work present potentially severe energy sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of residential-style electrical and utility work, including outdoor pole/cable work, indoor panel work, and work from ladders in finished rooms. Several workers are visible across scenes with varying PPE and visible exposure to electrical, machinery, manual-handling, and fall hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Most visible tasks involve electrical cable, conduit, panels, meters, and interior service installation or repair.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Several visible workers in active work areas lack hard hats, one worker near machinery lacks hi-vis, a ladder worker appears to wear sneakers, and ladder work lacks visible fall arrest.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one outdoor worker wears a hard hat and hi-vis vest, and several workers wear gloves and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within arm's reach of open electrical panels, cable/conduit, a loader bucket, and ladder fall zones.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scenes include apartment or house exteriors and finished residential rooms such as a bathroom, bedroom, and kitchen.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The tasks center on electrical panels, meter banks, service cable, and conduit, with some digging and material handling support.",
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The montage shows real people working in actual indoor and outdoor job locations.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "Work is shown both outside near a utility pole and inside rooms with electrical panels and household fixtures.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "One outdoor scene shows several workers present at the same time around the utility work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

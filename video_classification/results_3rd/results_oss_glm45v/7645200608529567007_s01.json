@@ -1,0 +1,108 @@
+{
+  "video_id": "7645200608529567007_s01",
+  "folder": "040_7645200608529567007_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 2540,
+    "total_tokens": 9844
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a construction site with wooden framing and a worker, suggesting real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is held close to the worker, indicating a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows sky, trees, and open space, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site has wooden framing, which is common in residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site has concrete blocks and wooden framing, indicating foundation work."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The wooden framing suggests carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools are visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No obvious hazards like falls, machinery, or electrical exposure are present."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazard sources are present."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard sources are present."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like signage or guardrails are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is clearly wearing safety glasses and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat and is wearing sneakers (inappropriate footwear)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is missing required PPE (hard hat, appropriate footwear).",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat and sneakers (inappropriate footwear) | Missing required PPE for construction site"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a residential construction site (foundation phase) wearing safety glasses and gloves but missing a hard hat and appropriate footwear, standing near wooden framing structures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

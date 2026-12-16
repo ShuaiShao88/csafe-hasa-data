@@ -1,0 +1,112 @@
+{
+  "video_id": "7525665499229768991",
+  "folder": "190_7525665499229768991.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 17220,
+    "completion_tokens": 825,
+    "thoughts_tokens": null,
+    "total_tokens": 18045
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual demolition work on a multi-story concrete building structure using cranes and heavy machinery."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are more than ten workers visible across different floors of the structure and on the ground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing a wide third-person view of the entire building structure."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition activity takes place entirely outdoors on an open construction site."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The multi-story concrete frame structure resembles a commercial office or multi-family residential development."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "A large section of the concrete floor slab is being pulled down and demolished."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are executing structural demolition tasks assisted by crane and excavator operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large crawler crane and an excavator on the ground are actively involved in the demolition process."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to falling concrete debris, open unprotected floor edges, and active heavy lifting machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsing multi-ton concrete slab and the heavy crane operations represent high-energy hazards capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing on the floors directly adjacent to and below the collapsing concrete slab."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Temporary guardrails are installed along the perimeter edges of the concrete floors."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The visible workers are wearing hard hats, high-visibility safety vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers in active zones are wearing standard required PPE including hard hats and high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly underneath and adjacent to a heavy concrete slab as it is being pulled down and demolished.",
+      "behavior_acts": [
+        "CREW | Standing directly below collapsing concrete slab | Extreme risk of being crushed by falling structural debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video captures a major structural failure or uncontrolled collapse during a demolition operation, where a large concrete floor slab breaks away and crashes down through lower levels while multiple workers watch from dangerously close proximity on the structure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

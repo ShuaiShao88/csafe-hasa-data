@@ -1,0 +1,107 @@
+{
+  "video_id": "7015752973200510213",
+  "folder": "084_7015752973200510213.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 11928,
+    "completion_tokens": 1285,
+    "total_tokens": 13213
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with heavy machinery and workers visible."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "At least one worker visible in multiple frames (e.g., frame 8)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open area with trees, sky, and no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Construction of infrastructure (e.g., roads/utilities) with heavy equipment."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Handling foundation materials (concrete rings) on a muddy site."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers assisting with moving heavy concrete components."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large excavator arm visible in all frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near the excavator arm, creating exposure to machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (excavator) capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker walking near the excavator arm, inside the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering controls (e.g., guardrails, barriers) visible near the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker in frame 8 wears a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker has required PPE (hard hat, vest); no rules for missing PPE apply."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker walking near the excavator arm, exposing themselves to machinery hazards.",
+      "behavior_acts": [
+        "Worker | walking near excavator arm | proximity to heavy machinery hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with an excavator lifting concrete rings, workers nearby, muddy ground, and outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

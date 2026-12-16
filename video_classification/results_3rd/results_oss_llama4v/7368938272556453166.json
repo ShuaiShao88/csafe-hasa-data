@@ -1,0 +1,114 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 63692,
+    "completion_tokens": 682,
+    "total_tokens": 64374
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation of workers on a scaffolding platform."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible on the scaffolding platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the platform, showing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are on a scaffolding platform outside a building with large windows."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a commercial or industrial structure with large windows."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The workers are cleaning windows on a building that appears to be under construction or renovation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing a task that involves cleaning windows."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using a scaffolding platform and long-handled cleaning tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are on a scaffolding platform at a height, and there is a risk of falling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are at risk of falling from a height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are on the scaffolding platform close to the building."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The scaffolding platform has guardrails and barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The workers are not wearing vests, safety glasses, or gloves."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety procedures.",
+      "behavior_acts": [
+        "Worker 1 | cleaning window | safe",
+        "Worker 2 | cleaning window | safe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows two workers on a scaffolding platform cleaning windows on a commercial building.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

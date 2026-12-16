@@ -1,0 +1,110 @@
+{
+  "video_id": "7602543384577838357",
+  "folder": "103_7602543384577838357.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 55,
+  "usage": {
+    "prompt_tokens": 63420,
+    "completion_tokens": 836,
+    "thoughts_tokens": null,
+    "total_tokens": 64256
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real news broadcast reporting on an actual construction site incident where a load fell from a crane."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers and pedestrians are visible on the sidewalk near the building entrance and scaffolding."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The footage is captured from a third-person perspective, including dashcam footage and a news reporter standing on the street."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on a public street next to a high-rise building construction site."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction site is a multi-story commercial or high-rise residential apartment building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building structure is mostly complete with active exterior scaffolding and crane operations."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A tower crane is operating overhead, and ground laborers are visible managing the site perimeter."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A tower crane is lifting a load overhead, and scaffolding is erected along the building facade."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A load suspended by a crane falls directly down onto the street/sidewalk area below, creating a severe struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A heavy load falling from a high altitude under gravity represents a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers and vehicles are on the street directly underneath the path of the falling load."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Temporary construction fencing is visible separating the sidewalk from the active work zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers on the street are wearing high-visibility vests and hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific PPE missing rules are triggered for the workers visible on the ground relative to the overhead crane hazard."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A load was unsafely rigged or transported over an active public roadway, leading to it falling.",
+      "behavior_acts": [
+        "EQUIPMENT OPERATOR | Rigging or lifting a load over an active public street | The load detached and fell directly onto the roadway below"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video captures a dramatic construction incident where a load suspended by a tower crane detaches and falls multiple stories onto a public street next to a high-rise building, followed by news coverage of the incident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

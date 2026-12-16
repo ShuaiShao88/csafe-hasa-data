@@ -1,0 +1,110 @@
+{
+  "video_id": "7617535246719896852",
+  "folder": "079_7617535246719896852.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 754,
+    "total_tokens": 7039
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a real demolition operation with heavy machinery, dust, and a worker on-site, consistent with actual construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the background throughout the clip, standing at a distance."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint, capturing the entire operation from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The operation takes place in an open field with sky, mountains, and vegetation visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The structure being demolished is a tall brick chimney, typical of industrial facilities."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The clip shows active demolition of a structure using heavy equipment."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The work involves dismantling a large structure, which is the core task of demolition workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A crane and excavator (heavy machinery) are used, and the excavator’s arm is actively breaking the chimney (power tool function)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is near heavy machinery, and falling debris from the chimney poses a struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended excavator and falling debris from a tall structure represent high-energy hazards capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is within the potential fall zone of debris from the chimney and near the operating machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, barriers, guardrails, or supervision is present to mitigate the hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker is not wearing any identifiable PPE such as a hard hat, vest, or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is near heavy machinery and falling debris but lacks a hard hat, high-visibility vest, and eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing too close to active demolition without PPE or protective barriers.",
+      "behavior_acts": [
+        "Worker | standing near falling debris and heavy machinery | no PPE or safe distance"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker stands dangerously close to a demolition site where a crane-suspended excavator is dismantling a tall brick chimney, with no visible PPE or safety controls, creating high-risk exposure to struck-by and machinery hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

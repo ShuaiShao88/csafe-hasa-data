@@ -1,0 +1,106 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 1793,
+    "total_tokens": 5629
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker handling a metal part, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from the worker's perspective, indicating a first-person (egocentric) camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The ground appears to be asphalt, and the setting suggests an outdoor work environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The work involves handling a metal part, typical of industrial construction or repair tasks."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase (e.g., site preparation, demolition) is not clearly identifiable from the frames."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The task (handling a metal part) does not clearly match any specific trade in the controlled vocabulary (e.g., carpenter, welder)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A power tool (likely a grinder or similar) is visible in the second frame."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No obvious hazards (e.g., falls, machinery proximity) are visible in the frames."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazard is coded, so hazard energy is not applicable."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard is coded, so proximity to source is not applicable."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., guardrails, signage) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is clearly wearing black gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active work area and not wearing a hard hat, triggering the hard_hat rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is handling a metal part without a hard hat, an unsafe act.",
+      "behavior_acts": [
+        "Worker | Handling metal part | No hard hat worn"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker handling a metal part outdoors, wearing gloves but missing a hard hat, with no obvious hazards or safety controls visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

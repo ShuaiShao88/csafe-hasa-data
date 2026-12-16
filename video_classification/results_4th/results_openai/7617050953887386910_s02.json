@@ -1,0 +1,106 @@
+{
+  "video_id": "7617050953887386910_s02",
+  "folder": "110_7617050953887386910_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 1073,
+    "total_tokens": 5726
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Operator | Operates excavator against a building wall/window | Working in an active demolition area without visible hard hat or hi-vis vest"
+      ],
+      "evidence": "The visible operator is using an excavator to break into the structure and no hard hat or hi-vis vest is visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint facing the excavator and building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, signage, guardrails, or other site controls are visible around the demolition area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A mini excavator is being used to strike or tear into the building wall.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The excavator is actively contacting the structure, creating machinery and falling debris exposure near the operator.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile excavator and demolition debris are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An operator in a mini excavator is working outdoors beside a small residential-looking structure. The excavator arm is being used to break into or demolish part of the wall/window area, with soil and debris in the foreground.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work shown is removal or breaking of an existing structure section.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker is in an active work area near heavy machinery without a visible hard hat or hi-vis vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, vest, gloves, safety glasses, boots, or harness are clearly visible on the worker.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operator is inside the excavator while its boom contacts the structure immediately beside him.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The small sided building and yard setting appear residential.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task is operating an excavator for demolition of a structure.",
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent real outdoor equipment work rather than animation or a staged training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place outside among trees and exposed soil.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker, the excavator operator, is visible at the same time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

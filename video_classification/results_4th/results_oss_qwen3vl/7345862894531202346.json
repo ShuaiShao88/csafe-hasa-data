@@ -1,0 +1,109 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 10336,
+    "completion_tokens": 713,
+    "total_tokens": 11049
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment are rendered in a cartoonish 3D animation style, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view of the action."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set inside a building with walls, windows, and a concrete floor."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting resembles a warehouse or fabrication shop with metal stock and industrial equipment."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is cutting metal pipe, which is typical of structural or MEP core and shell work."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "The worker is cutting metal pipe with a chop saw, a task commonly performed by ironworkers or welders."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a powered chop saw to cut metal pipe."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Sparks fly during cutting (harmful environment), and the spinning blade poses a struck-by hazard if contacted."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The spinning metal-cutting blade can cause severe injury or death if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is kneeling directly beside the operating chop saw, within reach of the blade."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guards, barriers, signage, or supervision are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a yellow hard hat and green work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is cutting metal without eye protection or gloves, which is required for this task."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a high-energy tool without required PPE and in close proximity to the hazard.",
+      "behavior_acts": [
+        "Worker | cutting metal pipe with chop saw | no eye protection or gloves, close to spinning blade"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated worker in an industrial indoor setting cuts metal pipe with a chop saw, wearing a hard hat and boots but no eye protection or gloves, demonstrating unsafe behavior with high-energy hazard in close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

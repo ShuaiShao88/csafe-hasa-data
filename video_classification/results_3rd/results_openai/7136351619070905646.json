@@ -1,0 +1,108 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 11054,
+    "completion_tokens": 3162,
+    "total_tokens": 14216
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on tanker | works on top of elevated tank near hatch | fall and possible vapor exposure are present despite visible PPE/guardrails"
+      ],
+      "evidence": "A worker is shown kneeling and standing on top of a tanker while handling a hatch near an elevated edge.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from fixed third-person angles around the tanker and yard.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible around the elevated tanker-top walkway.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A tanker truck, elevated access/ladder structure, and a small hand tool or hatch handle are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is on top of an elevated tanker and vapor or smoke is shown venting from the tank area.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the tanker height or exposure to tank vapor could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip appears to be a 3D animated industrial tanker-truck work scenario. A worker moves onto the top of the tanker and handles a hatch while wearing visible fall protection, with vapor or smoke shown in the tank area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "No clear construction phase is shown; the activity appears to be tanker operation or maintenance.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The elevated worker appears to have a hard hat and fall harness, and the edge is guarded.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker on the tanker clearly wears a yellow hard hat, red fall-arrest harness, and work boots.",
+      "labels": [
+        "hard_hat",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated tank and adjacent to the hatch/source area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting shows an outdoor tanker-truck and tank/plant-style industrial yard rather than a building project.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The task is operating or inspecting a tanker hatch rather than a specific construction trade task.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The visuals are computer-rendered with animated people, equipment, and effects.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The tanker and worker are outdoors under an open sky in a paved yard.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one worker is clearly visible at a time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

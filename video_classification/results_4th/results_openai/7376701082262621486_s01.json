@@ -1,0 +1,103 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 2291,
+    "total_tokens": 6771
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Person on scooter | rides a motorized scooter down narrow loading ramps from a pickup bed | elevated ramp and tipping/fall risk"
+      ],
+      "evidence": "A person is on a powered scooter positioned on two narrow ramps between a pickup truck bed and the driveway.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint across the driveway.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, spotter controls, or other visible safety controls are protecting the ramp unloading area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Two loading ramps are visible from the pickup bed to the driveway.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The person is elevated on narrow ramps while unloading from the truck, creating a fall or tip-over exposure.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated source appears to be a pickup-bed-height unloading ramp with a small powered scooter rather than heavy construction machinery.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor residential driveway scene shows a person on a motorized scooter being unloaded from the bed of a pickup truck using two narrow ramps. Another person stands nearby beside an open garage.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "No clear construction phase or construction task is visible.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The fall exposure is not protected by a guardrail and the exposed person is not wearing a fall-arrest harness.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, eye protection, gloves, boots, or harness are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The person is directly on the ramp and scooter, inside the fall/tip-over zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The activity is taking place in the driveway of a house with an attached garage.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is unloading a scooter and does not match a specific construction trade.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live-action people and vehicles in a real driveway setting.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The activity occurs outside on a driveway.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two people are visible at the same time near the pickup and garage.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

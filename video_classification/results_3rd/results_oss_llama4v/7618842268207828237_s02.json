@@ -1,0 +1,112 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 660,
+    "total_tokens": 7400
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration or simulation of a construction scenario."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, capturing the scene from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene appears to be set outdoors, with a concrete floor and a vehicle visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scene appears to be a residential construction site, with a ladder and tools visible."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is using a ladder and tools, suggesting a finishing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker's task appears to involve manual labor, consistent with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A ladder is visible, and the worker appears to be using hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is on a ladder, which poses a risk of falls from height, and there is a vehicle nearby."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard posed by the ladder and vehicle is relatively low-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the ladder and potential hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls or barriers are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker does not appear to be wearing any personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, vest, safety glasses, gloves, or appropriate boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker's behavior appears to be unsafe, as they are not wearing proper PPE and are working at height.",
+      "behavior_acts": [
+        "Worker | Climbing ladder without proper PPE | Unsafe behavior"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker is shown climbing a ladder without proper PPE in a residential construction setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

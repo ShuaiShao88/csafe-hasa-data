@@ -1,0 +1,108 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 16120,
+    "completion_tokens": 787,
+    "thoughts_tokens": null,
+    "total_tokens": 16907
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "A worker is demonstrating or performing wood cutting on a table saw in a home garage setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one adult male worker is visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a fixed third-person view facing the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a residential garage or workshop with storage shelves visible behind."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a typical residential garage or home workshop."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is cutting a small piece of dimensional lumber, typical of woodworking or finishing tasks."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is operating a table saw to cut wood, which is a carpentry task."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "An electric table saw is being used to cut the wood."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is operating a table saw without a blade guard, exposing him to kickback (struck-by) and direct blade contact."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The spinning blade of a table saw is a high-energy hazard capable of causing severe laceration or amputation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands are directly adjacent to the exposed spinning table saw blade."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no engineering controls like a blade guard or riving knife visible, nor any administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is cutting wood with a power saw but is not wearing eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates a table saw without a blade guard and places his bare hands close to the blade path without a push stick.",
+      "behavior_acts": [
+        "WORKER | Operating a table saw without a blade guard or push stick | High risk of hand contact with the spinning blade and kickback"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker in a residential garage workshop demonstrates cutting a piece of wood on an open table saw without a blade guard, safety glasses, or a push stick, presenting a severe laceration and kickback hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7329326998512471342",
+  "folder": "141_7329326998512471342.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 6383,
+    "completion_tokens": 2079,
+    "total_tokens": 8462
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "visible person | stands and moves within an unfinished framed area without a hard hat or fall protection | exposed to overhead framing and an apparent unprotected elevated edge"
+      ],
+      "evidence": "The person walks and bends inside an unfinished framed structure without visible construction PPE.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a fixed third-person viewpoint facing the framed structure.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No dedicated guardrails, barriers, warning signs, or other safety controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A green A-frame ladder is visible inside the framed structure.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The person is on an unfinished elevated framed floor near open edges and overhead framing.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the unfinished elevated structure could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A person appears to be presenting or speaking inside a partially framed wood residential structure. An A-frame ladder is set up nearby, and the building shell is unfinished with exposed framing and openings.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure consists of exposed wood studs, joists, and roof framing.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible person is in an active unfinished construction area without a hard hat or fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, vest, eye protection, gloves, safety boots, or harness are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The person is within the unfinished framed area and near apparent open edges.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The wood framing and house-like layout indicate a residential building under construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The person is speaking or presenting rather than performing a specific construction trade task.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The person holds a microphone and appears to be presenting in a real unfinished construction setting.",
+      "label": "promotional_ad"
+    },
+    "workenv": {
+      "evidence": "The person is inside an open, partially enclosed framed structure exposed to the outdoors.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one person is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

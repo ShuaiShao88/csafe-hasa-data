@@ -1,0 +1,120 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 72845,
+    "completion_tokens": 727,
+    "total_tokens": 73572
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 3 workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "confined"
+      ],
+      "evidence": "The workers are in a large industrial space with confined areas."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of large machinery and industrial equipment suggests an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The scene shows workers preparing a site and renovating an area."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are operating equipment and assisting each other."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The scene features large machinery, access equipment, and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The workers are near machinery, at risk of being struck by objects, and in a harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The explosion and fire suggest a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are close to the source of the hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are signs, supervision, guardrails, and barriers present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers have all necessary PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are performing unsafe acts, such as not following safety procedures.",
+      "behavior_acts": [
+        "Worker 1 | climbing on equipment | unsafe behavior",
+        "Worker 2 | not wearing proper PPE | unsafe behavior"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The animation shows workers in an industrial setting, operating equipment and performing tasks, with a focus on safety hazards and procedures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

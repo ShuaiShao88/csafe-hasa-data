@@ -1,0 +1,117 @@
+{
+  "video_id": "7522148508015627534",
+  "folder": "101_7522148508015627534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 171,
+  "usage": {
+    "prompt_tokens": 42002,
+    "completion_tokens": 707,
+    "total_tokens": 42709
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real surveillance footage of an industrial setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above the scene, providing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "confined"
+      ],
+      "evidence": "The workers are in a large industrial facility with machinery and equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The facility appears to be involved in heavy industry, possibly manufacturing or construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows workers interacting with large machinery and equipment, suggesting a site preparation or demolition phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are operating or interacting with heavy machinery and equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The video shows large machinery and equipment, as well as workers using power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The workers are in close proximity to heavy machinery and equipment, and are exposed to a potentially harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery and equipment in the video appear to be high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the machinery and equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The video shows workers following safety protocols, such as wearing PPE and working in a well-organized environment."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing PPE, including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers appear to be wearing all necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols and behaving safely.",
+      "behavior_acts": [
+        "Worker 1 | operating machinery | safely",
+        "Worker 2 | interacting with equipment | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows workers in an industrial setting, operating and interacting with heavy machinery and equipment while following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

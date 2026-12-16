@@ -1,0 +1,114 @@
+{
+  "video_id": "7639866510705462536",
+  "folder": "183_7639866510705462536.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 9784,
+    "completion_tokens": 823,
+    "total_tokens": 10607
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker handling equipment on a residential street with utility markings and a work truck, consistent with actual field work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: the camera wearer and another person’s legs/boots near the pipe in multiple frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker’s hands, arms, and feet throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on a paved residential street with grass, trees, and open sky visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The background shows single-family homes, a quiet street, and a utility truck, indicating residential infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The work involves underground utility pipes and markings, suggesting site prep or MEP installation phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker is handling a pipe and debris, consistent with laborer tasks; the specific trade is not clearly identifiable beyond that."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A yellow excavator or drilling rig is visible; the worker uses hands to clear debris, indicating hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is standing close to heavy machinery and manually clearing debris from a pipe, creating exposure to both hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery (excavator/drill) is capable of causing serious injury or death if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly next to the machinery’s arm and pipe, well within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Orange traffic cones and spray-painted utility markings are visible, serving as warnings and barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest and sturdy work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "The worker has no hard hat visible in an active work zone with heavy machinery; they are handling debris bare-handed, triggering the gloves rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is exposed to machinery without a hard hat and handling debris without gloves.",
+      "behavior_acts": [
+        "Worker | no hard hat near heavy machinery | exposes head to potential impact",
+        "Worker | handling debris bare-handed | risk of cuts or punctures from sharp materials"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Egocentric view of a worker in a residential street performing manual labor near heavy machinery, wearing a vest and boots but missing a hard hat and gloves, with visible utility markings and traffic cones.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

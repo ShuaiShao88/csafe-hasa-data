@@ -1,0 +1,114 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 14132,
+    "completion_tokens": 844,
+    "total_tokens": 14976
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual conduit bending and installation tasks on a commercial building site with real tools and equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are consistently visible working together on the conduit installation."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the camera wearer’s hands and tools throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed in an open-air outdoor area next to a brick building with visible sky and ground."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting is a commercial building with large HVAC units, electrical panels, and brick exterior walls typical of institutional or retail structures."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing electrical conduit, which is part of mechanical, electrical, and plumbing (MEP) fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are bending and mounting metal conduit, a core task of electricians during electrical system installation."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A cordless conduit bender (power tool) and tape measure/level (hand tools) are used throughout the clip."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "One worker is on a ladder working at height; large HVAC units (machinery) are nearby, creating proximity exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker on the ladder is exposed to fall risk from height, and large machinery is present, both representing high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker on the ladder is within the fall zone, and workers are near large HVAC units, placing them in close proximity to energy sources."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The wall top acts as a partial guardrail; HVAC units have protective grilles, indicating machine guarding is present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed tasks and exposures (hard hat, vest, gloves, boots) are worn; no rule for missing PPE is triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using proper tools, wearing PPE, and working cooperatively without unsafe acts.",
+      "behavior_acts": [
+        "Worker | Bending conduit with power tool | Safe, controlled use of equipment",
+        "Worker | Measuring and leveling conduit | Safe, precise task execution",
+        "Worker | Standing on ladder to install conduit | Safe, stable positioning"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two electricians in full PPE work cooperatively outdoors on a commercial building, bending and installing metal conduit at height using power and hand tools, with visible engineering controls and no unsafe acts observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

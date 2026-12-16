@@ -1,0 +1,111 @@
+{
+  "video_id": "7617535246719896852",
+  "folder": "079_7617535246719896852.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 840,
+    "thoughts_tokens": null,
+    "total_tokens": 12560
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual demolition work being performed on a brick chimney structure."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An operator is inside the suspended excavator cab, and ground personnel are visible near the crane base."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, third-person perspective on the ground."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition is taking place in an open outdoor field."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The tall brick chimney structure being demolished is typical of an old industrial site."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator suspended from a crane is actively breaking down a brick chimney."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "Workers are operating a crane and a suspended excavator to demolish a structure."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A mobile crane and a crawler excavator equipped with a hydraulic breaker are being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The excavator is suspended high in the air, creating extreme fall and suspended load hazards, while falling bricks pose a struck-by hazard to ground workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A multi-ton excavator is suspended high in the air by a crane, representing massive potential gravitational energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the suspended excavator, directly exposed to the high-energy fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, exclusion zones, or engineering controls are visible to protect the workers or public from the falling debris or suspended load."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is clearly visible on the distant ground workers or the operator inside the cab."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The operator is exposed to extreme fall hazards without a fall arrest system, and ground workers are exposed to falling debris without hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "An excavator is being hoisted into the air by a crane to perform demolition while an operator is inside the cab.",
+      "behavior_acts": [
+        "OPERATOR | Operating an excavator suspended in mid-air by a crane | Extreme risk of fatal fall if rigging fails, and highly unstable work platform"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An extremely hazardous demolition operation where a crawler excavator is suspended in mid-air by a mobile crane to chip away at the top of a tall brick chimney, with an operator inside the suspended cab.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

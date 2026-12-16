@@ -1,0 +1,111 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 799,
+    "total_tokens": 6184
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The clip shows a machine being deliberately tipped over in a controlled manner with observers present, suggesting a demonstration rather than real work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three distinct individuals are visible across frames: one in the machine, one standing nearby, and one in the foreground wearing a hard hat and vest."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person angle, capturing the entire scene including the machine and workers from a fixed external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with visible sky, trees, and open ground; no indoor structures are shown."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes industrial buildings, a large van, and heavy equipment, consistent with an industrial site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of heavy machinery on wooden beams and open ground suggests early site work or equipment setup."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is operating the tracked machine; others are observing or assisting, consistent with equipment operation and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A tracked skid-steer loader is the primary equipment; wooden beams used as supports are hand-placed tools/materials."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near a large machine that tips over, creating exposure to proximity and potential impact from the falling machine."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machine is large and heavy; its tipping creates kinetic energy capable of serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the potential fall zone of the tipping machine, within arm’s reach or less."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision are present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The foreground worker wears a hard hat and vest; boots are visible on multiple workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers near machinery wear hard hats and vests; no rule triggers for missing PPE (e.g., no grinding, no fall from height without harness)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing too close to a machine being tipped over, creating unnecessary risk.",
+      "behavior_acts": [
+        "Worker standing near tipping machine | Proximity to falling heavy equipment | Risk of being struck or crushed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A staged demonstration shows a tracked skid-steer loader being tipped over outdoors with multiple workers in close proximity, wearing basic PPE but no engineering controls, creating a high-energy hazard with unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

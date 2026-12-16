@@ -1,0 +1,110 @@
+{
+  "video_id": "7637210210368605453_s01",
+  "folder": "111_7637210210368605453_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 765,
+    "total_tokens": 5700
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a real-world outdoor scene with a crane lifting a large statue, workers and bystanders present, and no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers and bystanders are visible in the background throughout the clip, easily exceeding six individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective, capturing the entire scene including the crane, statue, and crowd."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, with trees, sky, and open ground visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves moving a large public monument, which falls under heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The statue is being removed from its pedestal, indicating demolition or renovation activity."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An equipment operator is running the crane, and laborers/helpers are present near the statue and base."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A crane (heavy machinery) is used to lift the statue; a ladder (hand tool) is leaning against the pedestal."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The falling statue poses a struck-by-object hazard; workers are near the crane and suspended load, indicating proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling statue and crane operation involve high energy capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers and bystanders are within the potential fall zone of the suspended statue and crane operations."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present to control the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visibly wearing hard hats, vests, gloves, or other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are near heavy machinery without hard hats or high-visibility vests, triggering the PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers and bystanders are standing too close to the falling statue and crane operation without PPE or controls.",
+      "behavior_acts": [
+        "Workers | Standing in fall zone of suspended load | No PPE or barriers"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A large statue is being removed by crane in an outdoor public space with multiple workers and bystanders nearby; no safety controls or PPE are visible, creating high-risk exposure to struck-by-object and proximity-to-machinery hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

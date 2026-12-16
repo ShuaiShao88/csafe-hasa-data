@@ -1,0 +1,111 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 68920,
+    "completion_tokens": 812,
+    "thoughts_tokens": null,
+    "total_tokens": 69732
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual electrical installation work being performed inside an electrical room."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one female worker is visible performing the tasks in the electrical room."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective observing the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being conducted inside an electrical utility room with concrete block walls."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The large scale of the electrical panels and conduit runs indicates a commercial or institutional building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing and connecting heavy electrical cables inside a distribution panel."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is pulling and connecting electrical power cables to a distribution board."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses an A-frame ladder to reach high conduit runs and uses hand tools to work on the cables."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "The worker is working on electrical panels with exposed wiring and climbs an A-frame ladder."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical panel contains high-voltage distribution cables, and climbing the ladder presents a fall hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the electrical cables and standing on the ladder."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering safety controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a hard hat, a high-visibility safety vest, and protective work gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is working on electrical cables and panels without wearing safety glasses or eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker performs electrical work without wearing safety glasses and climbs the ladder with unstable footing.",
+      "behavior_acts": [
+        "Worker | Working on electrical panels without eye protection | Risk of debris or electrical arc flash injury to the eyes",
+        "Worker | Climbing ladder with one hand while carrying a cable | Risk of losing balance and falling"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician works on high-voltage distribution cables inside a commercial electrical room, utilizing an A-frame ladder and hand tools while wearing a hard hat, vest, and gloves, but missing safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

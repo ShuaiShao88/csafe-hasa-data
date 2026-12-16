@@ -1,0 +1,110 @@
+{
+  "video_id": "7015752973200510213",
+  "folder": "084_7015752973200510213.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 40320,
+    "completion_tokens": 779,
+    "thoughts_tokens": null,
+    "total_tokens": 41099
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction site operations involving heavy machinery and workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible on site during the rigging and lifting operation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by an observer on the ground, capturing the workers and machinery from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is performed entirely outdoors on a muddy ground surface."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood-framed residential townhomes or multi-family housing structures are visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is undergoing utility installation and ground grading work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are seen rigging concrete structures and operating excavators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is used to lift a pallet of concrete rings and interact with a wheelbarrow."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers stand directly under and next to a suspended load lifted by an excavator bucket."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended concrete load and heavy excavator boom represent high gravitational and mechanical energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker walks directly underneath the suspended load and stands within the immediate fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, warning signs, or administrative controls are present to prevent workers from entering the danger zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing the standard required PPE for their proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker walks directly under a suspended load lifted by an excavator.",
+      "behavior_acts": [
+        "Worker | Walks directly under a suspended load | Risk of being crushed if the rigging or hydraulic system fails"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An excavator lifts a pallet of concrete rings using straps attached to its bucket. A ground worker walks directly underneath the suspended load to guide it, exposing themselves to a severe struck-by and crushing hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

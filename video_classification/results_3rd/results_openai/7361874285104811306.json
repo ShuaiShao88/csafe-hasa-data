@@ -1,0 +1,113 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 15725,
+    "completion_tokens": 2207,
+    "total_tokens": 17932
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker in pink | climbs over guardrail/onto elevated equipment | fall exposure and entry into a hazardous process area",
+        "workers in blue | enter and work in a smoky confined tunnel after an incident | exposure to harmful atmosphere and possible collapse/struck-by hazards"
+      ],
+      "evidence": "Workers are shown climbing elevated industrial equipment before an explosion and later entering a smoky tunnel area where a worker is down.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person perspective throughout the animated sequence.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails, chain-link barriers/mesh, tunnel support posts, and a warning sign are visible in the work areas.",
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "shoring_trench_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Elevated platforms and ladders are used around the industrial vessel and tunnel area.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The clip shows elevated climbing, an explosion/fireball with smoke, and a later tunnel incident with an injured worker on the ground.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The explosion, smoke-filled confined area, and elevated fall exposure are potentially fatal high-energy hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A 3D animated industrial safety scenario shows workers around elevated process equipment, followed by a large explosion and smoke. The clip then shifts to an underground or confined tunnel-like work area where workers inspect conditions and respond to an injured worker.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The exact construction phase is not clear from the animated industrial and tunnel scenes.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker is exposed to a fall from height on elevated equipment without a visible fall-arrest harness at an unprotected top area.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers wear hard hats, gloves, and work boots in the animated scenes.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly beside the elevated equipment, explosion/smoke area, and the confined tunnel hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting contains industrial process equipment and an underground industrial tunnel-like work area.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "Workers appear to be performing general inspection, carrying material, and emergency response rather than a clearly specialized trade task.",
+      "labels": [
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The people, equipment, explosion, and environment are rendered as computer animation rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The scenes occur inside an industrial facility and in a narrow tunnel-like enclosed area.",
+      "labels": [
+        "indoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible at the same time in the opening industrial scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

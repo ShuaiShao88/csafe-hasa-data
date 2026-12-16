@@ -1,0 +1,111 @@
+{
+  "video_id": "7624934957844024579",
+  "folder": "018_7624934957844024579.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 47,
+  "caption": null,
+  "duration": 47,
+  "usage": {
+    "prompt_tokens": 23836,
+    "completion_tokens": 774,
+    "total_tokens": 24610
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated characters and machinery with uniform textures and motion, lacking real-world imperfections or camera artifacts."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three workers are visible simultaneously in multiple frames, wearing identical red uniforms and hard hats."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and equipment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open field under a blue sky with clouds, with no indoor structures visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of an oil pumpjack and associated industrial piping indicates an industrial oil/gas extraction site."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Workers are shown inspecting and operating machinery, suggesting commissioning or startup activities rather than construction or demolition."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "Workers are performing maintenance or operational tasks on oilfield equipment, which does not map cleanly to standard construction trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large oil pumpjack is central to the scene, and workers are seen using wrenches and other hand tools on valves and fittings."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are in close proximity to large moving machinery (pumpjack) and industrial piping, which may contain hazardous substances."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The pumpjack is a large, moving piece of industrial equipment capable of causing serious injury if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown standing on or directly beside the pumpjack structure while it is operating or being serviced."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Yellow warning signs and safety barriers are visible around the machinery base in multiple frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers wear red hard hats, high-visibility vests, and sturdy work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered: workers wear hard hats and vests near machinery, and no tasks require eye protection, gloves, or fall arrest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are shown following procedures, using tools correctly, and wearing appropriate PPE; no unsafe acts are visible.",
+      "behavior_acts": [
+        "Worker | Inspecting valve with wrench | Following procedure"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated simulation of three industrial workers in full PPE performing maintenance on an oil pumpjack in an outdoor setting, with visible safety controls and no unsafe behaviors observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

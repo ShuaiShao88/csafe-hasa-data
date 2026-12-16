@@ -1,0 +1,109 @@
+{
+  "video_id": "7499986214292950315",
+  "folder": "100_7499986214292950315.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 68,
+  "caption": null,
+  "duration": 68,
+  "usage": {
+    "prompt_tokens": 41984,
+    "completion_tokens": 1878,
+    "total_tokens": 43862
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing electrical conduit installation on a ladder, consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is visible on a ladder throughout most of the clip, with no other workers clearly present."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from the worker's perspective, showing their hands and the work area, indicating a first-person (worn camera) perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set inside a building with walls, ceiling, and indoor equipment, confirming an indoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The work appears to be in a commercial building, likely an office or industrial space, with electrical conduit installation."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit, which is part of the mechanical, electrical, and plumbing (MEP) fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical conduit installation, a task typical for an electrician."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The worker is using tools, including what appears to be a power tool (e.g., drill) and hand tools for conduit work."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a ladder, posing a fall hazard from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4 feet are considered high energy, as they can realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the ladder, within the fall zone, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present to mitigate the fall hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing; the worker is wearing all required items for the task (hard hat, vest, gloves)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using appropriate PPE and performing the task carefully.",
+      "behavior_acts": [
+        "WORKER | INSTALLING ELECTRICAL CONDUIT ON LADDER | USING PPE (HARD HAT, VEST, GLOVES)"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in a high-visibility shirt and hard hat installs electrical conduit on a ladder in an indoor commercial construction site, using PPE and tools while exposed to a fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

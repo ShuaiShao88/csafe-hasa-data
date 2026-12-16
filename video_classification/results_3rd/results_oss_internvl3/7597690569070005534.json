@@ -1,0 +1,106 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 8157,
+    "completion_tokens": 595,
+    "total_tokens": 8752
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing tasks with tools in a construction setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible performing tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing workers and their environment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Visible outdoor setting with natural light and vegetation."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Insufficient information to determine the specific construction sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear indication of the construction phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are using cutting tools, likely related to metalwork."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Workers are using power tools like angle grinders."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are using tools that generate sparks and debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Power tools in use, capable of causing serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling power tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers are wearing gloves while handling tools."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers using power tools without visible eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are using tools without proper eye protection.",
+      "behavior_acts": [
+        "Worker | Using power tool without eye protection | Risk of eye injury"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers using power tools in an outdoor setting with safety concerns due to lack of eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

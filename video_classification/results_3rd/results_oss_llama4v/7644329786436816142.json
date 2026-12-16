@@ -1,0 +1,124 @@
+{
+  "video_id": "7644329786436816142",
+  "folder": "067_7644329786436816142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 65726,
+    "completion_tokens": 783,
+    "total_tokens": 66509
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and heavy machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is mounted on the excavator and shows the operator's perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video shows an outdoor construction site with a confined area for excavation."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows a construction site for a large infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows site preparation and demolition/renovation activities."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The video shows an equipment operator and laborers/helpers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows heavy machinery, access equipment, and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The video shows workers near heavy machinery and in a harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows high-energy hazards from heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The video shows signage warnings, supervision, and organized storage."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are wearing PPE, including hard hats, vests, safety glasses/goggles, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Some workers are missing PPE, including hard hats, vests, safety glasses/goggles, gloves, boots, and fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are behaving safely, following proper procedures.",
+      "behavior_acts": [
+        "Operator | operating excavator | safely",
+        "Workers | walking around site | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with workers operating heavy machinery and performing excavation tasks. Some workers are wearing PPE, but others are missing it. The operator is behaving safely, and the workers are following proper procedures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

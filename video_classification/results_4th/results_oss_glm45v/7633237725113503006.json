@@ -1,0 +1,110 @@
+{
+  "video_id": "7633237725113503006",
+  "folder": "126_7633237725113503006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 144,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1468,
+    "total_tokens": 56168
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective of a worker at height on a construction site with city views"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker clearly visible throughout the video"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective from a camera mounted on the worker's helmet"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site with open sky and city views visible"
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale construction project in an urban environment with structural steel work"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Worker appears to be installing or working on structural steel framework"
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Worker performing tasks at height on structural steel elements"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery visible in background; worker appears to be using hand tools"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is elevated at height without visible fall protection systems"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from this height could result in serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly exposed to the fall hazard with no visible protection"
+    },
+    "controls": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear engineering controls like guardrails visible in the video"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing hard hat, high-visibility vest, safety glasses, and gloves"
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker exposed to falls_from_height hazard without visible fall arrest harness"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing work at height without adequate fall protection",
+      "behavior_acts": [
+        "WORKER | working at height | without visible fall protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction worker (likely ironworker) performing tasks at height on structural steel framework with some PPE but missing fall protection, creating a falls_from_height hazard",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

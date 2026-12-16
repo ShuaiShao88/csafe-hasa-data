@@ -1,0 +1,111 @@
+{
+  "video_id": "7623476573135490335",
+  "folder": "195_7623476573135490335.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 121,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1273,
+    "total_tokens": 55973
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective showing actual construction work being performed in an industrial setting"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible throughout most of the clip, with possible second worker in background in some frames"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Consistent first-person perspective showing the worker's hands and arms performing tasks"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Interior construction site with exposed ceilings, pipes, and ductwork visible"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large-scale mechanical systems and piping typical of commercial building construction"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Installation of mechanical systems including piping and ductwork"
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Worker performing pipefitting and mechanical installation tasks"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Use of power drill, pliers, and ladder visible in the footage"
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "struck_by_object"
+      ],
+      "evidence": "Worker handling metal pipes and using tools that could create struck-by hazards"
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "No high-energy sources like heavy machinery or electricity visible in the work area"
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Worker maintains appropriate distance from potential hazards while performing tasks"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in the work area"
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker wearing high-visibility shirt throughout the clip"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker not wearing hard hat, safety glasses, or gloves while handling materials and using tools"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to be following proper procedures while installing mechanical components",
+      "behavior_acts": [
+        "WORKER | Installing pipe supports | Using proper tools and techniques"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "First-person view of a plumber/HVAC worker installing mechanical piping and supports in an indoor commercial construction site",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

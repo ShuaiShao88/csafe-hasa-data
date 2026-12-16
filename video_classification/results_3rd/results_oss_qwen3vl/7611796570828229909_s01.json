@@ -1,0 +1,105 @@
+{
+  "video_id": "7611796570828229909_s01",
+  "folder": "056_7611796570828229909_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 9436,
+    "completion_tokens": 721,
+    "total_tokens": 10157
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-time, unscripted event of a crane collapse at a high-rise construction site with emergency vehicles arriving, consistent with authentic news footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No construction workers are visible in any of the frames; only emergency responders are seen on the street level at the end."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at street level, capturing a third-person view of the crane and surrounding buildings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors under a clear sky, with tall buildings and street-level activity visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The site is a high-rise building under construction in a dense urban area, typical of commercial development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building has a steel frame and red formwork visible, indicating structural core and shell construction is underway."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The presence of a large tower crane implies the involvement of equipment operators, even though none are visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tower crane is the central piece of equipment shown, which qualifies as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The crane is collapsing and debris is falling, creating a struck-by hazard; the crane itself is a source of proximity hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling crane and debris represent a high-energy hazard capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Debris is falling toward the street and buildings, indicating workers or the public could be in the impact zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, barriers, guardrails, or supervision is present to mitigate the hazard during the collapse."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be confirmed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE is deterministically missing according to the rules."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No worker behavior is visible to assess as safe or unsafe.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A tower crane collapses at a commercial high-rise construction site, sending debris falling toward the street; no workers are visible, but the event presents high-energy struck-by and proximity hazards with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

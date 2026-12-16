@@ -1,0 +1,111 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 692,
+    "total_tokens": 7432
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration or educational content, likely staged for illustrative purposes."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the bathroom."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from an external perspective, not from their point of view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a bathroom."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work environment appears to be a residential bathroom."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "The workers are renovating or updating the bathroom."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac",
+        "laborer_helper"
+      ],
+      "evidence": "The workers seem to be involved in plumbing and renovation tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The workers are using hand tools and power tools for their tasks."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are in a potentially slippery environment with tools and equipment around them."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present are relatively low-energy, such as slips and manual handling."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the hazards, such as the open floor and tools."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The workspace appears somewhat organized, but could be improved."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "At least one worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "vest"
+      ],
+      "evidence": "The workers are not wearing hard hats, safety glasses, or vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are not wearing proper PPE for their tasks.",
+      "behavior_acts": [
+        "Worker 1 | Handling tools without safety glasses | Potential eye injury",
+        "Worker 2 | Working near open floor without fall protection | Potential fall"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two workers are renovating a bathroom, showing potential safety hazards and lack of proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

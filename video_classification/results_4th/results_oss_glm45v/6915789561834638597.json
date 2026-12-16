@@ -1,0 +1,108 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7592,
+    "completion_tokens": 3037,
+    "total_tokens": 10629
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing a construction task with real tools and an outdoor work environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera view is third-person, showing the worker’s actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene features exposed soil and an open construction area."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The clip does not provide enough information to determine if the project is residential, commercial, or another sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or working on pipes, which is part of mechanical, electrical, and plumbing (MEP) fit-out."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is handling pipes, a task associated with plumbing."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a yellow reciprocating saw, a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is using a power tool, which poses an electrical hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tool is handheld and has moderate energy, not high enough to cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is holding the power tool, placing them in close proximity to the electrical hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering or administrative controls (e.g., signage, barriers) are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules fire (e.g., no confirmation of missing safety glasses, as the worker’s face is not visible)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing appropriate PPE and using the tool correctly.",
+      "behavior_acts": [
+        "WORKER | USING POWER TOOL TO CUT PIPE | NO UNSAFE ACTS OBSERVED"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker wearing PPE uses a power saw to cut pipes in an outdoor work environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

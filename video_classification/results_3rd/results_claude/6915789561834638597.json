@@ -1,0 +1,109 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "input_tokens": 6429,
+    "output_tokens": 1123,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Handheld footage of an actual worker cutting PVC pipes in a dirt trench."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's hands, torso and boots are visible throughout."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view filming the worker from the side/above."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open dirt ground, gravel and daylight indicate an outdoor site."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "PVC drainage/plumbing pipes near a small foundation suggest residential work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker cutting and fitting PVC piping is a plumbing/MEP task."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Cutting and fitting PVC drain pipes is plumbing work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A cordless reciprocating saw is used to cut the pipes."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Reciprocating saw cutting creates blade/kickback and flying debris exposure."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Handheld power tool at ground level, no fall or heavy machinery present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker's gloved hand holds and steadies the pipe right at the cutting blade."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, guarding, or barriers visible around the work."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker wears a white hard hat, hi-vis vest, work gloves and leather boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker cuts PVC with a reciprocating saw with no eye protection visible."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker holds the pipe with one hand very close to the moving saw blade."
+    },
+    "behavior_acts": [
+      "Worker | steadying pipe by hand next to reciprocating saw blade | hand exposed to blade/kickback",
+      "Worker | cutting PVC without eye protection | flying debris can injure eyes"
+    ],
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in hard hat and hi-vis vest kneels in a dirt trench cutting PVC pipes with a cordless reciprocating saw, holding pipes bare of eye protection near the blade.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

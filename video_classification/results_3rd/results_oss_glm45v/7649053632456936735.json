@@ -1,0 +1,107 @@
+{
+  "video_id": "7649053632456936735",
+  "folder": "105_7649053632456936735.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 3772,
+    "completion_tokens": 2130,
+    "total_tokens": 5902
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real highway construction site with workers, equipment, and traffic visible."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers (more than 6) visible throughout the frames directing traffic and operating equipment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Aerial third-person view of the construction site, showing the entire work zone and surrounding traffic."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on a multi-lane highway with trees and open sky visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Highway construction is a heavy civil infrastructure project, evident from the large-scale roadwork and heavy machinery."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The work zone setup (traffic cones, barriers, and equipment positioning) suggests site preparation for highway construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are directing traffic (laborer_helper) and operating heavy machinery like excavators (equipment_operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large construction vehicles (e.g., excavators, dump trucks) are prominently visible in the work zone."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in close proximity to heavy construction machinery, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery poses a high risk of serious injury or death (e.g., crushing, collision)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where machinery could reach them, increasing exposure risk."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Traffic cones, barriers, and warning signs are present to separate workers from traffic and machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and high-visibility vests, clearly visible in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers in active areas are wearing appropriate PPE (hard hats and vests), so no missing items per rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols, such as wearing PPE and staying in designated areas.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Aerial view of a highway construction work zone with multiple workers, heavy machinery, and traffic control measures in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

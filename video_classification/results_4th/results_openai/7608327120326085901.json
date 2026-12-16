@@ -1,0 +1,110 @@
+{
+  "video_id": "7608327120326085901",
+  "folder": "090_7608327120326085901.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 16417,
+    "completion_tokens": 2693,
+    "total_tokens": 19110
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | wears hard hat, safety glasses, gloves, and boots while performing electrical work",
+        "worker | uses electrical testing/hand tools at outlets and panels"
+      ],
+      "evidence": "The worker is generally shown using PPE while testing and working on outlets, panels, wiring, and conduit.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "Most shots are third-person views of the worker, tools, or interview setup rather than a worn first-person view.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, lockout-type devices, warning signs, or other listed controls are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows electrical hand tools such as a conduit bender, fish tape, testers, and a likely cordless driver near an outlet.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker handles and tests outlets, breaker panels, wiring, and conduit in close contact with electrical components.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Building electrical circuits and panels could present lethal electrical energy if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker/electrician is shown in a montage of electrical work and interview-style shots. The work includes testing outlets or panels, handling wiring, using a fish tape or conduit bender, and working in an unfinished framed interior, with brief vehicle/outdoor shots.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible tasks involve electrical installation, wiring, conduit work, and testing of outlets or panels.",
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "During the visible work tasks, the worker is shown with required PPE and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly seen wearing a hard hat, safety glasses, gloves, and work boots during multiple work-task shots.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and tools are directly at outlets, panels, and wiring.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be an unfinished or mock framed interior, but the project sector is not clearly identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The tasks shown are electrical testing, wiring, panel/outlet work, and conduit handling.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip alternates between interview-style shots and staged-looking close-up demonstrations of electrical tasks.",
+      "label": "training_educational"
+    },
+    "workenv": {
+      "evidence": "The clip shows an indoor framed work area and brief outdoor/vehicle-related shots.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

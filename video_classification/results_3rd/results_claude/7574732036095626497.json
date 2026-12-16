@@ -1,0 +1,123 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 81,
+  "caption": null,
+  "duration": 81,
+  "usage": {
+    "input_tokens": 52267,
+    "output_tokens": 1316,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple real workers cutting/drilling walls and floors with dust and slurry."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Different clips show one worker each, but a two-person pair appears in some renovation frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person filming of workers throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Interior rooms and an outdoor balcony/brick wall scene both shown."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Apartment interiors, tiled balcony, brick house under construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "Workers cutting and chasing walls/floors during renovation and masonry work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "demolition",
+        "laborer_helper"
+      ],
+      "evidence": "Concrete/tile cutting and chasing tasks with saws and hammer drills."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Large disc saws, hammer drills, and hand chisels are used."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "falls_from_height",
+        "caught_in_between"
+      ],
+      "evidence": "Spinning cutting blades, heavy silica dust, and workers near open floor edges/holes."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large high-speed saw blades and open floor drops present serious energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers operate saws directly against walls/floors with hands near blades."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guarding, guardrails, barriers, or signage visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "Some workers wear gloves, one wears hi-vis and cap, another wears a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers cut and drill without eye protection; most lack hard hats; some wear sneakers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers cut concrete without eye protection and near unguarded floor openings."
+    },
+    "behavior_acts": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple unsafe cutting acts observed.",
+      "behavior_acts": [
+        "Wall-saw operator | cutting concrete wall with only cap and no eye protection | flying debris/dust exposure",
+        "Worker | using hammer drill bare-eyed near open floor edge | fall and eye injury risk",
+        "Worker | operating floor saw in sneakers with no glasses | struck-by and dust hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Compilation of residential demolition/renovation clips showing workers wall-sawing, floor-cutting, and chasing concrete with power tools amid heavy dust, minimal PPE, and no engineering controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7643179468781112609",
+  "folder": "039_7643179468781112609.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 9038,
+    "completion_tokens": 2273,
+    "total_tokens": 11311
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction equipment (crane, excavator) operating at a dam site."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No human workers visible in any frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors near a lake and forest."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Dam construction is a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Lifting equipment is part of constructing the main structural elements of the dam."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Crane and excavator are being operated, which is the role of equipment operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large crane and excavator are visible, which are heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Excavator is suspended high above the dam (falls from height), risk of being struck by the load (struck_by_object), and proximity to the crane (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Suspended excavator could cause severe injury or death if it falls, which is high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator is close to the dam structure, within the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The dam has guardrails along the edge where the crane is operating."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible to wear PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible, so no PPE missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers visible to assess behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A crane lifting an excavator over a dam with water flowing out.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

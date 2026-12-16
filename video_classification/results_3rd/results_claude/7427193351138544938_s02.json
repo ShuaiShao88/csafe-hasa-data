@@ -1,0 +1,112 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "input_tokens": 5647,
+    "output_tokens": 1171,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Two distinct real work scenes: switchgear operation and an aerial lift task."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers at the electrical cabinet; two or more on the aerial lift."
+    },
+    "camera": {
+      "label": "unclear",
+      "evidence": "First scene is third-person; second scene appears first-person from a worker's viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Both scenes are outdoors near a fenced yard and above a wooded landscape."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Electrical switchgear cabinet and high-voltage line work suggest utility/industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "mep_fit_out"
+      ],
+      "evidence": "Operating switchgear with insulated pole and working on energized overhead lines."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers operate electrical switchgear and perform overhead power line work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Aerial lift/bucket platform and an insulated hot-stick pole are used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Switching high-voltage gear and working from an elevated lift near power lines."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "High-voltage electrical work and elevated lift work are both potentially lethal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker directly operates the energized cabinet and stands at the platform edge."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Fenced yard around the switchgear and guardrails on the aerial lift platform."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Lineman wears a red hard hat with face shield and gloves; lift workers wear harnesses and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The hooded worker operating the switchgear wears no hard hat in an active electrical work area."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker operates energized switchgear without a hard hat despite face-shielded colleague nearby.",
+      "behavior_acts": [
+        "Hooded worker | operates high-voltage switchgear with insulated pole | no hard hat near live electrical equipment",
+        "Lineman | uses insulated hot stick with face shield | mitigates arc/shock exposure (safe)"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Electrical workers switch high-voltage gear with an insulated pole, then work from an elevated aerial lift on overhead lines; high electrical and fall energy present with mixed PPE compliance.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

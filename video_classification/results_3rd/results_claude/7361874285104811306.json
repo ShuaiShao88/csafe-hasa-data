@@ -1,0 +1,116 @@
+{
+  "video_id": "7361874285104811306",
+  "folder": "107_7361874285104811306.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "input_tokens": 44707,
+    "output_tokens": 1272,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered animated characters and environments throughout, typical of a safety simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several rendered workers appear together in various scenes, up to about 4-5 at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of characters dominate the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "Scenes show an enclosed industrial/tunnel-like facility with caged, dark passages."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Tanks, pipes, machinery and underground mine-like tunnels indicate an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers operate/inspect equipment and vessels, then an explosion occurs, suggesting energization/operation."
+    },
+    "trade": {
+      "labels": [
+        "other",
+        "laborer_helper"
+      ],
+      "evidence": "Workers inspect vessels, carry timber and tend machinery; specific trade unclear."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Large tanks/machinery and a worker carrying a timber/plank are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery",
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "A fireball/explosion engulfs workers near a tank, and a worker perches on an elevated vessel."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A large explosion/fireball and mobile machinery could realistically kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly engulfed by the fireball and next to the tank."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "A 'DO NOT ENTER' sign and chain-link caged passages appear in several frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wear hard hats/helmets, white gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "A worker climbs and perches atop an elevated tank with no harness and no guardrail on that edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker climbs and crouches on top of a vessel near an area that then explodes."
+    },
+    "behavior_acts": [
+      "Worker | climbs on top of pressurized vessel without fall protection | risk of fall and proximity to explosion",
+      "Workers | remain near tank during ignition | exposed to fireball/blast"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated industrial safety simulation showing workers inspecting tanks and machinery in a confined facility, a worker climbing atop a vessel, an explosion/fireball engulfing workers, and later rescue/inspection scenes in dark caged tunnels.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

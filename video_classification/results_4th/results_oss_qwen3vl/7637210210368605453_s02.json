@@ -1,0 +1,105 @@
+{
+  "video_id": "7637210210368605453_s02",
+  "folder": "002_7637210210368605453_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 681,
+    "total_tokens": 6066
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Footage appears to be captured from inside a vehicle observing active demolition work with heavy machinery and structural collapse."
+    },
+    "worker_count": {
+      "label": "unclear",
+      "evidence": "No workers are clearly visible in any frame; only vehicles and machinery are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View is from inside a vehicle, looking out through the windshield, consistent with a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors, with open sky, vehicles, and a building under demolition visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure being demolished appears to be a commercial building, possibly a gas station or retail canopy."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The structure is actively being torn down by machinery, indicating demolition phase."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The work involves dismantling a structure using heavy equipment, consistent with demolition trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large crane or excavator is visible lifting and tearing down a roof structure."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Large structural pieces are being moved by machinery, posing risk of being struck; machinery is operating near vehicles and structures."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling structure and heavy machinery operation represent high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The machinery and falling debris are near vehicles and structures, indicating workers (if present) would be in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "A temporary fence is visible around the work area, suggesting some perimeter control is in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be confirmed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE missing rules can be triggered."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible to assess behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Footage from inside a vehicle shows a commercial building being demolished by heavy machinery, with structural elements falling; no workers visible, but high-energy hazards present with some perimeter controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

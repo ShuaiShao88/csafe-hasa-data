@@ -1,0 +1,109 @@
+{
+  "video_id": "7190515955745787179",
+  "folder": "097_7190515955745787179.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 13936,
+    "completion_tokens": 808,
+    "total_tokens": 14744
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of hands performing manual work on a construction floor with OSB sheathing and tools, consistent with authentic on-site activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two pairs of feet/shoes are visible in the background, indicating more than one worker present."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, looking down at the worker’s own hands and feet."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is entirely within a structure with OSB subflooring and no visible sky or outdoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The use of OSB sheathing and light wood framing is typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The work involves framing and fastening on a subfloor, consistent with core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is handling nails and pliers on a wood subfloor, typical of carpentry or general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using pliers, a hand tool, to manipulate a nail."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is manually bending a nail with pliers, creating ergonomic strain and risk of the nail or tool slipping and striking the hand."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The energy source is manual force applied with hand tools; no high-energy sources like machinery or electricity are involved."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s gloved hand is directly manipulating the nail and pliers, placing it within the zone of potential injury from the tool or nail."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; the work area appears uncontrolled."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing black gloves and black work boots, clearly visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules: no hard hat needed for this indoor task, no hi-vis required, no eye protection needed for this low-risk hand task, and no fall hazard."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is manually bending a nail with pliers, which is an unsafe act due to risk of slippage and injury.",
+      "behavior_acts": [
+        "Worker | Bending nail with pliers | Risk of tool slippage causing hand injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Egocentric view of a worker in a residential framing environment manually bending a nail with pliers, wearing gloves and boots but no other PPE, exhibiting unsafe manual handling behavior with low-energy hazard in close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

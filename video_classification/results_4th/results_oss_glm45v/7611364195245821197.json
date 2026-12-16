@@ -1,0 +1,109 @@
+{
+  "video_id": "7611364195245821197",
+  "folder": "076_7611364195245821197.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 36782,
+    "completion_tokens": 1137,
+    "total_tokens": 37919
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing electrical installation tasks in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera angle is from the side, showing the worker's actions."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Indoor construction site with exposed wooden framing and OSB."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wooden framing typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Installing electrical outlet box and wiring, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker installing electrical outlet box and wiring."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Using a power drill and hand tools like tape measure and screwdriver."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker installing electrical outlet and wiring, exposing to electricity."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Low-voltage electrical installation, not high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is close to the electrical box and wiring being installed."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker wearing gloves and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker not wearing hard hat or high-vis vest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker using safety glasses and gloves while installing electrical components.",
+      "behavior_acts": [
+        "Worker | Using safety glasses and gloves while installing electrical components | None (safe act)"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker installing an electrical outlet box and wiring in a residential construction site, using safety glasses and gloves.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

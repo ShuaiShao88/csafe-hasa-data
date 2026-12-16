@@ -1,0 +1,105 @@
+{
+  "video_id": "7499986214292950315",
+  "folder": "100_7499986214292950315.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 1570,
+    "total_tokens": 6223
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | works from an elevated ladder while leaning toward the wall | fall hazard with no visible fall arrest or guardrail protection"
+      ],
+      "evidence": "The worker is elevated on a ladder and leaning toward the wall while working without visible fall protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person overhead angle.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other listed controls are visible around the ladder work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A red ladder is being used for access, and no handheld tool is clearly visible in the sampled frames.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to a fall hazard while working from an elevated ladder.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the ladder height could realistically cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An indoor worker on a red ladder appears to be installing or adjusting wall-mounted material along a finished wall. The worker is wearing a hard hat and high-visibility upper garment while leaning toward the work surface from the ladder.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve installing wall-mounted electrical or service components after the interior wall is finished.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is exposed to a fall-from-height hazard with no visible harness and no guardrail protection.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is visibly wearing a hard hat, high-visibility upper garment, and sturdy dark footwear.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder within the fall hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The finished interior space and wall-mounted service work suggest a commercial building setting.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker appears to be installing or adjusting wall-mounted conduit or service hardware.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary jobsite activity rather than a staged, animated, or promotional scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker and ladder are inside a finished interior room or corridor.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at the same time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

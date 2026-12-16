@@ -1,0 +1,109 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 2137,
+    "total_tokens": 7129
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Actual footage of workers installing a shower enclosure in a bathroom."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible handling the shower enclosure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers and the work area."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Work taking place inside a bathroom."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Bathroom in a home setting, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Installing a shower enclosure is part of finishing work in a bathroom."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Workers installing a shower enclosure, a task associated with plumbing."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Workers using tools (e.g., for installation) and a ladder (access equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Glass shower panel breaks (struck_by_object) and workers lift heavy material (manual_handling_ergonomic)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Broken glass from the shower panel could cause significant injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the glass panel, which is the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., barriers, signage) in the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are not wearing any personal protective equipment (hard hats, vests, etc.)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Workers in an active work area without hard hats; handling sharp glass bare-handed (no gloves)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Mishandling the glass panel caused it to break, creating a hazard.",
+      "behavior_acts": [
+        "Workers | Handling glass shower panel | Mishandling caused glass to break"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers installing a glass shower enclosure in a bathroom, which breaks during handling due to mishandling.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

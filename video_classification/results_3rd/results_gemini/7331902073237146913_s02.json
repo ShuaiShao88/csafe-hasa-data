@@ -1,0 +1,111 @@
+{
+  "video_id": "7331902073237146913_s02",
+  "folder": "052_7331902073237146913_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 857,
+    "thoughts_tokens": null,
+    "total_tokens": 9277
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video captures a real-time accident during a glass panel installation on a multi-story building."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible on the upper floor handling the glass panel installation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned behind the workers, capturing their actions and the subsequent fall of the glass panel."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The workers are standing inside an open-sided building structure while handling a panel exposed to the outdoors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building under construction appears to be a multi-story commercial or mixed-use development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are installing exterior glazing panels onto the building's structural frame."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The workers are glaziers installing large glass window panels."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A vacuum glass lifter attached to a crane line is used to lift the panel, and a scissor lift is visible nearby."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are operating at an unprotected edge, and the heavy glass panel detaches and falls to the street below."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy glass panel falls from a height of multiple stories, posing a fatal crushing hazard to anyone below."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly holding and guiding the heavy glass panel as it detaches and falls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, barriers, or exclusion zones visible to prevent the fall or protect the area below."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The workers are wearing hard hats, high-visibility vests, and safety harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing appropriate PPE, including harnesses, while working near the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers attempt to manually guide a heavy glass panel suspended by a vacuum lifter without proper taglines or securing mechanisms, leading to its release.",
+      "behavior_acts": [
+        "GLAZIERS | Manually pulling and tilting a heavy glass panel over an open edge | The vacuum suction cup loses grip, causing the heavy panel to fall to the street below"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Glaziers on an upper floor of a commercial building attempt to guide a large glass panel using a vacuum lifter. The suction fails, causing the heavy panel to detach and crash onto the street and sidewalk below.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

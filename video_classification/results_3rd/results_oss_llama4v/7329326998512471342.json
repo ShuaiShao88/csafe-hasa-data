@@ -1,0 +1,123 @@
+{
+  "video_id": "7329326998512471342",
+  "folder": "141_7329326998512471342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 17927,
+    "completion_tokens": 737,
+    "total_tokens": 18664
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a woman speaking into a microphone in a partially constructed building, suggesting a staged event."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the woman from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The video takes place inside a partially constructed building with exposed framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building appears to be a single-family home under construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The video shows the framing and early construction phase of the building."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The woman's actions do not clearly indicate a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "A green ladder is visible, and the woman is holding a microphone."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "The woman is standing on a raised platform, and there is a ladder nearby."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard appears to be related to the construction site, but there is no high-energy source visible."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The woman is at a safe distance from the potential hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "shoring_trench_protection",
+        "machine_guarding"
+      ],
+      "evidence": "There are no visible controls in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The woman is wearing a hard hat and vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The woman appears to be wearing appropriate PPE for her task."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The woman is speaking into a microphone and does not appear to be engaging in any unsafe behavior.",
+      "behavior_acts": [
+        "Woman | speaking into microphone | safe act"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A woman speaks into a microphone in a partially constructed building, likely for a demonstration or presentation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5826,
+    "completion_tokens": 567,
+    "total_tokens": 6393
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction scene with heavy machinery."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Visible snow and trees indicate an outdoor setting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Excavator work suggests heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation work is visible."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Excavator operation is shown."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Excavator is present."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Excavator is operating near a trench."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator operation poses high energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Excavator is close to the trench edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible to assess PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible to assess PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Excavator is dangerously close to the trench edge.",
+      "behavior_acts": [
+        "Excavator operator | operating near trench edge | risk of tipping"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Excavator operating dangerously close to a trench in a snowy outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

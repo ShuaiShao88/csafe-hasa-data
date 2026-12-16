@@ -1,0 +1,114 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 27080,
+    "completion_tokens": 662,
+    "total_tokens": 27742
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation of a construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The worker is in an open field with mountains in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The worker is shown interacting with a large pipe, suggesting a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "unclear"
+      ],
+      "evidence": "The worker is shown walking around a field with a pipe, possibly during site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "unclear"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest, but their specific trade is unclear."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "The worker is shown holding a tool, but it's unclear what type of equipment they are using."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "other_hazard",
+        "unclear"
+      ],
+      "evidence": "The worker is shown interacting with a large pipe, which could be a hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The pipe does not appear to be a high-energy source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is shown touching the pipe."
+    },
+    "controls": {
+      "labels": [
+        "none",
+        "unclear"
+      ],
+      "evidence": "There are no visible controls or safety measures shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker appears to be wearing the necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is shown walking and interacting with the pipe in a cautious manner.",
+      "behavior_acts": [
+        "Worker | walking | safe"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a 3D animation of a worker interacting with a large pipe in a field.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

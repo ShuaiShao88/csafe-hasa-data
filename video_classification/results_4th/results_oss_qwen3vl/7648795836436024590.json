@@ -1,0 +1,108 @@
+{
+  "video_id": "7648795836436024590",
+  "folder": "119_7648795836436024590.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 30586,
+    "completion_tokens": 801,
+    "total_tokens": 31387
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing concrete finishing tasks on different job sites with real tools and equipment, showing natural lighting and unscripted movements."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three workers are visible simultaneously in different segments, performing coordinated tasks on concrete slabs."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective throughout, capturing workers and their environment from a fixed or moving external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are set outdoors on dirt, gravel, or grassy areas adjacent to buildings, under open sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is performed on sidewalks and patios adjacent to single-family homes and small commercial buildings with residential-style architecture."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are finishing freshly poured concrete slabs for walkways and patios, which is part of site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are using concrete floats and brooms to finish wet concrete, which is the primary task of mason/concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "Workers use long-handled concrete brooms and hand floats; no power tools, heavy machinery, or access equipment are actively used by workers in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are bending and walking on uneven ground and freshly poured concrete, creating slip/trip risks and ergonomic strain from repetitive bending."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is from manual labor and wet concrete surfaces; no high-energy sources like electricity, heavy machinery, or fall hazards are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly in contact with or immediately adjacent to the wet concrete and uneven ground, which are the sources of the identified hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, shoring, machine guarding, or supervision is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing gloves and work boots throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in active work areas without hard hats; no high-visibility vests are worn despite proximity to vehicles and equipment in the background."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing standard concrete finishing tasks without any clearly unsafe acts observed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Multiple workers are finishing wet concrete slabs for sidewalks and patios in residential settings, using hand tools and wearing gloves and boots, but lacking hard hats and high-visibility vests; no high-energy hazards are present, but ergonomic and slip/trip risks exist.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

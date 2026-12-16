@@ -1,0 +1,111 @@
+{
+  "video_id": "7642725054664445198",
+  "folder": "008_7642725054664445198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 6735,
+    "completion_tokens": 779,
+    "total_tokens": 7514
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker in branded construction vest and hard hat entering equipment on an active site with visible buildings under construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible and in focus throughout the clip; no other workers are seen in the background."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside the equipment cab, looking out as the worker enters, consistent with a body- or cab-mounted camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors on a dirt construction lot with open sky and buildings under construction in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction with visible steel framing and concrete floors, typical of commercial development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building in the background is in structural framing and floor slab phase, consistent with core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker is entering equipment and wearing general PPE; no specialized tools or tasks indicate a specific trade beyond general site labor."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Worker is entering a large yellow piece of heavy machinery (likely a loader or excavator) and a Kubota utility vehicle is nearby."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is directly interacting with and entering heavy machinery, creating exposure to proximity-to-machinery hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery can cause severe injury or death if operated improperly or if a worker is struck or caught; qualifies as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is physically touching and entering the machinery, placing them within the zone the energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; no machine guarding is apparent in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is clearly wearing a hard hat, hi-vis vest, safety glasses, gloves, and dark work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for proximity to machinery is worn; no rule for missing PPE is triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is properly donning PPE and entering equipment in a controlled manner without rushing or unsafe acts.",
+      "behavior_acts": [
+        "Worker | Enters heavy machinery | PPE fully worn, no unsafe acts observed"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in full PPE safely enters heavy machinery on an outdoor commercial construction site during core and shell phase; no unsafe acts or missing controls observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

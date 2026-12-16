@@ -1,0 +1,119 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "input_tokens": 49117,
+    "output_tokens": 1252,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered characters and X-ray injury effect indicate a CGI safety simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers appear, including two on a ladder and a truck driver."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person animated views throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes span an outdoor cable yard, an indoor industrial ladder shaft, and a covered warehouse."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Industrial facility with cable reels, pipe racks, and material processing equipment."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "Cable handling and access work in an industrial plant setting."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Cable reel handling, ladder climbing, material stacking, and truck driving depicted."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Cable spooling machine, ladders, a truck, and conveyor equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Worker crushed by cable reel, workers fall from ladders and height, near rotating equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and being crushed by a large reel can kill."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers directly contact reels, climb ladders, and are struck/crushed in the animation."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Ladder cage/rails and fall-arrest device shown in the indoor climbing scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Ladder workers wear hard hats and red harnesses; cable worker wears gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Early cable-yard worker has no hard hat and wears sandals near machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker leans over a rotating reel in sandals and is crushed; harness not properly clipped during fall."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Cable worker | leaning over rotating cable reel in sandals | gets pulled/crushed by moving reel",
+      "Ladder worker | climbing without properly connecting fall-arrest lanyard | falls to grating",
+      "Warehouse worker | working atop stacked bags near conveyor without secured harness | falls"
+    ],
+    "overall": {
+      "scene_summary": "Animated industrial safety simulation showing multiple fatal accident scenarios: a worker crushed by a cable reel, workers falling from a caged ladder and height, and material handling near machinery, illustrating consequences of unsafe practices and missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

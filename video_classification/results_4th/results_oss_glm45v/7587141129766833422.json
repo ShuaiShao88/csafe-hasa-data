@@ -1,0 +1,109 @@
+{
+  "video_id": "7587141129766833422",
+  "folder": "046_7587141129766833422.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 1790,
+    "total_tokens": 9094
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows two workers actively assembling wooden framing in a construction setting, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the lower panel throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above and to the side of the workers, showing their actions from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a building with visible walls and a concrete floor."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wooden framing and scale of the work suggest a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are assembling wooden structural framing, which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Workers are using power tools (nail gun) and hand tools (hammer) to assemble wooden framing, typical of carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A red nail gun (power tool) and a hammer (hand tool) are visible in use by the workers."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A worker is operating a nail gun, which could cause a nail to strike the worker or others if the tool malfunctions."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The nail gun is a power tool but not high-energy like heavy machinery (e.g., excavators), so the hazard energy is low."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker using the nail gun is holding the tool and working directly on the wood, in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage, supervision) are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is wearing any personal protective equipment (hard hats, vests, safety glasses, gloves, etc.)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are in an active construction area without hard hats (required for head protection) and safety glasses (required when operating power tools like a nail gun)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing required PPE (hard hats, safety glasses) while performing construction tasks.",
+      "behavior_acts": [
+        "Worker 1 (using nail gun) | not wearing safety glasses | while operating power tool",
+        "Worker 2 | not wearing hard hat | in active work area"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two workers assemble wooden framing indoors using a nail gun and hammer, without wearing required PPE (hard hats, safety glasses).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

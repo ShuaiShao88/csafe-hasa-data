@@ -1,0 +1,107 @@
+{
+  "video_id": "7633243953080323342",
+  "folder": "034_7633243953080323342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 14818,
+    "completion_tokens": 1878,
+    "total_tokens": 16696
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The footage has a grainy, surveillance-camera quality typical of real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers (a woman in heels and a man in a hoodie) are visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary, providing a third-person view of the workers and surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set on a paved outdoor area with a street and vehicles in the background."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No specific construction sector (e.g., residential, commercial) is identifiable from the visible elements."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction phase (e.g., site preparation, demolition) is evident from the workers' actions or environment."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The workers' actions (dancing, falling) do not indicate a specific trade task (e.g., carpentry, electrical work)."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "A red ladder or scaffolding (access equipment) is visible and falls during the clip."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A worker is near a falling ladder, which poses a risk of being struck by the falling object."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A falling ladder is a high-energy source that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in the path of the falling ladder, inside the zone where it could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present to prevent the ladder from falling or protect workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are wearing any visible PPE items (e.g., hard hats, vests, safety glasses)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers are in a work area (with a ladder) without hard hats, and the woman is wearing inappropriate footwear (high heels) instead of boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The woman performs an unsafe act by dancing near a falling ladder, risking injury.",
+      "behavior_acts": [
+        "Woman | dancing near a falling ladder | risk of being struck by the ladder"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A woman in high heels dances near a falling ladder, causing it to collapse and injure a man on the ground.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7599144598417575198",
+  "folder": "022_7599144598417575198.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 1653,
+    "total_tokens": 7517
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "roofer | carries a heavy shingle bundle while transitioning at the ladder/roof edge | loss of balance and fall risk",
+        "roofers | work on a sloped roof without visible fall arrest or edge protection | unprotected fall-from-height exposure"
+      ],
+      "evidence": "A worker carrying roofing material falls from the ladder/roof edge while other workers remain on the sloped roof without visible fall protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The construction scene is filmed from a third-person ground-level viewpoint, with later reaction shots also third-person.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fall-arrest system, or other listed controls are visible around the roof edge or ladder.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "An extension ladder is set against the house for roof access.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to an unprotected sloped roof edge and one worker falls from height while handling a roofing bundle.",
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The fall is from roof/ladder height, which could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Workers are roofing a residential house using an extension ladder and stacks of roofing materials on the lawn. One worker in a high-visibility vest carries a bundle near the roof edge/ladder and falls to the ground area. The clip also includes non-work reaction shots, but the safety-relevant scene is the outdoor roofing work.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is roofing work on an existing house.",
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The roof workers lack visible hard hats and fall-arrest harnesses while working at an unprotected height.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The falling worker is clearly wearing a high-visibility vest.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly at the unprotected roof edge and ladder where a fall could occur.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on a single-family style house with siding, garage, and lawn.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The workers are handling roofing material on a sloped house roof.",
+      "labels": [
+        "roofer"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows apparent real workers at an active residential roofing job rather than an animation or formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The construction work occurs outside on a residential roof and lawn.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least three workers are visible at the same time on or near the roof area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

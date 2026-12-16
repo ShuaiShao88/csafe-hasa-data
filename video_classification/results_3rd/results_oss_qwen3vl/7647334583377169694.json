@@ -1,0 +1,111 @@
+{
+  "video_id": "7647334583377169694",
+  "folder": "121_7647334583377169694.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 11474,
+    "completion_tokens": 852,
+    "total_tokens": 12326
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker handling a nail gun on a gravel lot with construction materials and other workers visible in the background, consistent with authentic site activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible in the background at the foundation area, plus the first-person operator, totaling at least three."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The entire clip is shot from a first-person perspective, showing the operator’s hands and tool, indicating a body-worn or helmet-mounted camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is entirely outdoors on a gravel and dirt lot with trees and open sky visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The site shows a small foundation with wooden forms and materials typical of a single-family home construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of a prepared foundation with wooden forms and rebar indicates the site preparation and foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The operator is using a nail gun on wood forms, and other workers are visible at the foundation, consistent with carpentry and general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A red cordless nail gun (power tool) is prominently used; hand tools are implied by the nature of formwork and site setup."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "slips_trips_same_level"
+      ],
+      "evidence": "The worker is manually handling a heavy nail gun and walking on uneven gravel, creating ergonomic and trip hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is from manual handling and uneven ground; no high-energy sources like heavy machinery, electricity, or falls from height are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the nail gun and walking on the gravel surface, placing them in close proximity to the ergonomic and trip hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, shoring, machine guarding, or supervision is present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing orange work gloves and brown work boots, clearly visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is in an active construction area with no visible hard hat or high-visibility vest, triggering the IF-rules for both missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a power tool without required PPE (hard hat and vest) in an active work zone.",
+      "behavior_acts": [
+        "Worker | Operating nail gun without hard hat or hi-vis vest | Exposed to head strike and visibility hazards in active work area"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Egocentric view of a carpenter using a nail gun on a residential foundation site; worker is missing required PPE (hard hat, vest) and exposed to ergonomic and trip hazards; no engineering or administrative controls visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

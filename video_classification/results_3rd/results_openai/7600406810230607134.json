@@ -1,0 +1,110 @@
+{
+  "video_id": "7600406810230607134",
+  "folder": "072_7600406810230607134.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 166,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 2676,
+    "total_tokens": 22034
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "visible worker/camera operator | walks and stands close to unprotected excavation edges | potential fall into trench",
+        "visible worker | touches a rusted metal drain grate with a bare hand | hand injury risk from rough or sharp material"
+      ],
+      "evidence": "The worker films from beside open excavations and touches a metal grate without gloves.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view alternates between selfie shots and the camera operator's own point-of-view around the site.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "A blue perimeter fence and signs are visible around the site, but the excavations themselves lack guardrails or shoring visible in the frames.",
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "Earthmoving machinery is visible in the distance on the graded construction site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is near uneven dirt, open excavation edges, trenches, and exposed utility materials.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open excavations appear deep enough that a fall could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A worker wearing construction PPE films himself walking around an outdoor graded construction site. He points out open trenches, utility pipes, drain structures, soil piles, and distant earthmoving equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The site is graded with trenches, underground utility pipes, and drainage structures being installed.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker has no visible gloves while touching a rough metal grate and no visible fall-arrest harness while standing near unprotected excavation edges.",
+      "labels": [
+        "gloves",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible worker wears a hard hat, high-visibility vest, tinted safety-style glasses, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker stands immediately beside open excavation edges and exposed trench areas.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows site grading and utility work but no building or project type that clearly identifies the sector.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible activity is site inspection or pointing out conditions rather than a clearly identifiable craft trade task.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual outdoor construction site with a worker walking through it.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire clip is outdoors under an open sky on a construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the camera operator is clearly visible as a worker at one time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

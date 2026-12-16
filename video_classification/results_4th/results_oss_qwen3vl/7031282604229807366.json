@@ -1,0 +1,110 @@
+{
+  "video_id": "7031282604229807366",
+  "folder": "081_7031282604229807366.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 55,
+  "caption": null,
+  "duration": 55,
+  "usage": {
+    "prompt_tokens": 27436,
+    "completion_tokens": 748,
+    "total_tokens": 28184
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing a real installation task with specialized equipment on a playground surface."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible operating equipment simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, observing the workers and equipment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed in an open, sunlit area with playground equipment and visible sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The installation is on a public playground, which falls under commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The crew is applying a finished safety surface, which is a final phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating machinery to install a surface, consistent with laborer/helper tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A power trowel is being used (power tool), and a cart for material is pushed manually (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are operating and standing near a running power trowel, creating exposure to machinery."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power trowel is a rotating machine but poses a low-energy hazard compared to heavy machinery or falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly operating and standing within arm’s reach of the running power trowel."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing gloves and work boots, visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "No hard hats or high-visibility vests are worn despite proximity to machinery; no eye protection is visible during operation."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating machinery without required PPE (hard hat, vest, eye protection).",
+      "behavior_acts": [
+        "Worker | Operating power trowel without hard hat or eye protection | Exposed to head and eye injury risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers install a blue safety surface on a playground using a power trowel and a material cart. They are in close proximity to the running machinery but are not wearing required PPE (hard hat, vest, eye protection), indicating an unsafe behavior. The environment is outdoor, commercial, and in the finishes phase.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

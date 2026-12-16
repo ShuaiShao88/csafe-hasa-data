@@ -1,0 +1,108 @@
+{
+  "video_id": "7524724398935313694",
+  "folder": "089_7524724398935313694.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 1562,
+    "total_tokens": 10022
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, cranes, and a large concrete structure being lifted."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible on the structure, cranes, and ground throughout the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the entire construction scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction site with dirt and debris visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large-scale construction with heavy machinery and concrete structures typical of industrial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers positioning a large concrete module, a key task in core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers handling and coordinating the placement of a large concrete structure, typical of laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large cranes visible in the frames, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers standing on a structure being lifted (falls risk) and near cranes (proximity to machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (cranes) and suspended load pose a high risk of death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers on the structure are inside the zone where the lifted load could release energy."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, signage, or supervision in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers visible wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing required hard hats and vests; no missing PPE rules triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers standing on a structure being lifted, which is an unsafe act.",
+      "behavior_acts": [
+        "Workers on the structure | standing on a suspended load | risk of fall or load shift"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers coordinating the lifting of a large concrete structure with cranes at an outdoor industrial construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

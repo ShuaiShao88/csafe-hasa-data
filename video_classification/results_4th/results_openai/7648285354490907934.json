@@ -1,0 +1,105 @@
+{
+  "video_id": "7648285354490907934",
+  "folder": "023_7648285354490907934.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 10362,
+    "completion_tokens": 2500,
+    "total_tokens": 12862
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in red hi-vis vest | picks up and drinks yellow liquid from a bottle found on the ground by portable toilets | ingestion of an unknown or possibly contaminated substance"
+      ],
+      "evidence": "A worker retrieves a yellow liquid bottle from the gravel near portable toilets and later tilts it into his mouth.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint facing the workers and portable toilets.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signage, machine guarding, or other safety controls are apparent around the activity.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Only portable toilets and a small bottle are visible, with no construction tools or equipment in use.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The visible exposure is the worker ingesting an unknown liquid from a bottle picked up near the portable toilets.",
+      "labels": [
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The potential harmful-substance exposure is not a high-energy source like machinery, electricity, or a fall.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor gravel area with portable toilets on what appears to be a worksite. Two workers in hi-vis vests appear at different points; one bottle with yellow liquid is placed or found near the toilets, and another worker picks it up and drinks from it while facing the camera.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "No actual construction operation or phase-specific work is shown.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "One visible worker stands in the worksite area without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are clearly wearing hi-vis vests and work boots, and one worker is wearing a hard hat.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker directly contacts and ingests the unknown liquid source.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows site amenities but no project structure or work type that identifies the sector.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The workers are not performing an identifiable construction trade task.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers appear to act toward the camera rather than being captured during ordinary work.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The portable toilets and workers are shown outside on a gravel area under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time near the portable toilets.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

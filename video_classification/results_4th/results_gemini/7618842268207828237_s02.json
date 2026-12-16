@@ -1,0 +1,107 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 745,
+    "thoughts_tokens": null,
+    "total_tokens": 5865
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows security camera footage of a worker climbing a ladder outside a building."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible climbing the ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is captured from a high-angle, fixed security camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place on a concrete surface outside a building next to a parked vehicle."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The surrounding building structure is not shown clearly enough to determine if it is residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase cannot be determined from the limited view of the ladder and exterior wall."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The worker is climbing a ladder but no specific tools or tasks are visible to identify their trade."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame stepladder is being used to access an elevated area."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is climbing a tall stepladder, presenting a risk of falling from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The ladder is tall enough (over 4 feet) that a fall from it could result in severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is actively climbing and standing on the ladder."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical or administrative safety controls are visible in the immediate area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker does not appear to be wearing any visible PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is climbing a tall ladder in an active work area without wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is climbing a tall ladder without wearing a hard hat or utilizing fall protection, and the ladder appears unsecured.",
+      "behavior_acts": [
+        "Worker | Climbing a tall stepladder | Lacks a hard hat and proper fall protection/stabilization"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is captured on a security camera climbing a tall orange stepladder outdoors next to a building without wearing a hard hat or other PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 45565,
+    "completion_tokens": 718,
+    "total_tokens": 46283
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is worn by one of the workers, providing a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done outdoors in an industrial setting."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The construction site appears to be for an industrial project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are performing tasks related to site preparation and MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers appear to be electricians, handling metal pipes and equipment."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The workers are using hand tools, power tools, and heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are exposed to machinery and objects that could potentially strike them."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The machinery and objects in the scene do not appear to have high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the machinery and objects."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are warning signs, supervision, and organized storage in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing all required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols.",
+      "behavior_acts": [
+        "Worker 1 is carefully handling the metal pipe.",
+        "Worker 2 is providing supervision and guidance."
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows two electricians working on a construction site, performing tasks related to site preparation and MEP fit-out. They are wearing required PPE and appear to be following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

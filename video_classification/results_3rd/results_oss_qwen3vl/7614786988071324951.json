@@ -1,0 +1,111 @@
+{
+  "video_id": "7614786988071324951",
+  "folder": "029_7614786988071324951.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5481,
+    "completion_tokens": 734,
+    "total_tokens": 6215
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The dramatic pipe fall and exaggerated worker reactions suggest a rehearsed safety demonstration rather than real work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible throughout the clip, one operating the forklift and one on foot."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, not worn by any worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is entirely outdoors under open sky with dirt ground and scaffolding in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Scaffolding and building structure in background suggest a commercial building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding and material handling indicate structural or core shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "One worker is operating heavy machinery (forklift), the other is assisting with material handling."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Forklift is heavy machinery; no power tools visible, but hand tools may be implied for material handling."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Pipes fall from forklift, posing struck-by hazard; workers are near operating machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling pipes from height and proximity to heavy machinery represent high-energy hazards capable of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where falling pipes and machinery movement can directly impact them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; housekeeping is poor with loose pipes and dust."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Both workers wear hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for the exposure; no rule triggers for missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing too close to falling load without adequate clearance or communication.",
+      "behavior_acts": [
+        "Worker in yellow vest | standing in fall zone of pipes | exposed to struck-by hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers near a forklift unloading pipes; pipes fall unexpectedly, creating a struck-by hazard. Workers are in close proximity with no engineering controls. PPE is worn but behavior is unsafe. Likely a staged safety demo.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

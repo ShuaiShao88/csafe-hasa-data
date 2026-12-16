@@ -1,0 +1,120 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 30136,
+    "completion_tokens": 945,
+    "total_tokens": 31081
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features cartoonish, non-photorealistic characters and physics, including a worker being gored by a bull and flying through the air, indicating it is a simulation or animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two distinct workers are visible in different scenes: one on a wind turbine and another in a warehouse, with a third worker appearing near machinery."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer throughout, showing the workers from an external viewpoint, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The video shows scenes on a wind turbine in an open field (outdoor) and inside a warehouse/factory setting (indoor)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes involve heavy machinery, a wind turbine, and a factory setting, which are characteristic of the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker on the wind turbine suggests core shell work, while the warehouse scenes with machinery and material handling suggest MEP fit-out or industrial installation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "One worker is shown operating or near heavy machinery (equipment operator), another is handling materials (laborer/helper), and the wind turbine scene may involve a specialized trade (other)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A wind turbine and large press machine are visible (heavy machinery), the worker climbs the turbine (access equipment), and a pallet jack is used (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker falls from the turbine (falls_from_height), gets caught in machinery (caught_in_between), is struck by a bull (struck_by_object), and is exposed to dangerous machinery and heights (exposure_to_harmful_environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards involve falling from height, being caught in machinery, and struck by large objects, all of which can cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly interacting with or being struck by the hazard sources, such as falling from the turbine and being caught in machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "machine_guarding"
+      ],
+      "evidence": "Warning signs and machine guards are visible on the press machine, indicating some safety controls are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are shown wearing hard hats, safety vests, gloves, and boots in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker on the wind turbine is at height without a visible fall arrest harness, triggering the rule for falls_from_height exposure."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown engaging in unsafe acts such as working at height without fall protection and operating machinery without proper guarding.",
+      "behavior_acts": [
+        "Worker | Working at height on wind turbine | No fall arrest harness",
+        "Worker | Operating machinery | No guardrail or machine guarding"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated simulation showing workers in industrial settings engaging in unsafe behaviors, including working at height without fall protection and operating heavy machinery, resulting in accidents.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

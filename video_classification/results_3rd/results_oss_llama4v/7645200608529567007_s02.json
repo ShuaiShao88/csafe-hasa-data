@@ -1,0 +1,116 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 8774,
+    "completion_tokens": 675,
+    "total_tokens": 9449
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration or tutorial of a woodworking task."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The video appears to be filmed outside."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The task appears to be related to residential construction or DIY."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The task involves woodworking and cutting wood."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing tasks related to carpentry and laboring."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The workers are using a miter saw and other power tools."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are exposed to potential hazards from the power tools and manual handling of materials."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The miter saw is a high-energy source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the miter saw."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "There are some controls in place, such as supervision and machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers are wearing gloves and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The workers are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safe practices.",
+      "behavior_acts": [
+        "Worker 1 | using miter saw | safely",
+        "Worker 2 | supervising | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows two workers performing a woodworking task using a miter saw in an outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

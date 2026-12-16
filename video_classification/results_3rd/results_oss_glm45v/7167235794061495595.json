@@ -1,0 +1,106 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 12506,
+    "completion_tokens": 2503,
+    "total_tokens": 15009
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows animated characters and a simulated construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in some frames carrying a ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing a third-person view of the workers and site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is open-air with visible sky and outdoor elements."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The site features scaffolding and structural elements typical of industrial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The construction phase involves structural framework and scaffolding, characteristic of core shell work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are carrying a ladder, a task typical of laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Scaffolding is visible, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "A worker trips and falls on the same level, indicating a slip/trip hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The fall occurs on the same level, which is a low-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the ground where the fall occurs."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A sign is visible in the background, indicating signage as a control."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is clearly wearing a yellow hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing as per the rules; the worker has a hard hat and appropriate footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker trips and falls, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | trips and falls | due to unsafe walking"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated construction site where a worker trips and falls, followed by two workers carrying a ladder safely.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

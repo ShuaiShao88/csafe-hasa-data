@@ -1,0 +1,105 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 2105,
+    "total_tokens": 7969
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | feeds a board across an exposed table saw blade with hands close and no visible eye protection | cut/amputation and eye-injury risk"
+      ],
+      "evidence": "The worker pushes a wooden board over an exposed table saw blade with bare hands near the cut line.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a fixed third-person position facing the worker and saw.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No blade guard, barriers, signage, or other listed safety controls are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A powered table saw is being used to cut a wooden board.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker's hands are close to the rotating saw blade and the board could also kick back toward him.",
+      "labels": [
+        "caught_in_between",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The rotating table saw blade could cause severe amputation or other serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker in an indoor garage or workshop is cutting a wooden board on a table saw. The blade is exposed and the worker's hands are close to the cutting area while no eye protection is visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is carpentry cutting of a board, consistent with finish-related woodwork.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active cutting work area without a hard hat and is using a saw without visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, safety glasses, gloves, boots, or harness are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and torso are within reach of the exposed table saw blade and potential kickback path.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a residential garage or home workshop rather than a commercial site.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is cutting wood with a table saw.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "A real person is demonstrating or performing a table saw cut in a real workshop setting.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The saw and worker are inside a garage-like workshop with shelves and stored items.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

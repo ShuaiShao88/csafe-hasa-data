@@ -1,0 +1,110 @@
+{
+  "video_id": "7618291361456049422",
+  "folder": "186_7618291361456049422.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 28097,
+    "completion_tokens": 673,
+    "total_tokens": 28770
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world work scenario with a person on a ladder in a warehouse."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is in an indoor warehouse setting."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The warehouse setting and the worker's task suggest an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker appears to be performing maintenance or installation work on equipment or infrastructure."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is using a ladder to access equipment or infrastructure."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The worker is using a ladder and possibly power tools to perform the task."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is on a ladder, which poses a risk of falls from height, and is near equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is at risk of falling from a height, which is a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the potential fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are yellow barriers and guardrails present to protect the area around the worker."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker does not appear to be wearing a high-visibility vest or safety glasses/goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is on a ladder without a spotter or additional safety measures.",
+      "behavior_acts": [
+        "Worker | climbing ladder | no safety harness or spotter"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is on a ladder in a warehouse, performing maintenance or installation work, with some safety controls in place but also some potential hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

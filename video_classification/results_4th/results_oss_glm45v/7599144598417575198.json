@@ -1,0 +1,109 @@
+{
+  "video_id": "7599144598417575198",
+  "folder": "022_7599144598417575198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 1395,
+    "total_tokens": 9855
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real workers performing roofing tasks on a residential house"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible on the roof and ladder"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera positioned outside, showing workers from a distance"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Scene is outdoors with clear sky and grass"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family house with roofing work"
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers installing roofing materials, a finishing phase"
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers handling roofing materials and working on the roof"
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Ladder (access equipment) and hand tools for roofing visible"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on ladder at height, creating fall hazard"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling from a ladder can cause serious injury"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker on ladder near roof edge, within fall zone"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers"
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker on ladder wearing high-visibility vest"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on ladder not wearing hard hat or fall arrest harness"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing unsafe acts without fall protection or hard hat",
+      "behavior_acts": [
+        "WORKER ON LADDER | CLIMBING WITHOUT FALL ARREST HARNESS | WORKING AT HEIGHT UNSAFELY",
+        "WORKER ON LADDER | NOT WEARING HARD HAT | EXPOSED TO FALL HAZARD"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers on a residential roof; one falls from a ladder onto roofing materials below",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

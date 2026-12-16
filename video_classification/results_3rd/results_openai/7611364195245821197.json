@@ -1,0 +1,106 @@
+{
+  "video_id": "7611364195245821197",
+  "folder": "076_7611364195245821197.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 13995,
+    "completion_tokens": 1073,
+    "total_tokens": 15068
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | works in an active framed construction area without a hard hat | missing head protection"
+      ],
+      "evidence": "The worker performs electrical rough-in on exposed studs while wearing gloves and glasses but no hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from an outside third-person viewpoint focused on the worker and wall framing.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, shoring, or other safety controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill, tape measure, pliers/screwdriver-type hand tools, and an electrical box are visible.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker drills through wood framing and handles electrical cable during rough-in work.",
+      "labels": [
+        "caught_in_between",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are a handheld drill and apparently unenergized electrical rough-in materials rather than high-energy sources.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is inside an unfinished wood-framed structure installing an electrical box and routing yellow cable through drilled holes in studs. He uses a tape measure, marker, cordless drill, and hand tools while wearing gloves and safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work shown is installing electrical components in open wall framing before finishes.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is visible in an active construction area without a hard hat, while other PPE rules are not triggered as missing.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears gloves and safety glasses while using tools.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly next to the drill bit and electrical cable he is working on.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished wood stud framing and OSB sheathing resemble a residential building interior.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task is installing an electrical box and routing electrical cable through studs.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real person performing actual installation work in a framed structure.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker is inside an unfinished framed room or wall cavity area.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any point in the clip.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

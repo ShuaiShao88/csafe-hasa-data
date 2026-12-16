@@ -1,0 +1,111 @@
+{
+  "video_id": "7639892899219590421",
+  "folder": "124_7639892899219590421.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 9616,
+    "completion_tokens": 1511,
+    "total_tokens": 11127
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show a construction site with workers and scaffolding, indicating real work activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is clearly visible working on the scaffold in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera view is from a distance, showing the entire construction site and worker, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting includes natural elements like trees, ocean, and open sky, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure being built appears to be a house, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building has concrete block walls and roofing materials, indicating core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is applying plaster/concrete to the wall, which is masonry work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a trowel (hand tool) and stands on scaffolding (access equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a scaffold at height without visible fall protection (harness/guardrails)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the scaffold could result in serious injury or death, indicating high energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the scaffold, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, harnesses, or other safety controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any PPE (hard hat, vest, safety glasses, gloves, boots)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is barefoot, not wearing a hard hat, hi-vis vest, safety glasses, or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working at height without fall protection and no PPE, which are unsafe acts.",
+      "behavior_acts": [
+        "WORKER | WORKING AT HEIGHT WITHOUT FALL PROTECTION | UNSAFE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker applies plaster to a wall on a scaffold at a residential site, with no visible safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

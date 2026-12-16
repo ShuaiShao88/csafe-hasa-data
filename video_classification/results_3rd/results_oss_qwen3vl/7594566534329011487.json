@@ -1,0 +1,109 @@
+{
+  "video_id": "7594566534329011487",
+  "folder": "005_7594566534329011487.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 13936,
+    "completion_tokens": 749,
+    "total_tokens": 14685
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers actively installing a roof truss on a residential structure, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four to five workers are visible simultaneously lifting the truss on the roof deck."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the workers and structure from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outside under a clear sky, with visible trees and power lines in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure is a single-family home under construction, with similar houses visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The crew is installing roof trusses, which is part of the core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Workers are handling and installing wooden roof trusses, a task typically performed by carpenters."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No power tools or heavy machinery are visible; workers are using their hands to lift and position the truss."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are on an elevated roof deck without guardrails, and are manually lifting a heavy truss, creating fall and ergonomic hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fall from height and the weight of the truss constitute high-energy hazards that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly under and in contact with the heavy truss, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, supervision, or other controls are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and work boots on the roof deck."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height and are not wearing fall arrest harnesses, nor is there edge protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are manually lifting a heavy truss at height without fall protection or mechanical assistance.",
+      "behavior_acts": [
+        "Crew | Lifting heavy truss manually at height | No fall protection or mechanical aid"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of carpenters is manually installing a roof truss on a residential home without fall protection or mechanical assistance, creating high-risk exposure to falls and ergonomic strain.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

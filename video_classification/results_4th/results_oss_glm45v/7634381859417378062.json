@@ -1,0 +1,109 @@
+{
+  "video_id": "7634381859417378062",
+  "folder": "026_7634381859417378062.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 41,
+  "caption": null,
+  "duration": 41,
+  "usage": {
+    "prompt_tokens": 26378,
+    "completion_tokens": 1355,
+    "total_tokens": 27733
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, equipment, and outdoor environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the frames: one in the foreground and one in the background."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective observing workers from a distance, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction site with dirt ground and exposed elements."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale construction site with heavy machinery and infrastructure elements (e.g., concrete structures)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers near concrete foundation and site preparation activities (e.g., wooden barriers, excavation)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing general construction tasks (e.g., handling equipment, working near foundations)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Excavator in the background (heavy machinery) and workers using tools (e.g., for setup)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Excavator is nearby workers, creating exposure to moving machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (excavator) can realistically cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where machinery energy could reach (near the excavator)."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Wooden barriers around the work area to separate workers from hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers wear hard hats, high-visibility vests, and fall arrest harnesses (background worker)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE is worn; no rules for missing items are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers follow safety protocols (wear PPE, use harnesses, work near barriers).",
+      "behavior_acts": [
+        "WORKER | USING FALL ARREST HARNESS | WORKING AT ELEVATED SURFACE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with two workers in PPE (hard hats, vests, harnesses) near heavy machinery and concrete structures, following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

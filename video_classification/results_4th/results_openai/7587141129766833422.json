@@ -1,0 +1,109 @@
+{
+  "video_id": "7587141129766833422",
+  "folder": "046_7587141129766833422.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 2089,
+    "total_tokens": 7261
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker with nail gun | fires/positions nailer while coworker's hand is very close to the nailing point | exposes coworker to puncture or struck-by injury",
+        "Workers | use nail gun and handle lumber without visible eye protection | eye injury risk"
+      ],
+      "evidence": "Two workers are framing lumber, and the nail gun is positioned very close to the crouching worker's hands.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The construction work is shown from a fixed third-person viewpoint above the work area.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible barriers, signage, guardrails, shoring, machine guarding, or other safety controls are apparent around the task.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A red powered nailer and small hand tools are visible during the framing task.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker operates a nail gun close to another worker's hands while they assemble wood framing.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered nailer can drive fasteners into a nearby hand and cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a split-screen with a commentator above and an indoor construction scene below. Two workers assemble wood floor framing or joists, with one using a red powered nailer while the other holds or positions the lumber nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is structural wood floor framing.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The workers are in an active work area using a nailer and handling lumber without hard hats, eye protection, or gloves visible.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Both workers appear to be wearing work boots, but no other PPE is clearly visible.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The crouching worker's hands are within inches of the nail gun's point of operation.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The wood-framed interior with floor joists appears to be a house or similar residential build.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is wood framing with a nailer.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The lower portion shows real workers performing construction framing rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The framing work occurs inside an unfinished building shell.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two construction workers are visible at the same time in the work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

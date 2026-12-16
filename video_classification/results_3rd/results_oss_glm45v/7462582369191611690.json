@@ -1,0 +1,110 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 37360,
+    "completion_tokens": 1664,
+    "total_tokens": 39024
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker performing actual electrical work in a real industrial setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker and work area."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Setting includes concrete block walls and indoor electrical equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Industrial electrical panels and work environment."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker performing electrical work on panels, part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Working on electrical panels and wiring."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Ladder (access equipment) and hand tools (e.g., screwdriver) visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handling electrical wires and panels."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electricity is a high-energy hazard capable of serious harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is close to the electrical panels, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a hard hat, high-visibility vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE; all required items are worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker uses PPE and tools safely while performing electrical work.",
+      "behavior_acts": [
+        "WORKER | PERFORMING ELECTRICAL WORK | USING PPE AND TOOLS SAFELY"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in an industrial indoor setting performs electrical work on panels, wearing full PPE (hard hat, vest, gloves, boots) and using a ladder and hand tools.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

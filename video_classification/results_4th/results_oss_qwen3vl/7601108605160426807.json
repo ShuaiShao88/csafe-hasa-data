@@ -1,0 +1,125 @@
+{
+  "video_id": "7601108605160426807",
+  "folder": "180_7601108605160426807.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 31486,
+    "completion_tokens": 1028,
+    "total_tokens": 32514
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers in full PPE performing complex, hazardous tasks in a muddy, active construction site with heavy machinery, consistent with real-world conditions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible simultaneously in several frames, including those operating equipment, assisting, and observing, with a maximum of 4-5 visible at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is consistently positioned as a third-person observer, capturing wide shots of the work area and workers, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work occurs outdoors in an open field with visible sky and landscape, but the primary task involves workers entering and working inside deep, narrow shafts, which are confined spaces."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large-scale concrete shafts, heavy drilling equipment, and a background view of a highway overpass indicate a major civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The work involves drilling and excavating deep shafts for foundations, which is a core activity in the site preparation and foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are operating heavy drilling rigs and assisting with equipment; one worker is seen in a specialized diving suit, which does not fit standard trade categories, hence 'other'."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Large drilling rigs (heavy_machinery), ladders and harnesses (access_equipment), and various hoses and tools (power/hand tools) are visible and in use."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are suspended over deep shafts (falls_from_height), submerged in mud/water (exposure_to_harmful_environment), handling heavy equipment (manual_handling_ergonomic), and working near large machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for fatal injury is high due to falls from height, entrapment in confined spaces, and proximity to heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly inside or immediately adjacent to the hazardous energy sources, such as the deep shafts and operating machinery."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "machine_guarding"
+      ],
+      "evidence": "Supervisors are observing, equipment is organized, guardrails are present around shafts, fencing is visible, and machinery has protective guards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-vis vests, safety glasses, gloves, boots, and fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed hazards is present; no missing PPE is evident based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are seen entering confined spaces without visible air monitoring or rescue equipment, and one worker is submerged in mud without clear emergency protocols.",
+      "behavior_acts": [
+        "Worker | Entering confined space without visible air monitoring | High risk of asphyxiation or entrapment",
+        "Worker | Submerged in mud without emergency rescue setup | High risk of drowning or entrapment"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers in a heavy civil infrastructure project perform hazardous foundation drilling in deep, muddy shafts, using heavy machinery and specialized PPE, with some unsafe behaviors observed in confined space entry.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

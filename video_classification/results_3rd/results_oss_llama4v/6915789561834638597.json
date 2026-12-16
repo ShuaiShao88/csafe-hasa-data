@@ -1,0 +1,113 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 674,
+    "total_tokens": 11482
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a worker performing a task."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The worker is in a trench with dirt and rocks around, and the space is somewhat confined."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a residential project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is preparing the site by working with pipes."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is handling pipes and using a power tool, indicating a plumbing or HVAC task."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a yellow power tool and possibly hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is close to the power tool and handling materials."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tool is not extremely dangerous but still poses a risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is very close to the power tool."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is not wearing a high-visibility vest, safety glasses, or gloves."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing a hard hat and boots, but could still improve safety with additional PPE.",
+      "behavior_acts": [
+        "Worker | using power tool | seems safe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker in a residential construction site is using a power tool to work with pipes while wearing a hard hat and boots but lacks additional PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

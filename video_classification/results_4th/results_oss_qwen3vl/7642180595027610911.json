@@ -1,0 +1,109 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 5422,
+    "completion_tokens": 759,
+    "total_tokens": 6181
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker in a real trench environment with natural lighting and unpolished camera work, consistent with actual field footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: one in the trench and one on the surface near equipment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, capturing a third-person view of the trench and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, with sunlight, exposed earth, and no enclosing structure."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The deep excavation and presence of heavy equipment suggest infrastructure work, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The deep trench and earthmoving activity indicate site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing manual labor in a trench, consistent with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery is visible on the surface, and the worker is handling ropes, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is in a deep trench with no visible shoring, exposing them to fall and collapse hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The trench depth and potential for collapse represent a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the trench, directly exposed to the unstable earth walls, placing them in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, shoring, barriers, or signage are present to mitigate the trench hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls from height (in a deep trench) and is not wearing a fall arrest harness, nor is there edge protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is in an unshored trench without fall protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Standing in unshored trench without fall arrest harness | Exposed to collapse and fall hazards"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a deep, unshored trench without fall protection, wearing hard hat and vest, with heavy machinery nearby; high-risk situation with clear safety violations.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

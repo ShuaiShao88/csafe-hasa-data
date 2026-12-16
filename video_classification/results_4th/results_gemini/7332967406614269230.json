@@ -1,0 +1,114 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 6220,
+    "completion_tokens": 818,
+    "thoughts_tokens": null,
+    "total_tokens": 7038
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D computer-generated animation demonstrating industrial safety scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three animated workers are visible in the factory scene, and two are shown in the excavation scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera provides a third-person view of the animated scenes."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The first scene is inside an industrial manufacturing facility, and the second scene is outdoors near an excavation pile."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes depict heavy industrial manufacturing and bulk material handling."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video shows routine industrial operations rather than a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are shown operating overhead cranes and manually shoveling soil."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An overhead gantry crane is shown in the factory, and shovels are used in the outdoor scene."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between"
+      ],
+      "evidence": "Workers are exposed to a suspended load from an overhead crane and a potential soil collapse under a shelter."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The overhead crane carries a heavy suspended load that could cause fatal crushing injuries if dropped."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly underneath and adjacent to the suspended crane load."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Yellow safety handrails and barriers are visible on the elevated platforms in the factory."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The workers in the factory scene are wearing yellow hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers in the outdoor excavation scene are not wearing hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly under a suspended load and working under an unstable overhead shelter near a dirt pile.",
+      "behavior_acts": [
+        "Workers | Standing directly underneath a suspended crane load | Risk of being crushed if the load falls",
+        "Workers | Shoveling dirt under an unsupported temporary shelter | Risk of collapse and entrapment"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training video demonstrating two hazardous scenarios: workers standing under a suspended load from an overhead gantry crane, and workers shoveling dirt under an unstable shelter.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

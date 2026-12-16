@@ -1,0 +1,108 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 7882,
+    "completion_tokens": 2158,
+    "total_tokens": 10040
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Frames show a 3D animated character, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is a third-person view, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The scene is a concrete pit with walls, indicating an indoor and confined space."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scene shows a large concrete structure, likely part of a foundation or excavation for heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The pit and water suggest site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general tasks in a construction pit, typical of a laborer."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, access equipment, power tools, or hand tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker falls from a height into water, exposing them to both fall and water hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling from a height into water is a high-energy hazard that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing very close to the unprotected edge, inside the zone where the fall hazard could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls are present to prevent the fall."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls_from_height without a fall arrest harness and no guardrails, triggering the rule for missing fall protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands near an unprotected edge, leading to a fall into water.",
+      "behavior_acts": [
+        "Worker | Standing near unprotected edge | No guardrails present"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated construction worker in an orange suit falls into a water-filled pit after standing near an unprotected edge.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

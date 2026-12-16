@@ -1,0 +1,109 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4706,
+    "completion_tokens": 616,
+    "total_tokens": 5322
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a genuine recording of a worker performing a task."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is in an indoor setting with a concrete block wall."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting and task suggest an industrial construction or renovation project."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "The worker is performing a specific task on an existing structure."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker's task involves manual labor with a power tool."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power tool to grind or cut the wall."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is exposed to potential flying debris and dust."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tool poses a risk but is not extremely high-energy like heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly using the power tool."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There is a yellow safety railing and possible supervision or safety equipment nearby."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat, safety glasses, and a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker appears to be wearing gloves but has inadequate footwear."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing appropriate PPE for the task.",
+      "behavior_acts": [
+        "Worker | using power tool | safely with PPE"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker in an industrial setting uses a power tool on a concrete block wall while wearing proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

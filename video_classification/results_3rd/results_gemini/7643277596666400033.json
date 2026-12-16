@@ -1,0 +1,117 @@
+{
+  "video_id": "7643277596666400033",
+  "folder": "135_7643277596666400033.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 70020,
+    "completion_tokens": 883,
+    "thoughts_tokens": null,
+    "total_tokens": 70903
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video is a compilation of real construction workers performing various framing and roofing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple segments show small crews of 2 to 4 workers collaborating on roof framing and truss installation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person throughout the compilation clips."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The compilation features outdoor roof framing tasks and indoor drywall installation."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structures being built are single-family residential homes and garages."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "The video shows structural wood framing (core/shell) and drywall hanging (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "roofer"
+      ],
+      "evidence": "Workers are seen framing roofs, cutting timber, installing trusses, and laying roof shingles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A truck crane is used to lift trusses, workers use ladders and scaffolding, and they operate circular saws, routers, and hammers."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to fall hazards while walking on open roof trusses, struck-by hazards from suspended loads, and proximity to a crane."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of a mobile crane lifting heavy timber trusses and workers walking on high, unprotected roof frames represents high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly on elevated roof trusses and guiding loads suspended from a crane."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls like guardrails, safety nets, or warning signs are present in the active work zones."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots",
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers are wearing work boots, gloves, and safety glasses pushed up on their heads or worn during cutting."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to fall hazards from heights above 6 feet without fall arrest harnesses, and work under suspended loads without hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple workers are seen walking along narrow, elevated roof trusses without any fall protection equipment.",
+      "behavior_acts": [
+        "Worker | Walking on narrow roof trusses at height | No fall arrest harness or safety line"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A compilation of residential construction clips showing carpenters and roofers performing framing, truss installation with a crane, and shingling, frequently working at heights without fall protection or hard hats.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

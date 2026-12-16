@@ -1,0 +1,106 @@
+{
+  "video_id": "7618291361456049422",
+  "folder": "186_7618291361456049422.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 17130,
+    "completion_tokens": 1721,
+    "total_tokens": 18851
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a worker on a ladder in an indoor construction environment with visible structural elements."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's lower body is visible on the ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and shows the worker from a distance, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with visible ceiling structures and walls."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of large open space, industrial shelving, and ceiling infrastructure suggests an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase (e.g., mep_fit_out, finishes) cannot be determined from the visible content."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The worker's task (e.g., painter, electrician) cannot be determined from the visible content."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "A red ladder is visible, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "A worker is standing on a ladder at height, exposing them to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft are considered high energy and can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the ladder, inside the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker's boots are visible on the ladder."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is exposed to falls_from_height and is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing on a ladder without a hard hat, which is an unsafe act.",
+      "behavior_acts": [
+        "WORKER | STANDING ON LADDER | NOT WEARING HARD HAT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker stands on a ladder in an indoor industrial space, not wearing a hard hat, exposing them to fall risk.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

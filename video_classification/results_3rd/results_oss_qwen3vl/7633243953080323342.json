@@ -1,0 +1,111 @@
+{
+  "video_id": "7633243953080323342",
+  "folder": "034_7633243953080323342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 12136,
+    "completion_tokens": 802,
+    "total_tokens": 12938
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The clip shows people in non-PPE attire interacting with a falling structure; it is not clear if this is real work, a staged event, or a simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two individuals are visible interacting with the structure; a third person appears briefly at the end."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a distance, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene takes place on a paved sidewalk next to a street with a parked car, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No clear indicators of residential, commercial, industrial, or infrastructure work are visible; the context is ambiguous."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The activity does not clearly align with any standard construction phase; it appears to be an incident or stunt."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The individuals are not performing any identifiable construction trade task; their actions are not consistent with standard trade work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "none"
+      ],
+      "evidence": "A metal frame, possibly scaffolding or a ladder, is present and falls; no other equipment or tools are clearly visible."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level"
+      ],
+      "evidence": "A metal structure falls toward people, creating a struck-by hazard; one person stumbles and falls, indicating a slip/trip hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling metal structure could cause serious injury or death, indicating high-energy hazard potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly under and next to the falling structure, placing them within the zone of impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, or machine guarding are present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are wearing any visible PPE such as hard hats, vests, gloves, or safety footwear."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots",
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing inappropriate footwear (heels); no hard hats or high-visibility vests are worn despite proximity to falling object and potential machinery/vehicle traffic."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing under a falling structure and not wearing PPE, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | standing under falling structure | exposed to struck-by hazard",
+        "Worker | wearing high heels on worksite | inappropriate footwear for hazard exposure"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Two or more individuals, not in PPE, are on a sidewalk when a metal structure falls near them, causing one to stumble; the scene suggests an unsafe, uncontrolled event with high-energy hazard potential.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

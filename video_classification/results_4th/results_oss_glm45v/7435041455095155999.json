@@ -1,0 +1,108 @@
+{
+  "video_id": "7435041455095155999",
+  "folder": "191_7435041455095155999.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 57,
+  "caption": null,
+  "duration": 57,
+  "usage": {
+    "prompt_tokens": 35626,
+    "completion_tokens": 1269,
+    "total_tokens": 36895
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers performing electrical work on a panel and outdoor scenes with tools"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in different scenes (outdoor and indoor)"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Majority of frames are first-person perspective, especially during electrical work"
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include both outdoor pavement and indoor industrial space"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Electrical work in a building, typical of commercial sector"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical panel installation and maintenance, part of MEP fit-out"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Working on electrical panels and wiring, characteristic of electrician trade"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Various tools including a multimeter and screwdrivers are used"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers handling electrical panels and wires, exposing them to electrical hazard"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high voltage risk, which can cause severe injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the electrical panel and wires, inside the hazard zone"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, or other safety controls in the scenes"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "A worker is seen wearing a hard hat in the indoor scene"
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers handling electrical components without visible eye protection"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers performing electrical work without required safety glasses",
+      "behavior_acts": [
+        "Electrician | handling electrical panel without safety glasses | exposure to electrical hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers performing electrical panel work, with some PPE (safety glasses) missing during high-risk tasks",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

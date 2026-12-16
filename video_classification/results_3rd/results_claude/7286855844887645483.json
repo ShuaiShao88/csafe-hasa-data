@@ -1,0 +1,113 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 36,
+  "caption": null,
+  "duration": 36,
+  "usage": {
+    "input_tokens": 23917,
+    "output_tokens": 1171,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered characters and vehicles with a cartoonish accident sequence indicate a simulated safety animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple rendered workers appear across frames, at most a few visible at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of workers, vehicles, and the pit throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes move between an indoor warehouse/workshop and an outdoor excavation site."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Deep excavation pit with dump vehicles suggests civil earthwork."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation/pit and material hauling indicate foundation/site prep work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A rider operates a loaded three-wheeled cart and laborers move materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Trucks/carts, a press-like machine, and a wrench being used appear across frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between"
+      ],
+      "evidence": "A cart tips over the edge into a deep pit and workers are near vehicles/machines."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A vehicle plunging into a deep excavation pit is a potentially fatal high-energy event."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The rider is on the cart as it overturns into the pit."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning signs on walls and perimeter fencing/barrier tape are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The cart rider wears a blue helmet/hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near vehicles/machinery lack hi-vis vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Rider drives a loaded cart too close to the pit edge and falls in."
+    },
+    "behavior_acts": [
+      "Cart rider | driving loaded cart along unprotected pit edge | risk of overturning and falling into excavation"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated safety simulation showing workers around machinery indoors and outdoors, culminating in a loaded three-wheeled cart overturning into a deep excavation pit.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

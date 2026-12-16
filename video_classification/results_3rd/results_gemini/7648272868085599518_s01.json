@@ -1,0 +1,109 @@
+{
+  "video_id": "7648272868085599518_s01",
+  "folder": "092_7648272868085599518_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7320,
+    "completion_tokens": 825,
+    "thoughts_tokens": null,
+    "total_tokens": 8145
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real workers laying large floor tiles in an indoor residential or commercial building under construction."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the scene: one laying tiles and another standing nearby watching."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person filming the workers from a standing perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a building with concrete walls and doorways."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The layout, doorways, and tiling work resemble a residential apartment or house interior."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are installing floor tiles, which is a finishing stage of construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are laying floor tiles onto wet mortar/adhesive."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A hand hammer/mallet is visible on the floor next to the tile."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker slips and falls backward onto the wet floor while trying to position a large tile, and is also handling heavy tiles in a bent-over posture."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is slipping on a wet floor at the same level, which represents low-energy impact."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly stepping on and working over the wet, slippery mortar surface."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no administrative or engineering controls present to prevent slips or falls on the wet floor."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is wearing any standard personal protective equipment; one is wearing sandals and the other is wearing sneakers with no safety gear."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The active worker is handling rough, wet mortar and tiles bare-handed without gloves, wearing regular sneakers instead of safety boots, and lacks a hard hat in an active work area."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker performs unsafe physical movements on a slippery surface, leading to a fall.",
+      "behavior_acts": [
+        "Worker | Stepping directly onto wet, slippery mortar while carrying a large tile | Causes him to lose traction and fall backward"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An indoor tiling worker slips and falls flat on his back onto the wet floor while attempting to position a large floor tile bare-handed and without any protective equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

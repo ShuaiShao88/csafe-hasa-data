@@ -1,0 +1,107 @@
+{
+  "video_id": "7594566534329011487",
+  "folder": "005_7594566534329011487.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 17130,
+    "completion_tokens": 2147,
+    "total_tokens": 19277
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows workers on a construction site handling a roof truss, which is typical of real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers (approximately 5-6) are visible on the roof structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open area with clear skies, no indoor structures."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction is a single-family home under development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing roof trusses, which is part of the structural frame phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Handling roof trusses is a typical task for carpenters."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large hook (likely from a crane) is visible in the upper left, indicating heavy machinery use."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are standing on an elevated roof structure without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the elevated roof could result in serious injury or death, classifying it as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the elevated roof surface, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible fall protection (guardrails) or other safety controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers on the roof have no visible hard hats, high-visibility vests, or other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are on a roof (falls_from_height) with no hard hats and no fall arrest harnesses, triggering the missing PPE rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing an unsafe act by standing on an elevated surface without fall protection.",
+      "behavior_acts": [
+        "Workers on elevated roof structure without fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers on a residential construction site installing a roof truss without fall protection, leading to a collapse.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

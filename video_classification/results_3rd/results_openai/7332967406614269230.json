@@ -1,0 +1,119 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 78,
+  "caption": null,
+  "duration": 78,
+  "usage": {
+    "prompt_tokens": 17282,
+    "completion_tokens": 2232,
+    "total_tokens": 19514
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers near crane | stand close to a suspended steel coil and crane hook | struck-by/crush hazard",
+        "Two workers at soil pile | dig at the base of an unstable sloped pile/overhang | collapse or engulfment hazard",
+        "Worker outdoors | moves through flooded storm conditions near damaged structures | exposure and slip hazard"
+      ],
+      "evidence": "Animated workers are shown digging under unstable material and standing close to suspended crane loads.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are mostly viewed from a third-person perspective rather than from a worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The industrial scenes show guardrails, fenced/railed areas, organized coil storage, and warning-style signs in the work area.",
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows overhead cranes and hooks, shovels, and a remote control device.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to suspended loads, unstable material, machinery, manual digging, and storm/flood conditions.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended steel coils and crane loads could realistically crush or kill a nearby worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "This is an animated safety scenario showing multiple worksite incidents and near-misses, including crane operation, workers digging near unstable material, storm/flood conditions, and overhead lifting of steel coils. The later frames show a hospital aftermath scene.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Scenes include soil digging and damaged or partially built structures rather than a single clearly defined phase.",
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers in active work areas lack hard hats, and workers near crane machinery are not wearing high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several animated workers in the industrial scenes wear yellow hard hats, and one close-up shows blue gloves while operating a control device.",
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand within the reach zone of suspended crane loads and unstable material.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Much of the work setting is an industrial shop with overhead cranes and steel coils.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks include crane operation, manual shoveling, and general load-handling work.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip uses CGI-style animated workers, machinery, and environments.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes indoor industrial shop scenes and outdoor storm/construction scenes.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to a few workers are visible together near the crane and soil-pile scenes.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

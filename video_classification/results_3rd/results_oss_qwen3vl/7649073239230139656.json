@@ -1,0 +1,105 @@
+{
+  "video_id": "7649073239230139656",
+  "folder": "048_7649073239230139656.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 19336,
+    "completion_tokens": 674,
+    "total_tokens": 20010
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows an active demolition site with heavy machinery and debris, consistent with real-world construction work."
+    },
+    "worker_count": {
+      "label": "unclear",
+      "evidence": "Workers are not clearly visible due to heavy blurring and obstruction by machinery and debris."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, observing the scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition is taking place outdoors under an open sky with visible clouds and vegetation."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure being demolished appears to be a multi-story building with balconies and windows typical of residential housing."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The building is actively being torn down, with rubble and machinery engaged in demolition."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The work involves the systematic destruction of a building, which is the core task of demolition specialists."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tracked excavator is visible and actively engaged in tearing down the structure."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The excavator is operating near a partially collapsed structure, creating risk of falling debris and proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator and falling debris represent high-energy sources capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The machinery is operating directly against the building, indicating workers (if present) would be in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is apparent in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are clearly visible, so no PPE can be confirmed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE rules can be triggered for missing items."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No worker actions are visible to assess safety behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An outdoor residential demolition site with a large excavator actively tearing down a multi-story building, creating high-energy hazards with no visible controls or workers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

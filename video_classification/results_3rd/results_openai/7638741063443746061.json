@@ -1,0 +1,109 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 205,
+  "usage": {
+    "prompt_tokens": 24578,
+    "completion_tokens": 2708,
+    "total_tokens": 27286
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Some workers | work in an active framed electrical training area without visible hard hats | head protection is missing",
+        "Worker in red sneakers | works inside the framed construction area | footwear is inappropriate for active work conditions"
+      ],
+      "evidence": "Several people are working around exposed studs and electrical boxes, with some hard hats visible but at least one worker appears bareheaded and another wears red sneakers.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view follows a person's perspective while their hand points at electrical components.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, shoring, machine guarding, or clear organized storage controls are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows an indoor framed wall mockup with electrical boxes, visible hand tools, and a yellow ladder/access device in the work area.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to open electrical boxes/panels and there are cords or tools on the floor in the work area.",
+      "labels": [
+        "exposure_to_electricity",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open electrical panels and wiring are the most severe visible hazard source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows multiple people in an indoor framed-wall construction lab or unfinished interior area. They appear to be doing or observing electrical rough-in work around exposed studs, wires, boxes, and panels, with some workers wearing hard hats.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Exposed framing and electrical boxes/wiring indicate rough-in work during an unfinished interior phase.",
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers appear to lack hard hats in the active work area, and one worker is clearly wearing red sneakers rather than work boots.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers clearly wear white hard hats, and one worker appears to wear red gloves.",
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers and the camera operator's hand are within arm's reach of open electrical boxes and floor-level trip hazards.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene is an indoor framed mockup or unfinished space, but the actual project sector is not visually clear.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task centers on electrical panels, wiring, and boxes installed in framed walls.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The setting resembles a classroom or training lab with multiple people gathered around framed wall mockups.",
+      "label": "training_educational"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs inside a building with framed walls, windows, and interior lighting.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most a few workers or trainees are visible together around the framed wall area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

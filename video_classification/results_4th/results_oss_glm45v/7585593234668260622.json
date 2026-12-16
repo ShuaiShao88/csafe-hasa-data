@@ -1,0 +1,107 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 9038,
+    "completion_tokens": 2184,
+    "total_tokens": 11222
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The footage shows historical construction workers on a high structure with a cityscape, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible in later frames, including a group of at least six."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, showing workers from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background features a city skyline and open sky, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction is on a tall building in an urban area, typical of commercial sector work."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are on the steel framework of a tall building, which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are handling steel beams and working on the structure, typical of ironworker tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are handling steel beams, which likely requires hand tools for assembly."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on a high structure with no visible fall protection, exposing them to falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The significant height of the structure makes a fall potentially fatal, indicating high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the edge of the high structure, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other safety controls are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hard hats, vests, or other PPE are worn by the workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height without hard hats or fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are engaging in activities with clear safety risks, such as working at height without protection.",
+      "behavior_acts": [
+        "Worker | working at height without fall protection | no harness or guardrails"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers on a high-rise construction site without fall protection, engaging in unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

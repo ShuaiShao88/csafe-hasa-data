@@ -1,0 +1,111 @@
+{
+  "video_id": "7625860655467203870",
+  "folder": "033_7625860655467203870.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 44,
+  "caption": null,
+  "duration": 44,
+  "usage": {
+    "prompt_tokens": 28112,
+    "completion_tokens": 2035,
+    "total_tokens": 30147
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction sites, equipment, and workers in active work environments."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "At least one worker is visible in multiple frames (e.g., the worker in the car with PPE)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective is used in several frames (e.g., initial views where the camera is held by someone)."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Majority of frames show outdoor construction environments (dirt, equipment, open sites)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Features heavy machinery and industrial construction activities (e.g., cranes, excavators)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Trenches and heavy equipment suggest site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Heavy machinery (e.g., cranes, lifts) is operated, indicating equipment operation tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Cranes, lifts, and other heavy machinery are visible in multiple frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near heavy machinery (e.g., cranes, excavators) without clear barriers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery present (e.g., cranes) poses a high risk of serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where heavy machinery energy could reach (e.g., near cranes)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., barriers, supervision) are shown in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "A worker in the car is clearly wearing a hard hat, high-visibility vest, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing for the visible worker (all required items are worn)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is properly equipped with PPE, indicating safe practices.",
+      "behavior_acts": [
+        "Worker | Wears PPE | None"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site with heavy machinery, workers in PPE, and various equipment, including scenes of work and breaks.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

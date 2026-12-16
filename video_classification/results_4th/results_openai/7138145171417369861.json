@@ -1,0 +1,112 @@
+{
+  "video_id": "7138145171417369861",
+  "folder": "174_7138145171417369861.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 8805,
+    "completion_tokens": 1629,
+    "total_tokens": 10434
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Operates a concrete cutting saw while wearing visible PPE and using a guarded tool with a vacuum hose"
+      ],
+      "evidence": "The worker handles the red concrete saw at the doorway with hard hat, vest, gloves, eyewear, boots, and a visible blade guard.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a stationary third-person viewpoint looking at the worker near the doorway.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A red barrier tape spans the doorway and the saw has a visible blade guard.",
+      "labels": [
+        "barriers_fencing",
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A powered concrete saw with a connected hose is used at the threshold.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is cutting concrete near cords and hoses, creating tool-blade, debris/dust, ergonomic, and trip exposures.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The rotating concrete saw blade could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker cuts or scores concrete at the entrance threshold of a warehouse-like building. The worker is wearing visible PPE and uses a red concrete saw connected to a hose while cords and hoses lie on the walking surface.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve cutting an existing concrete threshold or slab area.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker appears to have required PPE for the observed cutting task, including head, eye, hand, footwear, and hi-vis protection.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is visibly wearing a hard hat, hi-vis vest, safety glasses, red gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is holding and operating the saw directly beside the rotating blade and cut line.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work occurs at a large warehouse or commercial building doorway with storage racks and materials inside.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is concrete cutting at a slab or doorway threshold.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual worker performing a construction task in a real building entrance area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker moves between the exterior apron and the interior warehouse space at an open doorway.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

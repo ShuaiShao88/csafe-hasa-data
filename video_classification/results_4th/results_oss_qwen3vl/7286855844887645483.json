@@ -1,0 +1,109 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3585,
+    "completion_tokens": 771,
+    "total_tokens": 4356
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The visual style is clearly computer-generated with stylized shading, exaggerated proportions, and a red warning icon overlay, indicating it is not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker figure is visible in both frames, holding a tool and interacting with equipment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing the worker from an external perspective, not from a first-person or body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting appears to be enclosed with structural elements and no visible sky or outdoor features, suggesting an indoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of heavy piping, industrial equipment, and a worker performing maintenance suggests an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is interacting with pipes and valves, consistent with mechanical, electrical, or plumbing fit-out activities."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is using a wrench on piping, which is characteristic of plumbing or HVAC work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is holding a wrench, which is a hand tool; no heavy machinery, access equipment, or power tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "other_hazard"
+      ],
+      "evidence": "The red warning icon and the worker’s proximity to industrial piping/valves suggest potential exposure to electricity or other system hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The context implies potential for high-energy hazards such as pressurized systems or electrical exposure, which could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly touching or manipulating the equipment, placing them within the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or machine guarding is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE such as hard hat, vest, gloves, or safety glasses is clearly visible on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is handling equipment without visible eye protection or gloves; footwear appears inappropriate for industrial work (not clearly boots)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing maintenance without required PPE and near potential high-energy sources.",
+      "behavior_acts": [
+        "Worker | handling industrial piping with bare hands and no eye protection | exposed to potential system energy without PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated simulation shows one worker performing plumbing/HVAC maintenance indoors without PPE, exposed to high-energy hazards with no controls present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

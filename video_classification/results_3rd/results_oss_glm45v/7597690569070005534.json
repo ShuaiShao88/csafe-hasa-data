@@ -1,0 +1,109 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 14818,
+    "completion_tokens": 1926,
+    "total_tokens": 16744
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Some frames include mannequins (e.g., the person in a red shirt) used for demonstrations, indicating staged content."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Most frames show a single real worker, with mannequins (not counted as workers) in some scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The majority of frames use third-person views, while only the first two frames are first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Frames show outdoor settings (e.g., with plants) and indoor/covered areas (e.g., near buildings)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The work involves power tools and construction tasks typical of industrial settings."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The clip shows multiple construction tasks without a clear, identifiable phase."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The clip includes various tasks (grinding, cutting) without a clear trade specialization."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Frames show power tools (e.g., angle grinders) and hand tools (e.g., the first frame's tool)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers use power tools that generate sparks (struck_by_object) and have electrical components (exposure_to_electricity)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Power tools like angle grinders can cause serious injury, indicating high energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers handle power tools in close proximity to their bodies and the work surface."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) are shown in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Multiple frames show workers wearing gloves while handling tools and materials."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers using power tools (e.g., grinders) do not wear visible safety glasses, violating eye protection requirements."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in unsafe acts like using power tools without required PPE.",
+      "behavior_acts": [
+        "Worker | Using angle grinder without safety glasses | Why unsafe: lack of eye protection from sparks"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The clip shows various construction workers using power tools, with some safety concerns (e.g., missing safety glasses) and staged elements (mannequins).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

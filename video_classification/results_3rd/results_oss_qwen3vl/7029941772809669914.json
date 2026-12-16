@@ -1,0 +1,109 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 743,
+    "total_tokens": 7929
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment have a cartoonish, 3D-animated appearance with exaggerated proportions and textures not found in real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set under open sky with no visible ceiling or walls, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes large concrete structures and industrial scaffolding, typical of industrial facilities."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is on a concrete structure with scaffolding, consistent with core and shell construction activities."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is walking and observing, not performing specialized tasks like welding or electrical work, suggesting a general laborer role."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A pair of red-handled pliers is visible on the ground, indicating the presence of hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "A tool (pliers) is left unsecured on an elevated surface and later appears to fall, posing a struck-by-object hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The falling tool is small and unlikely to cause severe injury, indicating low-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly under the area where the tool falls, placing him in the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Yellow guardrails are installed around the elevated platform, providing edge protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat, high-visibility vest, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is fully equipped with required PPE for the visible hazards; no missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker leaves a tool unsecured on an elevated surface, which then falls near him.",
+      "behavior_acts": [
+        "Worker | Left tool unsecured on elevated platform | Risk of falling object striking worker or others"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated worker in full PPE on an industrial site leaves a hand tool unsecured on an elevated platform; the tool falls near him, demonstrating a struck-by-object hazard despite guardrails being present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

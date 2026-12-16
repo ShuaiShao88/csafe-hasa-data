@@ -1,0 +1,106 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 1534,
+    "total_tokens": 6533
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works on overhead electrical components from a bucket while wearing hard hat and insulating gloves"
+      ],
+      "evidence": "The worker appears to use insulated gloves and a bucket platform while handling overhead electrical line hardware.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is a third-person close-up of the worker from outside the worker's own perspective.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The worker is inside a bucket with raised sides providing edge protection.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A bucket platform and a cordless power tool are visible at the overhead lines.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated in a bucket and handling overhead electrical conductors or line hardware.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Overhead electrical lines and elevated work could cause fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A utility worker in a bucket works outdoors on overhead electrical line hardware. The worker uses a cordless tool while wearing a hard hat and insulated gloves near energized-looking conductors.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task involves overhead electrical line work rather than structural or finish work.",
+      "labels": [
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker wears a hard hat and gloves, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A yellow hard hat and protective insulated gloves are clearly worn by the worker.",
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly on or immediately beside the overhead electrical line hardware.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows outdoor overhead utility line infrastructure rather than a building interior or residential structure.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The task is work on overhead electrical conductors and connectors.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real worker performing utility line work outdoors.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker and overhead lines are outside under the sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

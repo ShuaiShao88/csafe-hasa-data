@@ -1,0 +1,119 @@
+{
+  "video_id": "7649012030401252616",
+  "folder": "189_7649012030401252616.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 8088,
+    "completion_tokens": 860,
+    "total_tokens": 8948
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The video is heavily blurred, making it impossible to determine if this is real work footage, staged, or promotional content."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple figures are visible throughout the clip, with at least 3-5 individuals appearing simultaneously in some frames, though identities and roles are obscured."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary or panning in third-person view, not worn by a worker, indicating an allocentric perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors, with visible sky, power lines, and open dirt ground."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Background buildings with signage (e.g., Pepsi, telecom) suggest a commercial or urban development area."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "site_preparation_foundation"
+      ],
+      "evidence": "Debris, rubble, and partially demolished structures suggest demolition; dirt ground and barriers indicate site prep."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are seen walking and standing near equipment and debris; no clear trade-specific tasks are visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "A yellow excavator arm is visible in the background; no clear hand tools are being used; some frames show no equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level",
+        "other_hazard"
+      ],
+      "evidence": "Workers are near heavy machinery; uneven, debris-strewn ground creates slip/trip risk; general site hazards are present."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Proximity to heavy machinery and potential for falling debris or vehicle movement constitutes high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the operational zone of heavy machinery and near unstable debris piles."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings",
+        "none"
+      ],
+      "evidence": "White metal barriers and signs (partially visible) are present; no clear supervision or guardrails; some frames show no controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "none"
+      ],
+      "evidence": "One worker appears to wear a yellow hi-vis vest; most others are not clearly wearing any PPE due to blur."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots",
+        "none"
+      ],
+      "evidence": "No worker is clearly wearing a hard hat; no eye protection visible; footwear appears to be sandals or sneakers on some workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near heavy machinery without clear PPE or supervision; some appear to be standing in hazardous zones.",
+      "behavior_acts": [
+        "Worker | standing near excavator without hard hat or vest | exposed to proximity_to_machinery and head impact risk",
+        "Worker | walking on debris without safety boots | slip/trip hazard and foot injury risk"
+      ]
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "An outdoor commercial demolition or site prep scene with multiple workers near heavy machinery and debris; low PPE compliance and unclear controls suggest unsafe conditions, though heavy blur limits certainty.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

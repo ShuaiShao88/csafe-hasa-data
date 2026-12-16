@@ -1,0 +1,110 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 36,
+  "usage": {
+    "prompt_tokens": 42520,
+    "completion_tokens": 813,
+    "thoughts_tokens": null,
+    "total_tokens": 43333
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D computer-animated safety training simulation depicting various industrial and construction accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The simulation scenes depict individual workers or small groups of two workers performing tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is a third-person view showing the workers and their surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between indoor factory/warehouse environments and outdoor excavation sites."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The final segment shows excavation and trenching work, which is typical of heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The excavation and trenching scene represents the site preparation phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The simulation shows workers operating transport tricycles and performing general material handling tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The video features transport vehicles, dump trucks, and factory machinery."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The animation depicts a worker being crushed by a tipping vehicle falling into an excavation pit."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The vehicle tipping into a deep excavation pit represents a high-energy hazard capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is directly on the vehicle as it tips over the edge of the excavation pit."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no physical barriers, stop blocks, or spotters preventing the vehicle from backing over the edge of the pit."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The animated worker is wearing a blue safety helmet."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a helmet, and no other specific PPE-missing rules are triggered for this vehicle-tipping scenario."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator backs the transport tricycle too close to an unprotected excavation edge, causing it to fall in.",
+      "behavior_acts": [
+        "OPERATOR | Backing vehicle near unprotected edge | Causes vehicle to tip and fall into the excavation pit"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation demonstrating industrial hazards, culminating in a scenario where a worker backs a motorized tricycle too close to an excavation edge, causing the vehicle to tip over and crush them inside the pit.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

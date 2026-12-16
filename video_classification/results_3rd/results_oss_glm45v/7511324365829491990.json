@@ -1,0 +1,109 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 2314,
+    "total_tokens": 9618
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized, computer-generated imagery of construction workers and buildings."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Numerous workers visible on both buildings and near the crane."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "View from outside the scene, showing both buildings and the crane."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site between two buildings."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large-scale construction of multi-story buildings, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Buildings are partially demolished with debris falling."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Workers are involved in breaking down building structures."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane is visible lifting and moving a large concrete slab."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to falling debris and near a crane."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane and falling concrete debris pose high risk of death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where falling debris and crane operations could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls (e.g., guardrails, signage) are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers near the crane and falling debris are not all wearing hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are positioned in areas with active hazards (falling debris, crane operations) without adequate protection.",
+      "behavior_acts": [
+        "Workers | standing near falling debris and suspended load | exposed to struck-by and machinery hazards"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated construction site showing workers near falling debris and a crane, with visible safety hazards and inadequate PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

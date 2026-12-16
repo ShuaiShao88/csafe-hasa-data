@@ -1,0 +1,110 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "input_tokens": 5647,
+    "output_tokens": 1055,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The figure and environment are clearly rendered video-game graphics, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker figure is visible throughout."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view following the character from behind and above."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open exterior structure with rebar decking under daylight."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large rebar-decked structural floor typical of commercial/industrial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Rebar grid decking with formwork indicates structural core/shell work."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "Character works over rebar grid handling timber and a hammer."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Character carries a hammer/tool in later frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Worker walks on open rebar grid with gaps and falls into an opening in the final frame."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall through rebar decking to a lower level is a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly on the unguarded rebar edge and falls through."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, netting, or edge protection visible on the open deck."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Character wears a blue helmet, hi-vis vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Fall-from-height exposure with no harness and no guardrail at the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker walks unprotected on open rebar grid and falls through an opening."
+    },
+    "behavior_acts": [
+      "Worker | walking on open rebar deck without fall protection | can fall through gaps to lower level"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated/video-game clip of a construction worker walking on an open rebar decking floor with no edge protection who ultimately falls through an opening.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

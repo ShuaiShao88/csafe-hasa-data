@@ -1,0 +1,111 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 2168,
+    "total_tokens": 7340
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in trench | working inside an unshored excavation | risk of cave-in/caught-in-between",
+        "Workers near trench edge | standing beside an unguarded excavation | fall exposure",
+        "Crew near excavation equipment | working within the apparent machine work zone | proximity to mobile machinery"
+      ],
+      "evidence": "A worker is digging in a trench while other workers stand at the unguarded edge and the view includes heavy equipment controls.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most of the clip shows a third-person view of the workers and trench, with a smaller view from inside equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fencing, or trench shoring are visible around the excavation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows heavy equipment controls and workers using shovels or digging tools around the trench.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to an open excavation, loose trench walls, and nearby heavy machinery.",
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A trench cave-in or mobile machinery contact could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor crew is working around an excavated trench, with one worker inside using hand tools and others standing near the edge. The video also shows the viewpoint from inside heavy equipment, indicating machinery is part of the operation.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is excavation or trenching in soil.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The open excavation edge has no visible guardrail, and the exposed workers are not wearing fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers are wearing high-visibility vests, hard hats, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within the excavation and near the apparent operating area of the equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be outdoor trenching or utility-style excavation rather than interior building work.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The tasks shown are manual trench work and operation of excavation equipment.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual work crew, vehicles, soil, and equipment at a jobsite.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The trench and workers are outdoors in daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to four workers are visible around the trench, plus the apparent equipment operator's boots in the cab.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

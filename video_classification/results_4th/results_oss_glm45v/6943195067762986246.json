@@ -1,0 +1,110 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 2002,
+    "total_tokens": 8728
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a construction worker performing tasks in a real outdoor site with rebar and heavy machinery."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from above, showing the worker and surrounding site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open construction site with natural light and visible sky in background."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Not enough information to determine if residential, commercial, industrial, or heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Worker is handling rebar, which is part of foundation and structural frame construction phases."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Worker is performing tasks with rebar, typical of masons or concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker is using a hammer, which is a hand tool."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker falls from height (final frame) and heavy machinery is visible in the background."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is near the edge of the structure (source of fall) and close to heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a high-visibility vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker is not wearing a hard hat in an active construction work area."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is working at height without fall protection and not wearing a hard hat.",
+      "behavior_acts": [
+        "Worker | Working at height without fall protection | No harness or guardrails"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker on a rebar structure without fall protection or hard hat falls from height near heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

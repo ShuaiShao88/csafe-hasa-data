@@ -1,0 +1,114 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 846,
+    "total_tokens": 44032
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated characters and machinery with uniform, stylized textures and movements, indicating a simulation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers (3-4) are visible simultaneously in several frames, wearing orange uniforms and hard hats."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera consistently shows a third-person, external view of the scene, never switching to a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place under a clear blue sky on an open construction site with no indoor structures enclosing the work area."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The site features large-scale steel structures and heavy machinery typical of industrial construction, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are lifting and positioning large structural steel beams, which is characteristic of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker operates the crane, while others guide and signal during the lift, consistent with equipment operator and laborer/helper roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow mobile crane is central to the activity; workers also use hand signals and guide ropes, which are classified as hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are positioned near a moving crane lifting heavy beams, creating exposure to proximity to machinery and potential struck-by-object hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane is lifting heavy structural steel, which, if dropped or swung, could cause severe injury or death, qualifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the swing radius and drop zone of the suspended load, placing them in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ],
+      "evidence": "Red-and-white safety barriers are visible, a supervisor in a vest is present, and warning signs (e.g., no alcohol) are shown in the cab."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "All visible workers wear hard hats, high-visibility vests, gloves, and work boots as part of their standard PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed tasks and exposures (hard hat, vest, gloves, boots) is visibly worn by all workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers use proper signaling, maintain communication, and follow safety protocols during the lift, indicating safe behavior.",
+      "behavior_acts": [
+        "Crew | Guiding suspended load with hand signals and taglines | Safe procedure for crane operations"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A simulated industrial construction scene showing a small crew safely operating a mobile crane to lift and position large steel beams, with all required PPE and safety controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

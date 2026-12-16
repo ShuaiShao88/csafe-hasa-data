@@ -1,0 +1,104 @@
+{
+  "video_id": "7648404068574055711",
+  "folder": "035_7648404068574055711.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 8776,
+    "completion_tokens": 2173,
+    "total_tokens": 10949
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a residential roof under construction with workers visible on the roof."
+    },
+    "worker_count": {
+      "label": "unclear",
+      "evidence": "Workers are visible on the roof but too small and distant to count accurately."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the roof and workers, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open air setting with trees and sky visible, no enclosed structures."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family house with a roof under construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Roofing work is part of the finishing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Roofing materials and work being performed on the roof indicate roofing trade."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools are clearly visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on an elevated roof without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can cause serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the roof, within the fall hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other fall protection measures are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers wearing hard hats, vests, or other PPE are clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Worker count is unclear, so PPE missing status cannot be determined."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "Workers are not clearly visible, so behavior cannot be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "Residential roof construction with workers on an elevated surface without visible fall protection or PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7631070215203196168",
+  "folder": "197_7631070215203196168.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 15396,
+    "completion_tokens": 1716,
+    "total_tokens": 17112
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers in a work environment, with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible in several frames, with at least six workers present in some shots."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers and environment from a third-person perspective, not worn as a first-person device."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Some frames show outdoor construction sites, while others depict indoor work areas."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site features a multi-story building, consistent with residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The video includes outdoor site preparation tasks and indoor installation work, such as drilling."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing general construction tasks like drilling and site work, typical of laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A red power drill is visible in indoor frames, and workers are using hand tools for tasks."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are drilling, which can generate dust, a harmful environment."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is dust from drilling, which is low energy and unlikely to cause severe harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the power drill, the source of dust exposure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear engineering or administrative controls (e.g., barriers, signage) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Multiple workers are seen wearing hard hats, high-visibility vests, gloves, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing the required PPE, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are consistently wearing PPE and performing tasks without unsafe acts.",
+      "behavior_acts": [
+        "WORKER | WEARING PPE | NO UNSAFE ACTS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows construction workers at a residential site with both outdoor and indoor work, wearing PPE and performing tasks like drilling.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

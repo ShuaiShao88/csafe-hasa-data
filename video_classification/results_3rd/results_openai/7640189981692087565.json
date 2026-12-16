@@ -1,0 +1,109 @@
+{
+  "video_id": "7640189981692087565",
+  "folder": "061_7640189981692087565.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 7940,
+    "completion_tokens": 2153,
+    "total_tokens": 10093
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Crew/equipment operator | lifting or supporting a long elevated work platform as it tips over | collapse zone was not controlled and the platform fell toward the road and nearby workers"
+      ],
+      "evidence": "The elevated mast-climbing platform collapses outward over the site fence while workers and traffic are nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint across the street from the construction site.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Chain-link fencing, concrete barriers, visible site signs, and guardrails on the elevated platform are present.",
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A boom-type machine is positioned against an elevated scaffold/work platform on the building facade.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The elevated platform and scaffold structure collapse toward the roadway and construction area, creating fall and struck-by exposure near machinery.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The collapsing elevated platform and mobile machinery involve enough energy to cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A handheld street-level clip shows a multi-story building construction site with an elevated mast-climbing platform or scaffold along the facade. A boom machine is in contact with the platform, which suddenly tips and collapses outward over the fence toward the roadway.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building exterior and access platform indicate ongoing shell or facade-related construction work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to be in high-visibility PPE, and no deterministic missing-PPE rule is clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one worker inside the fenced work area is visibly wearing a high-visibility vest and appears to have a hard hat.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers and passing vehicles are within the area reached by the collapsing platform and debris.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The multi-story building under construction appears to be a residential or apartment-style structure.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task involves operating or positioning heavy lifting/access equipment at the facade.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be live handheld footage of an actual construction-site collapse.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is occurring outside along a street-facing building facade.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple workers are visible at the fenced site area during the clip.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 14876,
+    "completion_tokens": 641,
+    "total_tokens": 15517
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a single worker performing a woodworking task in a controlled environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is in a garage or workshop with shelving and storage bins."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The task appears to be a personal woodworking project."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "The video does not clearly show a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker is performing a woodworking task, but the trade is not clearly identifiable."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a table saw."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is operating a table saw, which poses a risk of being struck by the blade or other objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The table saw is a high-energy source that can cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands are close to the saw blade."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, safety glasses, gloves, or proper footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing proper PPE and is operating the table saw without safety precautions.",
+      "behavior_acts": [
+        "Worker | operating table saw | without safety glasses"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is operating a table saw in a garage or workshop without proper safety precautions.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

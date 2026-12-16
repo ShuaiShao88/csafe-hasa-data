@@ -1,0 +1,108 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 1548,
+    "total_tokens": 10008
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, equipment, and snow-covered ground visible."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four workers visible at the same time (one in blue jumpsuit, three others)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site from above."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Snow-covered ground and open sky indicate an outdoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large concrete structures and construction equipment suggest a commercial construction site."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete columns and rebar installation indicate core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers engaged in structural tasks, likely assisting with fall protection demonstration."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Cranes and other heavy machinery visible in the background."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker suspended from a height, indicating exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working at height with potential for severe injury (falls >4ft)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker suspended near the edge of the structure, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "Supervisors present observing the fall protection demonstration."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers wearing hard hats, high-visibility vests, and fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing required PPE; no rules for missing PPE apply."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker using fall arrest equipment properly, supervised.",
+      "behavior_acts": [
+        "WORKER IN BLUE JUMPSUIT | USES FALL ARREST HARNESS | PERFORMING DEMONSTRATION"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers demonstrating fall protection on a multi-story concrete structure with snow on the ground.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 112,
+  "usage": {
+    "prompt_tokens": 12946,
+    "completion_tokens": 797,
+    "total_tokens": 13743
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows unpolished, raw footage of workers in a trench with heavy machinery, consistent with actual construction work rather than a staged or promotional video."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible at different times, including one in the trench and others on the surface, totaling between 2 and 5 individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the scene from a third-person perspective, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors in an open excavation site under daylight."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves large-scale trenching and pipe installation, typical of civil infrastructure projects like utilities or roadworks."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The trenching and pipe-laying activities indicate both site preparation and MEP fit-out phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are seen manually handling materials and operating heavy machinery, consistent with laborer and equipment operator roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is visible, and workers are using hand tools like shovels and ropes."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in deep trenches without shoring, near heavy machinery, and exposed to potential cave-ins and falling soil."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The trench depth and proximity to heavy machinery create a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench, directly exposed to the unstable soil walls and machinery operations."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible shoring, guardrails, barriers, or signage are present to mitigate the trench hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "The trench lacks any shoring or protective systems, which is a critical missing control for this hazard."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in an unprotected trench, which is a clear violation of safety protocols.",
+      "behavior_acts": [
+        "Worker | standing in unshored trench | exposed to cave-in hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers are performing trenching and pipe installation in an unshored excavation without adequate protective controls, exposing them to high-energy hazards including cave-ins and proximity to heavy machinery. PPE like hard hats and vests are worn, but critical engineering controls are missing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

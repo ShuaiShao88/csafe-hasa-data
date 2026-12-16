@@ -1,0 +1,110 @@
+{
+  "video_id": "7646466783423040800",
+  "folder": "106_7646466783423040800.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 828,
+    "thoughts_tokens": null,
+    "total_tokens": 14748
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video captures a real-time recovery operation where two mobile cranes attempt to lift a dump truck out of a canal."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the background near the second crane, along with a supervisor or onlooker in the foreground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary on the side of the road, capturing the entire scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The operation takes place outdoors on an unpaved road next to an open canal."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting involves heavy machinery operations along a public canal and roadway system."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The activity is an emergency recovery and salvage operation of a crashed vehicle."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Mobile crane operators and rigging helpers are executing the vehicle recovery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Two large mobile cranes and a dump truck are actively involved in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The unstable dirt road edge collapses, causing the cranes to tip over and fall down the steep embankment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy cranes and dump truck possess massive gravitational potential energy on an unstable cliff edge."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Operators are inside the crane cabs and workers are standing directly on the collapsing road edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, shoring, or edge protection are present to secure the unstable cliff edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Some workers in the background are wearing high-visibility safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The observer in the foreground and some workers in the active zone are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The recovery team positioned heavy cranes directly on an unreinforced, unstable dirt edge without checking soil stability.",
+      "behavior_acts": [
+        "Equipment operators | Operating heavy cranes on an unstable, unreinforced dirt embankment | Causes the ground to collapse, tipping both cranes into the canal"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two mobile cranes attempting to lift a dump truck out of a canal trigger a catastrophic ground collapse. The edge of the dirt road gives way under the weight, causing both cranes to tip over and slide down the embankment into the water.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

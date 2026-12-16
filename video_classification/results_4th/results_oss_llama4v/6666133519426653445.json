@@ -1,0 +1,119 @@
+{
+  "video_id": "6666133519426653445",
+  "folder": "095_6666133519426653445.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 867,
+    "total_tokens": 13709
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration or training exercise, as evidenced by the controlled environment and the presence of multiple workers observing from above."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are approximately 5 workers visible in the scene, with one worker suspended in the air."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, providing a third-person view of the workers and the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is outdoors, but the area where the workers are standing and the suspended worker is located appears to be a confined or restricted area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large building or infrastructure project, with multiple levels and a complex framework."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The construction site is in the early stages of development, with a focus on site preparation and core construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers appear to be laborers or helpers, with one worker operating equipment or supervising from above."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "There is heavy machinery visible in the background, and the workers are using access equipment and power tools to perform their tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The suspended worker is at risk of falling from height, and the workers on the upper level are in proximity to machinery and equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended worker is at risk of falling from a great height, which is a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers on the upper level are in close proximity to the suspended worker and the hazard of falling objects or equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are signs and warnings visible, and a supervisor or spotter is present to monitor the workers. Guardrails and barriers are also in place to protect the workers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing personal protective equipment, including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers appear to be wearing the necessary PPE for their tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols and procedures, with a focus on safe behavior.",
+      "behavior_acts": [
+        "Worker suspended in air | being lowered | for training or demonstration"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker is suspended in the air, with multiple workers observing and supervising from above. The scene appears to be a controlled demonstration or training exercise.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

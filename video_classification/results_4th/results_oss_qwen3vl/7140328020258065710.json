@@ -1,0 +1,104 @@
+{
+  "video_id": "7140328020258065710",
+  "folder": "153_7140328020258065710.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 726,
+    "total_tokens": 6561
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows unpolished, real-world construction site conditions with a front loader operating on dirt, no staging or actors visible."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames; only machinery and site materials are shown."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the loader and site from a distance, not from a wearable perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under open sky with dirt ground, trees, and fencing visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of heavy machinery, dirt grading, and large pipes suggests civil infrastructure work rather than building construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The loader is moving dirt, and pipes are staged on the ground, consistent with early site prep or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The loader is actively operating, implying an equipment operator is present, even if not visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow front loader is the dominant piece of equipment shown in all frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The loader is operating near a traffic cone and debris, indicating potential exposure to machinery hazards even without visible workers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The loader is large, heavy, and moving; if a worker were nearby, the energy could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "No workers are visible near the loader; the only objects near it (cone, debris) are inanimate and not at risk."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; the cone was knocked over by the machine, indicating ineffective control."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be observed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE rules are triggered; the deterministic conditions for missing PPE are not met."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so no behavior can be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A front loader operates on a dirt site during early preparation phase; no workers visible, but machinery hazard is present with no effective controls. PPE and behavior cannot be assessed due to absence of personnel.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

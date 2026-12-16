@@ -1,0 +1,115 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 86520,
+    "completion_tokens": 857,
+    "thoughts_tokens": null,
+    "total_tokens": 87377
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video consists of 3D computer-generated animations depicting industrial accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to two animated workers are shown in the scenes, such as on the ladder and near the truck."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views are third-person perspectives showing the animated characters from various external angles."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The animation shows outdoor yards with cable reels and indoor industrial facility structures with ladders."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings feature heavy industrial machinery, large cable reels, and complex piping systems."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The tasks shown relate to general industrial maintenance and operations."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The characters are depicted operating machinery, climbing ladders, and working on top of a cargo truck."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "The video features a motorized cable spooling machine, vertical ladders, and a cargo truck."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to falling from ladders and trucks, and being caught in rotating cable spools."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and rotating heavy machinery present high-energy hazards capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly on the ladders, on top of the truck, or touching the rotating cable spool."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls or administrative warnings are present to prevent the depicted accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The animated workers are wearing hard hats, gloves, and safety harnesses in some of the clips."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker at the cable spool is wearing open-toed sandals instead of protective work boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown performing highly dangerous actions such as touching moving machinery and climbing ladders unsafely.",
+      "behavior_acts": [
+        "Worker | Touching a rotating cable spool bare-handed | Caught and crushed by the rotating spool",
+        "Worker | Climbing a vertical ladder without maintaining three points of contact | Slipping and falling from the ladder"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational safety animation demonstrating multiple industrial accidents, including a worker getting pulled into a rotating cable spool, a worker falling from a vertical ladder, and a worker falling from the top of a loaded truck.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

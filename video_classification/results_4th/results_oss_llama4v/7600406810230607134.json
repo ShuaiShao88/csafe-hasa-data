@@ -1,0 +1,112 @@
+{
+  "video_id": "7600406810230607134",
+  "folder": "072_7600406810230607134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 154,
+  "usage": {
+    "prompt_tokens": 94202,
+    "completion_tokens": 754,
+    "total_tokens": 94956
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a construction site with a worker in a hard hat and safety vest, indicating it is real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is worn by the worker, as indicated by the first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video shows a construction site with a blue fence and a dirt area, indicating an outdoor environment. The worker is also in a confined area with a fence."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows a large construction site with a blue fence and a dirt area, indicating a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows a construction site with a dirt area and a worker digging, indicating the site preparation and foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is wearing a hard hat and safety vest, and is digging in the dirt, indicating a laborer/helper trade."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a hand tool to dig in the dirt."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The video shows a worker near a large machine and handling heavy materials, indicating proximity to machinery and manual handling hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows a large machine and a worker handling heavy materials, indicating a high-energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is close to the machine and handling heavy materials, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "The video shows a blue fence with signs and a worker being supervised, indicating some controls are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing safety glasses, gloves, or boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is following safety protocols and wearing some PPE.",
+      "behavior_acts": [
+        "Worker | digging | safe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction worker in a hard hat and safety vest, digging in a dirt area with a hand tool, near a large machine.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

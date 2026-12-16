@@ -1,0 +1,109 @@
+{
+  "video_id": "7617050953887386910_s02",
+  "folder": "110_7617050953887386910_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 781,
+    "thoughts_tokens": null,
+    "total_tokens": 11401
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an operator using a mini excavator to demolish a small residential shed structure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the single operator inside the cab of the mini excavator is visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person perspective looking up at the excavator and shed."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors next to trees and on a dirt slope."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure being demolished is a small backyard residential storage shed."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The excavator bucket is actively tearing down the wall and window of the shed."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "An operator is using a mini excavator to perform demolition work on a structure."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A Kubota mini excavator is being operated to tear down the shed."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The operator is in close proximity to operating heavy machinery and falling debris from the demolished shed wall."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery and falling structural debris represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is sitting directly inside the operating excavator cab immediately adjacent to the falling debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, signage, or administrative controls are visible in the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The operator is visible wearing a t-shirt and no personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The operator is performing demolition work with heavy machinery and falling debris without a hard hat or safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is running a demolition excavator without wearing any basic PPE like a hard hat or eye protection.",
+      "behavior_acts": [
+        "Operator | Operating excavator to demolish structure without PPE | Risk of head injury from falling debris or eye injury from flying particles"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An operator in a mini excavator demolishes a small residential shed outdoors. The operator is not wearing a hard hat, safety glasses, or other PPE while performing high-energy demolition work.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

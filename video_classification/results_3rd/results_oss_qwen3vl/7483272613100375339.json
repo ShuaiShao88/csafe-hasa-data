@@ -1,0 +1,107 @@
+{
+  "video_id": "7483272613100375339",
+  "folder": "147_7483272613100375339.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 822,
+    "total_tokens": 6207
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real skid-steer loader tipping over on a dirt slope with no signs of staging or simulation; the environment and machine appear authentic."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single operator is visible inside the cab of the skid-steer loader throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire machine and its tipping motion from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors with green trees, grass, and exposed soil under daylight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a small-scale earthwork site with no industrial or heavy civil infrastructure indicators, suggesting residential grading or landscaping."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The machine is operating on bare earth, likely grading or moving soil, consistent with site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating a skid-steer loader, which is the primary task of an equipment operator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The skid-steer loader is a piece of heavy machinery used for earthmoving."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "The operator is inside the tipping machine, exposed to both proximity to heavy machinery and a fall from height as the cab rotates."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tipping skid-steer loader represents a high-energy hazard capable of crushing or ejecting the operator."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the machine as it tips, placing them directly within the zone of energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, supervision, or machine guarding are present to mitigate the tipping hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The operator’s PPE is not clearly visible due to distance and cab obstruction; cannot confirm if hard hat, vest, or other PPE is worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rule triggers because the operator is not clearly visible to confirm absence, and no exposed hazardous act (e.g., grinding, falling from unprotected edge) is confirmed beyond the machine tipping."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is operating machinery on an unstable slope, leading to a tip-over, which is an unsafe act.",
+      "behavior_acts": [
+        "Operator | Operating skid-steer on unstable slope | Risk of tip-over"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A skid-steer loader tips over on a dirt slope with one operator inside; no controls or PPE visible, indicating high-risk unsafe behavior in an outdoor residential site preparation setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

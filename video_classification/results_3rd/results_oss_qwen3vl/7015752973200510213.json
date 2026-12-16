@@ -1,0 +1,110 @@
+{
+  "video_id": "7015752973200510213",
+  "folder": "084_7015752973200510213.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 17986,
+    "completion_tokens": 751,
+    "total_tokens": 18737
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a muddy, active construction site with heavy machinery and a worker in PPE, consistent with real-world work conditions."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible walking near the concrete forms and machinery throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, observing the site and worker from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors, with visible sky, trees, and open ground."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Background structures appear to be multi-unit residential buildings under construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of poured concrete forms, gravel, and earth-moving equipment indicates site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general site tasks near concrete forms, consistent with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large excavator is visible, and a worker is seen using a hand tool (likely a trowel or float) on the concrete."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "The worker is near heavy machinery, and the ground is muddy and uneven, creating slip/trip hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator represents a high-energy source capable of causing serious injury if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is walking within a few feet of the excavator’s operational zone and the concrete forms."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the visible hazards; no missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is walking cautiously and appears to be performing tasks within the work zone without obvious unsafe acts.",
+      "behavior_acts": [
+        "Worker | walking near concrete forms | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in full PPE is performing tasks near heavy machinery on a muddy residential construction site during foundation work, with no visible safety controls. The worker’s behavior appears safe, but proximity to high-energy machinery and slip hazards are present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

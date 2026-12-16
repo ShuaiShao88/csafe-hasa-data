@@ -1,0 +1,110 @@
+{
+  "video_id": "7648406114228358413",
+  "folder": "188_7648406114228358413.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 12902,
+    "completion_tokens": 1646,
+    "total_tokens": 14548
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | works while straddling elevated wood framing without visible fall protection | fall-from-height exposure",
+        "worker | operates drill/nail gun and handles lumber without clear safety glasses, gloves, or boots | eye, hand, and foot injury exposure"
+      ],
+      "evidence": "The worker balances on open framing while using power tools and appears to lack fall protection and several basic PPE items.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is a fixed third-person close-up looking at the worker from the framing.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other visible protective controls are shown around the open framing.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill or impact driver, a nail gun, and a hammer are visible during the framing task.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on narrow open wood framing while using fastening tools.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated framing or a powered nailer injury could cause serious harm.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A shirtless worker is outdoors on a wood-framed residential structure, straddling and standing on narrow framing members. He uses a cordless driver, hammer, and nail gun to fasten lumber while working at height with no visible guardrails or fall-arrest system.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows exposed structural lumber and framing being assembled.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area with no hard hat, no visible fall-arrest harness, bare hands, apparent bare foot, and no clear safety-rated eye protection while drilling/nailing.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Only a cap, sunglasses, shorts, watch, jewelry, and tool belt are visible, with no clear construction PPE worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated framing and holding the powered fastening tools.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure appears to be a wood-framed house under construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is fastening and assembling wood framing members.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent real outdoor construction activity rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is performed outside under open sky with trees around the site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

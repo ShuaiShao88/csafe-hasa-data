@@ -1,0 +1,112 @@
+{
+  "video_id": "7600406810230607134",
+  "folder": "072_7600406810230607134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 166,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1273,
+    "total_tokens": 55973
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a construction worker in safety gear at an active construction site with visible earthmoving and utility work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the video frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is first-person, showing the worker's point of view and close-ups of their face and actions."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire video takes place at an outdoor construction site with open sky and natural lighting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The site shows large-scale earthmoving, utility installation, and infrastructure work typical of heavy civil projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows site clearing, trenching, and utility installation which are characteristic of site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "plumber_hvac"
+      ],
+      "evidence": "The work involves general earthmoving (laborer) and utility pipe installation (plumber/HVAC)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery is visible in the background, and the worker is using hand tools to point at and handle site features."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Trenches pose fall hazards, heavy machinery is present in the background, and manual handling of materials is occurring."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery and potential for falls from height represent high-energy hazards that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker maintains a safe distance from heavy machinery and trench edges throughout the video."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Blue barriers/fencing are visible around the perimeter of the construction site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility safety vest, and safety glasses throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE appears to be worn by the visible worker with no missing items triggering the PPE rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is conducting a site inspection while maintaining safe distances from hazards and wearing proper PPE.",
+      "behavior_acts": [
+        "WORKER | CONDUCTING SITE INSPECTION | following safety protocols while examining construction site features"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker in safety gear conducts a site inspection at a heavy civil infrastructure project during the site preparation phase, showing trenches, utility installations, and earthmoving activities.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

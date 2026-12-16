@@ -1,0 +1,113 @@
+{
+  "video_id": "7642524655210761502",
+  "folder": "068_7642524655210761502.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 13936,
+    "completion_tokens": 900,
+    "total_tokens": 14836
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is performing actual electrical installation tasks in a construction setting with no signs of staging or performance for the camera."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, performing all tasks alone."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from multiple third-person angles, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All work occurs inside a building with finished walls, ceiling, and artificial lighting; no outdoor scenes are shown."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building with exposed ceiling infrastructure and electrical panels typical of non-residential construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing and terminating electrical wiring and panels, which is characteristic of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical conduit, pulling wire, and terminating connections in a panel, which are core electrician tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Worker uses a power drill and hand tools; also stands on a scissor lift and a stepladder for access."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Worker is working with live electrical components and is elevated on a lift and ladder, exposing them to electrical and fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panel work and elevated work on a lift constitute high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling wires and components inside the electrical panel and is standing on elevated equipment, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The scissor lift has guardrails, and the electrical panel has a cover that is removed only during work, indicating machine guarding is in place when not in use."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is visibly wearing a hard hat, high-visibility vest, gloves, and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is performing electrical work involving wire stripping and termination without eye protection, triggering the PPE missing rule for safety_glasses_goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing electrical tasks without safety glasses, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Handling electrical wires and tools without safety glasses | Exposed to potential eye injury from sparks or debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single electrician performs MEP fit-out work in a commercial indoor setting, using a scissor lift and stepladder. They are properly equipped with hard hat, vest, gloves, and boots but are missing safety glasses while working with electrical components, constituting an unsafe behavior. Hazards include exposure to electricity and falls from height, with high-energy risk and close proximity to sources. Controls include guardrails and machine guarding.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

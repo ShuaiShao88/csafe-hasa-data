@@ -1,0 +1,107 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1570,
+    "total_tokens": 7088
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker on elevated platform | leaves a hand tool unsecured near the edge | tool falls toward a worker below"
+      ],
+      "evidence": "A red hand tool is shown at the elevated platform edge and then falling near a worker walking below.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person perspective looking at the worker and structure.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Yellow guardrails are visible around the elevated platform, but the dropped tool is not otherwise contained.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A red hand tool is visible on the elevated surface, and the worker is on a guarded elevated platform.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "A hand tool falls from above into the area where a worker is walking.",
+      "labels": [
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The falling tool comes from an elevated platform and could seriously injure a person below.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated construction scene shows a worker in PPE around a large industrial structure with yellow guardrails. A red hand tool falls from an elevated platform near a worker walking below, creating a struck-by hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows an industrial construction area but no specific construction phase is clearly identifiable.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker wears a hard hat, hi-vis vest, gloves, and boots, and no deterministic missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible worker is clearly wearing a hard hat, high-visibility vest, gloves, and dark work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The falling tool passes into the walking worker's immediate area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The large cylindrical structure and industrial-looking platform suggest an industrial site.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "No specific trade task is clearly performed beyond walking near the structure.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers and construction setting are computer-rendered rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The scene is outside with open sky and exterior industrial structures visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any sampled moment.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

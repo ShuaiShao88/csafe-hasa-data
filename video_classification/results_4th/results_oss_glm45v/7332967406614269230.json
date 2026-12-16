@@ -1,0 +1,108 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4414,
+    "completion_tokens": 2394,
+    "total_tokens": 6808
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The visuals are computer-generated, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Up to three workers are visible at once in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is an external third-person view, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place inside a building."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting features large industrial structures and heavy machinery typical of an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The exact construction phase is not clearly distinguishable from the animation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating heavy machinery (crane) and handling material, indicating these trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane (heavy machinery) is visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near heavy machinery (crane) and a suspended load, creating exposure risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane is a high-energy source that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where the crane’s load or machinery could reach them."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Guardrails are visible around the work area, providing edge protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are clearly wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered; workers are wearing required hard hats, and no other missing PPE is observed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to heavy machinery without apparent safety measures.",
+      "behavior_acts": [
+        "WORKER | STANDING NEAR HEAVY MACHINERY | UNSAFE PROXIMITY"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animation of workers in an industrial facility with heavy machinery, some near a crane and others handling material.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

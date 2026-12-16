@@ -1,0 +1,107 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 8086,
+    "completion_tokens": 672,
+    "total_tokens": 8758
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Excavator operating in a snowy, residential backyard with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one operator is visible inside the excavator cab throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person, fixed viewpoint showing the entire machine and its surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Snow-covered ground, bare trees, and open sky indicate an outdoor setting."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Houses visible in the background suggest a residential neighborhood."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavator digging a trench or pit, consistent with site prep or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Worker is operating heavy machinery, specifically an excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Yellow tracked excavator is the primary equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Operator is inside machinery; snowy, muddy conditions suggest environmental exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator is heavy machinery capable of causing serious injury or death if it tips or moves unexpectedly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Operator is inside the machine, directly exposed to its operational energy."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, barriers, or supervision; machine is operating on unstable, sloped ground."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Operator’s PPE is obscured by cab glass and blur; cannot confirm any items worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible worker outside the cab; no rule triggers for PPE missing based on exposures shown."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Operator is using heavy machinery on a steep, unstable slope without visible slope stabilization or edge protection.",
+      "behavior_acts": [
+        "Operator | Operating excavator on unstable, steep slope | Risk of machine tipping or trench collapse"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An excavator operator works on a steep, snowy slope in a residential yard, exposing themselves to high-energy machinery hazards and environmental risks with no visible safety controls or PPE confirmation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

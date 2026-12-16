@@ -1,0 +1,109 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 6184,
+    "completion_tokens": 2368,
+    "total_tokens": 8552
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a construction worker performing tasks in a real outdoor site with heavy machinery and excavation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is clearly visible in the trench throughout most frames; other workers are in the background but not the focus."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker and surrounding trench, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Scene is an open excavation site with natural light, no indoor or confined spaces."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Deep excavation and heavy machinery indicate infrastructure work (e.g., utilities or foundations)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Worker is in a deep trench, typical of foundation or site preparation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker is handling ropes and performing manual tasks in the trench, consistent with laborer work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane and other heavy equipment are visible near the trench edge."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is in a deep trench (falls risk) and near heavy machinery (proximity risk)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft and proximity to heavy machinery are high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is inside the trench, within the reach of fall or machinery hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails or edge protection are visible on the trench walls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is clearly wearing a hard hat, high-visibility vest, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules fire: worker has hard hat/vest/boots, and gloves are not clearly missing (handling ropes but no bare-handed evidence)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is in a trench without guardrails, exposing them to fall hazards.",
+      "behavior_acts": [
+        "WORKER | STANDING IN TRENCH WITHOUT GUARDRAILS | FALL FROM HEIGHT HAZARD"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker in a deep, unguarded trench handling ropes near heavy machinery, wearing hard hat, vest, and boots.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

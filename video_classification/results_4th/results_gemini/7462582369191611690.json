@@ -1,0 +1,110 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 27120,
+    "completion_tokens": 783,
+    "thoughts_tokens": null,
+    "total_tokens": 27903
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an electrician performing actual cable installation work inside an electrical room."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned on a tripod or held by another person, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside an electrical utility room with concrete block walls."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the electrical switchgear and building infrastructure indicates a commercial or institutional facility."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is pulling and routing large electrical cables into switchgear panels."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is routing heavy electrical cables into a commercial power distribution panel."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame stepladder is used to access the top of the electrical panel."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker climbs and stands on a ladder next to open electrical cabinets containing heavy wiring."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large commercial electrical switchgear panel represents a high-voltage electrical hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly reaching inside the open electrical cabinet."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, warnings, or lock-out/tag-out controls are visible for the open panel."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility safety vest, and protective work gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is working inside an open electrical panel with cables but is not wearing safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker climbs up and down the ladder while carrying and pulling a heavy cable, violating three-point contact rules.",
+      "behavior_acts": [
+        "Worker | Climbs ladder without maintaining three points of contact | Risk of falling from the ladder while handling heavy cable"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician wearing a hard hat, vest, and gloves climbs a stepladder to pull and route a large electrical cable into an open commercial switchgear panel.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

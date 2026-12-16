@@ -1,0 +1,112 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 48920,
+    "completion_tokens": 1901,
+    "total_tokens": 50821
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features stylized, computer-generated characters and environments typical of animation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum of two workers visible simultaneously in multiple scenes (e.g., two workers in blue uniforms near the silo)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most scenes use third-person perspectives to show workers and their surroundings, not first-person views."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Scenes include outdoor settings (e.g., truck loading area, silo exterior) and indoor settings (e.g., office, silo interior)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Settings feature large industrial structures (silos, factories) and heavy machinery, typical of industrial construction."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video compiles multiple disjointed scenes (loading, cleaning, maintenance) without a clear, single construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers perform general tasks like material handling, cleaning, and maintenance, consistent with laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Workers use hand tools (e.g., red pry bars) and heavy machinery (e.g., trucks with large rolls) is visible."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "A worker is crushed by a falling roll (struck_by_object), and an explosion occurs near workers (exposure_to_harmful_environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling roll and explosion pose risks of death or severe injury, classifying as high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with or immediately adjacent to hazard sources (e.g., the falling roll, explosion site)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) are present in any scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "hard_hat"
+      ],
+      "evidence": "Some workers wear gloves (first worker) and hard hats (later workers in blue uniforms)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The first worker lacks a hard hat, high-visibility vest, and wears inappropriate footwear (sandals) while handling heavy material."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in unsafe acts like handling heavy material without critical PPE and working near hazards unprotected.",
+      "behavior_acts": [
+        "Worker | Handling heavy material without hard hat, vest, or proper footwear | Why Unsafe: Lack of critical PPE increases risk of injury from falling object or crush hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated compilation of construction safety incidents showing workers with inadequate PPE, struck by objects, explosions, and falls, highlighting unsafe practices.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

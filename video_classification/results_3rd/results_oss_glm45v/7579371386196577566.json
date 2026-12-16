@@ -1,0 +1,113 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 66,
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "prompt_tokens": 40828,
+    "completion_tokens": 1126,
+    "total_tokens": 41954
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a construction worker performing electrical work in a real building under construction"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker from a fixed camera position"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Construction site with exposed wooden framing and interior structure visible"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family residential construction with typical wood framing"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Exposed structural framing without finishes indicates core construction phase"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker handling electrical wiring and performing electrical installation tasks"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Worker using power drill, hand tools, and ladder for electrical work"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker on ladder without fall protection and handling electrical wiring"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and electrical work both present high-energy hazards"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly exposed to fall and electrical hazards with no protection"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in the work area"
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing work gloves and boots but no head or high-visibility protection"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker at height without hard hat and working near hazards without high-visibility vest"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing multiple unsafe acts including working at height without proper protection",
+      "behavior_acts": [
+        "WORKER | WORKING ON LADDER WITHOUT FALL PROTECTION | UNSAFE ACT",
+        "WORKER | HANDLING ELECTRICAL WIRING WITHOUT EYE PROTECTION | UNSAFE ACT",
+        "WORKER | WORKING AT HEIGHT WITHOUT HARD HAT | UNSAFE ACT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Electrician working on electrical wiring in a residential construction site, performing unsafe acts by working at height without proper fall protection or PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

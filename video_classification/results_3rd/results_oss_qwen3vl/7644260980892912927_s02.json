@@ -1,0 +1,118 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 45,
+  "caption": null,
+  "duration": 45,
+  "usage": {
+    "prompt_tokens": 22936,
+    "completion_tokens": 911,
+    "total_tokens": 23847
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person camera shows a worker performing actual electrical work on rooftop equipment and inside a building, with other workers present and tools visible."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least four workers are visible in the indoor scene: one on a ladder, one in a blue shirt, one in a yellow shirt, and the camera wearer."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, with the camera mounted on the worker’s hard hat, showing their hands and field of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The clip begins on a rooftop (outdoor) and transitions to an interior hallway or room (indoor)."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building with HVAC equipment on the roof and a finished interior with drop ceilings and office-style doors."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is installing or servicing electrical panels and wiring (mep_fit_out), and the interior has finished walls and ceilings (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "The main worker is handling electrical panels and wiring (electrician); other workers are assisting or observing (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "A ladder is used for access (access_equipment); the worker uses hand tools to open panels and may use power tools (visible in background)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is inside an electrical panel (exposure_to_electricity), on a rooftop (falls_from_height), and near HVAC machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panel work and rooftop access involve high-energy hazards that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are inside the electrical panel and they are standing on the rooftop edge, in close proximity to the energy sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "A red warning sign is visible on the panel; multiple workers are present (supervision); tools and materials are organized in boxes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, safety glasses, and work boots. Other workers also wear PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE for the tasks and exposures shown; no missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing full PPE and appears to be following safe procedures while working on the panel and rooftop.",
+      "behavior_acts": [
+        "Worker | opening electrical panel with tools | safe procedure with PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in full PPE performs electrical work on rooftop HVAC equipment and inside a commercial building, with a small crew assisting; hazards include electricity, falls, and machinery, but controls and safe behavior are present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

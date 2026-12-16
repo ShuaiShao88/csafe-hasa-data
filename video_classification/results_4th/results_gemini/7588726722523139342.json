@@ -1,0 +1,110 @@
+{
+  "video_id": "7588726722523139342",
+  "folder": "038_7588726722523139342.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 71120,
+    "completion_tokens": 863,
+    "thoughts_tokens": null,
+    "total_tokens": 71983
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers raising a framed wall on a residential job site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are five workers visible on the deck lifting the wall structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed on an open-air upper level deck under a clear sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing and surrounding neighborhood are typical of residential home construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are raising a wood-framed wall, which is part of the structural framing phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The workers are performing wood framing and wall raising tasks."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, power tools, hand tools, or access equipment are actively used in the frames shown."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are lifting a heavy wall structure manually near an unprotected edge, risking falls, muscle strain, and being crushed if the wall collapses."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy wood wall structure being lifted manually could fall and crush the workers, and they are working on an elevated deck with fall hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly underneath and holding the heavy wall structure as they attempt to lift it."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, bracing, or mechanical lifting aids present to secure the wall or protect the deck edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers are wearing work boots, but lack other standard protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are working near an unprotected elevated edge without fall arrest systems, and are lifting a heavy overhead load without hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The crew attempts to manually lift an extremely heavy, wind-catching wall structure without mechanical assistance or safety bracing, resulting in the wall falling back down.",
+      "behavior_acts": [
+        "Crew | Manually lifting a large framed wall structure | Unsafe because the load is too heavy and unstable for manual lifting without mechanical aids or bracing, causing it to fall back on them."
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A crew of five carpenters attempts to manually lift and raise a large, heavy wood-framed wall section on an elevated residential deck. Due to the weight and lack of mechanical assistance or bracing, the wall falls back down toward the workers, presenting severe crushing and fall hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

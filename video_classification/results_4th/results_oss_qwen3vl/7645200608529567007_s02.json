@@ -1,0 +1,109 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 671,
+    "total_tokens": 6056
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual carpentry tasks with real tools on a job site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible: one operating the saw, one standing nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the worker and equipment from a fixed external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Concrete ground, chain-link fence, and van visible in background indicate outdoor setting."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Setting and scale of work (portable saw, small crew) suggest residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Cutting lumber for framing or structural elements, typical of core/shell phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker measuring and cutting wood with a miter saw, core carpentry task."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Miter saw (power tool) and speed square (hand tool) are both used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "struck_by_object"
+      ],
+      "evidence": "Operating a powered miter saw creates risk of electric shock and flying debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Rotating blade of miter saw can cause severe injury or amputation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker’s hands and body are within reach of the spinning blade during operation."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding"
+      ],
+      "evidence": "Miter saw has a blade guard partially covering the spinning disc."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker wears red gloves and black work boots; safety glasses not clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is cutting wood with a power saw but no eye protection is visible."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker operating power saw without eye protection.",
+      "behavior_acts": [
+        "Worker | cutting wood with miter saw | no eye protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A carpenter in a residential outdoor setting cuts lumber with a miter saw, wearing gloves and boots but no eye protection, creating high-energy exposure risk from the spinning blade.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

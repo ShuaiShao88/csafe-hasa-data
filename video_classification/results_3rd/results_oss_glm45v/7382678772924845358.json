@@ -1,0 +1,110 @@
+{
+  "video_id": "7382678772924845358",
+  "folder": "020_7382678772924845358.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 79,
+  "caption": null,
+  "duration": 79,
+  "usage": {
+    "prompt_tokens": 48342,
+    "completion_tokens": 1541,
+    "total_tokens": 49883
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction site with workers, heavy machinery, and ongoing work activities."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3 workers visible - two in foreground and at least one in background near the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Wide shot showing multiple workers and equipment from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with natural lighting and outdoor elements."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale excavation, heavy machinery, and infrastructure-type construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation work and installation of what appears to be utility structures."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers operating equipment and performing general construction tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Large yellow excavator and various hand tools visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near operating heavy machinery (excavator)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery that could cause serious injury or death if involved in an incident."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are in the work zone but maintain appropriate distance from operating machinery."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "Workers are wearing required safety gear and appear to be supervised."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "All visible workers wearing hard hats, high-visibility vests, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers appear to be wearing appropriate PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are wearing proper PPE and maintaining safe distances from hazards.",
+      "behavior_acts": [
+        "WORKERS | MAINTAINING SAFE DISTANCE FROM MACHINERY | FOLLOWING SAFETY PROTOCOLS"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers at a heavy civil infrastructure site performing excavation and utility work with proper safety protocols in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

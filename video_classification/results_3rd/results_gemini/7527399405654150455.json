@@ -1,0 +1,108 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 70020,
+    "completion_tokens": 760,
+    "thoughts_tokens": null,
+    "total_tokens": 70780
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video consists of 3D computer-generated safety animations depicting various industrial and outdoor accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The final segment shows two animated workers operating a large hydraulic press machine."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The scenes are filmed from a third-person perspective showing the characters and their environments."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions from outdoor wind turbine and pasture scenes to an indoor industrial factory floor."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The final segment takes place inside a manufacturing or processing facility with heavy machinery."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video shows general industrial operations and maintenance rather than a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are depicted performing general material handling and machine loading tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large hydraulic stamping/pressing machine is featured as the primary equipment in the final scenario."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between"
+      ],
+      "evidence": "A worker crawls directly underneath the active press plate of a hydraulic machine and is crushed."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy hydraulic press possesses high mechanical energy capable of causing fatal crushing injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker crawls completely inside the danger zone directly beneath the press plate."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety interlocks, physical barriers, or lockout-tagout procedures are used before entering the machine."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker entering the machine is wearing blue protective gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker lacks a hard hat in an active industrial zone and is wearing open-toed sandals instead of safety boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker crawls under an active, unsecured hydraulic press while another worker operates the controls.",
+      "behavior_acts": [
+        "Worker | Crawls under active hydraulic press plate | Extremely high risk of crushing"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational safety animation showing a worker crawling under an active hydraulic press to adjust a metal sheet, resulting in a fatal crushing accident when a coworker activates the machine.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

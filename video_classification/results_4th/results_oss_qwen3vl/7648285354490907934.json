@@ -1,0 +1,108 @@
+{
+  "video_id": "7648285354490907934",
+  "folder": "023_7648285354490907934.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 19786,
+    "completion_tokens": 791,
+    "total_tokens": 20577
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker in standard PPE on a gravel lot with portable toilets and utility poles, typical of an active construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is consistently visible and in focus throughout the clip; another briefly appears in the background but is not the subject."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a third-person angle, capturing the worker from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is entirely outdoors under a clear sky, with gravel ground, portable toilets, and utility poles visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting with portable toilets, gravel lot, and utility poles suggests a large-scale outdoor project like road or utility work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of portable toilets and bare ground indicates early-stage site setup before major construction begins."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing no specialized trade task; he is standing, drinking, and gesturing, consistent with a general laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No tools or equipment are being used or visible in the worker’s hands or immediate vicinity."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is standing on level ground with no visible machinery, heights, or hazardous materials; no exposure is evident."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No energy source (fall, machinery, electricity, etc.) is present or being interacted with by the worker."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard source is present, so proximity is not applicable."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, guardrails, barriers, or supervision are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is clearly wearing a high-visibility vest and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is in an active work area without a hard hat; he is also not wearing safety glasses while standing outdoors in a construction zone."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is standing, drinking, and gesturing; no unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | standing and drinking | no hazard present"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a high-visibility vest and boots stands outdoors at a construction site near portable toilets, drinking from a bottle. No tools, machinery, or hazards are present. He is missing a hard hat and safety glasses, but no unsafe behavior is observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

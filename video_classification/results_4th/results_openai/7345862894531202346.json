@@ -1,0 +1,108 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 6729,
+    "completion_tokens": 1074,
+    "total_tokens": 7803
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | positions hands close to the chop saw blade while cutting pipe | risk of blade contact and cutting debris without visible eye protection"
+      ],
+      "evidence": "The worker kneels at a powered chop saw with hands close to the pipe and rotating blade.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person perspective rather than from the worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The chop saw appears to have a partial blade guard, but no other barriers or warnings are visible.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A powered chop saw is being used to cut a metal pipe.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is cutting pipe with a powered abrasive saw while close to the blade, with loose pipe on the floor nearby.",
+      "labels": [
+        "caught_in_between",
+        "struck_by_object",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The rotating chop saw blade could cause severe injury or amputation.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated indoor construction scene shows one worker using a stationary chop saw to cut a metal pipe. The worker wears a hard hat and reflective clothing but works close to the blade without visible eye protection or gloves.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve cutting pipe or conduit for building installation work.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is cutting pipe without visible safety glasses or gloves.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is visibly wearing a hard hat, reflective high-visibility clothing, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and body are immediately adjacent to the saw blade during the cut.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The indoor work area resembles a large building under construction, but the exact project type is not fully clear.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is cutting metal pipe or conduit, but the specific trade is ambiguous.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The worker, tool, and building are rendered as 3D graphics rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The cutting takes place inside a building with concrete floor, walls, and windows.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

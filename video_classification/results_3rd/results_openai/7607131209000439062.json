@@ -1,0 +1,108 @@
+{
+  "video_id": "7607131209000439062",
+  "folder": "021_7607131209000439062.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1123,
+    "total_tokens": 6641
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in hard hat and vest | stands and walks within the swing/operating zone of a large excavator bucket and sliding vehicle | close proximity to heavy machinery and struck-by/caught-in hazard"
+      ],
+      "evidence": "A worker remains near the massive excavator bucket as the SUV slides out and dust is kicked up.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint outside the equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, spotter exclusion zone, warning signs, or other clear controls are visible around the excavator and vehicle.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A very large tracked excavator with a bucket is operating at the site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near a moving excavator bucket and a vehicle being displaced from under it.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The excavator bucket and moving vehicle are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction-site scene shows a large tracked excavator holding or surrounding a white SUV with its bucket. As the vehicle slides out, workers in hard hats and high-visibility vests stand or move nearby within the equipment area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene appears to be an earthwork/site area with tracked heavy equipment on rough ground.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers near the machinery appear to be wearing hard hats and high-visibility vests, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers wear white hard hats, orange high-visibility vests, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A worker is within the potential reach and operating area of the excavator bucket and moving vehicle.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip is on a large outdoor construction site with high-rise structures nearby, but the exact project type is not fully clear.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task centers on operation of large earthmoving equipment with nearby ground personnel.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The SUV positioned inside the giant excavator bucket appears contrived rather than ordinary work activity.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The equipment and workers are outdoors on an open construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two ground workers are visible, with a possible operator in the excavator cab.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 2130,
+    "total_tokens": 9434
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized, computer-generated visuals with exaggerated details typical of animation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Numerous workers visible on both buildings and ground throughout the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the entire construction scene, including both buildings and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor setting between two large concrete structures."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large concrete buildings under construction, typical of industrial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural concrete frames of buildings being constructed, indicating core/shell phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers handling large concrete slabs, a key task for masons/concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane lifting a heavy concrete slab, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers near a crane (proximity_to_machinery) and exposed to falling debris (struck_by_object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane operation and falling debris could realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where crane and falling debris could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or other safety controls in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers in active areas without hard hats; proximity to machinery with some workers lacking vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers exposed to multiple hazards (crane, falling debris) without adequate protection.",
+      "behavior_acts": [
+        "Workers | standing near falling debris and crane operation | exposed to struck-by and proximity hazards"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction site with a crane lifting a concrete slab, workers exposed to falling debris and machinery hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

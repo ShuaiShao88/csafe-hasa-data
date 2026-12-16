@@ -1,0 +1,112 @@
+{
+  "video_id": "7601108605160426807",
+  "folder": "180_7601108605160426807.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 39672,
+    "completion_tokens": 1314,
+    "total_tokens": 40986
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction workers in diving suits performing work in concrete/mud-filled pits at outdoor construction sites"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in different scenes - some in diving suits working in pits, others operating equipment on the surface"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most scenes show third-person views of workers and their activities rather than first-person perspectives"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All work activities take place in open outdoor construction sites with visible dirt, equipment, and natural surroundings"
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale foundation or piling work visible, consistent with bridge or major structure construction"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Workers performing concrete foundation work in deep pits, involving both preparation and core construction activities"
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Specialized workers performing concrete and underwater construction tasks that don't fit standard trade categories"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Cranes and drilling equipment visible as heavy machinery, with workers using poles and other hand tools in the concrete"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers in deep pits risk falling, heavy machinery operates nearby, and work occurs in confined water-filled spaces"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls into deep pits or machinery malfunctions could result in fatalities, indicating high-risk work"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the hazard zone (pits) with machinery operating in close vicinity"
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "Supervisors visible on-site monitoring the high-risk underwater construction work"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers in diving suits wear helmets, gloves, and boots; fall protection harnesses visible for some workers"
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers in diving suits don't appear to be wearing high-visibility vests despite proximity to heavy machinery"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers follow proper procedures for specialized underwater concrete work with appropriate safety gear",
+      "behavior_acts": [
+        "Divers | Performing underwater concrete work | Using proper diving equipment and safety harnesses"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Specialized underwater concrete construction work with workers in diving suits performing foundation or piling tasks in deep pits at outdoor heavy civil infrastructure sites",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

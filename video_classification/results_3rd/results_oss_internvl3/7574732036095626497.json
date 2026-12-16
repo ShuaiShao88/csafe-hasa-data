@@ -1,0 +1,115 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 81,
+  "caption": null,
+  "duration": 81,
+  "usage": {
+    "prompt_tokens": 23697,
+    "completion_tokens": 622,
+    "total_tokens": 24319
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing construction tasks with tools."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible performing tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing workers and their environment."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include both indoor and outdoor construction environments."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Tasks involve wall and floor cutting, typical in residential settings."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "Workers are cutting walls and floors, indicating demolition and core work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are using saws and power tools on concrete and walls."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Saws and other cutting tools are being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near edges and using machinery, with dust exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Use of power tools and machinery poses high-energy risks."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to cutting tools and machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are wearing gloves and eye protection."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are near machinery without hard hats and high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near edges and machinery without full PPE.",
+      "behavior_acts": [
+        "Worker | Cutting near edge | Risk of fall",
+        "Worker | Operating machinery | Without full PPE"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Workers are performing demolition and cutting tasks in residential settings with safety hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

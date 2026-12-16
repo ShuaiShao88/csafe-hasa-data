@@ -1,0 +1,110 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11560,
+    "completion_tokens": 788,
+    "thoughts_tokens": null,
+    "total_tokens": 12348
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an active construction site with a worker cutting PVC conduits."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frame performing the task."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, filming the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outside on dirt ground next to a foundation wall."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The concrete foundation and conduit layout are typical of a residential building site."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is cutting electrical or utility PVC conduits, which is part of the MEP installation phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is cutting PVC utility conduits, typical of electrical rough-in work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a battery-powered reciprocating saw to cut the conduit."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is cutting plastic conduit with a power saw, creating flying debris and dust hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The reciprocating saw and flying plastic chips represent a low-energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands and face are directly adjacent to the cutting blade and flying debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are visible around the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility safety vest, safety glasses, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is operating a reciprocating saw and handling rough materials bare-handed without safety gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a power saw to cut conduit without wearing hand protection.",
+      "behavior_acts": [
+        "Worker | Cutting PVC conduit with a reciprocating saw | Operating a power saw bare-handed increases the risk of cuts and lacerations."
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An outdoor residential construction scene where a single worker wearing a hard hat, safety glasses, and a safety vest uses a reciprocating saw to cut PVC conduits on the ground, but does so without wearing protective gloves.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

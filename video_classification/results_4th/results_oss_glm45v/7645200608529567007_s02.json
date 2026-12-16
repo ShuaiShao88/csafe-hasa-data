@@ -1,0 +1,109 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 3137,
+    "total_tokens": 9285
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker using tools and equipment in a real outdoor setting with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker (in a red shirt) is clearly visible throughout the frames."
+    },
+    "camera": {
+      "label": "unclear",
+      "evidence": "The video switches between egocentric (close-up of the worker's hand) and allocentric (wider shot of the worker) views, with no clear majority."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows a concrete surface, fence, and vehicles, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The setting is outdoor, but the specific sector (residential, commercial, etc.) is not clearly identifiable from the frames."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The task (using a miter saw) could be part of core_shell_work or finishes, but the specific phase is not clearly identifiable."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using a miter saw, which is a common tool for carpenters."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is operating a miter saw, which is a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is operating a miter saw with a rotating blade, which could strike the worker."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The miter saw's blade is a high-energy source that could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned near the miter saw's blade, within the danger zone where the blade could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing safety glasses and gloves while operating the miter saw."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, hi-vis vest, or appropriate footwear (sneakers) while operating machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating machinery without required PPE (hard hat, hi-vis vest, boots).",
+      "behavior_acts": [
+        "Worker | Operating miter saw | Without hard hat, hi-vis vest, or appropriate footwear"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a red shirt operates a miter saw outdoors, wearing safety glasses and gloves but missing a hard hat, hi-vis vest, and appropriate footwear.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

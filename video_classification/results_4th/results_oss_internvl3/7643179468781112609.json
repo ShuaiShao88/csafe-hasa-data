@@ -1,0 +1,105 @@
+{
+  "video_id": "7643179468781112609",
+  "folder": "039_7643179468781112609.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 5567,
+    "completion_tokens": 555,
+    "total_tokens": 6122
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction scene with a crane and machinery."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors near a dam."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Construction at a dam site."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase is evident."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Cranes and machinery are being operated."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane and excavator are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Excavator is suspended at height and machinery is present."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator is suspended at a significant height."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "No workers are near the machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "No unsafe acts are visible.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A crane lifts an excavator at a dam site with no visible workers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

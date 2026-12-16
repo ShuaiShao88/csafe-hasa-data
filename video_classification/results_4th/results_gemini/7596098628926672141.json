@@ -1,0 +1,111 @@
+{
+  "video_id": "7596098628926672141",
+  "folder": "093_7596098628926672141.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 40,
+  "caption": null,
+  "duration": 40,
+  "usage": {
+    "prompt_tokens": 46920,
+    "completion_tokens": 817,
+    "thoughts_tokens": null,
+    "total_tokens": 47737
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers operating inside a scissor lift on an active construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible inside the scissor lift platform."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from the first-person perspective of one of the workers on the lift."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a large warehouse or commercial building with exposed ceiling structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building structure, large overhead pipes, and cable trays indicate a commercial or light industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing or adjusting electrical conduits, cable trays, or piping systems near the ceiling."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are handling tools and materials typical of electrical installation work on overhead cable trays."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are standing on a scissor lift platform and have a cordless drill, impact driver, and a socket wrench set on the floor."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The workers are elevated on a scissor lift platform working near ceiling level."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The elevation of the scissor lift platform introduces a high-energy fall hazard that could result in severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing directly on the elevated platform, placing them in close proximity to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The scissor lift is equipped with standard perimeter guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The workers are wearing hard hats, safety glasses, work gloves, safety boots, and full-body harnesses with lanyards."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for working on an elevated scissor lift is present and correctly worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are properly wearing their PPE, including fall protection harnesses, and are working within the guardrails of the scissor lift.",
+      "behavior_acts": []
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video showing two commercial electricians wearing full PPE (including fall arrest harnesses, hard hats, and safety glasses) working from an elevated scissor lift platform to install or service overhead systems.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7579961547259186462",
+  "folder": "185_7579961547259186462.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 9886,
+    "completion_tokens": 695,
+    "total_tokens": 10581
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual installation work on metal framing with power tools in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, likely from a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building structure with unfinished walls and flooring."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building under construction, based on the scale and materials."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing metal framing and ductwork, consistent with MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is installing ductwork and metal framing, which is typical of HVAC trade work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless drill (power tool) and a level (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is in awkward posture drilling; power tool use near ductwork creates proximity hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is from the power drill and metal framing, not high-energy sources like electricity or falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling and operating the power tool against the metal structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; housekeeping is disorganized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a hard hat, high-visibility vest, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is appropriately equipped for the task; no PPE rules are violated."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is using proper PPE and tools correctly without obvious unsafe acts.",
+      "behavior_acts": [
+        "Worker | drilling metal framing | safe use of power tool with PPE"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in full PPE performs HVAC-related metal framing installation indoors using a power drill, with no visible controls or high-energy hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

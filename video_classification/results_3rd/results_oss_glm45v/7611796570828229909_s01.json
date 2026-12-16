@@ -1,0 +1,104 @@
+{
+  "video_id": "7611796570828229909_s01",
+  "folder": "056_7611796570828229909_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 11350,
+    "completion_tokens": 2138,
+    "total_tokens": 13488
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a crane with smoke in a city, typical of real construction footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers visible in any frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the crane from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and city buildings, no indoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Tall buildings in a city, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Building under construction with a red facade, likely core/shell phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Crane in operation, operated by equipment operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane is heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Crane is a source of hazard exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane is high-energy equipment that can cause serious harm."
+    },
+    "proximity_to_source": {
+      "label": "unclear",
+      "evidence": "No workers visible, so cannot determine proximity to the crane."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers visible, so no missing PPE."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers visible, so cannot determine behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A construction crane in a city with smoke, no workers visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "unclear",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

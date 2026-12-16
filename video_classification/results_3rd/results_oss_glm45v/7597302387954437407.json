@@ -1,0 +1,109 @@
+{
+  "video_id": "7597302387954437407",
+  "folder": "144_7597302387954437407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 140,
+  "usage": {
+    "prompt_tokens": 41740,
+    "completion_tokens": 1251,
+    "total_tokens": 42991
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective showing actual construction work being performed"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible throughout the video, holding camera and performing tasks"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Video shot from first-person perspective, showing the worker's point of view"
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Shows both interior work space with wooden structures and exterior light coming through windows/doors"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work appears to be in a residential building under renovation or construction"
+    },
+    "phase": {
+      "labels": [
+        "finishes",
+        "mep_fit_out"
+      ],
+      "evidence": "Visible electrical work and finishing tasks being performed on the structure"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Electrical components and wiring visible throughout the work area"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Various tools including tape measure and power equipment visible in the work area"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Electrical work being performed with exposed wiring visible in some frames"
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Electrical work present but no high-risk energy sources like heavy machinery or heights visible"
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Worker maintains safe distance from electrical components while working"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear safety controls like guardrails or barriers are visible in the work area"
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker consistently wears gloves throughout the video while handling tools and materials"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker is performing construction tasks but no hard hat is visible"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker follows proper procedures while performing electrical and construction tasks",
+      "behavior_acts": [
+        "WORKER | USING MEASURING TOOLS | following proper measurement procedures"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "First-person view of a single worker performing electrical and finishing work in a residential construction setting, wearing gloves but no hard hat",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

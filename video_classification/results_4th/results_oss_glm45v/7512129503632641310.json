@@ -1,0 +1,110 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 1723,
+    "total_tokens": 5559
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "A worker is shown performing a task in a real-world construction environment with visible tools and infrastructure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in both frames, actively using a power tool."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a building with exposed ceilings, pipes, and industrial equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment features industrial piping and infrastructure typical of industrial construction or maintenance."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is performing tasks related to mechanical, electrical, or plumbing (MEP) systems, such as working on pipes."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is using a power tool on pipes, which is consistent with plumbing or HVAC trade work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is holding and operating a power drill, a type of power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is using a power tool that operates on electricity, creating a risk of electric shock."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tool (drill) is a low-energy source compared to high-risk items like heavy machinery or suspended loads."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is holding the power tool directly, placing them inside the zone where electrical energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering or administrative controls (e.g., guardrails, signage) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the task (hard hat, vest, safety glasses, gloves, boots) is present, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using the power tool with proper PPE and appears to be following safe work practices.",
+      "behavior_acts": [
+        "WORKER | USES POWER TOOL | WITH FULL PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker in an indoor industrial setting uses a power drill on pipes while wearing full PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

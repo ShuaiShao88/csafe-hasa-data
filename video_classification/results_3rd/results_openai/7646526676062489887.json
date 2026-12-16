@@ -1,0 +1,105 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 1084,
+    "total_tokens": 5737
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | stands on an A-frame ladder placed on a rolling scaffold platform | unstable elevated setup increases fall risk"
+      ],
+      "evidence": "The worker is elevated on a scaffold with a ladder on the platform while working near the ceiling.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint facing the worker and scaffold.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The mobile scaffold has visible yellow rail sections around parts of the platform.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A rolling scaffold and A-frame ladder are visible, and the worker is using a small hand tool at the wall.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on scaffold/ladder equipment with potential to fall from height.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the scaffold/ladder height could realistically cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is indoors on a rolling scaffold platform with an A-frame ladder set on it, working at the upper wall/ceiling line. The area appears to be a commercial interior fit-out or finish space with ceiling tiles partly removed.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The worker is doing interior upper-wall or ceiling-line work in a mostly built-out room.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active elevated work area without a visible hard hat, and the ladder-on-scaffold position is not protected by fall arrest.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, harness, eyewear, or gloves are clearly visible, and footwear details are not clear enough to classify as PPE.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated access equipment that creates the fall exposure.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The interior layout and suspended ceiling grid resemble a commercial tenant space rather than a residence.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task appears to involve interior wall or finish work near the ceiling using a hand tool.",
+      "labels": [
+        "painter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary handheld footage of a worker actively performing a task on site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place inside a room with a suspended ceiling grid.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in all sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

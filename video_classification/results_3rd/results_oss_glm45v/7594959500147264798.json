@@ -1,0 +1,110 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 22332,
+    "completion_tokens": 2091,
+    "total_tokens": 24423
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing construction tasks like drilling and installing an electrical box, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible performing tasks throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker and the wall, not from the worker's perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with walls and a ceiling visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work is being done on an interior wall, typical of residential construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is breaking through a wall (demolition) and installing an electrical box (mep_fit_out)."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing an electrical box, which is an electrician's task."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill and hand tools like a trowel for plastering."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is drilling into a wall, which can cause debris to fly (struck_by_object) and generate dust (exposure_to_harmful_environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The power drill is a high-energy tool that can cause serious injury if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is holding the power drill, so in close proximity to the tool."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage, supervision, or engineering controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is clearly wearing gloves while handling tools and materials."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is in an active work area without a hard hat and is drilling without visible safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is drilling into the wall without visible safety glasses, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Drilling wall without safety glasses | Eye protection not worn while drilling"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker performs demolition and electrical box installation on an interior wall, using power tools and hand tools, with some PPE missing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

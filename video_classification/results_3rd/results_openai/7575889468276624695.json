@@ -1,0 +1,105 @@
+{
+  "video_id": "7575889468276624695",
+  "folder": "109_7575889468276624695.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1093,
+    "total_tokens": 6611
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Two workers | Stand and guide a crane-handled steel beam/hook at close range | In the drop/swing zone of a suspended load"
+      ],
+      "evidence": "The workers stand beside and handle the steel beam while the crane hook and rigging are directly overhead nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person surveillance-style angle above the work area.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, exclusion zone, guardrails, or other visible controls are shown around the crane load area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A large crane boom and hook are moving a steel beam on the construction site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to a suspended steel beam and crane hook with potential to swing or drop.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended steel beam and crane hook are high-energy sources that could cause severe injury if dropped or swung.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor building construction site shows a crane placing or moving a long steel beam near exposed rebar. Two workers in hard hats and high-visibility vests approach and guide the beam while the crane hook remains close overhead.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible structure, steel member, and exposed reinforcement indicate active structural construction work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers appear to be wearing hard hats and high-visibility vests, and no deterministic missing-PPE rule is clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Both visible workers are wearing yellow hard hats and orange high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The workers are within the potential swing or drop zone of the suspended beam and hook.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The large multi-story framed building under construction appears to be a nonresidential building project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is positioning a steel member with a crane at a structural building site.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames look like real surveillance footage of an active construction site rather than a staged or animated scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside on an open construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time near the beam.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

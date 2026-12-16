@@ -1,0 +1,111 @@
+{
+  "video_id": "7545676822399159574",
+  "folder": "158_7545676822399159574.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4653,
+    "completion_tokens": 3412,
+    "total_tokens": 8065
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on elevated structure | remain/work next to a collapsing dump truck and concrete slab | exposed to falls, falling debris, and crushing hazards",
+        "Workers on lower/adjacent floors | stand within the active collapse and debris zone | exposed to struck-by and caught-in-between hazards"
+      ],
+      "evidence": "Workers are visible on and near the multi-story structure as a dump truck and large concrete sections collapse around them.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint across from the building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some temporary edge railings are visible on parts of the structure, but not at the collapsing exposed edge.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A tower crane hook and a dump truck/heavy vehicle are visible at the structure.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to falling concrete, collapse debris, dust, elevated edges, and nearby heavy machinery.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The collapsing structure, falling concrete, and heavy vehicle could realistically kill or maim workers.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A multi-story concrete building under construction is shown as a dump truck or heavy vehicle crashes through an elevated floor. Large sections of concrete collapse, creating a major debris and dust cloud while workers are visible nearby on several levels.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building has an exposed concrete frame and unfinished floors consistent with structural shell work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers exposed at unguarded elevated collapse edges do not have visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers appear to be wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within the collapse and debris impact zone as concrete and the vehicle fall.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows a large multi-story concrete construction project, but the final building use is not identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible activity involves heavy equipment and general workers around a structural construction area, but specific trade tasks are not clear.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The dramatic vehicle-and-structure collapse appears visually CGI-like or simulated rather than clearly real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The work occurs on an open-air building structure under the sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least six workers are visible across the different floors and work areas in the sampled frames.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 19961,
+    "completion_tokens": 657,
+    "total_tokens": 20618
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real-world recording of a construction or inspection activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person's shadow is visible throughout the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is from a first-person view, likely from a wearable device."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The video shows a roof with a grassy area and a fence in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The roof and surrounding environment appear to be from a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The video shows a completed roof with shingles and a chimney."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The video focuses on a roof inspection or installation."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "No heavy machinery is visible, but the presence of a chimney and roof inspection suggests the use of hand and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is on a roof, which poses a fall risk, and there is a potential proximity to machinery or tools."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard energy appears to be low, as there is no high-energy source visible."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker appears to be at a safe distance from any potential hazards."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "There is no visible guardrail, but the worker is shown to be on a completed roof section."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker's shadow suggests they are wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker may not be wearing a high-visibility vest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be performing a safe inspection or installation.",
+      "behavior_acts": [
+        "Worker | inspecting roof | no issues noted"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a worker inspecting or installing a roof on a residential property.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 46608,
+    "completion_tokens": 1227,
+    "total_tokens": 47835
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows stylized, computer-generated characters and environments typical of animation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible throughout the video, but never more than 5 at the same time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera shows workers from an external viewpoint rather than first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The video shows both outdoor scenes with large equipment and indoor industrial settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes industrial equipment, machinery, and factory-like environments."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video shows both installation work and finishing tasks in an industrial setting."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are performing general labor tasks and other industrial work that doesn't fit specific trade categories."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Large cable spools and ladders are visible as primary equipment."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown getting caught in machinery, working at heights, and near heavy equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown (cable spool, falls from height) could realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown working in immediate danger zones near machinery and heights."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear safety controls like guardrails or barriers are visible in most hazardous situations."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Some workers are seen wearing hard hats and fall arrest harnesses in certain scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers are shown without hard hats in some scenes and wearing inappropriate footwear like sandals."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple unsafe acts are demonstrated including working near rotating machinery without proper protection and working at heights without adequate fall protection.",
+      "behavior_acts": [
+        "WORKER | working near rotating cable spool without guard | caught-in hazard",
+        "WORKER | climbing ladder without proper fall protection | fall hazard",
+        "WORKER | standing on unstable load of bags | fall hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video demonstrates multiple construction safety hazards and unsafe behaviors through animated scenarios, including workers caught in machinery, falls from height, and inadequate PPE use.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

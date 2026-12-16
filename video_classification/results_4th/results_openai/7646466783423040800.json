@@ -1,0 +1,111 @@
+{
+  "video_id": "7646466783423040800",
+  "folder": "106_7646466783423040800.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 2192,
+    "total_tokens": 7710
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "foreground person | stands at an unprotected embankment edge during crane recovery | exposed to fall, collapse, machinery, and suspended-load hazards",
+        "crane crew | lifts a dump truck from an unstable canal bank with cranes positioned close to the collapsing edge | exposes workers and equipment to struck-by and caught-in-between hazards"
+      ],
+      "evidence": "People and cranes remain near the edge as the embankment collapses and a rigged dump truck hangs below.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking down the road and canal bank.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fencing, warning signs, or other visible protective controls separate people from the edge or crane work zone.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Two mobile cranes and a dump truck are visible during the recovery operation.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A suspended truck, active cranes, and a collapsing high embankment are close to visible people.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile cranes, suspended dump truck, and high collapsing embankment could realistically cause fatal injuries.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows two mobile cranes attempting to recover or lift a dump truck from a steep canal-side embankment. During the lift, the soil bank collapses heavily while a person stands near the unprotected road edge and the cranes operate close to the slope.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity appears to be a recovery/lifting operation rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The exposed foreground person near machinery and an unprotected drop lacks a hard hat, hi-vis vest, safety boots, and fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, vest, eye protection, gloves, boots, or harness is clearly worn by the visible exposed person.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A person stands within the potential collapse and fall zone while cranes and the suspended truck operate nearby.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work occurs along a road and canal embankment with heavy lifting equipment.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is operating cranes and rigging or recovering a dump truck from the embankment.",
+      "labels": [
+        "equipment_operator",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent real cranes, a dump truck, and an actual soil collapse on a roadside canal bank.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The operation takes place outside beside a road and canal under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "A foreground person and a few distant people near the cranes are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

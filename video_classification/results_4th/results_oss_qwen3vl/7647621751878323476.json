@@ -1,0 +1,107 @@
+{
+  "video_id": "7647621751878323476",
+  "folder": "176_7647621751878323476.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 646,
+    "total_tokens": 6481
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Unedited interior construction site with exposed framing, wiring, and tools, consistent with authentic work footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the 7 sampled frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the room from a fixed or handheld external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Entire scene is inside a building under construction with walls, ceiling joists, and interior windows."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood-framed structure with standard window sizes and layout typical of single-family residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Exposed wood framing, rough electrical wiring, and unfinished floors indicate core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "electrician"
+      ],
+      "evidence": "Visible wood framing suggests carpentry; exposed electrical wires and boxes suggest electrician work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No tools are clearly visible; only extension cords and a vacuum are present, which are not classified as tools."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers or active hazards are visible; no exposed energy sources or unsafe conditions are present."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazard is coded, so no energy source is present to evaluate."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard is coded, so no proximity to a source can be assessed."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, supervision, guardrails, barriers, shoring, or machine guarding are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be observed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE rules can be triggered."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so no behavior can be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Empty residential interior under core/shell construction with exposed framing and wiring; no workers, tools, or hazards visible.",
+      "safety_outcome": "unclear"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unclear",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7617350354686037270",
+  "folder": "156_7617350354686037270.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 760,
+    "total_tokens": 7946
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Large-scale bridge construction with heavy machinery and workers on a barge, consistent with real infrastructure work."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible on the barge and on the bridge structure across several frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person aerial view showing the entire operation from above, not a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Entire scene is outdoors over a large body of water with open sky and distant land."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Construction of a large bridge over water, which is characteristic of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Installation of large precast concrete segments for the bridge superstructure, part of core shell work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are assisting with heavy lifting operations and operating machinery on the barge and bridge."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Large yellow gantry crane system and barge-mounted equipment are visible, used for lifting and positioning segments."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near heavy lifting equipment and suspended loads; some are on elevated structures without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Massive concrete segment suspended by crane over water poses high energy risk if it falls or swings."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the barge directly beneath the suspended load and on the bridge structure near the crane."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or machine guarding around the suspended load or work areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers on the barge and bridge are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on elevated bridge sections have no visible fall arrest harnesses, and no guardrails are present at edges."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are positioned under a suspended load and on unprotected edges without fall protection.",
+      "behavior_acts": [
+        "Workers on barge | standing directly under suspended concrete segment | risk of being struck if load fails",
+        "Workers on bridge | working at height without fall arrest harness | risk of fatal fall"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Large-scale bridge construction with workers in close proximity to heavy machinery and suspended loads; no fall protection observed, leading to high-risk unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "video_id": "7624877838105070861",
+  "folder": "065_7624877838105070861.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 19336,
+    "completion_tokens": 944,
+    "total_tokens": 20280
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Nighttime construction site with multiple workers performing concrete placement and finishing tasks, using real equipment and PPE, consistent with authentic work footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple frames show more than six workers simultaneously visible, including those spreading concrete, operating equipment, and cutting rebar."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective throughout, capturing wide shots of the crew and equipment, not a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place under open night sky with artificial lighting, clearly outdoors on a large paved area."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a large commercial facility, possibly a distribution center or truck terminal, with loading docks and large paved areas."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The crew is pouring and finishing a large concrete slab, which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are actively placing, screeding, and finishing concrete; some are assisting with tools and equipment, fitting mason and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Concrete pump truck and screed machine (heavy machinery), pump boom (access equipment), angle grinder (power tool), and hand trowels (hand tools) are all visible."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Wet concrete creates slip/trip hazards; workers near moving pump boom and machinery; dust and sparks from grinding; workers in close proximity to heavy equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete pump boom and heavy machinery present potential for severe injury or death if contacted, qualifying as high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are operating directly under and around the concrete pump boom and near the screed machine, within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ],
+      "evidence": "Orange traffic barriers are visible; supervisors appear to be directing work; materials are organized; signage is implied by the presence of barriers and safety zones."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, gloves, and rubber boots appropriate for wet concrete work."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "A worker using an angle grinder to cut rebar is not wearing safety glasses or goggles, violating the rule for eye protection during grinding."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is grinding rebar without eye protection, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker | grinding rebar with angle grinder | no eye protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Nighttime commercial concrete pour with a large crew; workers are mostly compliant with PPE but one is grinding without eye protection; high-energy hazards from machinery and pump boom are present with workers in close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

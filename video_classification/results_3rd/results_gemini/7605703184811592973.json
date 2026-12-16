@@ -1,0 +1,117 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 74,
+  "usage": {
+    "prompt_tokens": 84320,
+    "completion_tokens": 885,
+    "thoughts_tokens": null,
+    "total_tokens": 85205
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D animated simulation demonstrating construction safety hazards."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two simulated workers are shown in both the excavation scene and the wind turbine scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is a third-person view tracking the animated characters."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scenes take place outdoors next to a building excavation and on top of an outdoor wind turbine."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video features wind turbine maintenance and utility excavation work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The first segment shows trench excavation next to a building, and the second shows wind turbine maintenance."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "An excavator operator, a ground laborer, and wind turbine technicians are depicted."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A mini excavator is used in the trench, and safety harnesses/lines are used on the wind turbine."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "A worker is struck by the excavator bucket, and another worker falls from the top of the wind turbine."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator bucket strike and the extreme height of the wind turbine represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly inside the excavator's swing radius and standing at the unprotected edge of a high wind turbine."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, trench shoring, or edge guardrails are present in the active hazard zones."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The animated workers are wearing hard hats, high-visibility vests, gloves, boots, and fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the depicted tasks is worn by the animated characters."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers stand directly in the swing path of operating machinery and take selfies near unprotected high edges.",
+      "behavior_acts": [
+        "Ground worker | Standing in the excavator's blind spot and swing radius | Struck by the bucket",
+        "Wind turbine technician | Taking a selfie near the edge of the turbine nacelle | Falls off the edge"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation showing two safety accident scenarios: a worker struck by an excavator bucket due to standing in the blind spot, and a wind turbine technician falling from height while distracted by taking a selfie.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "video_id": "7514400460682399006",
+  "folder": "151_7514400460682399006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 8774,
+    "completion_tokens": 801,
+    "total_tokens": 9575
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show real construction work footage with workers engaged in various activities."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are multiple workers visible across the frames, but the exact count is between 2 to 5."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective, not from their own viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is being done outdoors in a trench and possibly in a confined space."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project appears to involve underground pipe installation, typical of heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The presence of trenches and pipe laying suggests site preparation and core work phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are seen handling pipes and operating equipment, indicating laborer/helper and possible equipment operator roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery (e.g., cement mixer), power tools, and hand tools are visible or implied across the frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in trenches, near heavy equipment, and handling materials, exposing them to various hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery and deep trenches indicates high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the hazards, such as inside trenches and near operating equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Some organizational controls and safety measures are visible, but their extent is limited."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Most workers are wearing hard hats, vests, and gloves; some wear safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Not all workers are wearing safety glasses when performing tasks that require them."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers seem to be following safety protocols, but some tasks are inherently risky.",
+      "behavior_acts": [
+        "Worker 1 | handling pipe | safely",
+        "Worker 2 | operating equipment | with caution"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a small crew engaged in underground pipe installation work, with an emphasis on safety but some inherent risks.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

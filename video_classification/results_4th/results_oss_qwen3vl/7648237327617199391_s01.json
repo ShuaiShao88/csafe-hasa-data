@@ -1,0 +1,108 @@
+{
+  "video_id": "7648237327617199391_s01",
+  "folder": "161_7648237327617199391_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 759,
+    "total_tokens": 5244
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Workers are performing a standardized concrete slump test on marked targets, suggesting a training or quality control demonstration rather than active construction."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible across frames, one handling the slump cone and another observing or assisting."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing third-person views of the workers and equipment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity takes place on exposed dirt and concrete ground under natural daylight, with no enclosing structure visible."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The clip shows only a concrete test; no surrounding structure or project context is visible to determine sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete testing is typically performed during core and shell construction to verify material quality before placement."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing a concrete slump test, a task associated with masons or laborers involved in concrete placement."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The only equipment visible is the slump cone and tamping rod, which are hand tools used for testing."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are lifting and manipulating a heavy metal slump cone filled with concrete, posing ergonomic strain risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is ergonomic strain from manual handling; no high-energy sources like electricity, falls, or machinery are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the slump cone and concrete, placing them within the zone of ergonomic hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing gloves and sturdy work boots during the concrete handling task."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered: no height exposure (no fall harness needed), no machinery proximity (no vest needed), no eye hazard (no glasses needed), and appropriate footwear is worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing a standard test procedure with proper PPE (gloves, boots) and no visibly unsafe acts.",
+      "behavior_acts": [
+        "Worker | lifting slump cone with two hands | safe handling technique"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers perform a concrete slump test outdoors using hand tools; safe behavior with gloves and boots, but ergonomic hazard from manual handling; no engineering controls visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

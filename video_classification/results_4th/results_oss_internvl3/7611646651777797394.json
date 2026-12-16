@@ -1,0 +1,110 @@
+{
+  "video_id": "7611646651777797394",
+  "folder": "071_7611646651777797394.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 194,
+  "usage": {
+    "prompt_tokens": 26028,
+    "completion_tokens": 629,
+    "total_tokens": 26657
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker in a construction environment performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the tunnel and outdoor scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker and environment from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video transitions between an outdoor grassy area and a confined tunnel environment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting appears to be a tunnel construction site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows activities related to site preparation and inspection in a tunnel."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing inspection and setup tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a handheld device and equipment for inspection."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is walking on uneven, rocky terrain and in a confined space with potential hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present are not high-energy sources like machinery or electricity."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker maintains a safe distance from potential hazards."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The area appears organized with equipment and materials stored."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing based on visible tasks and environment."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing tasks with appropriate PPE and caution.",
+      "behavior_acts": [
+        "Worker | Inspecting equipment | Ensuring safety"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker inspects equipment and navigates a construction site, wearing appropriate PPE in a safe manner.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

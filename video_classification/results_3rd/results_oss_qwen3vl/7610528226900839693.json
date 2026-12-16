@@ -1,0 +1,109 @@
+{
+  "video_id": "7610528226900839693",
+  "folder": "085_7610528226900839693.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 154,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 872,
+    "total_tokens": 44058
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a first-person view of a worker inspecting wooden framing on a construction site, with natural lighting and unpolished camera movement typical of on-site documentation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the initial frame, and the rest of the video is shot from a first-person perspective, implying a single operator."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is consistently first-person, showing the worker's hand and arm interacting with the structure, indicating a body-worn or handheld camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The framing is inside a structure under construction, but open windows and views of the sky and exterior ground indicate exposure to the outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale of the wooden framing, use of standard lumber, and visible residential-style window openings suggest a single-family home or similar residential structure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The video shows the installation of wooden wall and roof framing, which is characteristic of the core and shell construction phase before interior finishes."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is inspecting and handling wooden structural framing, which is the primary task of a carpenter on a construction site."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses their hands to point and inspect connections; no power tools or heavy machinery are visible or in use."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is at an elevated level without visible guardrails, and is manually handling and inspecting heavy wooden members, posing fall and ergonomic risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fall from height (greater than 4 feet) and the weight of structural lumber constitute high-energy hazards that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly touching and inspecting the framing members, placing them within the zone where a fall or structural failure could directly impact them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, supervision, or machine guarding are visible in the frames; the site appears to lack active engineering or administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker in the first frame is clearly wearing a yellow hard hat and an orange safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is at height without a visible fall arrest harness, and there are no guardrails to protect the edge, triggering the rule for missing fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is at height without fall protection and is manually handling structural components without additional support or PPE, which is unsafe.",
+      "behavior_acts": [
+        "Worker | Inspecting framing at height | No fall arrest harness or guardrails present"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A carpenter is inspecting wooden framing at height on a residential construction site, wearing a hard hat and vest but lacking a fall arrest harness. The site lacks guardrails and other controls, creating high-risk exposure to falls and manual handling hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

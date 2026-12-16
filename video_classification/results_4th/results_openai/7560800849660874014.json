@@ -1,0 +1,107 @@
+{
+  "video_id": "7560800849660874014",
+  "folder": "009_7560800849660874014.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 2150,
+    "total_tokens": 7668
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Concrete crew | stand directly beside and under an active concrete pump hose as the line whips and sprays material | exposed to struck-by, hose-whip, and concrete spray hazards"
+      ],
+      "evidence": "Workers remain close to the active pump hose during a large spray/cloud and visible hose movement.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed elevated third-person angle over the jobsite.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, exclusion zone, warning signage, guardrails, or other listed controls are visible around the pumping area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A concrete pump truck with boom/hoses is operating next to the pour area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to the pump truck and hose while concrete or dust sprays and the hose swings near them.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The concrete pump truck and pressurized hose/boom could realistically cause severe injury if the hose whips or equipment contacts a worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction crew is placing concrete with a pump truck beside formwork or a slab area. During pumping, the hose/boom appears to whip or discharge material, creating a large dust or concrete spray cloud while workers stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is concrete placement around formwork/foundation-like elements.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to have hard hats and high-visibility vests, and no deterministic missing-PPE rule is clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible workers are wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand directly next to and partly under the active pump hose within the zone reached by the hose and spray.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site shows a larger formed concrete work area rather than a small residential setting.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is concrete pumping and placement.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show realistic jobsite footage from a fixed camera.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place outside on an open gravel construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible near the concrete pump and pour area at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

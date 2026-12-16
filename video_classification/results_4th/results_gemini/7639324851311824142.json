@@ -1,0 +1,110 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 803,
+    "thoughts_tokens": null,
+    "total_tokens": 14723
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D computer-animated safety simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is shown on the flatbed trailer."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective showing the worker and the truck bed."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors with trees and a blue sky visible in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The transport and unloading of heavy steel coils is typical of industrial logistics."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video shows material transport and unloading, which is not clearly tied to a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing manual material handling and cutting straps on a flatbed."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses manual bolt cutters to cut the metal strapping on the coils."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on an elevated flatbed trailer next to heavy steel coils under tension that can snap or roll."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy steel coils and the tensioned metal straps carry high kinetic and potential energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly in front of and touching the steel coil while cutting its strap."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls or administrative warnings are present on the flatbed."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing protective gloves while handling the cutters."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a hard hat, has no eye protection while cutting metal straps under tension, and is wearing open-toed sandals."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands directly in the path of potential recoil while cutting a tensioned metal strap on a heavy coil.",
+      "behavior_acts": [
+        "Worker | Cutting tensioned metal strap while standing directly in front of it | Unsafe because the strap can snap violently and strike the worker, or the coil could roll"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety simulation showing a worker in sandals and no hard hat using bolt cutters to cut a tensioned metal strap on a heavy steel coil loaded on a flatbed trailer, demonstrating highly unsafe positioning.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

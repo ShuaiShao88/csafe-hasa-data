@@ -1,0 +1,104 @@
+{
+  "video_id": "7648437000122436884",
+  "folder": "173_7648437000122436884.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1669,
+    "total_tokens": 6661
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show a real construction site with damaged concrete steps, no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "None of the four frames show any workers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the damaged concrete steps from a third-person perspective, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The frames show an outdoor setting with concrete and dirt, no indoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The damaged concrete steps suggest a residential construction or repair site."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The damaged concrete steps indicate demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The damaged concrete steps indicate masonry or concrete work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools are visible in any of the frames."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "The damaged concrete steps have cracks and uneven surfaces, which can cause slips or trips."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Slips and trips are low-energy hazards that can cause minor injuries."
+    },
+    "proximity_to_source": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so the proximity to the hazard source (uneven concrete) cannot be determined."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls such as signage, guardrails, or barriers are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present to wear PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible to exhibit behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "Damaged concrete steps in an outdoor residential setting, no workers visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "unclear",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

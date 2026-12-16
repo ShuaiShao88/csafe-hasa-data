@@ -1,0 +1,106 @@
+{
+  "video_id": "7625680645330603265",
+  "folder": "049_7625680645330603265.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 7380,
+    "completion_tokens": 589,
+    "total_tokens": 7969
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene appears to be a real-life incident involving a vehicle and construction elements."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective, capturing the scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors, with vehicles and a sidewalk visible."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The specific construction sector is not identifiable from the frames."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not identifiable from the frames."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade activities are visible."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No construction equipment or tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A vehicle is involved in an incident, indicating potential machinery exposure."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard appears to be low-energy, involving a vehicle and minor debris."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "No workers are close to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The vehicle incident suggests unsafe conditions.",
+      "behavior_acts": [
+        "Vehicle | Involved in an incident | Potential hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A vehicle incident in a parking area with no visible workers or construction activity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

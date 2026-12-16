@@ -1,0 +1,108 @@
+{
+  "video_id": "7265757804156210439",
+  "folder": "133_7265757804156210439.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 22944,
+    "completion_tokens": 1758,
+    "total_tokens": 24702
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized characters and environment typical of computer-generated animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in different frames, but no more than 5 at any single time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the entire scene and characters from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and construction site setting clearly visible in multiple frames."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large-scale construction with concrete structures and rebar, typical of industrial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural elements like rebar and concrete slabs indicate core construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing general construction tasks without specialized trade indicators."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, access equipment, power tools, or hand tools visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker falls into an open hole, a clear falls-from-height hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker was standing directly next to the open hole, inside the danger zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Safety barriers (guardrails and fencing) are installed around the hole in later frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are clearly wearing yellow hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE (hard hats and vests) for the identified hazard."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker falls into an open hole due to lack of guardrails, demonstrating unsafe behavior.",
+      "behavior_acts": [
+        "WORKER | FALLS INTO OPEN HOLE | NO GUARDRAILS INSTALLED"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated construction site where a worker falls into an open hole before safety barriers are installed, demonstrating a falls-from-height hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

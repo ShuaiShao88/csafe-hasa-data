@@ -1,0 +1,107 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 38516,
+    "completion_tokens": 1716,
+    "total_tokens": 40232
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows hands performing electrical installations, measuring, and using tools like drills and tape measures in a construction setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible, including one in an orange shirt and another with hands performing tasks."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Perspective is from the worker's point of view, showing their hands and actions."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Most scenes take place inside a building with concrete block walls and floors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Work involves electrical installations, typical of commercial building construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Installing electrical boxes, conduits, and wiring, which is part of mechanical, electrical, and plumbing fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Working on electrical systems, using tools like drills and conduit, and installing electrical components."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Red power drills and hand tools like tape measures and pliers are used throughout the clip."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Handling electrical components and wiring, which poses a risk of electric shock."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working with electrical systems that can cause severe injury or death if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers' hands are directly near electrical boxes and wiring, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible supervision, signage, or engineering controls like guardrails are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are not wearing hard hats, high-visibility vests, or other visible PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers in an active work area are not wearing hard hats, which is required for head protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing required PPE (hard hats) and may be operating power tools without safety glasses.",
+      "behavior_acts": [
+        "Worker | Using power tools without safety glasses | No eye protection while operating power tools"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An electrician performs electrical installations in an indoor commercial setting, using power and hand tools, with unsafe behaviors like lack of PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

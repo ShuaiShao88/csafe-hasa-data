@@ -1,0 +1,109 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 12820,
+    "completion_tokens": 778,
+    "thoughts_tokens": null,
+    "total_tokens": 13598
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated simulation of an industrial accident involving a tanker truck."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker is shown walking around and climbing onto the tanker truck."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a fixed third-person perspective observing the truck and worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors in an open industrial yard with buildings in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is an industrial chemical or processing facility with storage tanks and piping."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "The worker is performing liquid transfer or pressure operations on a tanker truck."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating and monitoring a liquid tanker transport truck."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large liquid transport tanker truck is present and active in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "falls_from_height"
+      ],
+      "evidence": "The tanker releases a massive cloud of pressurized gas/steam, and the worker climbs onto the elevated top of the tanker without fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The high-pressure gas release and the height of the tanker represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker climbs directly onto the tanker near the venting hatch and is engulfed by the vapor cloud."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, guardrails, or safety controls are present on the tanker or in the immediate area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The animated character is wearing dark uniform clothing but no visible PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker climbs onto the elevated tanker top without a hard hat or a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker approaches and climbs onto a pressurized, venting tanker truck without safety equipment.",
+      "behavior_acts": [
+        "Worker | Climbs onto venting pressurized tanker | Risk of fall and exposure to hazardous high-pressure gas release"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated simulation depicting an operator climbing onto a pressurized tanker truck that is venting steam/gas, demonstrating unsafe behavior and lack of fall protection and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

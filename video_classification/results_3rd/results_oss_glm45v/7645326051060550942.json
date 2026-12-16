@@ -1,0 +1,110 @@
+{
+  "video_id": "7645326051060550942",
+  "folder": "014_7645326051060550942.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 179,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1706,
+    "total_tokens": 56406
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction work with workers, tools, and electrical conduits in a real indoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers visible at different points (one in foreground, another in background)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective with shaky movement, typical of a worker-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Enclosed space with walls, ceiling, and no outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Building under construction with electrical work, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical conduits and wiring installation visible, indicating mechanical/electrical fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers handling electrical conduits and using tools associated with electrical work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Red power tool and hammer visible in multiple frames."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers near electrical conduits, indicating exposure to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electricity is a high-energy hazard capable of serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where electrical energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers, signage, or supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers clearly wearing hard hats, high-visibility vests, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE is present; no rules for missing items apply."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers using appropriate PPE and tools for electrical work.",
+      "behavior_acts": [
+        "WORKER | USING POWER TOOL | WITH APPROPRIATE PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Indoor commercial construction site where workers perform electrical work, wearing PPE, and using power tools.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

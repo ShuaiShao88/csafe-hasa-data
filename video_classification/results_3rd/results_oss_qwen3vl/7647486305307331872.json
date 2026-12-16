@@ -1,0 +1,111 @@
+{
+  "video_id": "7647486305307331872",
+  "folder": "200_7647486305307331872.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 758,
+    "total_tokens": 7944
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, real-time equipment failure and worker reaction on a dusty, active construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three distinct workers are visible walking near the crane during the incident."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a third-person angle, capturing the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is under open sky with dirt ground and no enclosing structures."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scale of the crane, rebar, and open dirt site suggests large-scale civil work, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of bulk rebar and heavy lifting equipment indicates early-phase structural work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are directing or observing heavy machinery operation, consistent with equipment operators and laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow crane is central; workers appear to be using no power tools, only manual guidance."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near a crane lifting heavy rebar; the load swings and drops, posing a direct strike hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended rebar bundle is heavy and falling from height, capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the potential fall zone of the suspended load as it swings and drops."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; workers are freely walking near the active lift."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visibly wearing hard hats, vests, gloves, or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are near heavy machinery and falling objects without required PPE: no hard hats, no hi-vis vests, no eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing in the path of a swinging, suspended load without PPE or safety controls.",
+      "behavior_acts": [
+        "Workers | Standing under and near suspended load | Risk of being struck by falling rebar"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A crane lifts a bundle of rebar that swings and drops dangerously close to workers who are not wearing required PPE and are standing in the hazard zone, indicating multiple safety failures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

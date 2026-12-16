@@ -1,0 +1,114 @@
+{
+  "video_id": "7472829928447249695",
+  "folder": "024_7472829928447249695.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 122,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 938,
+    "total_tokens": 44124
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a live, unscripted concrete pour on a high-rise building with multiple workers, heavy machinery, and typical site conditions, indicating authentic construction work."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible across the slab at various times, with at least 6-8 individuals actively working or supervising the concrete placement and finishing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, elevated third-person viewpoint overlooking the entire slab, not from a worker's perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors on an open-air rooftop or upper floor slab with a city skyline visible in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building under construction is a multi-story structure in an urban setting, consistent with commercial development, not residential, industrial, or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The crew is pouring and finishing a structural concrete slab, which is a core activity in the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are actively placing, screeding, and finishing concrete, identifying them as concrete workers and laborers assisting in the process."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A concrete pump (heavy machinery), a ride-on power trowel (access equipment), a power screed (power tool), and hand floats and rakes (hand tools) are all visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are on an elevated slab with no visible guardrails (falls_from_height), near a concrete pump (proximity_to_machinery), and walking on wet, uneven concrete (slips_trips_same_level)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The primary hazard is falls from height on an unguarded elevated slab, which is a high-energy event capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are actively working on the edge of the slab and near the concrete pump boom, placing them within the zone where a fall or machinery movement could directly impact them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, signage, or supervision are visibly present to mitigate the identified hazards; the site appears to lack active engineering or administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and rubber boots appropriate for working in wet concrete."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height and are not wearing fall arrest harnesses, nor is there any guardrail protection at the edge, triggering the rule for fall_arrest_harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating near the unguarded edge of a high slab without fall protection, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker | Working near unguarded edge of elevated slab | No fall protection or guardrail present"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A large crew of concrete workers is pouring and finishing a slab on an elevated, unguarded commercial building floor. They are using heavy machinery and power tools, but lack fall protection, creating a high-risk situation with clear unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

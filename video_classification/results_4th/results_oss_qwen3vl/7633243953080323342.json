@@ -1,0 +1,109 @@
+{
+  "video_id": "7633243953080323342",
+  "folder": "034_7633243953080323342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 12136,
+    "completion_tokens": 787,
+    "total_tokens": 12923
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The clip shows people in non-PPE attire interacting with a falling structure; it is not clear if this is real work, a staged event, or a simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At most three individuals are visible at once: one woman in heels, one person crawling, and a third person entering at the end."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, fixed from above, not from a wearable camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is on a paved sidewalk next to a street with a parked car, clearly outdoors."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No building, signage, or context indicates whether this is residential, commercial, or industrial."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction phase is evident; the activity appears unrelated to typical construction sequencing."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction trade activity is visible; the people are not performing any identifiable trade task."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No construction equipment or tools are visible; the falling object appears to be a temporary barrier or sign frame."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level"
+      ],
+      "evidence": "A large metal frame falls toward people, and one person falls to the ground while another stumbles in high heels."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The falling frame is not heavy machinery or suspended load; it is a lightweight structure, posing moderate but not lethal risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The woman in heels is directly under the falling frame and stumbles as it collapses near her."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, guardrails, barriers, or supervision is visible to control the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are wearing any PPE; the individuals are in street clothes and high heels."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The woman is wearing high heels on a worksite-like surface, which is inappropriate footwear per the rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A person in high heels is near a falling structure and stumbles; another crawls on the ground as the structure collapses.",
+      "behavior_acts": [
+        "Woman in heels | standing near falling structure | exposed to struck-by hazard",
+        "Woman in heels | stumbling while structure falls | risk of slip/trip and struck-by",
+        "Person crawling | on ground during collapse | exposed to struck-by and fall hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A woman in high heels and others are near a collapsing metal frame on a sidewalk; no PPE, no controls, and unsafe behavior lead to near-miss struck-by and slip/trip hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

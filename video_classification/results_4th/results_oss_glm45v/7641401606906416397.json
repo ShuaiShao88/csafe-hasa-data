@@ -1,0 +1,112 @@
+{
+  "video_id": "7641401606906416397",
+  "folder": "004_7641401606906416397.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 36782,
+    "completion_tokens": 1183,
+    "total_tokens": 37965
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker in high-visibility shirt performing construction tasks in a building under construction"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible throughout most construction scenes, with occasional other people in background"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker from the side and slightly behind"
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Construction site (indoor) and car scenes (outdoor) visible in the video"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wooden framing structure consistent with residential home construction"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Wooden structural framing visible but no finishes or MEP systems installed"
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker using nail guns and hand tools on wooden structural elements"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Red nail gun and hammer visible being used by the worker"
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "Worker lifting/positioning wood, using power tools, and working at height on unfinished structure"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and power tool operation present significant injury potential"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly engaged with hazards (wood, tools, height) with no visible barriers"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in the construction scenes"
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker wearing red gloves and work boots throughout construction scenes"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker in active construction area without hard hat or high-visibility vest"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to be following standard construction practices with proper tool use",
+      "behavior_acts": [
+        "WORKER | USING NAIL GUN ON WOODEN STRUCTURE | FOLLOWING STANDARD CARPENTRY PRACTICES"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction worker in high-visibility shirt performing carpentry tasks on residential building framing, with some personal scenes in vehicle and gym interspersed",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

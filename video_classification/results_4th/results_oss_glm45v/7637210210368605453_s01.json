@@ -1,0 +1,108 @@
+{
+  "video_id": "7637210210368605453_s01",
+  "folder": "111_7637210210368605453_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 1785,
+    "total_tokens": 7355
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real statue being lifted by a crane and then falling, indicating actual work footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers and onlookers are visible in the frames, indicating a large crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera view is third-person, showing the entire scene including the crane, statue, and workers from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outside with trees and open space, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows a large statue being lifted, which is part of a public infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The statue is being lifted and then falls, indicating demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "A crane is used to lift the statue, indicating equipment operation by workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane is visible and used to lift the statue, classifying it as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near a crane (proximity_to_machinery) and the falling statue poses a struck_by_object hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and falling statue have the potential to cause serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the crane and the statue, which is the source of the hazard, indicating close proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or supervision are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible workers are wearing any PPE such as hard hats or high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers near machinery (crane) are not wearing hard hats or high-visibility vests, triggering the missing PPE rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to heavy machinery and a falling object without appropriate PPE.",
+      "behavior_acts": [
+        "Workers near crane and falling statue | standing in hazardous area | no PPE worn"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A crane is used to lift a large statue, which then falls, with workers nearby in an outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

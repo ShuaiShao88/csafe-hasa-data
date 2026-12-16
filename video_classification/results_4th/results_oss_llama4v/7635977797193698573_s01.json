@@ -1,0 +1,109 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 636,
+    "total_tokens": 11444
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a controlled experiment with multiple shots of a concrete slump test."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible across the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place in a large indoor space with a polished concrete floor."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting and equipment suggest an industrial or construction materials testing environment."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video does not clearly show a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be assisting with a concrete test."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Workers are using a slump cone and other manual tools for the test."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are manually handling heavy equipment and materials."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard appears to be related to manual handling rather than high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers seem to be at a safe distance from the immediate hazard of the concrete test."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The workspace appears organized with equipment and materials neatly arranged."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are not wearing hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing a controlled test in an organized manner.",
+      "behavior_acts": [
+        "Worker 1 | Handling concrete | Safe handling practices observed"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a staged demonstration of a concrete slump test being performed by a small crew in an indoor industrial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

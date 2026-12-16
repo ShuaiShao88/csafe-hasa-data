@@ -1,0 +1,106 @@
+{
+  "video_id": "7581474096937012535",
+  "folder": "167_7581474096937012535.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 2636,
+    "total_tokens": 7635
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "excavator operator | operates the bucket immediately around an exposed pipe/utility line and uneven excavation | close machinery contact could strike or damage nearby objects/workers"
+      ],
+      "evidence": "The excavator bucket is maneuvered inches from a pipe opening and a long exposed line in the excavation.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view appears to be from inside or immediately next to the excavator cab looking over the bucket.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "A perimeter fence or silt fence is visible along the edge of the work area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator boom and bucket are actively working in the excavation.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A ground worker is near an active excavator on rough excavated soil with the bucket working close to buried materials.",
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The active excavator bucket is a high-energy source capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows outdoor excavation work with an excavator bucket operating around a pipe opening and exposed line or conduit in muddy soil. A ground worker wearing high-visibility clothing is visible near the active work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work involves earthmoving and exposed underground pipe or utility features.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker appears to be wearing high-visibility clothing and a hard hat, and no deterministic missing-PPE rule is clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible worker is wearing a hard hat and high-visibility vest or shirt.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The visible worker and exposed materials are within the active excavator work zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows outdoor utility or drainage excavation with pipe infrastructure.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is excavator operation with a ground worker assisting around the excavation.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent live jobsite footage rather than animation or a formal demonstration.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation is outside with open sky, fencing, and nearby buildings visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one ground worker is clearly visible at one time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "video_id": "7649073239230139656",
+  "folder": "048_7649073239230139656.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 10189,
+    "completion_tokens": 2607,
+    "total_tokens": 12796
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Equipment operator | Demolishes a multi-story structure with an excavator while people appear close to the machine and rubble | exposes nearby people to struck-by and machinery hazards"
+      ],
+      "evidence": "The excavator is working at the base of a heavily damaged multi-story building with debris and dust around nearby blurred figures.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint facing the building and excavator.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A gate or perimeter fence is visible along the edge of the demolition area, but other controls are not clear.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked excavator is visible operating among demolition rubble.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The active demolition creates falling-debris, dust, and mobile-equipment exposure near the partially collapsed structure.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The excavator, collapsing building elements, and falling debris are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows outdoor demolition of a damaged multi-story building using a tracked excavator. Rubble and dust are visible at the base, with blurred figures near the active demolition zone.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building is being torn down and debris is accumulated around it.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers or nearby people are heavily blurred, so missing PPE cannot be determined reliably.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly distinguishable because the visible people are blurred or obscured.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "People or workers appear close to the excavator and debris field during demolition.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure appears to be a multi-story residential-style building with balconies and windows.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is building demolition performed with an excavator.",
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real footage of an active demolition site rather than an animation or staged setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The demolition is occurring outside under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "People or workers are present but heavily blurred and partly obscured, making an exact count uncertain.",
+      "label": "unclear"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

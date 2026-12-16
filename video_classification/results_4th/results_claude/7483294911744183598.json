@@ -1,0 +1,110 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "input_tokens": 45967,
+    "output_tokens": 1141,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Frames show 3D-rendered animated characters and machinery typical of a safety training simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers appear together in corridor and site scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most shots are third-person views of the animated workers and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes move between an interior corridor/factory and outdoor sites with cranes and excavators."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Factory interiors, heavy machinery, and industrial buildings dominate the clip."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "startup_energization"
+      ],
+      "evidence": "Structural work, machinery operation, and equipment energization scenes are depicted."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Animated workers operate machinery and perform ground tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A crane/aerial boom lift and excavator are shown along with an elevated work platform."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "struck_by_object",
+        "caught_in_between"
+      ],
+      "evidence": "Worker on elevated boom, struck-by/caught scenes with excavator, and figures depicted lying on ground after accidents."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Boom lifts at height and mobile excavators contacting workers are lethal energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown inside the reach of moving machinery and on elevated platforms."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "Safety-first warning overlays and posted signs appear; no guardrails or machine guards clearly shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Animated workers wear red hard hats and blue uniforms with reflective striping."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker exposed on elevated boom platform lacks visible harness and edge protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown too close to operating machinery and at height without protection, leading to depicted accidents."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated construction safety training clip depicting workers around cranes, excavators, and boom lifts, illustrating multiple accident scenarios including struck-by and fall events.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

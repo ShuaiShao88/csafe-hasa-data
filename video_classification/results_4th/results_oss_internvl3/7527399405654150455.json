@@ -1,0 +1,107 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 8934,
+    "completion_tokens": 568,
+    "total_tokens": 9502
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows an animated character and environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One animated worker is visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is in a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors with wind turbines and open fields."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of wind turbines suggests heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not clearly depicted."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific trade is not identifiable."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "other_hazard"
+      ],
+      "evidence": "The worker is attacked by a bull, an unexpected hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The bull attack poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the bull."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing based on visible hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is in a hazardous situation with a bull.",
+      "behavior_acts": [
+        "Worker | Attacked by bull | Unexpected hazard"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "An animated worker is attacked by a bull in an outdoor setting with wind turbines.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

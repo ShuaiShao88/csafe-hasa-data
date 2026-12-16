@@ -1,0 +1,105 @@
+{
+  "video_id": "7617350354686037270",
+  "folder": "156_7617350354686037270.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 2522,
+    "total_tokens": 10982
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows actual construction workers and heavy machinery on a bridge site over water."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible on both the bridge structure and the barge below."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above the scene, showing the entire bridge and barge from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with open water and sky visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project involves constructing a large bridge, which is heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The clip shows the installation of a large concrete bridge segment, which is core structural work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating heavy machinery (cranes) to lift and place the concrete segment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large yellow cranes are visible lifting the concrete segment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near large cranes (proximity_to_machinery) and the heavy concrete segment poses a struck_by_object hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy concrete segment and cranes present hazards that could kill or maim (e.g., falling segment, machinery operation)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the barge and bridge near the cranes and suspended concrete segment, inside the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear safety controls like guardrails or barriers are visible, though workers are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers on the barge and bridge are wearing high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear absence of required PPE (e.g., hard hats) is visible for workers in active areas."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "The video shows an accident (concrete segment falling), but it is unclear if workers performed unsafe acts leading to it.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A bridge construction site where a large concrete segment is lifted by cranes but falls into the water, with workers on the bridge and barge.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

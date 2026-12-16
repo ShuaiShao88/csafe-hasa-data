@@ -1,0 +1,104 @@
+{
+  "video_id": "7617050953887386910_s01",
+  "folder": "057_7617050953887386910_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 1798,
+    "total_tokens": 7368
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a construction machine in a residential setting, appearing to be real work footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing the machine and house from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outside, with trees and a house exterior visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work is taking place at a residential house."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The frames do not show a specific construction phase (e.g., foundation, framing) clearly."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "A skid steer (construction equipment) is being operated, which is typical for equipment operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A skid steer loader is visible, which is classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A heavy machine is operating near the house, creating exposure to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy machinery has the potential to cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The machine is in close proximity to the house structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., barriers, signage) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present to wear PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so behavior cannot be determined.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A yellow skid steer operating near a residential house with no workers visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

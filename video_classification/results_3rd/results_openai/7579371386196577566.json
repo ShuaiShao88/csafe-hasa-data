@@ -1,0 +1,109 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 66,
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "prompt_tokens": 15206,
+    "completion_tokens": 1608,
+    "total_tokens": 16814
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Drills/fastens overhead without visible eye protection | Flying debris could injure eyes",
+        "Worker | Works from a step ladder without a hard hat in an active framed work area | Head injury exposure from overhead framing/tools"
+      ],
+      "evidence": "The worker uses a power drill/driver overhead and works from a ladder in exposed framing without a hard hat or visible eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from fixed third-person viewpoints looking at the worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, shoring, or other formal controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A step ladder and a power drill/driver are visible while the worker installs wiring or conduit.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on a step ladder and drills/fastens overhead in a cluttered framed interior.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the ladder height could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "One worker is performing rough-in installation inside a wood-framed residential structure. He handles wiring or conduit, kneels at a wall, uses a power drill/driver overhead, and works from a step ladder.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The worker is installing or fastening electrical/conduit components within exposed wall and ceiling framing.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area with no hard hat and drills overhead with no visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears gloves and work boots.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder and directly beneath the overhead drilling area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The exposed wood framing and room layout resemble a house or residential build-out.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task involves routing or fastening wiring/conduit in framed walls and ceilings.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent real construction work in an unfinished building rather than animation or a staged classroom setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All views are inside an unfinished framed structure.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7468418343222054190",
+  "folder": "118_7468418343222054190.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 24920,
+    "completion_tokens": 767,
+    "thoughts_tokens": null,
+    "total_tokens": 25687
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker inspecting a newly installed metal ladder structure inside a building under construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the legs and hands of the worker filming the video are visible."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from a first-person perspective, looking down at the worker's legs and hands as they climb."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place inside a building with drywall and concrete floors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the metal ladder installation and interior structure points to a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The walls are drywalled and painted, and final structural elements like ladders are being inspected."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker is performing a quality control or structural inspection of the ladder attachment points."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "The worker is climbing a fixed vertical metal ladder."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is climbing a high vertical ladder over an open floor below without fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the height of the ladder onto the concrete floor below could result in severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is actively climbing the ladder at height."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety cages, guardrails, or fall arrest systems are visible on or near the ladder."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing sturdy work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall from height on a vertical ladder without a fall arrest harness or safety cage."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker climbs a vertical ladder at height while holding a camera/phone to film, violating three-point contact rules and lacking fall protection.",
+      "behavior_acts": [
+        "Worker | Climbing vertical ladder while filming | Fails to maintain three-point contact and lacks fall arrest equipment"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An inspector or worker climbs a newly installed vertical steel ladder to show how the mounting brackets are poorly secured to the wall, only held by tape and loose bolts, while filming first-person without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

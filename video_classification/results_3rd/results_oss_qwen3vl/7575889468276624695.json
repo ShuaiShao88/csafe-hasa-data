@@ -1,0 +1,111 @@
+{
+  "video_id": "7575889468276624695",
+  "folder": "109_7575889468276624695.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 734,
+    "total_tokens": 8080
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Footage shows unscripted, real-time construction activity with workers and a crane in an active site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are consistently visible working together throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is fixed in a third-person, elevated position observing the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors on a gravel construction site with no roof or enclosure."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure under construction appears to be a multi-story building with concrete frames, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing structural steel beams into a concrete frame, indicating core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are handling and positioning structural steel beams, consistent with ironworker or laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow crane (heavy machinery) is visible; workers use hand tools to guide the beam."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are directly under and near a suspended steel beam and crane hook, exposing them to struck-by and machinery proximity hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended steel beam and crane represent high-energy sources capable of causing severe injury or death if dropped or swung."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly under and within reach of the suspended load and crane hook."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision to mitigate the proximity hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Both workers wear yellow hard hats, orange high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for the exposure; no rule triggers for missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly under a suspended load, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Two workers | standing under suspended steel beam | risk of being struck if load drops or swings"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two workers in full PPE are manually guiding a suspended steel beam under a crane at a commercial construction site, standing in close proximity to high-energy machinery with no controls, constituting unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

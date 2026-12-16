@@ -1,0 +1,110 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 67760,
+    "completion_tokens": 656,
+    "total_tokens": 68416
+  },
+  "labels_dropped": 3,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows an animated simulation of a worker in a factory."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the body of the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is in a large industrial facility with machinery and equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The facility and equipment suggest an industrial sector."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "The video does not clearly show a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The worker is interacting with large industrial equipment and using power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is close to operating machinery and is at risk of being struck by moving parts."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery appears to be powered and has moving parts that could cause injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is very close to the machinery while it is operating."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "machine_guarding"
+      ],
+      "evidence": "There are safety signs and a supervisor present, and the machinery has guards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a hard hat, safety glasses, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is not wearing a high-visibility vest while working near machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing an unsafe act by not wearing a vest while working near machinery.",
+      "behavior_acts": [
+        "Worker | operating machinery | without proper PPE"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows an animated simulation of a worker in an industrial setting operating machinery without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

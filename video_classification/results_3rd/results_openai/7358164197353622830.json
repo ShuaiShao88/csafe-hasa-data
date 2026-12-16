@@ -1,0 +1,118 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 16936,
+    "completion_tokens": 2704,
+    "total_tokens": 19640
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Cable worker | handles and steps over a loose cable at a large reel | trip, caught-in-between, and electrical exposure",
+        "Ladder worker | descends/climbs a fixed ladder over an open shaft and loses footing | fall from height",
+        "Worker on truck load | walks and crouches on stacked materials near a conveyor/vehicle | fall and machinery proximity exposure"
+      ],
+      "evidence": "The animation shows a worker entangled/electrocuted at a cable reel, workers falling from a ladder opening, and a worker moving on top of a loaded truck near equipment.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are shown from third-person viewpoints around the workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some industrial platforms have yellow guardrails, though the incident areas still show unsafe exposures.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A truck/conveyor system, large cable reel, and fixed ladders are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The clip depicts cable entanglement/electrocution, falls from ladders and truck loads, and workers near vehicles or machinery.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "caught_in_between",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Falls from height, electricity, and vehicle/conveyor machinery are high-energy hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "This is an animated safety-simulation montage set in industrial construction-like areas. It shows several incident scenarios involving a cable reel, ladder access through floor openings, and a loaded truck with conveyor equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows generic safety scenarios rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The cable worker lacks a hard hat and wears sandals, and workers near vehicle or machinery traffic are not wearing high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several animated workers wear hard hats and fall-arrest harnesses, and the cable worker wears gloves.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly on ladders, on the truck load, at the cable reel, and within reach of the hazardous energy sources.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting includes industrial platforms, pipes, metal grating, a conveyor, and plant-like structures.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve cable handling, ladder access, truck operation, and general material handling.",
+      "labels": [
+        "electrician",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, equipment, and incidents are rendered as computer animation rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The montage includes both outdoor yard/truck scenes and indoor industrial platform scenes.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time in the ladder scenes.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7460554488261135621",
+  "folder": "129_7460554488261135621.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 67820,
+    "completion_tokens": 765,
+    "thoughts_tokens": null,
+    "total_tokens": 68585
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers on an active construction site with heavy machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible interacting near the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third-person observer filming the worker walking and climbing."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on an unpaved dirt ground under a clear blue sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of multiple large excavators and earthmoving equipment indicates civil infrastructure or earthworks."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site consists of open dirt grading work typical of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker walks up to and climbs into the cab of a large excavator to operate it."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large tracked excavators and a backhoe loader are present on the site."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are walking and standing directly adjacent to large heavy excavators."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavators represent high-energy mechanical hazards capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing directly next to and climbing onto the heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, fencing, or administrative warning signs are visible around the machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The main worker is wearing a high-visibility safety vest and protective work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The workers are in an active machinery work zone but are wearing baseball caps instead of hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker climbs onto the excavator tracks and enters the cab without wearing a hard hat.",
+      "behavior_acts": [
+        "Worker | Climbing into excavator cab without a hard hat | Risk of head injury in an active machinery zone"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An equipment operator wearing a high-visibility vest and boots, but missing a hard hat, walks across a dirt construction site, interacts briefly with another worker, and climbs into the cab of a large tracked excavator.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

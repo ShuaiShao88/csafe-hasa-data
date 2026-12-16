@@ -1,0 +1,114 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 832,
+    "total_tokens": 5317
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The workers and machinery have a rendered, non-photorealistic appearance with uniform textures and lighting, indicating a 3D animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two distinct workers are visible: one in grey with a hard hat and one in blue near the excavator."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is first-person, looking down at the worker’s own body and hands, consistent with a body-worn camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is under open sky with sunlight, dirt ground, and exterior building walls."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building appears to be a small, single-story structure with brick and plaster walls, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator is digging near a building foundation, and debris and broken walls suggest demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "One worker is operating an excavator; another is standing nearby, possibly directing or assisting, consistent with laborer/helper roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A yellow excavator is present (heavy_machinery); buckets and loose tools are visible on the ground (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near an active excavator (proximity_to_machinery) and standing on an elevated concrete slab edge (falls_from_height)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator and elevated work surface represent energy sources capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the swing radius of the excavator arm and at the edge of an unguarded elevated surface."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, barriers, or supervision; the work area appears uncontrolled."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, gloves, and dark work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "No hi-vis vest is worn despite proximity to machinery; no fall arrest harness is worn despite working at height with no guardrail."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near heavy machinery without high-visibility vests and at height without fall protection.",
+      "behavior_acts": [
+        "Worker in grey | standing near excavator without hi-vis vest | increases risk of being struck by machinery",
+        "Worker in grey | standing on unguarded elevated slab without harness | risk of fatal fall"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated construction scene showing two workers near an excavator on an elevated slab; hazards include proximity to machinery and fall risk; PPE missing includes vest and harness; behavior is unsafe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

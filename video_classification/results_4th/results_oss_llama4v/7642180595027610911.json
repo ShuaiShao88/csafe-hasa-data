@@ -1,0 +1,117 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 13160,
+    "completion_tokens": 696,
+    "total_tokens": 13856
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-3 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, capturing their actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are in an outdoor setting with a large excavated area, and the space is somewhat confined by the surrounding earth."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project involves excavation and construction of a large hole or foundation."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows site preparation and excavation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be laborers or helpers involved in excavation and material handling."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows heavy machinery, power tools, and hand tools being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near the edge of a deep hole, operating machinery, and handling materials that could fall."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazard posed by the excavated hole and machinery is high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the edge of the hole and the operating machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ],
+      "evidence": "There are signs and warnings visible, supervision appears to be present, and some barriers are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are not wearing safety glasses, gloves, or appropriate boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing tasks near hazards without all necessary safety precautions.",
+      "behavior_acts": [
+        "Worker | Handling material | Near hazard",
+        "Worker | Operating machinery | Without proper safety gear"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows construction workers excavating a large hole and handling materials near hazards with some safety precautions in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

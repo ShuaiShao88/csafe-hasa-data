@@ -1,0 +1,108 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4134,
+    "completion_tokens": 1627,
+    "total_tokens": 5761
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | cuts/grinds concrete wall with a power tool without visible eye protection or hard hat | flying debris/dust and head-injury risk"
+      ],
+      "evidence": "The worker is operating a wall-cutting/grinding tool while wearing a cap and no visible eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a separate viewpoint looking down at the worker rather than from the worker's perspective.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Yellow guardrails are visible on the access platform and the cutting wheel appears partially enclosed by a guard/shroud.",
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A powered cutting/grinding tool is being used from a yellow elevated platform or scaffold.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is cutting/grinding a concrete wall from an elevated platform, creating dust/debris exposure and a potential fall exposure.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "An elevated work platform and powered cutting/grinding operation could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "One worker in a high-visibility shirt is cutting or grinding a concrete wall indoors while standing on an elevated yellow access platform. The task appears to generate concrete dust and debris, with guardrails and a tool guard/shroud visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve cutting or chasing into an existing concrete wall.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and is cutting/grinding without visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing a high-visibility yellow shirt or vest with reflective striping.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face are close to the operating cutting/grinding tool and wall surface.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The indoor concrete-wall work and access platform resemble a commercial building work area.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is cutting or grinding concrete/masonry material.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual worker performing construction work on a wall with real tools and access equipment.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is being performed inside a structure next to a concrete wall.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

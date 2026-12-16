@@ -1,0 +1,107 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 5345,
+    "completion_tokens": 2990,
+    "total_tokens": 8335
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | works/walks at the edge of a flooded pit and falls into the water | immersion/drowning hazard"
+      ],
+      "evidence": "The animated worker loses balance beside the water and ends up partly submerged in the flooded pit.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person angle looking down into the pit.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Black-and-yellow warning barriers and cones are visible around the water-filled area.",
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "No construction tools, access equipment, or heavy machinery are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker falls/slips into a water-filled pit and is exposed to immersion in the hazardous area.",
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The water-filled pit presents a potentially fatal immersion hazard.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A stylized animated construction/industrial safety scene shows one worker in orange PPE near a water-filled concrete pit. The worker loses balance and falls into the water while warning barriers, cones, and a life ring are visible nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "No clear construction activity or project stage is shown beyond the hazard demonstration.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible PPE-missing rules for machinery, cutting, material handling, inappropriate footwear, or unprotected height do not clearly fire.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is visibly wearing a hard hat, high-visibility orange clothing with reflective bands, and dark boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly at and then inside the water-filled hazard area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The concrete basin with industrial-style hazard striping suggests an industrial work setting.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The worker is not shown performing a specific construction trade task.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip uses stylized 3D animated characters and environment rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The worker is inside a walled pit or basin with limited visible egress.",
+      "labels": [
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

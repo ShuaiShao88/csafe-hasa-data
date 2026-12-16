@@ -1,0 +1,114 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 9791,
+    "completion_tokens": 622,
+    "total_tokens": 10413
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is being done outdoors in a somewhat confined area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be for a residential project."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are finishing a concrete floor."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A cement mixer and various hand tools are used."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are near the cement mixer and handling heavy materials."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present are of low energy (e.g., manual handling)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the cement mixer."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No formal controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Some workers wear vests and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers lack hard hats, safety glasses, and gloves."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be performing tasks safely.",
+      "behavior_acts": [
+        "Worker 1 | operating cement mixer | ",
+        "Worker 2 | smoothing concrete | "
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows workers finishing a concrete floor using a cement mixer.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7391948393272085791",
+  "folder": "051_7391948393272085791.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "input_tokens": 39037,
+    "output_tokens": 1147,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Posed selfie-style clips of trades tasks with text overlays, appears content-oriented rather than live work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "One main worker, with a second person visible in some hallway frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person framing of the worker in most segments."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "Warehouse and interior room scenes plus a tight crawlspace under floor joists."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Interior finished rooms with outlets and drywall suggest residential fit-out work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Electrical outlet/wiring installation in finished interior walls and conduit bending."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Bending conduit, measuring, and wiring an electrical outlet."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Cordless driver/drill, rotary hammer in crawlspace, conduit bender and tape measure."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Dust-filled crawlspace drilling, wiring outlets, and cramped/bent working postures."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Ground-level tasks; no fall, machinery, or clearly energized high-hazard source shown."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker directly handling wiring and drilling in confined dusty space."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, guarding, or protective controls visible during the tasks."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Hallway worker wears hard hat, glasses, gloves, boots; warehouse worker wears hi-vis vest and glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Crawlspace worker uses rotary hammer creating dust with no eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker drills overhead in dusty crawlspace without eye protection."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A content-style series showing electrical/trade tasks: warehouse walkthrough, conduit bending, dusty crawlspace drilling, and outlet wiring in a finished residential interior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

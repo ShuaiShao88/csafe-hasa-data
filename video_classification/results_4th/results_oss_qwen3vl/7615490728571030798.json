@@ -1,0 +1,109 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 834,
+    "total_tokens": 7119
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual excavation tasks on a dirt site with real equipment and vehicles visible."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible simultaneously: one in the trench, one standing nearby, and one operating equipment."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside a vehicle cab, showing the operator’s feet and control levers, indicating a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under daylight, with open dirt, sky, and vehicles visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Excavation work with heavy machinery and utility trenching suggests civil infrastructure, not residential or commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are digging a trench, which is typical of site preparation or utility installation before foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "One worker is digging with a shovel (laborer), another is operating heavy equipment (equipment_operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A vehicle cab view implies heavy machinery; workers are using shovels, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is in an open trench (exposure to harmful environment) and near heavy machinery (proximity to machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The trench poses a collapse risk and the machinery nearby can cause severe injury, both high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the trench, directly exposed to the collapse hazard, and machinery is operating nearby."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible shoring, guardrails, barriers, signage, or supervision; trench is unprotected."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers wear hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "The trench has no shoring or protective system, which is a required control for this hazard, not a PPE item — this is an error in the schema; correcting to 'none' per rules. Actually, no PPE rule fires: workers have hard hats, vests, and boots; no eye protection or gloves needed for shoveling; no fall harness needed for trench. So ppe_missing = 'none'."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is in an unshored trench, which is a known high-risk unsafe act.",
+      "behavior_acts": [
+        "Worker | standing in unshored trench | high risk of collapse"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Three workers at an outdoor heavy civil site; one is digging in an unshored trench while machinery operates nearby, presenting high-energy hazards with no engineering controls and unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

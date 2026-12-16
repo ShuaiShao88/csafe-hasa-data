@@ -1,0 +1,115 @@
+{
+  "video_id": "7391948393272085791",
+  "folder": "051_7391948393272085791.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 14168,
+    "completion_tokens": 3779,
+    "total_tokens": 17947
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker in crawlspace | operates a hammer drill/chipping tool without visible eye or head protection | flying debris and dust exposure"
+      ],
+      "evidence": "One segment shows a worker drilling/chipping in a dusty low crawlspace without visible hard hat or eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most frames are filmed from a separate handheld or fixed viewpoint rather than a worn first-person camera.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Cones and a yellow bollard are visible around machinery in the warehouse area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows conveyor/industrial machinery, a hammer drill, a cordless drill, a conduit bender, tape measure, pliers, and other hand tools.",
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are shown close to machinery, drilling in a dusty confined crawlspace, and working at an electrical box.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The closest severe sources include powered machinery and electrical work that could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of indoor construction-related tasks, including walking near warehouse conveyor machinery, bending and measuring conduit, drilling/chipping in a crawlspace, and working on an electrical wall box. PPE use varies across segments, with later electrical work showing hard hat, eye protection, gloves, and boots, while the crawlspace drilling segment lacks visible eye and head protection.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The main visible work involves electrical conduit and wall-box installation activities.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker drilling/chipping in the crawlspace has no visible hard hat or eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Across the clip, workers visibly wear a hi-vis vest, hard hat, safety glasses, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers handle the powered tools directly and stand close to the machinery and electrical work points.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The montage mixes a warehouse/shop setting with interior electrical work, so the project sector is not clear.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The clearest tasks are bending conduit and working on an electrical wall box.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The montage includes posed and demonstration-style shots of workers performing tasks.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "All scenes are indoors, and one segment is in a low crawlspace under framing.",
+      "labels": [
+        "indoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time in the stairwell/electrical work segment.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

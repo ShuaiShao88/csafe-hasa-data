@@ -1,0 +1,112 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 45,
+  "caption": null,
+  "duration": 45,
+  "usage": {
+    "input_tokens": 29587,
+    "output_tokens": 1220,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Helmet-cam footage of workers on a rooftop and in a mechanical room performing real HVAC/electrical work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible together in the mechanical room near the ladder."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Footage is from a helmet-mounted camera showing first-person perspective and the wearer's hands."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Clip moves between a rooftop (outdoor) and an interior mechanical/electrical room."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Rooftop RTUs, finished interior office spaces, and large electrical panels indicate commercial building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "Workers wiring electrical panels and installing HVAC conduit and equipment during fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ],
+      "evidence": "Work involves wiring electrical panels with ABB drives and HVAC ductwork/conduit."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A step ladder and hand tools are visible in the mechanical room."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Open live-looking electrical panels with exposed wiring and a worker on top of a step ladder."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large open electrical panels with heavy conductors present shock/arc potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker's hand reaches directly into open electrical panels with exposed wiring."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A 'FLAMMABLE' warning label is visible near the equipment."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Camera-wearer has a white hard hat and hi-vis orange vest visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Bare hand reaches into open electrical panel with exposed conductors."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker handles wiring in an open energized-looking panel bare-handed and a worker stands atop a step ladder."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Electrician | reaching bare-handed into open electrical panel | possible shock/arc exposure",
+      "Worker | standing on top of step ladder | fall hazard from unstable position"
+    ],
+    "overall": {
+      "scene_summary": "Helmet-cam footage of an HVAC/electrical crew working on a commercial rooftop and interior mechanical room, wiring open panels and using a step ladder, with electrical and fall exposures present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

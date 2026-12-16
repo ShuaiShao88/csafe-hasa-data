@@ -1,0 +1,110 @@
+{
+  "video_id": "7560806525703425311",
+  "folder": "160_7560806525703425311.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 824,
+    "total_tokens": 8170
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, real-time construction activity with workers, machinery, and a sudden collapse, typical of authentic job site footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are clearly visible inside the trench, and a third is operating the excavator, totaling three workers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, third-person viewpoint overlooking the trench and machinery, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors, with visible sky, residential street, and open excavation."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The background shows single-family homes and a suburban street, indicating a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are installing formwork in a deep trench, consistent with foundation preparation for a house."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are installing formwork (laborer/helper role) and operating an excavator (equipment operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A yellow excavator is present (heavy_machinery), and workers are using hand tools to adjust formwork."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "Workers are in an unsupported trench (exposure_to_harmful_environment), near an excavator (proximity_to_machinery), and at risk of being caught between collapsing formwork and soil."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The trench collapse and falling soil/formwork represent a high-energy event capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench directly beneath the excavator and adjacent to the failing shoring, placing them in the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, shoring, signage, supervision, or machine guarding is present to mitigate the trench collapse hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Both workers in the trench are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [],
+      "evidence": "The trench lacks engineered shoring or trench boxes, which is a required control for this depth and soil type, making this a missing control, not PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in an unsupported trench while machinery operates nearby, violating basic trench safety protocols.",
+      "behavior_acts": [
+        "Workers | Working in unshored trench | High risk of collapse and burial"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two workers in a residential foundation trench are exposed to high-energy collapse hazards from unsupported soil and nearby excavator operation; no engineering controls are present, and the trench collapses during the clip.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7624568437699824918",
+  "folder": "187_7624568437699824918.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 19,
+  "caption": null,
+  "duration": 19,
+  "usage": {
+    "prompt_tokens": 7075,
+    "completion_tokens": 1620,
+    "total_tokens": 8695
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works from a narrow unguarded plank at height | fall hazard",
+        "Worker | leans/reaches while standing on the plank | loss of balance and fall hazard"
+      ],
+      "evidence": "The worker is shown standing on a narrow exterior plank at height and then falling from it.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person perspective outside the worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Yellow temporary barriers are visible around nearby slab edges, but the plank work area itself has no guardrail.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker uses a trowel and bucket while standing on a suspended plank-like access platform.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to a fall from height and later contacts or arcs near electrical lines after falling.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated façade and electrical arcing could realistically cause fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated construction worker applies material to an exterior concrete wall while standing on a narrow elevated plank. The worker wears a hard hat and fall-arrest harness but the platform is unguarded, and the sequence shows a fall followed by electrical arcing near power lines.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is applying or finishing material on a wall surface.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker has a hard hat, gloves, boots, and fall-arrest harness, and no deterministic missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a hard hat, gloves, boots, and an orange fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly at the unprotected height edge and later within the electrical arc/contact zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be on a multi-story concrete building under construction.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is using a trowel to apply or smooth material on a concrete wall.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip is rendered with computer-generated characters and effects rather than live footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The worker is outside on the exterior of a building with sky and trees visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

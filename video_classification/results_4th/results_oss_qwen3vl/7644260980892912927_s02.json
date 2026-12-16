@@ -1,0 +1,120 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 21586,
+    "completion_tokens": 948,
+    "total_tokens": 22534
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person camera shows hands working on electrical panels and rooftop HVAC units, with multiple workers in a hallway, consistent with actual job site activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least four workers are visible in the hallway scene: one on a ladder, one in blue overalls, one in a yellow shirt, and the camera wearer."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, with the camera wearer’s hands and body visible, indicating a body-worn or head-mounted camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The clip shows work inside an electrical panel and a hallway (indoor), and also on a rooftop with HVAC units (outdoor)."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting includes a commercial-style rooftop HVAC unit and an office-like interior with drop ceilings and hallways."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Work involves wiring inside electrical panels and HVAC units (mep_fit_out), and the interior has finished flooring and ceilings, suggesting finishing work."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac",
+        "laborer_helper"
+      ],
+      "evidence": "The camera wearer handles electrical wiring and works on HVAC units (electrician, plumber_hvac), and other workers assist or observe (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Electrical tools and wire connectors are visible (power/hand tools), and a ladder is used for elevated work (access_equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker handles live electrical wires (exposure_to_electricity), works on a rooftop and uses a ladder (falls_from_height), and is near HVAC machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical wiring and rooftop work with potential for falls represent high-energy hazards that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are directly manipulating electrical wires and standing on a ladder near machinery, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "A red 'FLAMMABLE' sign is visible, multiple workers are present suggesting supervision, and rooftop edges appear to have guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The camera wearer wears a hard hat and high-visibility vest; boots are visible on workers in the hallway."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker handling wires is not wearing safety glasses or gloves, which are required for electrical work."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker handles electrical wires without eye protection or gloves, and stands on a ladder without a fall arrest system.",
+      "behavior_acts": [
+        "Worker | Handling live electrical wires | No eye protection or gloves",
+        "Worker | Standing on ladder | No fall arrest harness"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "First-person footage of an electrician and HVAC technician working on rooftop units and electrical panels in a commercial building, with multiple workers present indoors. Hazards include electrical exposure, falls from height, and proximity to machinery. PPE is partially missing, and unsafe behaviors are observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

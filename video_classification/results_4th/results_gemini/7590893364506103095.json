@@ -1,0 +1,109 @@
+{
+  "video_id": "7590893364506103095",
+  "folder": "099_7590893364506103095.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 48,
+  "caption": null,
+  "duration": 48,
+  "usage": {
+    "prompt_tokens": 55720,
+    "completion_tokens": 780,
+    "thoughts_tokens": null,
+    "total_tokens": 56500
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an electrician working on commercial electrical wiring and metal framing."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one male worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building with metal studs and exposed ceiling utilities."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The metal stud framing and commercial electrical conduit indicate a commercial building construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring and junction boxes, which is part of the MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is stripping, cutting, and connecting electrical wires inside junction boxes."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses an impact driver (power tool) and wire cutters/pliers (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling exposed electrical wiring, creating a potential electrical hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Handling building electrical wiring carries a risk of high-voltage electrocution if circuits are live."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly touching and manipulating the electrical wires."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate workspace."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is in an active construction environment without a hard hat, and is cutting/stripping wires without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical tasks without any personal protective equipment such as safety glasses or a hard hat.",
+      "behavior_acts": [
+        "Worker | Stripping and cutting electrical wires | No eye protection or hard hat worn in an active construction zone"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician is shown working on commercial electrical wiring and metal framing. He uses pliers and an impact driver to install wiring into junction boxes. He is not wearing any PPE, including required safety glasses while cutting wires or a hard hat in the active work area.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

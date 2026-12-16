@@ -1,0 +1,114 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 8986,
+    "completion_tokens": 827,
+    "total_tokens": 9813
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows unpolished, handheld footage of workers performing tasks in an unfinished structure, consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two distinct workers are visible at different times, one on a ladder and another on stairs, suggesting a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing third-person views of the workers and environment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All activity occurs within the framed interior of a building under construction, with no outdoor scenes visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale, wood framing, and layout resemble a single-family home under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The structure has framing and ductwork installed, indicating core shell work, while workers are installing MEP components like wiring and ducts."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac",
+        "carpenter"
+      ],
+      "evidence": "Workers are seen handling electrical wires, installing HVAC ducts, and working on wooden stairs and framing."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A ladder and stairs are used for access; power tools (drill) and hand tools (tool belt) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are elevated on ladders and stairs without fall protection; power tools and ductwork represent machinery proximity hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and potential electrical/mechanical energy from tools and ductwork constitute high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly interacting with elevated surfaces and equipment, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing gloves and work boots; no other PPE is clearly worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are at height without hard hats or fall arrest harnesses, triggering the deterministic rules for these missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing tasks at height without required PPE or fall protection.",
+      "behavior_acts": [
+        "Worker on ladder | Working at height without hard hat or fall arrest harness | Exposed to fall risk and head injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of tradespeople (electrician, HVAC, carpenter) performs MEP and framing work inside a residential structure under construction. Workers are at height on ladders and stairs without fall protection or hard hats, creating high-energy hazards with no visible controls. PPE is partially present (gloves, boots) but critical items are missing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

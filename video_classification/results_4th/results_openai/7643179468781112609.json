@@ -1,0 +1,104 @@
+{
+  "video_id": "7643179468781112609",
+  "folder": "039_7643179468781112609.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 5691,
+    "completion_tokens": 2640,
+    "total_tokens": 8331
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Crane operator | hoists a large excavator over the dam face and the load drops into the water | uncontrolled suspended load/falling machinery"
+      ],
+      "evidence": "A crane is lifting an excavator over the dam wall and the excavator is seen falling into the turbulent water below.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a distant aerial/third-person perspective looking at the dam and crane.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible along the dam crest and on small platforms, but no load-zone barriers are apparent.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A large lattice-boom crane is handling an excavator suspended over the dam.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The suspended excavator creates a falling/struck-by hazard during crane lifting over the dam face.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A suspended excavator and crane operation over a high dam are high-energy sources capable of fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A large crane positioned on the crest of a concrete dam is lifting an excavator over the downstream face. The excavator appears to drop or be released into the water plume below while the crane remains on the dam deck.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows heavy lifting work on an existing dam rather than new construction, suggesting maintenance or renovation activity.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are not clearly visible enough to determine required PPE violations.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No worker-worn PPE can be clearly identified from the distant aerial view.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The closest worker-to-load relationship is not clearly visible because any workers are distant or obscured.",
+      "label": "unclear"
+    },
+    "sector": {
+      "evidence": "The work is occurring on a large dam structure with a reservoir and spillway/outlet.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is operation of a crane handling heavy equipment.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be a realistic aerial view of an active crane operation on a dam.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The dam, reservoir, forested hills, and crane are all outdoors.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "No individual workers can be clearly distinguished in the sampled frames.",
+      "label": "no_workers"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "unclear",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

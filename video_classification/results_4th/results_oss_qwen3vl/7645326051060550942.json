@@ -1,0 +1,107 @@
+{
+  "video_id": "7645326051060550942",
+  "folder": "014_7645326051060550942.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 6735,
+    "completion_tokens": 664,
+    "total_tokens": 7399
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "Frames are too blurry and indistinct to determine if this is real work, staged, or educational footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker wearing a green hard hat with a headlamp is partially visible in several frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective appears to be from a head-mounted camera, consistent with first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting appears to be inside a building with walls, conduit, and electrical boxes visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Indoor setting with conduit and electrical boxes suggests commercial building infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Visible electrical conduit and boxes indicate MEP fit-out phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is near electrical conduit and boxes, suggesting electrician trade."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "No power tools or heavy machinery visible; possible hand tools implied by trade context."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is near exposed electrical conduit and boxes, indicating exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical systems can deliver lethal energy, qualifying as high energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is near electrical components, within reach of potential electrical hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or machine guarding in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker is wearing a green hard hat and appears to have a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing hard hat and vest; no other PPE required based on visible exposure."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to be observing or inspecting; no unsafe acts visible.",
+      "behavior_acts": [
+        "Worker | inspecting electrical conduit | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An electrician in a commercial indoor setting during MEP fit-out, wearing hard hat and vest, inspecting electrical conduit with no visible unsafe acts or controls; exposure to electricity at close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

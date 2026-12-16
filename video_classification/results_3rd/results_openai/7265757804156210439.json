@@ -1,0 +1,108 @@
+{
+  "video_id": "7265757804156210439",
+  "folder": "133_7265757804156210439.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 9670,
+    "completion_tokens": 1098,
+    "total_tokens": 10768
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker near floor opening | stands or moves at the edge of an unprotected opening | fall-from-height exposure without visible fall arrest"
+      ],
+      "evidence": "An animated worker is shown beside and then below a floor opening before guardrails are shown around the opening.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from external third-person angles around the construction slab and opening.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary red-and-white guardrails/barriers are shown around the floor openings later in the clip.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "No powered tools, hand tools, heavy machinery, or access equipment are clearly being used.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is exposed at an elevated floor opening and appears to fall through it.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open floor/shaft represents a potentially fatal fall from height.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is an animated construction-safety scenario on a concrete building deck with workers wearing hard hats and high-visibility vests. It shows an open floor penetration/shaft, a worker falling or ending up below it, and then temporary guardrails/barriers being placed around the openings.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure consists of concrete slabs, columns, and rebar during structural construction.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The exposed worker at the unprotected opening has no visible fall-arrest harness.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, and work footwear.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly at the edge of the floor opening and within the fall zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The animated site shows a large concrete frame building rather than a house or civil roadway project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible activity is general site movement and temporary edge protection rather than a specialized trade task.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, structure, and site are computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip shows the outdoor deck surface and an interior/under-slab area below the opening.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple animated workers are visible on the slab at the same time, but fewer than six.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

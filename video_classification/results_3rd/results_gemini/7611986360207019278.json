@@ -1,0 +1,110 @@
+{
+  "video_id": "7611986360207019278",
+  "folder": "036_7611986360207019278.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 833,
+    "thoughts_tokens": null,
+    "total_tokens": 14553
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers and heavy machinery operating on an active job site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are at least five workers visible in the background and foreground of the site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is recorded from a third-person perspective, observing the workers and machinery from a fixed distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place in an open, unpaved outdoor field under an overcast sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of a large crawler crane, bulldozer, and large-diameter steel piping indicates a heavy civil or utility infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are handling large utility pipes on graded dirt, typical of early-stage utility installation and site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The clip shows ground laborers guiding a suspended pipe load and equipment operators nearby."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crawler crane and a bulldozer are actively present in the frame."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is standing directly beneath and next to a heavy suspended steel pipe that suddenly falls from the crane rigging."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended steel pipe represents a high-energy gravity hazard capable of causing fatal injuries if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is standing directly within the fall path of the suspended pipe, holding a tag line."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, exclusion zones, or administrative controls are implemented to keep workers out of the fall zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker in the foreground is wearing a white hard hat, a high-visibility orange safety vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing standard required PPE for general site presence; no specific task-based PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands directly underneath a suspended load and relies on inadequate rigging, which fails.",
+      "behavior_acts": [
+        "Worker | Standing directly under a suspended heavy steel pipe | Exposed to fatal crushing hazard if rigging fails"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker guiding a large steel pipe suspended from a crane narrowly escapes injury when the rigging fails, causing the heavy pipe to crash to the ground right next to him.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

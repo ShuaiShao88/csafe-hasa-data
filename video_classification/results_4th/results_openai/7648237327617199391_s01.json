@@ -1,0 +1,103 @@
+{
+  "video_id": "7648237327617199391_s01",
+  "folder": "161_7648237327617199391_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 1569,
+    "total_tokens": 6049
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | handle and pour small concrete samples in a controlled demonstration setup"
+      ],
+      "evidence": "The workers pour concrete into and out of molds on marked mats without any clearly dangerous act shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from an external handheld viewpoint looking at the workers and materials.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signage, or other listed safety controls are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers use buckets and concrete molds/cones by hand.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Wet concrete is being handled at close range, creating potential skin or material exposure.",
+      "labels": [
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard is wet concrete or cement slurry rather than machinery, height, or electricity.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a small group demonstrating concrete flow or slump-style testing using molds, buckets, and marked circular mats. The activity appears controlled and staged rather than a live construction operation.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity relates to concrete testing or placement but no actual construction phase is clearly shown.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Although some workers lack hard hats, the clip appears to be a controlled demo rather than an active work area, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one worker is clearly wearing gloves while handling the concrete bucket in the final frame.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers' hands and feet are immediately beside the wet concrete and molds.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows a concrete demonstration but no project type such as residential, commercial, or infrastructure is visible.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task shown is mixing, molding, and pouring concrete material.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The marked target mats and repeated small-scale pours indicate a staged materials demonstration.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The activity is shown on an exterior concrete surface in daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple people are visible at once, including the person handling the mold and nearby legs or assistants.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

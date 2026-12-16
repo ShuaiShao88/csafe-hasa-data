@@ -1,0 +1,109 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "input_tokens": 27697,
+    "output_tokens": 1065,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered characters and tanker truck indicate a computer-generated safety simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker is shown atop the tanker in later frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of the worker and tanker throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and yard setting with tanker truck outdoors."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Tanker truck loading/unloading and industrial storage tank scene."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Worker operating tanker hatch/valve, consistent with loading/servicing operations."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker manually handling tanker manhole cover and hoses."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Tanker truck present; worker uses a hand tool/wrench near the hatch."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Worker on top of tank near edge, and pressure/vapor release from opening the hatch."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working atop a tanker at height with pressurized vapor release."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly on the tank operating the hatch releasing vapor."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "A railing is visible along the top edge of the tanker platform."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "boots"
+      ],
+      "evidence": "Worker wears yellow hard hat, red harness and boots in later frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Visible worker has hard hat, harness and boots; no PPE rule clearly fires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker opens a pressurized tanker hatch causing a burst of vapor/spray near his face."
+    },
+    "behavior_acts": [
+      "Worker | opens pressurized tank hatch releasing burst of vapor | risk of chemical/pressure exposure to face"
+    ],
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "An animated safety simulation showing a worker atop a tanker truck opening a hatch that releases a burst of pressurized vapor, illustrating exposure and fall-from-height hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

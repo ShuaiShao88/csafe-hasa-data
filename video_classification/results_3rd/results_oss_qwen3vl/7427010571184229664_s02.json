@@ -1,0 +1,113 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 823,
+    "total_tokens": 5308
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The first two frames show clearly rendered 3D animation of a warehouse and forklift, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is visible in the first two frames; the third and fourth frames show a single real person, not in the same scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The first two frames are third-person views of the animated scene; the last two are static third-person shots of the presenter."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The animated scene is indoors (warehouse), while the presenter is outdoors with cranes in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The animated scene depicts a warehouse with large rolls and forklifts, typical of industrial settings."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The animated scene suggests material handling during fit-out or finishing; the presenter’s context is ambiguous but consistent with general construction phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The animated worker appears to be moving materials (laborer), while the presenter’s role is not a trade but educational/other."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "none"
+      ],
+      "evidence": "The forklift is heavy machinery; no power tools are visible; 'none' is included because no tools are clearly in use by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The animated worker is dangerously close to a forklift and a large rolling object, creating exposure to machinery and potential struck-by hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The forklift and large rolling object represent high-energy sources capable of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The animated worker is directly in the path of the moving forklift and rolling object, indicating close proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision in the animated scene; the presenter’s scene has no controls shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The presenter in the last two frames wears a hard hat and safety vest; the animated worker also wears a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; the animated worker has a hard hat, and no exposure triggers other PPE rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animated worker is in close proximity to moving machinery and a rolling object without adequate clearance or controls.",
+      "behavior_acts": [
+        "Animated worker | standing in path of forklift and rolling object | high risk of being struck or crushed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated safety demonstration showing a worker in dangerous proximity to forklift and rolling object, followed by a presenter in PPE; high-energy hazard with no controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7617535246719896852",
+  "folder": "079_7617535246719896852.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 1738,
+    "total_tokens": 9042
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with heavy machinery (crane, excavator) demolishing a brick structure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible in the background of the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open outdoor setting with sky, landscape, and construction activity visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Demolition of a large brick structure, typical of industrial sites."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Excavator and crane are used to break down a brick structure, indicating demolition."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Excavator and crane are performing demolition work on a brick structure."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane and excavator are heavy machinery used in the demolition process."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers near heavy machinery (crane, excavator) and falling debris from demolition pose exposure risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane lifting heavy equipment and falling debris from demolition pose high energy risks."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Worker in the background is at a safe distance from the heavy machinery and falling debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE (hard hat, vest, etc.) on the worker in the background."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker near heavy machinery is not wearing a high-visibility vest, as required by proximity_to_machinery rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker near heavy machinery without required high-visibility vest.",
+      "behavior_acts": [
+        "Worker near heavy machinery without high-visibility vest"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A crane and excavator demolish a brick structure at an outdoor industrial site, with a worker nearby not wearing a high-visibility vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

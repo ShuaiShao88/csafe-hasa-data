@@ -1,0 +1,109 @@
+{
+  "video_id": "7594566534329011487",
+  "folder": "005_7594566534329011487.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 8113,
+    "completion_tokens": 1667,
+    "total_tokens": 9780
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "crew | manually holds/raises a large framed panel on an elevated deck as it tips over | exposure to struck-by/crushing and fall hazards without visible edge protection or fall arrest",
+        "workers | stand on an elevated framed deck near open edges | fall hazard"
+      ],
+      "evidence": "Several workers are on an elevated house frame pushing or holding a large wooden panel that collapses onto the deck.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The construction scene and later talking-head view are shown from an external handheld viewpoint rather than a first-person work view.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, or other visible protective controls are present around the elevated deck or panel operation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "No construction machinery, access equipment, or tools are clearly visible in use.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to an elevated fall edge and to a large framed panel that tips and collapses near them.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A large framed wall or roof section collapses on an elevated structure where it could seriously injure or kill workers.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip begins with a residential framing scene where a small crew on an elevated deck attempts to control a large wooden framed panel. The panel suddenly tips down and collapses onto the structure near the workers; the remaining frames show a man walking outdoors speaking to the camera.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible construction work involves exposed framing of a house structure.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in an active elevated work area appear to lack hard hats and fall-arrest harnesses, with no guardrails protecting the edge.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, vests, harnesses, gloves, eye protection, or boots are clearly visible on the workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly under or beside the large framed panel as it tips and collapses.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure appears to be a wood-framed house in a residential neighborhood.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is handling and erecting wood framing on a residential structure.",
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The opening shows an apparent real jobsite incident captured on video rather than a staged or animated scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work and later walking scene are outside under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible together on the elevated framed deck.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

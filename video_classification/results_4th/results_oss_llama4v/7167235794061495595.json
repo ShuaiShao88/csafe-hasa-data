@@ -1,0 +1,113 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 5723,
+    "completion_tokens": 622,
+    "total_tokens": 6345
+  },
+  "labels_dropped": 3,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows a cartoon character in a construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is in an outdoor construction site with industrial equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The construction site appears to be for an industrial project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The site has scaffolding and construction materials, indicating preparation and core work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker appears to be a general laborer."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is near scaffolding and has a tool in hand."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is on a scaffold and near construction materials, posing risks of falls and trips."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present are relatively low-energy, such as tripping or falling from a low height."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is at a safe distance from the hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "There are signs and guardrails visible in the area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing a vest, safety glasses, gloves, or proper boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be behaving safely.",
+      "behavior_acts": [
+        "Worker | walking | "
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A cartoon worker in an industrial construction site with scaffolding and materials, wearing a hard hat and behaving safely.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

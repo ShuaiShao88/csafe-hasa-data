@@ -1,0 +1,114 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 13859,
+    "completion_tokens": 702,
+    "total_tokens": 14561
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show a real-world incident with people and emergency vehicles present."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are a few workers in high-visibility vests visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the scene from an external perspective, not from a worker's viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The incident occurs on a city street with buildings and traffic lights visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of a large metal structure and emergency vehicles suggests a construction or infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The scene suggests a construction site with equipment and workers present."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are visible in high-visibility vests, and there is a large metal structure present."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large metal structure has collapsed, and there are emergency vehicles present."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "A large metal structure has collapsed, and workers are present in the area."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsed structure appears to have significant energy release potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are visible near the collapsed structure."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ],
+      "evidence": "Emergency vehicles and workers in high-visibility vests are present, indicating some level of control."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Some workers are wearing high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are not wearing hard hats or safety glasses."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be at a safe distance from the hazard.",
+      "behavior_acts": [
+        "Worker | observing | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A large metal structure has collapsed on a city street, and emergency responders are present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

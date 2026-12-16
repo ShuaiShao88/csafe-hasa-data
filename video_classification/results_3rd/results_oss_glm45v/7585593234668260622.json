@@ -1,0 +1,111 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 37360,
+    "completion_tokens": 1919,
+    "total_tokens": 39279
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction workers on a high-rise site with steel beams and city views"
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple frames show groups of 8+ workers (e.g., sitting together in older clips)"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers from a distance, not first-person"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with cityscape in background"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "High-rise building under construction, typical of commercial sector"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers installing/working on structural steel beams"
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers handling and working on steel beams, characteristic of ironworkers"
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Modern worker using a power drill on steel beams"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers on high steel beams without visible fall protection (older clips)"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically kill or maim"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on steel beams, inside the fall hazard zone"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other fall protection in most scenes"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Modern worker wearing all listed PPE items"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Older workers in active work areas without hard hats"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Older workers working at height without fall protection or hard hats",
+      "behavior_acts": [
+        "Older workers | working at height | without fall protection or hard hats"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Video contrasts historical and modern construction safety, showing workers on high-rise steel structures with varying PPE and fall protection levels",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

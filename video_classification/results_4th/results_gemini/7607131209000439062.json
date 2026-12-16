@@ -1,0 +1,111 @@
+{
+  "video_id": "7607131209000439062",
+  "folder": "021_7607131209000439062.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 809,
+    "thoughts_tokens": null,
+    "total_tokens": 14729
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a white SUV being intentionally tipped out of a massive excavator bucket as a stunt or demonstration."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers wearing hard hats and safety vests are visible observing the demonstration."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the excavator, the car, and the nearby workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene takes place outdoors on an open dirt and gravel lot with buildings visible in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large commercial or residential high-rise structures are visible under construction in the background."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The ground is unpaved dirt and gravel, typical of early-stage site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An operator is controlling the heavy excavator while ground personnel observe."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A massive yellow mining-class excavator is used to hold and dump the SUV."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are standing close to a massive excavator bucket as it tilts and drops a heavy vehicle."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator bucket and the falling SUV represent high-energy hazards capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is standing extremely close to the bucket and has to run away as the car slides out."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, fencing, or warning signs are present to isolate the hazard zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The visible workers are wearing white hard hats, high-visibility orange vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing hard hats and high-visibility vests while working near heavy machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker stands directly in the potential path of a falling vehicle and must run to avoid danger.",
+      "behavior_acts": [
+        "Worker | Standing close to the excavator bucket during a vehicle-dumping stunt | Exposed to being struck by the falling vehicle or flying debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An excavator dumps a white SUV from its bucket as a demonstration or stunt while nearby workers watch, with one worker standing dangerously close and running away as the vehicle falls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7560806525703425311",
+  "folder": "160_7560806525703425311.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 805,
+    "total_tokens": 8151
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, real-time construction activity with workers, machinery, and a sudden collapse in a residential neighborhood setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are clearly visible in the trench at the start, and a third is operating the excavator, totaling three workers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, third-person viewpoint overlooking the trench and machinery, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors in a residential street with visible houses, sky, and open trench."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The background shows single-family homes and a suburban street, indicating a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are installing formwork in a deep trench, consistent with foundation preparation for a house."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are installing formwork (laborer/helper role) and operating an excavator (equipment operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A yellow excavator is present (heavy_machinery), and workers are using hand tools to adjust formwork."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are in a deep trench with collapsing formwork (caught_in_between), near an excavator (proximity_to_machinery), and at height above the trench floor (falls_from_height)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsing trench wall and excavator bucket represent high-energy sources capable of serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly inside the trench, within the zone of collapse and near the excavator bucket’s reach."
+    },
+    "controls": {
+      "labels": [
+        "shoring_trench_protection"
+      ],
+      "evidence": "Wooden shoring is installed in the trench, though it fails during the event."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Both workers in the trench are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing appropriate PPE for the tasks and exposures shown; no deterministic missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in a trench with inadequate shoring that collapses, indicating unsafe work practices.",
+      "behavior_acts": [
+        "Workers | Working in trench with failing shoring | Risk of collapse and entrapment"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two workers in a residential foundation trench with inadequate shoring are exposed to high-energy hazards as the wall collapses while an excavator operates nearby; both wear PPE but are in close proximity to the failure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 845,
+    "total_tokens": 44031
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments with stylized, non-photorealistic rendering, indicating it is a simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are shown across different scenes, with up to three visible in a single frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera consistently shows a third-person perspective, observing the workers and equipment from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video depicts scenes both inside a factory-like building and outside near heavy machinery and conveyor belts."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes large-scale machinery, conveyor systems, and factory interiors, typical of an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video shows structural assembly, equipment installation, and finishing tasks like using power tools on materials."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown operating machinery, moving materials, and performing tasks not specific to a single trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video includes large machinery, conveyor belts, power tools like drills, and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity",
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "Workers are shown near moving machinery, with objects falling and potential electrical hazards depicted."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery, falling objects, and electrical equipment indicates high-energy hazards that could cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are frequently shown in close proximity to moving machinery and falling objects, indicating high risk."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Signage, supervisors, guardrails, and machine guards are visible in various scenes to mitigate hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are shown wearing hard hats, high-visibility vests, safety glasses, gloves, and boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visibly missing from workers where it is required by the coded hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in unsafe positions near machinery and falling objects, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | standing under falling object | risk of being struck",
+        "Worker | reaching into machinery | risk of being caught in between"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety training video depicting industrial workers in hazardous situations with machinery, falling objects, and electrical risks, showing both safe and unsafe behaviors with appropriate PPE and controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

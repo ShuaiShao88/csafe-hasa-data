@@ -1,0 +1,106 @@
+{
+  "video_id": "7633756324160949518",
+  "folder": "016_7633756324160949518.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 5048,
+    "completion_tokens": 569,
+    "total_tokens": 5617
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction scene with a ladder setup."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors with a house and trees visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work is taking place at a residential house."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific construction phase is evident."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade activity is visible."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Ladders are visible, considered hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Ladders are positioned at a height, posing a fall risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is a fall from height, which is low energy."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is not close to the ladders."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is clearly worn by the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active area without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The ladder setup is unsafe.",
+      "behavior_acts": [
+        "Worker | standing near unstable ladder setup | risk of falling"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker stands near an unstable ladder setup outside a residential house.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

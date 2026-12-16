@@ -1,0 +1,108 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 38120,
+    "completion_tokens": 769,
+    "thoughts_tokens": null,
+    "total_tokens": 38889
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual roofing workers removing tiles and preparing a residential roof deck."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple distinct roofing workers are visible on the roof throughout the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person filming the workers and the speaker on the roof."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is performed entirely on an outdoor residential roof under clear daylight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structures shown are typical residential homes with tiled roofs."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Workers are stripping old clay tiles and exposing the roof deck for renovation."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The workers are actively stripping, handling, and stacking roof tiles."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using hand tools like shovels or scrapers to remove debris and tiles."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are standing and walking on an elevated roof with unprotected edges."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the roof height to the ground could result in severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly at the roof edge and on steep slopes without fall protection."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety nets, or personal fall arrest systems visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers are wearing work boots on the roof."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height without harnesses, and are working in an active construction area without hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing roofing demolition at height without any fall protection or head protection.",
+      "behavior_acts": [
+        "Workers | Working on elevated roof edge | No fall arrest harness or guardrails present",
+        "Workers | Demolishing roof tiles | No hard hats worn in active work zone"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A roofing crew is filmed stripping clay tiles from a residential roof. The workers are operating close to unprotected roof edges at a significant height without fall arrest harnesses, guardrails, or hard hats, presenting a severe fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

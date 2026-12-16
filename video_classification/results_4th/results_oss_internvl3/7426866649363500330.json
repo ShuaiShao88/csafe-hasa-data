@@ -1,0 +1,107 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 3494,
+    "completion_tokens": 567,
+    "total_tokens": 4061
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker on a roof performing tasks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done outside on a roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is on a residential building."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Roof work appears to be in the finishing phase."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Worker is handling roofing materials."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker is using hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is on a roof without visible safety measures."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Risk of falling from height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is close to the edge of the roof."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE like a hard hat or harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker lacks a hard hat and fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is on a roof without safety gear.",
+      "behavior_acts": [
+        "Worker | working on roof | no fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is on a roof handling materials without safety gear, posing a fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

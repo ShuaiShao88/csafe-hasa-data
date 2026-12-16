@@ -1,0 +1,108 @@
+{
+  "video_id": "7616519416238312718",
+  "folder": "194_7616519416238312718.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 31002,
+    "completion_tokens": 1601,
+    "total_tokens": 32603
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing electrical installation on a wooden structure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the worker's actions from outside."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Dark floor and enclosed space suggest an indoor setting."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Simple wooden structure indicates residential construction context."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Installing an electrical outlet is part of mechanical, electrical, plumbing fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker handling electrical wires and installing an outlet."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Visible power tool (drill) and hand tools (pliers, screwdriver) being used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handling exposed electrical wires and installing an outlet."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high energy risk that could cause harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker's hands are near exposed electrical wires and the outlet."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., signage, guardrails) visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker wearing gray gloves throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker not wearing a hard hat in an active work area and no safety glasses while handling electrical wires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker handling electrical wires without visible safety glasses.",
+      "behavior_acts": [
+        "Worker | Handling electrical wires | Without safety glasses"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker installs an electrical outlet in a wooden structure, wearing gloves but missing a hard hat and safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7468881787188530475",
+  "folder": "192_7468881787188530475.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 85,
+  "caption": null,
+  "duration": 85,
+  "usage": {
+    "prompt_tokens": 51810,
+    "completion_tokens": 1359,
+    "total_tokens": 53169
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective showing actual construction work being performed with a power drill"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip, operating a power drill"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker's view as they operate the drill"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a building under construction with exposed framing and plywood sheathing"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be a residential building based on the framing style and window details"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the structural framing phase with exposed studs and no interior finishes"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is drilling holes in framing members, likely for electrical wiring installation"
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a cordless power drill throughout the clip"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is drilling into wall framing where electrical wiring could be present"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The power drill is a high-energy tool that could cause serious injury if it catches or binds"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in direct contact with the drill and the drilling operation"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage are present in the work area"
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots, though other PPE is not clearly visible"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is operating a power drill without wearing a hard hat or safety glasses"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing drilling operations without required PPE",
+      "behavior_acts": [
+        "WORKER | DRILLING WITHOUT SAFETY GLASSES | Eye protection not worn while operating power drill"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker in a residential building under core-shell construction is drilling holes in wall framing using a power drill without proper PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

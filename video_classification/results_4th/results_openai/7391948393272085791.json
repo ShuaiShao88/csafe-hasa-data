@@ -1,0 +1,111 @@
+{
+  "video_id": "7391948393272085791",
+  "folder": "051_7391948393272085791.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 56,
+  "caption": null,
+  "duration": 56,
+  "usage": {
+    "prompt_tokens": 13476,
+    "completion_tokens": 1672,
+    "total_tokens": 15148
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in crawlspace | operates a rotary hammer in a dusty confined space without visible eye protection | debris and dust are close to his face"
+      ],
+      "evidence": "One worker drills in a dusty crawlspace without visible safety glasses, while another later works on an electrical box with PPE.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed by someone else from a third-person viewpoint throughout.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, shoring, machine guarding, or other clear controls are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The workers use a conduit bender, tape measure, hand tools, a rotary hammer, and a cordless drill/driver.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The clip shows drilling/chipping dust and debris in a confined crawlspace and work on electrical wiring/components.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Electrical work and powered drilling present sources that could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows indoor MEP/electrical work across several settings: bending/measuring conduit on a concrete floor, drilling in a tight crawlspace, and installing or fastening an electrical device in a wall. PPE is used in the later electrical scene, but the crawlspace drilling segment shows dust/debris exposure without visible eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible tasks involve conduit preparation, drilling, and electrical device installation.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The crawlspace worker is actively drilling without visible hard hat or safety glasses/goggles.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The later electrician clearly wears a hard hat, safety glasses, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The crawlspace worker's face and hands are directly next to the drilling point and dust source, and the electrician works directly at the electrical box.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The interior walls, crawlspace, and residential-style electrical work suggest a house or dwelling.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible tasks are conduit bending, drilling for routing, and electrical box/device work.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real people performing construction/electrical tasks with actual tools and materials.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "Work occurs indoors, including a tight crawlspace under wood framing.",
+      "labels": [
+        "indoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time in the later indoor electrical scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7427193351138544938_s01",
+  "folder": "062_7427193351138544938_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 9520,
+    "completion_tokens": 845,
+    "thoughts_tokens": null,
+    "total_tokens": 10365
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real utility workers performing standard electrical switching operations inside a substation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the room: one operator and one safety watch holding a rescue hook."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is captured from a fixed third-person perspective looking down the electrical bay."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being conducted inside an enclosed electrical substation room."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting is an electrical utility substation, which is classified under heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "The workers are performing high-voltage switching operations, which falls under startup, commissioning, or energization."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are performing high-voltage electrical switching operations on a distribution panel."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The safety watch is holding an insulated electrical rescue hook, which is classified as a hand tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The operator is interacting directly with high-voltage electrical switchgear, presenting an arc flash and shock hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "High-voltage electrical switchgear carries lethal electrical energy capable of causing severe arc flash or electrocution."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is standing directly in front of and touching the electrical panel cabinet."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A safety watch is actively monitoring the operator with an insulated rescue hook to pull them away in case of an emergency."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The operator is wearing a full arc-flash suit with a face shield, insulated gloves, and safety boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The operator is wearing a complete arc-flash protective suit, and the safety watch is wearing appropriate protective gear for their role."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are following standard safety protocols for high-voltage switching, including wearing an arc-flash suit and having a safety watch with a rescue hook.",
+      "behavior_acts": [
+        "OPERATOR | Performing high-voltage switching while wearing a full arc-flash suit | Safe execution of high-risk task",
+        "SAFETY WATCH | Standing by with an insulated rescue hook to assist in case of shock | Safe standby protocol"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician wearing a full arc-flash suit performs high-voltage switching operations inside a substation while a safety watch stands by holding an insulated rescue hook.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

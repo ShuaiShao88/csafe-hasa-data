@@ -1,0 +1,123 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 919,
+    "total_tokens": 11727
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration or promotional content, likely for educational or training purposes, given the presence of a woman in a hard hat and vest speaking to the camera in a construction site setting."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the first 4 frames, and only 2 workers visible in the last 4 frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the woman and the construction site from an external perspective, indicating an allocentric view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is outdoors, but some areas appear to be confined or enclosed, such as the brick-laying area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a residential building, given the presence of brick walls and a cement mixer."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The site appears to be in the early stages of construction, with foundation work and demolition/renovation activities visible."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are engaged in masonry and concrete work, and one worker is also acting as a helper."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The site features heavy machinery such as a cement mixer, and workers are using power tools and hand tools for brick-laying and concrete work."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are in close proximity to machinery, and there is a risk of being struck by objects or suffering from manual handling injuries."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present on site appear to be of low energy, with no high-energy sources visible."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers appear to be at a safe distance from the hazards, with no instances of close proximity observed."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are signs and warnings visible on site, and supervision appears to be present. The site also appears to be relatively organized and clean."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The woman in the hard hat and vest is wearing PPE, and some workers are also wearing hard hats, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers appear to be missing PPE such as vests, safety glasses, gloves, and boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be engaging in safe behavior, with no instances of unsafe acts observed.",
+      "behavior_acts": [
+        "Worker | Lifting | WHY UNSAFE: possible back strain",
+        "Worker | Bending | WHY UNSAFE: possible back strain"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a woman in a hard hat and vest speaking to the camera on a construction site, followed by footage of workers engaging in masonry and concrete work.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

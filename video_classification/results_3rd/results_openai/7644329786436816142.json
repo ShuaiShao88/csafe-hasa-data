@@ -1,0 +1,109 @@
+{
+  "video_id": "7644329786436816142",
+  "folder": "067_7644329786436816142.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 14514,
+    "completion_tokens": 2165,
+    "total_tokens": 16679
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Ground worker | stands in the trench within reach of the moving excavator bucket | struck-by/crush exposure",
+        "Ground worker | works in an apparently unshored excavation | cave-in/caught-in-between exposure",
+        "Excavator operator | moves and dumps the bucket close to the ground worker | exposes worker to struck-by machinery hazard"
+      ],
+      "evidence": "A ground worker remains beside/in the trench while the excavator bucket digs and swings very close to him.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from inside the excavator cab looking over the operator and out at the work area.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary fencing is visible around parts of the site perimeter.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator is digging and loading soil, and a site dumper is also shown.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The ground worker is close to the excavator bucket and in an unprotected trench while soil and machinery move nearby.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile excavation equipment and a trench collapse/crush exposure could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows excavation work on an outdoor residential construction site from inside an excavator cab. The operator digs and dumps soil while a ground worker in high-visibility clothing stands near or in the trench, with a dumper used for spoil handling.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is trench excavation and earthmoving on a prepared dirt site.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The excavator operator is visible in the active work area without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The ground worker wears a hard hat and high-visibility clothing, and the operator wears an orange high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The ground worker is within the swing and reach zone of the excavator bucket.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "New houses and residential-style buildings surround the excavation area.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task involves operating an excavator with a ground worker assisting around the trench.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows live excavation activity with real workers and machinery on a construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs outside on an open dirt construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The excavator operator and one ground worker are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

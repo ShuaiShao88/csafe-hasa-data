@@ -1,0 +1,107 @@
+{
+  "video_id": "7647132258641497377",
+  "folder": "169_7647132258641497377.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1107,
+    "total_tokens": 6625
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | stand and gesture at an unprotected cliff edge beside a large excavator | fall-from-height and machinery proximity hazards without visible fall protection",
+        "Equipment operator | positions excavator tracks partly over a sheer drop | machine could tip or fall from height"
+      ],
+      "evidence": "Workers are beside a tracked excavator perched on the edge of a high cliff with no visible edge protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking at the workers and excavator.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fencing, or other protective controls are visible along the cliff edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A large tracked excavator is visible at the cliff edge.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near both an unprotected drop and the excavator operating at the edge.",
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The sheer drop and heavy excavator present a potentially fatal high-energy hazard.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a large red tracked excavator positioned with its tracks partly over a steep cliff edge in an outdoor quarry or mountain excavation area. Several workers in hard hats and hi-vis vests stand nearby on the unprotected edge while the machine is angled over the drop.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible activity involves earthmoving or excavation on a rocky site.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are exposed to a high unprotected edge without visible harnesses or guardrails.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The workers clearly wear hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within a few feet of the cliff edge and the excavator.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be large-scale earthwork in a quarry or mountain cut rather than a building project.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The task centers on operating heavy earthmoving equipment with nearby ground crew observing or guiding.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames appear to show real outdoor work footage with actual workers and machinery.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavator and workers are outdoors under an open sky on a rocky cliff.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible at the same time near the excavator.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

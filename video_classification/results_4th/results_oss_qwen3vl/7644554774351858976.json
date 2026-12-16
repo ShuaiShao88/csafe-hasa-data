@@ -1,0 +1,108 @@
+{
+  "video_id": "7644554774351858976",
+  "folder": "163_7644554774351858976.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 772,
+    "total_tokens": 7958
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "promotional_ad",
+      "evidence": "The video features a large, uniquely designed green tracked machine being dramatically unloaded, with clean visuals and no visible workers performing typical construction tasks, suggesting a staged promotional display."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is briefly visible in the background during the machine’s descent, walking near the equipment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire scene from a distance without any first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set under a clear blue sky with visible buildings and pavement, indicating an outdoor industrial yard."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes large industrial buildings and heavy machinery, consistent with an industrial sector environment."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The machine is being unloaded, likely in preparation for site work, which aligns with site preparation or foundation activities."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The focus is on the operation and movement of heavy machinery, implying the involvement of equipment operators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "The large tracked machine and the lowboy trailer used for transport are both classified as heavy machinery and access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is near the large, moving machinery during unloading, creating a proximity hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large tracked machine has the potential to cause severe injury or death if it were to tip or move unexpectedly, indicating high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is within the potential movement zone of the large machine, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, barriers, guardrails, or supervision is present to mitigate the hazard during the machine’s unloading."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is clearly visible on the single worker in the background."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker near heavy machinery is not wearing a hard hat or high-visibility vest, which are required for proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is near heavy machinery without appropriate PPE and without visible controls, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Standing near large moving machinery without PPE | Exposed to proximity hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A promotional video shows a large green tracked machine being unloaded from a lowboy trailer in an industrial yard. One worker is present near the machinery without required PPE, indicating an unsafe behavior and proximity hazard with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

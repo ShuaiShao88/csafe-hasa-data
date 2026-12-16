@@ -1,0 +1,104 @@
+{
+  "video_id": "7265757804156210439",
+  "folder": "133_7265757804156210439.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4307,
+    "completion_tokens": 2106,
+    "total_tokens": 6413
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker near rebar | works/walks immediately beside uncapped vertical reinforcing bars | impalement hazard if they trip or fall"
+      ],
+      "evidence": "A worker is shown very close to exposed vertical rebar with no visible caps or separation.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from an external third-person perspective rather than from a worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No warning signs, barriers, rebar caps, or other protective controls are clearly visible around the protruding bars.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "No heavy machinery, access equipment, or active tools are clearly shown; only structural materials and rebar are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are positioned near exposed vertical reinforcing bars that could cause injury if contacted or fallen onto.",
+      "labels": [
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The exposed vertical rebar could cause severe impalement injury, though no powered equipment is shown.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated outdoor construction scene shows several workers in hard hats and vests among steel framing, stacked materials, and vertical rebar. One worker appears very close to uncapped protruding rebar, creating a potential impalement hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible steel frame and reinforcing bars indicate structural/core shell work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers appear to have hard hats and vests, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The workers are visibly wearing yellow hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "At least one worker is within arm's length of the exposed vertical bars.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The multi-level steel frame and open slab resemble a commercial building project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task area centers on structural steel/rebar work.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, materials, and site are rendered as computer graphics rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The construction area is open to the sky with daylight visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple workers are visible at the same time, including a foreground worker and others in the background.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

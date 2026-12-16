@@ -1,0 +1,110 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 1889,
+    "total_tokens": 7061
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on suspended panel | riding/standing on a crane-lifted concrete slab | exposed to fall, crush, and struck-by hazards",
+        "Workers on open floors | standing at unprotected slab edges during an uncontrolled lift and falling debris | exposed to falls from height and struck-by hazards",
+        "Ground crew | standing below the suspended load and debris path | exposed to struck-by hazards"
+      ],
+      "evidence": "Workers are shown on or near the suspended slab while it breaks apart and debris falls between the high-rise structures.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a third-person position looking between two building frames.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible guardrails, barriers, exclusion zone, or other controls protect workers from the suspended load or open edges.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A crane hook and rigging are lifting a large concrete slab.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A suspended concrete panel and debris fall near workers on open floors and at ground level.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The crane-lifted concrete slab and falling debris are high-energy sources capable of fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a stylized high-rise construction scene with many workers on unfinished concrete buildings while a crane lifts a large slab between them. The slab collides or fails, sending debris downward as workers remain on open floors and beneath the load.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The buildings are unfinished concrete structural frames with open floors.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are exposed at unprotected heights without visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers appear to be wearing hard hats and high-visibility colored work clothing.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly on the suspended load, beside it, and underneath its falling debris path.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows multi-story high-rise building construction rather than roadway or industrial plant work.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is crane rigging and placement or handling of a large concrete structural element.",
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The figures, building geometry, and collapse sequence appear computer-generated rather than live footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The work is shown outside between two open building structures under the sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at the same time on the buildings and ground.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

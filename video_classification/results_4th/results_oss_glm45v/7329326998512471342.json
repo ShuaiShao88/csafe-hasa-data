@@ -1,0 +1,104 @@
+{
+  "video_id": "7329326998512471342",
+  "folder": "141_7329326998512471342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 11350,
+    "completion_tokens": 2334,
+    "total_tokens": 13684
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "promotional_ad",
+      "evidence": "A person gives a speech at a construction site, suggesting a promotional or public relations event."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One person is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, showing the person from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors, with trees visible in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site shows framing for a single-family home."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The construction site shows exposed wooden framing, indicating core structural work."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade work is visible; the person is speaking, not performing construction tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "A green ladder is visible in the background, indicating access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hazards are present; the person is standing on a platform but not engaged in work that would expose them to significant risks."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazard is present, so no energy source to assess."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard source is present, so no proximity to assess."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like guardrails or signage are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The person is wearing a suit and not any PPE like hard hat or vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The person is in a construction site but not wearing a hard hat, which is required for active work areas."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The person is speaking and not performing any unsafe construction activities.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A person speaks at a podium on an outdoor residential construction site during core structural framing, with a ladder visible and no visible PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

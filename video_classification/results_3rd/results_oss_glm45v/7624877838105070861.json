@@ -1,0 +1,111 @@
+{
+  "video_id": "7624877838105070861",
+  "folder": "065_7624877838105070861.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 24066,
+    "completion_tokens": 1525,
+    "total_tokens": 25591
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers performing concrete work at night, which appears to be real work footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible in various frames, with some scenes showing more than 5 workers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scenes are set in an open area with night lighting, no indoor structures are visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scale of the concrete work and presence of heavy machinery suggest a large infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are pouring and finishing concrete, which is part of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are handling concrete and using tools for pouring/finishing, indicating masonry/concrete work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A concrete pump truck (heavy machinery) and a concrete saw (power tool) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are near a concrete pump truck, and the wet concrete surface could cause slips/trips."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete pump is a high-energy source that could realistically cause harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the concrete pump truck, within the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible supervision, signage, or engineering controls (e.g., guardrails) are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing hard hats, high-visibility vests, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE; no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing tasks with appropriate PPE and no visible unsafe actions.",
+      "behavior_acts": [
+        "Workers | Pouring and finishing concrete | No unsafe acts observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Nighttime concrete pouring and finishing work at a large construction site with multiple workers and heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

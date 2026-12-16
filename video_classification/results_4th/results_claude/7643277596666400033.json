@@ -1,0 +1,119 @@
+{
+  "video_id": "7643277596666400033",
+  "folder": "135_7643277596666400033.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "input_tokens": 39667,
+    "output_tokens": 1222,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple real construction sites showing carpentry and roofing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several clips show 2-5 workers together, e.g., timber framing and truss lifting."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most clips are third-person views of workers, though some egocentric shots appear."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Predominantly outdoor rooftop/framing work with one indoor drywall scene."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "House framing, roof trusses, and residential decking predominate."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "Structural framing/trusses plus slate roof finishing shown."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "roofer"
+      ],
+      "evidence": "Timber framing, joists and rafters plus slate roof tiling."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Crane lifting trusses, circular saws/drills, and hammers/chisels used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers on elevated framing/roofs, crane-suspended trusses overhead."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Suspended loads via crane and roof-height falls present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand on rafters and directly handle crane-lifted trusses at height."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Scaffold guardrails visible around some roof edges."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Hi-vis jackets, sunglasses/goggles, gloves and work boots worn variously."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers at height with no hard hats and no harness while exposed at unprotected edges."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers balance on rafters and near crane loads without fall protection."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Carpenter | standing on rafters at height without harness | fall from height risk",
+      "Worker | guiding crane-suspended truss overhead | struck-by/crush risk",
+      "Roofer | working on roof edge without hard hat | head injury/fall risk"
+    ],
+    "overall": {
+      "scene_summary": "Compilation of residential carpentry and roofing work showing framing, crane truss lifts, and slate roofing at height with inconsistent PPE and fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

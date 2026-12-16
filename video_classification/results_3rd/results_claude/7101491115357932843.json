@@ -1,0 +1,111 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "input_tokens": 10057,
+    "output_tokens": 1151,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Handheld walkthrough of an active wood-framed interior with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Different workers appear across frames on the ladder, at framing, and on stairs."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person walkthrough with a tool bag and drill visible in lower foreground."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All activity is inside a framed structure under a roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood-framed multi-room house with stairs and windows typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "Wall framing exposed while ductwork, wiring and plumbing are being installed."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac",
+        "carpenter"
+      ],
+      "evidence": "Worker handling ductwork/wiring overhead and cabling; framing and stairs present."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Fiberglass step ladders, a cordless drill/impact driver and hand tools visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Worker standing on top of a step ladder overhead; loose cords and debris on floors."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Worker elevated on a ladder reaching overhead creates fall-from-height potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the ladder at the elevated fall exposure."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Temporary blue guardrails installed along the stairway."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers wear work boots; tool belts visible but no hard hats or vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers in active work area, including one elevated on a ladder, wear no hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker stands high on a step ladder reaching overhead with no hard hat."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Egocentric walkthrough of a residential wood-framed house under MEP fit-out; a worker on a step ladder installs overhead duct/wiring without a hard hat, with cluttered floors and temporary stair guardrails.",
+      "safety_outcome": "unsafe"
+    },
+    "behavior_acts": [
+      "Worker | standing high on step ladder reaching overhead | fall from height risk, no hard hat"
+    ],
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

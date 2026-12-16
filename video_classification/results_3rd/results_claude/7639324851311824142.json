@@ -1,0 +1,118 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "input_tokens": 51637,
+    "output_tokens": 1203,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered animated characters and scenes depicting accident scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers appear across scenes, typically two at a time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Mostly third-person views of workers, with some close-up inserts."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor",
+        "confined"
+      ],
+      "evidence": "Outdoor truck unloading and tank exterior, indoor brick pipe areas, and a confined tank/well interior."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Storage tanks, industrial piping, and steel coil transport suggest an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "Pipe/tank work and an energized tank explosion scenario are shown."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers unloading coils and doing general facility tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Bolt cutters used on coil straps and a truck transporting steel coils."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "falls_from_height"
+      ],
+      "evidence": "A worker is crushed by a rolling coil, a tank explosion occurs, and a worker falls from a ladder."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Rolling steel coils, tank explosion, and fall from height are all potentially fatal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly in contact with coils, explosion, and ladder falls."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "A traffic cone and warning overlays appear; little other protection shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "vest"
+      ],
+      "evidence": "Some characters wear hard hats, gloves, and vests in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The coil-unloading worker wears no hard hat and sandals near heavy loads."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker uses phone while cutting straps and stands in the path of a rolling coil."
+    },
+    "behavior_acts": [
+      "Coil worker | cutting straps while distracted on phone in sandals | crushed by rolling coil",
+      "Ladder worker | climbing/working at height without fall protection | falls and is injured",
+      "Tank workers | standing near tank when it ruptures | struck by explosion"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated safety-awareness clip depicting several industrial accident scenarios: a worker crushed by a steel coil, a tank explosion, and a fall from a ladder, all illustrating unsafe behaviors and fatal high-energy hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

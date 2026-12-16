@@ -1,0 +1,120 @@
+{
+  "video_id": "7500115813140073750",
+  "folder": "171_7500115813140073750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 859,
+    "total_tokens": 13701
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The scene appears to be staged for demonstration or entertainment purposes, with a controlled environment and observers present."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 4-5 workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers and the cement mixer from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The scene is set outdoors, with a natural environment and a cliffside. However, the extent of the work environment is unclear."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scene appears to be related to heavy civil infrastructure, possibly road construction or mining."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "unclear"
+      ],
+      "evidence": "The scene shows a cement mixer on a cliffside, which could be related to site preparation or foundation work. However, the exact phase is unclear."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be operating or assisting with the cement mixer."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "none"
+      ],
+      "evidence": "The scene features a cement mixer, which is a type of heavy machinery. No power tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are in close proximity to the cement mixer, which is on the edge of a cliff. There is a risk of falls from height and being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The cement mixer is on the edge of a cliff, which poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the cement mixer, which is the source of the hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "none"
+      ],
+      "evidence": "There are no visible guardrails or edge protection. The workers appear to be supervised, and there may be signage or warnings present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers do not appear to be wearing safety glasses, gloves, or proper footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers appear to be engaging in unsafe behavior, as they are in close proximity to the cement mixer on the edge of a cliff.",
+      "behavior_acts": [
+        "Worker 1 | operating | cement mixer on cliff edge | potentially unsafe",
+        "Worker 2 | observing | cement mixer on cliff edge | potentially unsafe"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A cement mixer is on the edge of a cliff, with workers nearby. The scene appears to be staged, and the workers are wearing some PPE but engaging in potentially unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

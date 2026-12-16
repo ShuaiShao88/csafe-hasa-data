@@ -1,0 +1,108 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 1795,
+    "total_tokens": 5631
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a worker performing a task with real equipment in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in both frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera view is third-person, showing the worker from the side."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a structure with concrete walls and a ceiling."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial or commercial building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is performing tasks on the structural elements (concrete wall) of the building."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using equipment to work on concrete, typical for masons or concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is operating a large power tool (concrete saw)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is operating a power tool with a rotating blade (risk of being struck) and the tool is connected to an electrical source (risk of electrical exposure)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The power tool has a rotating blade that could cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close contact with the power tool, within the zone where the blade could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active work area and not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing a task without a hard hat, a safety violation.",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat | Lack of head protection in active work area"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a high-visibility vest operates a power tool on a concrete wall in an indoor construction setting, missing a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7647132258641497377",
+  "folder": "169_7647132258641497377.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 753,
+    "total_tokens": 7939
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The excavator is positioned impossibly close to the cliff edge with no visible safety measures, suggesting a staged or exaggerated demonstration rather than real work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible standing near the excavator on the cliff edge."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, with open sky, mountains, and a valley visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting appears to be a large-scale excavation or quarry, typical of heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The work involves large-scale earthmoving and excavation, consistent with site preparation or demolition phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker appears to be operating the excavator, while others are observing or assisting nearby."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A large excavator (heavy machinery) is present, and it is powered, implying use of power tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near a steep drop-off and in close proximity to a large excavator on unstable ground."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator’s position over a cliff edge presents a high-energy hazard capable of causing fatal injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the potential fall zone of the excavator and the cliff edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision is present to mitigate the hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height and are not wearing fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing near an unstable edge with no fall protection, and the excavator is dangerously positioned.",
+      "behavior_acts": [
+        "Workers | Standing near cliff edge without fall protection | High risk of falling"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two workers in PPE stand near a large excavator perched precariously on a cliff edge with no fall protection or safety controls, indicating a staged or highly unsafe demonstration in a heavy civil infrastructure setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

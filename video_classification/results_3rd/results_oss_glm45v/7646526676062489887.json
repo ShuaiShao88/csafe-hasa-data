@@ -1,0 +1,108 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 1983,
+    "total_tokens": 7553
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker performing construction tasks in a real indoor setting with scaffolding and tools."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames, standing on a scaffold."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Enclosed space with walls, ceiling, and flooring, typical of an indoor construction site."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Looks like an office or commercial building under renovation, with open ceiling spaces."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is installing or finishing ceiling elements, which is part of fit-out installation tasks."
+    },
+    "trade": {
+      "labels": [
+        "painter"
+      ],
+      "evidence": "Worker is using a tool to apply material to the wall/ceiling, consistent with painting or finishing work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Worker is on a scaffold (access equipment) and using a hand tool (trowel or similar) to work on the ceiling."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is elevated on a scaffold without fall protection, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause serious injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is standing on the scaffold, which is the source of the fall hazard, placing them in close proximity to the risk."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other fall protection on the scaffold."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a high-visibility vest and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker is working at height on a scaffold without a hard hat, triggering the hard_hat rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is exposed to a fall hazard without proper PPE (hard hat).",
+      "behavior_acts": [
+        "WORKER | STANDING ON SCAFFOLD WITHOUT HARD HAT | EXPOSED TO FALLS FROM HEIGHT"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker on a scaffold in an indoor commercial space performing finishing work, with a fall hazard due to lack of hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 21754,
+    "completion_tokens": 1534,
+    "total_tokens": 23288
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing electrical tasks (e.g., working on a breaker panel, installing outlets) in a real-world setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible throughout all frames of the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera follows the worker from a third-person perspective, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Some frames show the worker outside near the building (outdoor), while others show work inside a structure (indoor)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential structure (e.g., garage or home) based on the building’s appearance and context."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is performing electrical installation tasks (e.g., wiring, outlet installation), which falls under MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is engaged in electrical work (e.g., working on a breaker panel, running wires, installing outlets), typical of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill (power tool) and other hand tools for electrical installation."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling live wires and working on an open electrical panel, exposing them to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work on live systems is a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling wires and working inside the open breaker panel, in close proximity to the electrical source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., lockout-tagout, barriers) are present around the electrical work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE (e.g., hard hat, vest, safety glasses, gloves, boots)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker has no hard hat, high-visibility vest, safety glasses, gloves, and is wearing sneakers (inappropriate footwear) while working on electrical systems."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical work without proper PPE and safety measures, exposing themselves to hazards.",
+      "behavior_acts": [
+        "WORKER | WORKING ON ELECTRICAL PANEL WITHOUT PPE | EXPOSURE TO ELECTRICITY"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker performs electrical installation and repair work in a residential setting, working on a breaker panel and installing outlets without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

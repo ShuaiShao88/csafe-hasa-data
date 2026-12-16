@@ -1,0 +1,112 @@
+{
+  "video_id": "7644329786436816142",
+  "folder": "067_7644329786436816142.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 71120,
+    "completion_tokens": 872,
+    "thoughts_tokens": null,
+    "total_tokens": 71992
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual excavation and trenching operations on an active residential construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An excavator operator and a ground worker are visible working together on site."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is positioned inside the excavator cab, providing a first-person perspective of the operator's controls and view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed in an open-air outdoor excavation area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Newly constructed houses are visible in the background of the construction site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The crew is digging a utility trench and laying gravel bedding, which is part of the site preparation phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An equipment operator is running the excavator while a ground laborer assists inside the trench."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A tracked excavator and a site dumper are being used to move earth and materials."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "A ground worker is standing directly inside an active trench while the excavator bucket operates immediately above and around him."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator arm and bucket represent a high-energy hazard capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The ground worker is standing directly inside the trench, within the immediate swing radius and path of the excavator bucket."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Temporary mesh fencing is set up around the perimeter of the excavation zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The ground worker is wearing a white hard hat, a high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The ground worker is wearing a hard hat and high-visibility vest as required for working near heavy machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The ground worker stands directly in the trench under the active excavator bucket, and the operator continues to swing and dump material with the worker in the danger zone.",
+      "behavior_acts": [
+        "Ground worker | Standing inside trench directly under active excavator bucket | Risk of being struck by the bucket or falling material",
+        "Excavator operator | Operating excavator bucket directly over a worker standing in the trench | Risk of striking the worker with the heavy attachment"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video from inside an excavator cab shows trenching operations on a residential site. A ground worker is standing inside the trench while the excavator bucket operates directly above him to lay gravel, presenting a severe struck-by and proximity hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

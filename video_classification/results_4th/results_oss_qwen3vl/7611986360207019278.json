@@ -1,0 +1,111 @@
+{
+  "video_id": "7611986360207019278",
+  "folder": "036_7611986360207019278.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 844,
+    "total_tokens": 8190
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, active construction work with multiple workers, heavy machinery, and a crane lifting a pipe in a muddy field, consistent with real site conditions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 workers are visible at various points: one in foreground near pipe, others in background near rebar and bulldozer."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a third-person angle, capturing the entire scene without any first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an overcast sky, with open dirt ground and no visible building enclosure."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large-diameter pipe, crane, and bulldozer suggests infrastructure work like pipeline or utility installation, not residential or commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The ground is bare earth with tire tracks, and workers are handling large pipe and rebar, indicating early site prep or foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are manually guiding and observing the pipe placement; a bulldozer is present, implying an equipment operator is involved."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large crane (access equipment) is lifting the pipe, and a bulldozer (heavy machinery) is parked nearby."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A large pipe is being lowered by crane directly over workers and a bulldozer, creating risk of being struck; workers are near heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended pipe, if dropped, could cause severe injury or death, qualifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the potential fall zone of the suspended pipe and near the bulldozer, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; workers are directly under the suspended load with no protective measures."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are wearing required PPE for the visible hazards; no rule for missing PPE is triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly under a suspended load, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker in foreground | standing under suspended pipe | risk of being struck if load drops"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A construction crew is lowering a large pipe with a crane over workers and a bulldozer on a muddy site; workers are in close proximity to the suspended load with no controls, constituting a high-energy struck-by hazard despite wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

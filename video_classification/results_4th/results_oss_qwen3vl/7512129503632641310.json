@@ -1,0 +1,111 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3585,
+    "completion_tokens": 709,
+    "total_tokens": 4294
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual installation task with tools in a real mechanical room setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view, camera is stationary and not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Scene is inside a building with exposed ductwork, pipes, and concrete surfaces."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Mechanical room with commercial-grade ducting and piping suggests commercial building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is installing or modifying mechanical piping, consistent with MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Worker is handling large metal ductwork/piping, typical of HVAC or plumbing trade."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker is using a cordless power drill/driver on piping."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Power tool use near metal pipes may involve electrical risk; worker is holding tool in awkward posture for extended reach."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Power tool and metal pipes present low-energy hazard; no high-energy sources like suspended loads or live high-voltage visible."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling the power tool and pipe, within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; workspace appears unorganized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing hard hat, hi-vis vest, safety glasses, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed tasks and exposures is being worn; no rule triggers for missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is using appropriate PPE and tools correctly; no clearly unsafe acts observed.",
+      "behavior_acts": [
+        "Worker | uses power tool with both hands while wearing PPE | safe act"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "One worker in a commercial mechanical room performing MEP fit-out using a power tool on ductwork, wearing full PPE, with low-energy hazard exposure and no engineering controls visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7581474096937012535",
+  "folder": "167_7581474096937012535.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 1842,
+    "total_tokens": 8568
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a construction site with heavy machinery (excavator) and a worker, typical of real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker in a high-visibility vest is visible in the first frame."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera angle is from the excavator operator's perspective, showing the excavator's bucket and the site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is an open construction site with dirt and no indoor structures."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of an excavator and excavation work suggests heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site has exposed soil and excavation, indicating site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "An excavator is being operated, so the trade is equipment operator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is visible in multiple frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is near an operating excavator, creating proximity to machinery hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery like excavators have high energy potential to cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing near the excavator's arm, within the zone of potential energy."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering or administrative controls (e.g., guardrails, signage) are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker in the first frame is wearing a hard hat and a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker is wearing a hard hat and vest, so no PPE is missing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is standing near an operating excavator, which is an unsafe behavior due to proximity to heavy machinery.",
+      "behavior_acts": [
+        "Worker | Standing near operating excavator | Proximity to heavy machinery hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with an excavator operating near a worker wearing PPE, with exposed utility cables in the excavation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 1741,
+    "total_tokens": 9045
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Video shows a controlled concrete sample preparation process, typical of a demonstration or test."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: one in red pants and another in blue jeans."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire concrete sample preparation process."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Setting appears to be an indoor concrete testing or demonstration area."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Concrete sample preparation is typical of industrial construction or quality control."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The task (concrete sample preparation) does not clearly align with a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are handling concrete, a task associated with masons or concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers use molds and other hand tools to prepare the concrete sample."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers lift heavy molds (manual handling) and handle wet concrete (harmful environment exposure)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Hazards (manual handling, wet concrete) are low-energy and unlikely to cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with the concrete and molds, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The work area appears clean and organized, with materials stored neatly."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers are clearly wearing gloves while handling concrete."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "No hard hats, high-visibility vests, safety glasses, or appropriate boots (sneakers worn) are visible on workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker in blue jeans wears sneakers, which are inappropriate for a construction site.",
+      "behavior_acts": [
+        "Worker in blue jeans | Wearing sneakers in a construction area | Inappropriate footwear for construction site"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers conduct a concrete sample preparation demonstration, with some PPE missing (e.g., hard hats, boots) and unsafe footwear observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

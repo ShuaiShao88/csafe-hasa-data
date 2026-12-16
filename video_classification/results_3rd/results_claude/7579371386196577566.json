@@ -1,0 +1,111 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 66,
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "input_tokens": 42817,
+    "output_tokens": 1140,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Continuous single-worker footage of actual rough-in electrical work in a framed building."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person fixed shots capture the worker fully in frame."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Wood-framed interior with insulation and no exterior daylight scenes."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood stud framing, OSB sheathing and residential-scale layout suggest a house."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is pulling and terminating electrical cabling (MC/wire) in the framed walls and ceiling."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker runs armored cable, strips wires and terminates at a box."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Fiberglass step ladder, cordless drill/driver, and hand strippers/pliers are used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker climbs and works from a step ladder handling electrical conductors."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working elevated on a ladder near overhead framing poses fall potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is standing on the ladder itself, inside the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage or other controls visible in the framing area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker wears work gloves and boots in most frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker in active work area wears no hard hat; fall-arrest not required for a step ladder."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker stands on upper ladder steps leaning/reaching to work overhead without head protection."
+    },
+    "your_confidence": "4 - Very confident",
+    "behavior_acts": [
+      "Electrician | reaching overhead while standing high on a step ladder | off-balance fall risk",
+      "Electrician | working with no hard hat in active framing area | struck-by/head injury risk"
+    ],
+    "overall": {
+      "scene_summary": "A single electrician runs and terminates electrical cabling in a residential framed interior, using a step ladder, cordless drill and hand tools, wearing gloves and boots but no hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

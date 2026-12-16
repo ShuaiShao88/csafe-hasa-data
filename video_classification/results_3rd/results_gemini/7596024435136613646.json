@@ -1,0 +1,108 @@
+{
+  "video_id": "7596024435136613646",
+  "folder": "139_7596024435136613646.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 808,
+    "thoughts_tokens": null,
+    "total_tokens": 12528
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an actual worker on an active outdoor construction site with heavy machinery tracks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible standing in front of the camera."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by another person, likely from inside a machine cab, looking out at the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open dirt area under daylight."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The large open dirt area with heavy machinery tracks indicates civil or infrastructure site preparation."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The ground is graded dirt with visible heavy machinery tracks, typical of early site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is standing on site wearing standard safety gear without performing a highly specialized trade task."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The camera perspective is from inside a heavy machine, and tracks are visible on the ground."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is standing directly in front of the bucket/attachment of an active piece of heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is in close proximity to heavy mobile machinery which poses a high-energy crushing hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing immediately adjacent to the front bucket/attachment of the machine."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, guardrails, or administrative controls are visible separating the worker from the machine."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a decorated hard hat, a high-visibility safety vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest while near machinery, and no other specific PPE-missing rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing directly in the danger zone of a heavy machine's front attachment to show off a watch.",
+      "behavior_acts": [
+        "Worker | Standing directly in front of heavy machinery attachment | Poses a severe struck-by or caught-in-between hazard if the machine moves"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker wearing a hard hat and high-visibility vest stands directly in front of a heavy machine's front attachment to show off a wristwatch to the camera operator inside the cab.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

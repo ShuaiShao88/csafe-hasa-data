@@ -1,0 +1,109 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 66,
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "prompt_tokens": 15206,
+    "completion_tokens": 2206,
+    "total_tokens": 17412
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Drills overhead and performs electrical rough-in without visible eye protection or hard hat | exposed to debris/impact hazards while working in an active framed work area"
+      ],
+      "evidence": "The worker drills and installs conduit/wiring overhead in exposed framing while wearing gloves and boots but no visible hard hat or eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from fixed third-person viewpoints inside the framed structure.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, shoring, machine guarding, or organized storage controls are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A step ladder, cordless drill, and hand tools are used during the electrical rough-in work.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker works from a ladder, drills overhead, and moves around loose cords and debris on the floor.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible source is elevated ladder work where a fall could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is inside an unfinished wood-framed building installing electrical conduit or wiring. He uses a ladder, hand tools, and a cordless drill while working around exposed framing, cords, debris, and a cable spool.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The worker is installing electrical components in open wall and ceiling framing before finishes are present.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and drills overhead without visible safety glasses or goggles.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing gloves and work boots.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder and under the overhead drilling area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished wood framing and room layout resemble residential construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is routing and fastening electrical conduit or wiring in framing.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show ordinary jobsite activity rather than a staged demonstration or animation.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All sampled frames show the worker inside an unfinished framed structure.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

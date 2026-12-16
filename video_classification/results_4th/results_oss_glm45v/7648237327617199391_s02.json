@@ -1,0 +1,113 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 2465,
+    "total_tokens": 9191
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction activities like pouring concrete and using tools, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in some frames, with a maximum of three workers present at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show workers and equipment from a third-person perspective, not worn as a first-person device."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Some frames show an outdoor construction site, while others depict an indoor or covered work area with concrete flooring."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The video shows concrete work, but the type of building (residential, commercial, etc.) is not visible to determine the sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "The video shows concrete pouring (core_shell_work) and finishing (finishes) tasks."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are handling, pouring, and finishing concrete, which is typical of mason or concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A cement mixer (heavy machinery) and a power roller (power tool) are visible in the frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near a cement mixer, a heavy machinery source, creating exposure to machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The cement mixer is a high-energy source that could realistically cause serious injury if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is standing next to the cement mixer, within the zone where the machine's movement could cause harm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like signage, supervision, or engineering protections are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "A worker wears a high-visibility vest, gloves, and boots in some frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker near the cement mixer is not wearing a hard hat, high-visibility vest, or safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker performs work near heavy machinery without required PPE, exposing themselves to hazards.",
+      "behavior_acts": [
+        "Worker near cement mixer | Not wearing hard hat, high-visibility vest, or safety glasses | Exposed to machinery hazards without protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows construction workers performing concrete work (pouring and finishing) with some workers lacking proper PPE near heavy machinery, highlighting safety risks.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 827,
+    "total_tokens": 6662
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers performing tasks on live equipment and in aerial lift with real-world conditions and no staging cues."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in first segment, two to three in aerial lift segment, total max 3-4 workers across clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Second half is clearly first-person view from worker in aerial lift; first half is allocentric but egocentric dominates clip duration."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are outdoors under open sky with visible trees, fence, and ground surface."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Work on large electrical cabinet and aerial lift on utility-scale structure suggests infrastructure, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers interacting with live electrical panel and aerial lift work on utility lines suggest energization and MEP fit-out phases."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "equipment_operator"
+      ],
+      "evidence": "Workers handling electrical panel and operating aerial lift indicate electrician and equipment operator trades."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Aerial lift (access equipment), tools used on electrical panel (power/hand tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers near open electrical panel and working at height in aerial lift expose them to electricity and fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Exposure to live electrical panel and working at height in aerial lift constitute high-energy hazards capable of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly touching or within arm’s reach of live electrical components and are at height without guardrails."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, or machine guarding in either scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers wear hard hats, vests, gloves, boots, safety glasses, and fall harnesses in both scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for coded hazards (electricity, height) is visibly worn; no rule triggers for missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using appropriate PPE and equipment; no clearly unsafe acts observed.",
+      "behavior_acts": [
+        "Worker | Operating aerial lift with harness | Safe procedure for height work",
+        "Worker | Handling electrical panel with gloves and PPE | Safe procedure for electrical exposure"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two scenes: workers safely handling live electrical panel outdoors and working at height in aerial lift, both with full PPE and no visible controls; high-energy hazards present but mitigated by PPE and procedure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 790,
+    "total_tokens": 7976
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment have a cartoonish, computer-generated appearance with exaggerated proportions and textures not consistent with real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing third-person views of the action from multiple fixed angles."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set under a clear sky with trees and open ground visible, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The worker is handling large industrial coils on a flatbed truck, typical of industrial material transport and handling."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is unloading materials from a truck, which is consistent with early site preparation or material delivery phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is manually moving and securing heavy materials, consistent with laborer or helper tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using red-handled pry bars, which are classified as hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is manually prying large, heavy coils, creating ergonomic strain and risk of being struck if the coil shifts."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard stems from manual handling and potential falling objects, not high-energy sources like electricity or heavy machinery in motion."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly adjacent to and physically manipulating the large coil, placing them within the zone of potential impact or collapse."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or machine guarding is present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "vest"
+      ],
+      "evidence": "The worker is visibly wearing gloves and a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker has no hard hat and is wearing sandals, which are inappropriate footwear for handling heavy materials."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is using improper footwear and no head protection while manually handling heavy, unstable loads.",
+      "behavior_acts": [
+        "Worker | Handling heavy coil with pry bar while wearing sandals and no hard hat | Exposed to struck-by and ergonomic hazards without required PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated clip shows one worker in an outdoor industrial setting manually unloading large coils using pry bars. The worker wears gloves and a vest but lacks a hard hat and proper boots, engaging in unsafe behavior with no controls present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

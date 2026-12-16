@@ -1,0 +1,111 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 40320,
+    "completion_tokens": 826,
+    "thoughts_tokens": null,
+    "total_tokens": 41146
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker using a rotary hammer to chisel a brick wall and installing an electrical panel box."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible, with one holding the level and hammer while another works on the plastering."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective, capturing the worker and the wall."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building on an interior brick and plaster wall."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The layout, wall construction, and installation of a standard flush-mount electrical panel box are typical of residential renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is chiseling out a section of the wall for renovation and fitting an electrical panel box."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is preparing the wall cavity and installing an electrical distribution box."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A rotary hammer (power tool), a level, a hammer, and a putty knife (hand tools) are used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object"
+      ],
+      "evidence": "Chiseling brick generates airborne dust and flying debris/chips."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards are limited to flying brick chips and dust from hand-held power tool operations."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the rotary hammer and is in the immediate path of dust and debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls like local exhaust ventilation or dust screens are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing protective work gloves throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is using a rotary hammer to chip brick without wearing safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates a rotary hammer to chip brick without wearing eye protection or respiratory protection.",
+      "behavior_acts": [
+        "Worker | Chipping brick with a rotary hammer | No safety glasses worn while generating flying debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An indoor residential renovation scene where a worker chisels a brick wall cavity using a rotary hammer and installs a plastic electrical panel box using plaster, a level, and a hammer, while wearing gloves but lacking eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

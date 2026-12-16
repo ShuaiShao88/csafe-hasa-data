@@ -1,0 +1,113 @@
+{
+  "video_id": "7391948393272085791",
+  "folder": "051_7391948393272085791.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 56,
+  "caption": null,
+  "duration": 56,
+  "usage": {
+    "prompt_tokens": 27886,
+    "completion_tokens": 898,
+    "total_tokens": 28784
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple scenes show workers performing typical construction tasks (bending conduit, drilling, wiring) in what appears to be an active job site with unfinished walls and tools present."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two distinct workers are visible: one in a red shirt performing most tasks and another briefly seen in the background during the wiring scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the workers from a third-person perspective throughout the entire clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place inside a building under construction, with visible interior walls, ceilings, and concrete floors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a single-family home or apartment under construction, with standard interior finishes and room sizes."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit and wiring, which falls under MEP fit-out, while the unfinished walls and exposed structure suggest core/shell work is also ongoing."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is consistently shown bending conduit, measuring, and installing electrical boxes and wiring, which are core electrician tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill and a power screwdriver (power_tools) and also uses a tape measure and conduit bender (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is handling electrical components and wiring, creating exposure to electricity. Bending over and kneeling for extended periods constitutes manual handling ergonomic hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is exposure to electricity from wiring, which is low-energy compared to falls from height or heavy machinery. No high-energy sources are visible."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical wires and components, placing him in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a yellow hard hat, safety glasses, gloves, and work boots in the wiring scenes. He is also wearing boots in the conduit bending scene."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the tasks shown (hard hat, glasses, gloves, boots). No PPE is missing according to the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing tasks methodically and wearing required PPE. No unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | Bending conduit and measuring | Safe, using proper tools and posture",
+        "Worker | Installing electrical wiring | Safe, wearing PPE and focused on task"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a residential construction setting performs electrical tasks including bending conduit and installing wiring, wearing full PPE. The environment is indoors, and the work appears to be part of core shell and MEP fit-out phases. No major hazards or unsafe behaviors are observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

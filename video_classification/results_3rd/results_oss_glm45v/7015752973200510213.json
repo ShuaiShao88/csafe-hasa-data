@@ -1,0 +1,105 @@
+{
+  "video_id": "7015752973200510213",
+  "folder": "084_7015752973200510213.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 22332,
+    "completion_tokens": 1995,
+    "total_tokens": 24327
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a construction site with heavy machinery and workers, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A worker in a high-visibility vest and hard hat is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The video shows an open construction site with trees and sky, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Residential buildings are visible in the background of the construction site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows the handling of concrete rings, which is typical of site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "An excavator is used to lift concrete rings, indicating equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is visible in the video, which is heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is near an excavator lifting a load, creating proximity to machinery hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source that could cause serious injury if not controlled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the excavator while it's lifting a load, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering or administrative controls like guardrails, signage, or supervision are clearly shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "A worker is wearing a hard hat and high-visibility vest in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing the necessary PPE (hard hat and vest) for the hazard present."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing appropriate PPE and is not engaging in any clearly unsafe acts.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site where an excavator is lifting concrete rings, with a worker in high-visibility gear nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

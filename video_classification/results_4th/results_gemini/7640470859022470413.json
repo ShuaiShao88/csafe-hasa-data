@@ -1,0 +1,112 @@
+{
+  "video_id": "7640470859022470413",
+  "folder": "116_7640470859022470413.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 70020,
+    "completion_tokens": 888,
+    "thoughts_tokens": null,
+    "total_tokens": 70908
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers on an active highway infrastructure project."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are at least six workers visible on site, including the worker hanging from the lift, the operator in the basket, and several ground crew members."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned inside a passing vehicle, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is located outdoors next to an active highway under a clear blue sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction involves concrete columns and support structures for a highway overpass or bridge."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are constructing the main concrete support pillars and bridge deck framework."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "A worker is operating a boom lift while other laborers assist on the ground and perform tasks on the column."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A JLG boom lift is used to access the column, and a front loader is parked nearby."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is suspended in the air from the boom lift basket, creating a severe fall hazard, and workers are in close proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended worker is at a height of over 10 feet, representing a high-energy fall hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly suspended in the air, placing him in immediate danger of a fall."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Concrete jersey barriers separate the active construction zone from the highway traffic."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The suspended worker is wearing a safety harness, and ground workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The suspended worker is wearing a fall arrest harness, and visible workers are wearing hard hats and high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is suspended in the air by a line attached to the bottom of the boom lift basket, which is an extremely unsafe and non-standard use of access equipment.",
+      "behavior_acts": [
+        "Worker | Suspended from the bottom of a boom lift basket | Extremely unsafe method of descent/work that risks rigging failure or fall"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video captures a highly unsafe construction practice where a worker is suspended in mid-air by a line attached to the underside of a JLG boom lift basket next to a concrete column, while other crew members watch from the ground.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

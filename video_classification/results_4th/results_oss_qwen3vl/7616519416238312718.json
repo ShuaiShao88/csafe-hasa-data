@@ -1,0 +1,106 @@
+{
+  "video_id": "7616519416238312718",
+  "folder": "194_7616519416238312718.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 24736,
+    "completion_tokens": 762,
+    "total_tokens": 25498
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The clip shows a close-up, focused demonstration of wiring an electrical outlet on a wooden frame, suggesting an instructional or training context rather than active construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, performing the task."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a fixed third-person view, observing the worker from the side, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The background is a smooth, dark, uniform floor with no natural light or outdoor elements, indicating an indoor setting like a workshop or training facility."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The task involves installing a standard electrical outlet on wood framing, which is typical for residential construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical components, which falls under MEP (mechanical, electrical, plumbing) fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing electrical wiring and outlet installation, which is the core task of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses pliers and a screwdriver, which are hand tools; no power tools, heavy machinery, or access equipment are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling exposed electrical wires and connecting them to an outlet, creating exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The task involves low-voltage residential wiring; no high-energy sources like heavy machinery or high-voltage lines are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are directly manipulating the electrical wires and outlet, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is clearly wearing gray work gloves throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is handling electrical components and wires without wearing safety glasses or goggles, which is required for this type of work."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing electrical work without eye protection, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Handling electrical wires and outlet | No eye protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single electrician, wearing gloves but no eye protection, performs electrical outlet installation on a wooden frame indoors, demonstrating unsafe behavior due to lack of PPE, with low-energy electrical hazard in close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

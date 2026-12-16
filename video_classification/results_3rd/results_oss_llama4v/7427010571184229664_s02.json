@@ -1,0 +1,114 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 753,
+    "total_tokens": 7493
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video appears to be a 3D animation or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the warehouse setting."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the body, showing the workers and environment from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a warehouse."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial warehouse with large machinery and equipment."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are handling large rolls of material, suggesting a phase of construction involving material handling."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "One worker is operating a forklift, and another is handling materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A forklift and large rolls of material are present."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is shown being struck by a large roll of material, and workers are in close proximity to operating machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large roll of material being moved by the forklift poses a high-energy hazard if it were to fall or be mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is very close to the large roll of material as it is being moved."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "Although not clearly visible, the animated nature suggests possible inclusion of safety signs; supervision is not clearly shown but could be implied."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Both workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The workers do not appear to be wearing safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "One worker is shown in an unsafe position, being struck by a large roll of material.",
+      "behavior_acts": [
+        "Worker 1 | Handling material without proper protection | Unsafe due to lack of safety gear",
+        "Worker 2 | Operating forklift near workers | Unsafe due to proximity to personnel"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The animation depicts a warehouse scene where two workers are handling large rolls of material using a forklift. One worker is struck by a roll, highlighting unsafe conditions and behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

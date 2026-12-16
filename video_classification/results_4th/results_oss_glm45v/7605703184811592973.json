@@ -1,0 +1,107 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1657,
+    "total_tokens": 6649
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers and machinery in a construction setting with natural lighting and realistic actions."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible: one in a yellow hard hat and another in blue overalls."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames are from a first-person perspective (e.g., the worker in the gray uniform is holding the camera)."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outside with open space, natural light, and construction materials visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a small building, likely residential, with nearby structures."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation work (trench) and machinery operation are visible, indicating site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker operates an excavator (equipment_operator), and another works near the trench (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A yellow excavator is clearly visible in the first frame."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker in blue overalls is working near the excavator's bucket, exposing them to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker in blue overalls is inside the zone where the excavator's bucket could reach."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A worker in a yellow hard hat is directing the excavator operator, indicating supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "One worker is wearing a yellow hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "A worker near the excavator (proximity_to_machinery) is not wearing a high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is working in close proximity to the excavator's bucket, which is unsafe.",
+      "behavior_acts": [
+        "Worker in blue overalls | working near excavator bucket | close proximity to machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site with an excavator, two workers (one directing, one working near the trench), and safety concerns regarding proximity to machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

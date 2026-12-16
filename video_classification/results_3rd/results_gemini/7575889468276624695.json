@@ -1,0 +1,110 @@
+{
+  "video_id": "7575889468276624695",
+  "folder": "109_7575889468276624695.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 832,
+    "thoughts_tokens": null,
+    "total_tokens": 14552
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-time recording of a crane operation and workers on an active construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible on the ground managing the steel beam."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is mounted at a high, fixed angle overlooking the construction yard."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place in an open-air construction yard next to a building structure."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The concrete multi-story building frame in the background indicates commercial or multi-family residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are handling structural steel beams near exposed rebar foundations."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are rigging and guiding a structural steel I-beam."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A mobile lattice boom crane is used to lift and position the steel beam."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are standing directly beneath and adjacent to a suspended crane hook and a heavy steel beam."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended steel beam and the heavy crane hook represent high-energy gravity and mechanical hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly underneath the crane hook and touching the steel beam as it is lowered."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, taglines, or administrative controls are visible to keep workers clear of the load."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Both workers are wearing yellow hard hats and high-visibility orange vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing hard hats and high-visibility vests; no specific rule for missing safety glasses, gloves, or fall arrest is triggered by the visible actions."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers stand directly under the crane's hook and path of travel without using taglines to control the load.",
+      "behavior_acts": [
+        "Workers | Standing directly under a suspended crane block and hook | Risk of being struck by heavy rigging components"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A crane lowers a structural steel I-beam to the ground while two workers guide it. After unhooking the load, the workers remain directly beneath the heavy crane block and hook as it swings near them, presenting a severe struck-by hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

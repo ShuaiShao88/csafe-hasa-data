@@ -1,0 +1,108 @@
+{
+  "video_id": "7525665499229768991",
+  "folder": "190_7525665499229768991.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 10194,
+    "completion_tokens": 1447,
+    "total_tokens": 11641
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, heavy machinery, and a building under demolition."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible on different levels of the building and around the site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Wide, third-person view of the entire construction site and building."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with no enclosed structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction, typical of commercial sector projects."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Large section of the building being removed by crane, indicating demolition."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Workers overseeing the demolition of a building section using heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large crane and excavator visible on the construction site."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Falling building section poses a struck-by hazard, and heavy machinery is nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large concrete section falling, which could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers on the building are near the falling structure, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other controls protecting workers from the falling structure."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "All visible workers wear hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered; all workers have required hard hats and vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers remain on the building as a large section falls, exposing them to struck-by hazards.",
+      "behavior_acts": [
+        "Workers | standing near falling structure | risk of being struck by falling debris"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site with workers overseeing the demolition of a multi-story building using a crane, with visible hazards from falling debris and heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

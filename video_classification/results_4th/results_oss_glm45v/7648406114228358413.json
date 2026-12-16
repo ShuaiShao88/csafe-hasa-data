@@ -1,0 +1,108 @@
+{
+  "video_id": "7648406114228358413",
+  "folder": "188_7648406114228358413.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 12046,
+    "completion_tokens": 1601,
+    "total_tokens": 13647
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing construction tasks on a wooden structure in an outdoor setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames of the clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, as if the worker is wearing a camera, showing their actions and the structure they are working on."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background includes trees and a clear sky, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wooden framework being constructed suggests a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is assembling wooden beams, which is part of the core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using tools like a drill and hammer to work with wood, typical of carpentry tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill (power tool) and a hammer (hand tool) during the construction tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on an elevated wooden structure without visible fall protection, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height are a high-energy hazard that can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing near the edge of the elevated structure, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls such as guardrails, barriers, or supervision are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any required PPE like a hard hat, high-visibility vest, safety glasses, gloves, or fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is working at height without a hard hat or fall arrest harness, which are required for this exposure."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks at height without necessary fall protection, which is unsafe.",
+      "behavior_acts": [
+        "Maverick | working at height | no fall protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A shirtless worker (Maverick) is constructing a wooden structure outdoors using power and hand tools, without fall protection or other required PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

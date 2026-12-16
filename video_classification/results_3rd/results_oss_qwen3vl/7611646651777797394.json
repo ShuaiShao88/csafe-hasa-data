@@ -1,0 +1,119 @@
+{
+  "video_id": "7611646651777797394",
+  "folder": "071_7611646651777797394.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 194,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 941,
+    "total_tokens": 44127
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing field measurements in a natural, unscripted manner in both outdoor and tunnel environments, with no signs of staging or promotion."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At most three workers are visible together in the tunnel scenes, including the main subject and two others in hard hats and vests."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned behind or to the side of the worker, capturing third-person views throughout the entire clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The worker starts in an open grassy field (outdoor) and later enters a dark, narrow tunnel (confined)."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting is a large tunnel under construction, which is characteristic of heavy civil infrastructure projects like roads or hydroelectric works."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The worker is conducting geotechnical or seismic surveys on exposed ground and inside an unfinished tunnel, indicating early site prep and core shell work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker is performing surveying or monitoring tasks with specialized equipment, which doesn't fit standard trades; 'laborer_helper' applies as they assist in site work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The worker uses handheld electronic surveying tools (hand/power tools); a pickup truck and tunnel equipment suggest heavy machinery presence."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker walks on uneven, muddy, and rocky ground (slips/trips); is near vehicles and tunnel equipment (proximity to machinery); and works in a dark, dusty tunnel (harmful environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tunnel environment with heavy machinery, potential for rockfall, and confined space represents a high-energy hazard capable of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker walks directly on the muddy, rocky tunnel floor near active equipment and other workers, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ],
+      "evidence": "Workers wear high-vis vests and hard hats (signage/supervision implied); some organized storage and temporary fencing are visible in the tunnel."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker consistently wears a blue hard hat, high-visibility vest, and tall work boots throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker handles equipment and walks on rough terrain without gloves or eye protection, triggering the IF-rules for missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker moves deliberately, uses equipment correctly, and follows PPE protocols for head, torso, and feet; no clearly unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | Walking on uneven terrain with proper footwear | Safe"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in full PPE conducts field measurements in a grassy outdoor area and then enters a dark, active tunnel site with other crew members, navigating muddy and rocky terrain while using handheld surveying equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

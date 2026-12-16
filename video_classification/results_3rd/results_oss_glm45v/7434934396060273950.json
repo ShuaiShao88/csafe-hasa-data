@@ -1,0 +1,108 @@
+{
+  "video_id": "7434934396060273950",
+  "folder": "184_7434934396060273950.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 100,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1077,
+    "total_tokens": 55777
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction work being performed with real tools and materials"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the video"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker from the side and close-ups of the work"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Work is being performed inside a building with exposed wood sheathing on walls"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Appears to be a residential construction site based on the building materials and scale"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical wiring installation indicates mechanical, electrical, and plumbing fit-out phase"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is installing and connecting electrical wiring and boxes"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Worker is using a power impact driver and various hand tools for electrical work"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is handling electrical wiring and working near an electrical panel"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high energy that could cause serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in direct contact with electrical components and wiring"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage, barriers, or supervision are shown"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing a hard hat and gloves while handling electrical components"
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker is not wearing a high-visibility vest despite working with electrical hazards"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to be following proper procedures for electrical work",
+      "behavior_acts": [
+        "WORKER | Installing electrical wiring | Using proper tools and wearing basic PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An electrician performing electrical wiring installation in a residential construction site, wearing basic PPE but missing a high-visibility vest",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

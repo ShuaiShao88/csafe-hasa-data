@@ -1,0 +1,111 @@
+{
+  "video_id": "7528593054077291806",
+  "folder": "094_7528593054077291806.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 79964,
+    "completion_tokens": 686,
+    "total_tokens": 80650
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a worker performing tasks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, capturing them from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is outdoors on a construction site with exposed soil and infrastructure."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, possibly involving roadwork or excavation."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is involved in excavation or site preparation tasks."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing tasks that require manual labor and possibly assisting with site preparation."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a shovel, which is a hand tool."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is near heavy machinery and is handling a shovel, which could potentially strike them or be struck by objects."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The machinery in the background appears to be stationary or not actively in use."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is at a safe distance from the heavy machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are no visible controls or safety measures being used by the worker."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is not wearing safety glasses, gloves, or protective boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols by wearing a hard hat and vest.",
+      "behavior_acts": [
+        "Worker | handling shovel | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A construction worker is shown performing tasks on a site with heavy machinery present, wearing required PPE but lacking some safety gear.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

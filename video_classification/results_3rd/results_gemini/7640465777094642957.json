@@ -1,0 +1,116 @@
+{
+  "video_id": "7640465777094642957",
+  "folder": "043_7640465777094642957.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 83220,
+    "completion_tokens": 861,
+    "thoughts_tokens": null,
+    "total_tokens": 84081
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video consists of multiple 3D animated safety training scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Each animated scenario shows a small crew of 2 to 3 workers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person throughout all the animated clips."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scenarios switch between outdoor high-rise construction and indoor industrial factory settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The final scenarios take place inside a manufacturing or processing facility handling glass sheets."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ],
+      "evidence": "The video shows high-rise exterior work and factory glass handling."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are shown operating machinery, handling materials, and performing general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "The animation features a construction hoist elevator, a mobile crane, and factory conveyor machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between"
+      ],
+      "evidence": "Scenarios depict a worker falling from a hoist, a worker struck by a falling rock, and a worker crushed by falling glass sheets."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown include a fall from height and being crushed by heavy glass sheets, which are high-energy events."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly exposed to and impacted by the hazards in each scenario."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No active engineering or administrative controls prevent the accidents in the demonstration scenarios."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The animated workers are wearing hard hats, high-visibility vests, and gloves in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker on the open hoist platform is not wearing a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animation illustrates multiple unsafe acts leading to severe accidents.",
+      "behavior_acts": [
+        "Worker | Standing near the edge of an open hoist platform without fall protection | Unsafe positioning leading to a fall",
+        "Worker | Standing directly under a suspended crane load | Struck by falling material",
+        "Workers | Improperly handling and supporting heavy glass sheets on a rack | Glass sheets tip over and crush a worker"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation compiling multiple construction and industrial safety accident scenarios, including a fall from a hoist, a struck-by incident near a crane, and a crushing accident involving glass sheets.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 12966,
+    "completion_tokens": 1040,
+    "total_tokens": 14006
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple scenes show workers performing actual construction tasks in varied real-world settings including outdoors and indoors, with visible tools, equipment, and work materials."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible across different scenes, including at least two working together outdoors near a utility pole and others working separately indoors; total visible at once is 2-5."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person views showing workers from an external perspective; no first-person or body-worn camera perspective is evident."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The clip shows work both outdoors (digging, utility pole work) and indoors (electrical panel, kitchen, bathroom work)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is performed at single-family homes (brick house, kitchen, bathroom) and small utility poles, consistent with residential construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Scenes include digging and utility work (demolition_renovation), electrical panel and wiring (mep_fit_out), and kitchen/bathroom installations (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are seen handling electrical panels and conduit (electrician), digging trenches (laborer_helper), and installing fixtures (other)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A bulldozer blade and utility truck are visible (heavy_machinery), ladders are used (access_equipment), and workers use drills and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are on ladders (falls_from_height), working on live electrical panels (exposure_to_electricity), lifting pipes (manual_handling_ergonomic), and near heavy machinery (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Exposure to live electrical panels and working near heavy machinery constitute high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling electrical components and standing next to heavy machinery, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Warning signs are visible near utility poles, supervisors are present in some scenes, guardrails are implied by ladder use near edges, and machine guarding is present on equipment."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing hard hats, high-visibility vests, gloves, and work boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers handling electrical panels and working on ladders are not wearing safety glasses or fall arrest harnesses, triggering the IF-rules for these items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing high-risk tasks without required PPE (safety glasses, fall harness) and in close proximity to high-energy sources.",
+      "behavior_acts": [
+        "Worker | Working on electrical panel without safety glasses | Exposure to electricity without eye protection",
+        "Worker | Standing on ladder without fall arrest harness | Fall from height without fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A compilation of real residential construction work showing electricians and laborers performing tasks both indoors and outdoors, with multiple high-energy hazards and missing PPE, indicating unsafe behavior despite some controls being present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

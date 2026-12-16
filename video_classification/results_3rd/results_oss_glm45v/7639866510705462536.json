@@ -1,0 +1,109 @@
+{
+  "video_id": "7639866510705462536",
+  "folder": "183_7639866510705462536.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 11794,
+    "completion_tokens": 1867,
+    "total_tokens": 13661
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction work with equipment and workers in a real-world setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers visible (foreground and background)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person view, consistent with a camera worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Grass, trees, and residential streets visible in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Houses and residential streets in the background indicate a residential area."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Work on underground utilities (e.g., pipe/hose handling) suggests site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers operating heavy machinery (yellow equipment) and handling hoses, typical of equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Yellow heavy machinery and hoses (hand tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near heavy machinery, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery can realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where machinery energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Orange traffic cones and barriers are visible to mark the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers wear high-visibility vests and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Visible workers in an active work area are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not wearing required hard hats in an active work area.",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat | In active work area"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers operate heavy machinery and handle hoses in a residential outdoor setting, with missing hard hats and proximity to machinery as key safety concerns.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

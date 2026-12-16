@@ -1,0 +1,110 @@
+{
+  "video_id": "7269066702229474603",
+  "folder": "164_7269066702229474603.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 53,
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 33314,
+    "completion_tokens": 1478,
+    "total_tokens": 34792
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a worker performing electrical installation in a residential construction site with authentic-looking work activities and environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the video frames, performing various electrical tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera follows the worker from a third-person perspective, showing the worker and their surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire video takes place inside a building under construction with exposed wooden framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site shows a house under construction with typical residential framing and electrical work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring and boxes, which is part of the mechanical, electrical, and plumbing fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wires, installing conduit, and working with electrical boxes, indicating electrical trade work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a ladder (access equipment) and gloves (hand tools) throughout the video."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is on a ladder working at height and handling electrical wires, exposing them to fall and electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working at height on a ladder and exposure to electrical wiring represent high-energy hazards that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned on a ladder directly beneath the ceiling where they are installing electrical components, placing them in close proximity to the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific safety controls like guardrails or barriers are visible in the video frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is consistently wearing safety glasses, gloves, and appears to be wearing appropriate work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active construction work area but is not wearing a hard hat, which is a required safety item."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is following proper procedures for electrical installation while using appropriate PPE (glasses, gloves, boots).",
+      "behavior_acts": [
+        "WORKER | USING LADDER FOR ELEVATED WORK | APPROPRIATE PPE (GLASSES, GLOVES) WORN"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician working on electrical installation in a residential construction site, using a ladder for elevated work while wearing safety glasses, gloves, and boots but missing a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7624934957844024579",
+  "folder": "018_7624934957844024579.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 47,
+  "usage": {
+    "prompt_tokens": 54620,
+    "completion_tokens": 761,
+    "thoughts_tokens": null,
+    "total_tokens": 55381
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D digital animation depicting an oil well pump jack operation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are three animated workers shown in red uniforms operating around the pump jack."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is a third-person view showing the workers and the machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open, outdoor desert-like environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The video depicts oil extraction operations, which falls under the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are performing maintenance and operational adjustments on an active pump jack."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The workers are operating and adjusting heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An industrial pump jack is shown, and a worker uses an adjustable wrench."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "Workers are standing directly next to the moving parts of the pump jack and its belt drive."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large mechanical pump jack and its belt drive represent high-energy kinetic hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly next to the moving belt drive and counterweights."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no physical barriers, machine guards, or safety signs around the moving belt drive."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The animated workers are wearing red hard hats and dark work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The workers are in close proximity to active heavy machinery but are not wearing high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker approaches and touches the moving belt drive of the pump jack while it is in operation.",
+      "behavior_acts": [
+        "Worker | Approaching and touching the active belt drive | Risk of severe entanglement or caught-in-between injury"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "This animated safety video demonstrates the extreme danger of approaching an unguarded, active belt drive on an oil pump jack, resulting in a worker getting caught in the machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

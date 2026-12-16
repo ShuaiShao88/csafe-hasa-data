@@ -1,0 +1,109 @@
+{
+  "video_id": "7633756324160949518",
+  "folder": "016_7633756324160949518.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 6735,
+    "completion_tokens": 832,
+    "total_tokens": 7567
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a residential house with a ladder setup and a worker on the ground, appearing to be engaged in actual work rather than a staged or promotional setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible on the ground throughout the frames; no other workers are seen on the roof or nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire scene without any first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outside under a clear sky, with trees, grass, and a driveway visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building is a single-family house with brick siding and a shingled roof, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The work appears to involve roof or eave repair or installation, which falls under the finishes phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is setting up ladders to access the roof, indicating roof-related work, which is typically performed by a roofer."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Two ladders are used for access to the roof, and a tool (possibly a hammer or pry bar) is visible on the ground near the worker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is setting up ladders to access the roof, creating a fall hazard, and the ladders themselves are considered access equipment, which can be a source of proximity hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fall from the roof (greater than 4 feet) constitutes high energy, which could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing near the base of the ladder, which is positioned to access the roof, placing them in close proximity to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision are present to mitigate the hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing safety glasses, which are clearly visible in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is not wearing a hard hat, and no fall arrest harness is visible despite the fall hazard from the roof."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is setting up ladders without wearing a hard hat or fall arrest harness, which is unsafe given the fall hazard.",
+      "behavior_acts": [
+        "Worker | Setting up ladders without hard hat or fall arrest harness | Exposed to fall hazard without PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker is setting up ladders to access a residential roof, wearing safety glasses but missing a hard hat and fall arrest harness, indicating unsafe behavior and high fall hazard with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

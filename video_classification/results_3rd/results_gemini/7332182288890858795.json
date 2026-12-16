@@ -1,0 +1,118 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 90920,
+    "completion_tokens": 885,
+    "thoughts_tokens": null,
+    "total_tokens": 91805
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety training compilation showing various industrial accident scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The scenarios show individual workers or small crews of up to two workers at a time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person throughout all the animated scenarios."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video features indoor factory floors, outdoor yards, and confined spaces inside industrial vessels."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings are manufacturing plants, chemical processing vessels, and heavy industrial yards."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "The tasks involve operating machinery, maintenance, and material handling in an active facility."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown operating cranes, robotic arms, and performing general maintenance tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "The video features overhead cranes, robotic arms, and mobile elevating work platforms."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to falling from aerial lifts, getting struck by crane hooks, caught in robotic arms, and inhaling toxic fumes in confined spaces."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards include heavy moving machinery, high-voltage overhead lines, and falls from significant heights."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly inside the danger zones of moving robotic arms and under suspended loads."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering or administrative controls are active to prevent the simulated accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The animated characters wear standard hard hats and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker in the aerial lift basket is not wearing a fall arrest harness while working at height near overhead lines."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animation depicts multiple unsafe actions leading directly to severe accidents.",
+      "behavior_acts": [
+        "Worker | Standing under a suspended load | Struck by falling steel beam",
+        "Worker | Entering robotic arm work envelope | Caught and crushed by robot",
+        "Worker | Entering confined space without gas testing | Overcome by toxic fumes",
+        "Worker | Operating boom lift near overhead power lines | Electrocuted and falls"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A 3D animated safety training compilation depicting several common industrial accident scenarios, including robotic arm crushing, confined space asphyxiation, overhead crane failures, and electrocution from overhead power lines.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

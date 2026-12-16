@@ -1,0 +1,107 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 704,
+    "thoughts_tokens": null,
+    "total_tokens": 5824
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated simulation demonstrating a workplace hazard scenario."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker character is shown in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing a third-person view of the animated character."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set inside an industrial facility or machine room."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment depicts an industrial plant or manufacturing setup with piping and machinery."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction or maintenance phase cannot be determined from the short animated clip."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The character appears to be performing mechanical maintenance or repair work on machinery."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The character is holding and using a hand wrench."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between"
+      ],
+      "evidence": "The character is working dangerously close to moving parts where hands or limbs can get caught."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machinery has moving parts capable of causing severe crushing or amputation injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hand and tool are directly inside the danger zone of the machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical guards, barriers, or administrative controls are visible around the hazard zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The animated character is not wearing any visible personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is handling mechanical components and tools bare-handed without gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The character is reaching into active machinery with a hand tool.",
+      "behavior_acts": [
+        "Worker | Reaching into moving machinery with a wrench | Risk of hand being caught in between moving parts"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety simulation depicting a worker performing maintenance with a wrench dangerously close to moving machinery parts, highlighting a caught-in-between hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

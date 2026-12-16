@@ -1,0 +1,114 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 78820,
+    "completion_tokens": 832,
+    "thoughts_tokens": null,
+    "total_tokens": 79652
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video compiles multiple clips of real utility and electrical workers performing high-voltage tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple segments show at least one or two workers collaborating or filming each other on site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most clips are filmed from a third-person perspective showing the workers and their tools."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The compilation features outdoor substation/utility pole work and indoor electrical panel work."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The tasks focus on high-voltage power distribution lines and substation infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are seen installing, cutting, and servicing electrical lines and components."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are performing specialized electrical utility and wiring tasks."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers utilize bucket trucks, power drills, pliers, and insulated hot sticks."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are exposed to live high-voltage electrical currents and are working at elevated heights on poles."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The high-voltage electrical lines carry lethal levels of electrical energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly touching or working within inches of high-voltage conductors."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls like barriers or guardrails are present in the immediate work zones shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are seen wearing insulated electrical gloves, hard hats, and safety harnesses in several clips."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "In the final clip, a worker is handling electrical components inside a panel bare-handed and without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The final clip shows a worker using uninsulated pliers to manipulate a fuse in a live panel bare-handed.",
+      "behavior_acts": [
+        "Worker | Manipulating live electrical fuse with bare hands and pliers | High risk of severe electrical shock"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A compilation of electrical utility workers performing high-voltage line maintenance and panel wiring, highlighting both proper PPE usage (insulated gloves, harnesses) and extremely hazardous, unsafe practices (bare-handed live panel work).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 12265,
+    "completion_tokens": 2131,
+    "total_tokens": 14396
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "window-cleaning crew | continues operating a suspended scaffold in visibly hazardous wind/debris conditions | platform swings into the glass facade, creating fall and impact hazards",
+        "exterior worker | works on a swinging suspended platform at height | exposed to a high-energy fall and collision hazard"
+      ],
+      "evidence": "The animated suspended scaffold swings violently into the glass high-rise and workers are shown falling or hanging at height.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from external third-person angles and indoor third-person shots.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The suspended platform has yellow guardrails around the work deck.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers use a suspended access platform and long-handled window-cleaning tools.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The scaffold is high above ground, swings into the facade, breaks glass, and exposes workers to falling and impact hazards.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated suspended scaffold and potential fall from the high-rise are high-energy hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A 3D animated scene shows workers cleaning windows from a suspended scaffold on the exterior of a glass high-rise. Wind or instability causes the platform to swing into the building, break glass, injure an indoor occupant, and leave exterior workers falling or hanging near the facade.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is exterior glass/window cleaning or facade finish work on a high-rise building.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The exterior workers have hard hats and visible fall protection/guardrails, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The exterior workers visibly wear red hard hats, gloves, boots, and fall-arrest harnesses in several frames.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are on the suspended platform as it collides with the facade and then hang immediately beside the building.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work occurs on a large glass high-rise building rather than a house or road project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is exterior window cleaning, which is not one of the named construction trades.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip uses computer-generated characters, building, and motion effects.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "Most work occurs outdoors on the facade, with later shots inside the building after the glass breaks.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two exterior workers and one indoor person are visible in the same part of the incident.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

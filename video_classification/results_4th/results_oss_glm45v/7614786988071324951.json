@@ -1,0 +1,110 @@
+{
+  "video_id": "7614786988071324951",
+  "folder": "029_7614786988071324951.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6256,
+    "completion_tokens": 2177,
+    "total_tokens": 8433
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers, forklift, and pipes in an outdoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and dirt ground indicate an outdoor work environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Construction site with scaffolding, typical of commercial building projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "Scaffolding suggests core structural work; pipes indicate MEP installation tasks."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers assisting with moving pipes, a task typical of laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Forklift (heavy machinery) is present and used to move pipes."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Pipes fall and could strike workers; forklift is nearby, creating proximity hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Forklift and falling pipes pose a risk of serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the forklift and falling pipes, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Both workers wear hard hats, high-visibility vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered (workers have required PPE for proximity to machinery)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Pipes fall from the forklift, creating an immediate struck-by hazard.",
+      "behavior_acts": [
+        "Forklift operator | Moving pipes | Pipes fall, creating a struck-by hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers near a forklift carrying pipes, which fall, creating a hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

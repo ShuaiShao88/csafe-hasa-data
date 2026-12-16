@@ -1,0 +1,121 @@
+{
+  "video_id": "7331902073237146913_s02",
+  "folder": "052_7331902073237146913_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4706,
+    "completion_tokens": 838,
+    "total_tokens": 5544
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to show a real construction site with workers performing a task."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the building, showing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are on a high floor of a building with a view of the outdoors, but the workspace is somewhat confined."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction site appears to be for a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing large glass panels, which is part of the building's core and shell work, possibly during the MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are handling and installing glass panels, which is a task typically performed by glaziers or laborers/helpers in that trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A crane or hoist is being used to lift the glass panel, and there is likely power tools being used to secure it."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are at height, handling large glass panels, and near operating machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazard from the falling glass panel or equipment failure could be fatal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are very close to the glass panel being installed and the crane's load."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "There appears to be some level of supervision and safety gear, but the extent of controls is not fully visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The workers are wearing hard hats, high-visibility vests, safety glasses, gloves, and appropriate boots, as well as fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers appear to have the necessary PPE for their task."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers seem to be following safety procedures, wearing appropriate PPE, and working in a controlled manner.",
+      "behavior_acts": [
+        "Worker 1 | Handling glass panel with care |  ",
+        "Worker 2 | Assisting with positioning |  "
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two construction workers in harnesses and PPE are installing a large glass panel on a high floor of a building using a crane.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7607131209000439062",
+  "folder": "021_7607131209000439062.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 2311,
+    "total_tokens": 10771
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The scene shows a car being lifted by an excavator in a manner that appears staged, not typical of real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in most frames, standing near the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera provides a third-person view of the scene, showing the worker, excavator, and car."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors, with dirt ground and open sky visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The large-scale construction site with heavy machinery (excavator) suggests a heavy civil or infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The use of an excavator indicates site preparation or foundation work, common in early construction phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is present but not operating equipment, suggesting a helper role rather than a specific trade like equipment operator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large excavator is the primary equipment visible, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is standing near an operating heavy machinery (excavator), creating exposure to machinery-related hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source that could realistically cause serious injury or death if contact occurs."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is within the zone where the excavator's movement could reach, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., barriers, guardrails) are present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat and a high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker has the required PPE (hard hat, vest) for proximity to machinery, so no items are missing."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing close to operating heavy machinery, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Standing near operating heavy machinery | Close proximity to moving equipment"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker stands near a large excavator that lifts a car, with the worker in close proximity to the machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

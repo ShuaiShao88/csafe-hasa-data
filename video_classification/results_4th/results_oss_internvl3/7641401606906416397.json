@@ -1,0 +1,108 @@
+{
+  "video_id": "7641401606906416397",
+  "folder": "004_7641401606906416397.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 17999,
+    "completion_tokens": 557,
+    "total_tokens": 18556
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction activities."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Construction activities are indoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood framing typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Wood framing and interior work visible."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is handling wood and using tools like a drill."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker uses a drill and other power tools."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is handling materials and tools."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "No high-energy sources visible."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Worker maintains safe distance from tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker wears gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker lacks hard hat and eye protection."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to handle tools safely.",
+      "behavior_acts": [
+        "Worker | Using drill | Proper tool handling"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Worker engaged in carpentry tasks indoors, with some PPE missing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 68920,
+    "completion_tokens": 814,
+    "thoughts_tokens": null,
+    "total_tokens": 69734
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video compiles historical archival footage of ironworkers walking on high-altitude beams with modern footage of an ironworker drilling a beam."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "The historical segment shows a large group of workers sitting together on a high-altitude beam."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera captures the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is performed entirely outdoors on open structural steel framing high above the city streets."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The high-rise buildings and structural steel framing indicate commercial or high-rise residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are erecting and securing the structural steel framing of the building."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "The workers are walking on structural steel beams and drilling holes into steel connections."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A worker in the modern segment is using a magnetic base drill to drill into the steel beam."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are positioned on narrow steel beams at extreme heights with direct exposure to fatal falls."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The extreme height of the steel beams represents a high-energy gravity hazard that would be fatal in a fall."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing and sitting directly on the edge of the open steel beams."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety nets, or administrative controls are visible in the work areas shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The modern worker is wearing a hard hat, high-visibility vest, work gloves, and a safety harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The modern worker is drilling steel with a power tool but is not wearing visible eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The historical segments show workers walking and sitting on high-altitude beams without any fall protection equipment.",
+      "behavior_acts": [
+        "Workers | Walking and sitting on high-altitude steel beams | No fall arrest systems or safety harnesses are used"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video contrasts historical footage of high-rise ironworkers working without fall protection with modern footage of an ironworker drilling a beam while wearing a harness, highlighting the evolution of safety practices.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

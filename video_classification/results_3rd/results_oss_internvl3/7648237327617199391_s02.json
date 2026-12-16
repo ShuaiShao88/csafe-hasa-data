@@ -1,0 +1,108 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4530,
+    "completion_tokens": 576,
+    "total_tokens": 5106
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Visible construction activities and equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in different frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective of the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction activities are taking place outside."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Concrete work typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Pouring and leveling concrete, likely for a foundation."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers handling and leveling concrete."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Use of a concrete mixer and leveling tools."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers handling heavy concrete materials."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "No high-energy sources visible."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are not in immediate danger from machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker wearing gloves while handling concrete."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers without hard hats, high-visibility vests, and proper footwear."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers not wearing required PPE.",
+      "behavior_acts": [
+        "Worker | Handling concrete without hard hat | Risk of head injury"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Concrete pouring and leveling with visible safety concerns due to missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7528593054077291806",
+  "folder": "094_7528593054077291806.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 36886,
+    "completion_tokens": 754,
+    "total_tokens": 37640
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Worker is speaking and gesturing directly to the camera while holding a shovel, suggesting an instructional or demonstrative purpose rather than active work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the worker and the environment from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors under an open sky, with dirt ground and vegetation visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large concrete retaining walls and buried pipes suggests a civil infrastructure project, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is digging near a concrete foundation wall with exposed utilities, consistent with site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing manual digging with a shovel, a task typically associated with a laborer or helper."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The worker is using a shovel (hand tool), and a piece of heavy machinery is visible in the background."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is performing repetitive digging (manual handling), and heavy machinery is present nearby."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is ergonomic strain from digging; the machinery in the background is not actively engaged with the worker."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is not in immediate contact with or operating the heavy machinery; it is parked in the background."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE for the visible tasks and exposures (hard hat, vest, boots); no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using proper PPE and performing the task of digging without any visibly unsafe acts.",
+      "behavior_acts": [
+        "Worker | digging with shovel | safe, using proper PPE and technique"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in full PPE demonstrates digging near a concrete retaining wall on a civil infrastructure site, with heavy machinery in the background; the behavior is safe and appears instructional.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "prompt_tokens": 75520,
+    "completion_tokens": 811,
+    "thoughts_tokens": null,
+    "total_tokens": 76331
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing actual electrical installation tasks inside a residential building under construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one male worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a fixed third-person perspective capturing the worker's actions."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being conducted inside a wood-framed residential structure."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, joists, and layout are characteristic of a residential home construction site."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical wiring and outlet boxes, which is part of the MEP rough-in phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is pulling armored cable, stripping wires, and mounting electrical boxes."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses an A-frame ladder, a power drill/driver, and hand pliers."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker climbs and stands on the steps of an A-frame ladder to reach the ceiling joists."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working on a ladder presents a fall-from-height hazard that can result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly standing on the ladder, placing him in immediate contact with the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing protective work gloves and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active construction zone with overhead hazards but is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is seen working at height on a ladder without a hard hat, and at one point stands on the top cap/steps of the ladder.",
+      "behavior_acts": [
+        "Worker | Climbs and works on ladder | Lacks a hard hat in an active construction area with overhead joists"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician is shown performing rough-in electrical work inside a residential wood-framed building. He utilizes an A-frame ladder, hand tools, and a power drill to run wiring and install boxes. He wears gloves and boots but lacks a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

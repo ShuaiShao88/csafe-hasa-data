@@ -1,0 +1,105 @@
+{
+  "video_id": "7583789190714887437",
+  "folder": "157_7583789190714887437.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 8805,
+    "completion_tokens": 1584,
+    "total_tokens": 10389
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | works in an active electrical work area without a hard hat | head protection missing"
+      ],
+      "evidence": "The worker kneels and handles material near an open electrical cabinet while no hard hat is visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a fixed third-person viewpoint beside the worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Warning labels are visible on the electrical equipment, but no barriers or lockout devices are visible.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "A long level or similar hand tool is being used while positioning the metal piece.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is close to an open electrical cabinet and is manually positioning a long metal component while kneeling.",
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible source is the open electrical equipment, which could present high-energy electrical exposure if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is indoors kneeling by framed wall backing and electrical equipment. He appears to be fitting or leveling a long metal component beneath an open electrical cabinet during MEP/electrical work.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task involves installing or aligning electrical-related components in an unfinished wall area.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area with no visible hard hat, while other missing-PPE rules do not clearly fire.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is visibly wearing safety glasses and dark gloves.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's body and hands are within arm's reach of the open electrical cabinet and conduits.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting shows substantial electrical equipment in an unfinished interior space, suggesting commercial construction.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task is centered on electrical cabinets, conduits, and related installation work.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual worker performing installation work in a real indoor work area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place inside an unfinished room with wall framing and mounted electrical equipment.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

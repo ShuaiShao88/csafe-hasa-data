@@ -1,0 +1,118 @@
+{
+  "video_id": "7646466783423040800",
+  "folder": "106_7646466783423040800.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 772,
+    "total_tokens": 13614
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world rescue operation with cranes lifting a truck out of a ditch."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 4-5 workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers and equipment from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is taking place outdoors, next to a stream, in a relatively confined area due to the ditch and road."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scene involves heavy machinery and infrastructure work near a road and stream."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The work appears to be part of site preparation or recovery, with a focus on lifting a truck out of a ditch."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are operating heavy machinery or assisting in the rescue operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The scene features cranes and possibly other heavy equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are near heavy machinery, and there is a risk of being struck by objects or affected by the environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The cranes and heavy machinery pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the heavy machinery and the truck being lifted."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ],
+      "evidence": "There are signs, supervision, and barriers present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers near machinery or handling materials are not wearing proper PPE like vests, safety glasses, gloves, or appropriate boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols, with some wearing PPE and maintaining distance from hazards.",
+      "behavior_acts": [
+        "Worker | operating crane | safely",
+        "Worker | observing | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a rescue operation where cranes are used to lift a truck out of a ditch next to a stream, with workers present and some wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "video_id": "7525665499229768991",
+  "folder": "190_7525665499229768991.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 15893,
+    "completion_tokens": 799,
+    "total_tokens": 16692
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and heavy machinery."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are many workers visible on the site, on multiple levels of the building."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the site, showing a third-person view of the workers and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The site is outdoors, but some areas are confined, such as the building's interior."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large building, likely part of a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "site_preparation_foundation"
+      ],
+      "evidence": "The building is being demolished, with workers and machinery removing debris and dismantling the structure."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating heavy machinery and manually dismantling the building."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Cranes, excavators, and other heavy machinery are being used on site."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at risk of falling from heights, being struck by objects, and are in close proximity to operating machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The demolition process and heavy machinery pose high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Some workers are in close proximity to the hazards, such as those operating heavy machinery or near falling debris."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are visible guardrails and barriers, and workers appear to be supervised."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Most workers are wearing hard hats, vests, and some form of eye protection."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are not wearing gloves or appropriate footwear."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "While there are hazards, workers seem to be following safety protocols and using machinery appropriately.",
+      "behavior_acts": [
+        "Worker | Operating heavy machinery | Safe use of equipment",
+        "Worker | Manual demolition | Following safety procedures"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a large-scale demolition and construction site with many workers and heavy machinery. Workers are exposed to various hazards, but seem to be following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

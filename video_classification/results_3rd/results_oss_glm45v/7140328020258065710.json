@@ -1,0 +1,109 @@
+{
+  "video_id": "7140328020258065710",
+  "folder": "153_7140328020258065710.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 21176,
+    "completion_tokens": 2169,
+    "total_tokens": 23345
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction equipment (loader) and worker activity in an outdoor site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible in later frames fixing a traffic cone."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames are from inside a vehicle, showing the worker and loader from that perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open dirt area with trees and construction materials, no indoor structures."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Heavy machinery (loader) and construction materials indicate industrial site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Dirt ground and loader moving dirt suggest site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Worker fixing a cone (laborer_helper) and loader operation (equipment_operator) are visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large yellow loader is prominently featured."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is near the moving loader, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Loader is heavy machinery with potential to cause severe harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is near the loader when it was moving, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Traffic cone used as a barrier to mark the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a hard hat, high-visibility vest, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker has all required PPE (hard hat, vest, boots) for the task."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is performing a safe task of fixing the traffic cone to maintain safety.",
+      "behavior_acts": [
+        "Worker | Fixes traffic cone | To maintain safety around heavy machinery"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with a loader moving dirt, knocking over a traffic cone, and a worker fixing the cone while wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

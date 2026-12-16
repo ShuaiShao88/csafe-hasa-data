@@ -1,0 +1,110 @@
+{
+  "video_id": "7545676822399159574",
+  "folder": "158_7545676822399159574.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 844,
+    "thoughts_tokens": null,
+    "total_tokens": 9264
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The physics of the falling truck, the crumbling concrete slabs, and the dust cloud are characteristic of a 3D physics simulation rather than real-world footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least five animated construction workers are visible standing on different levels of the building structure."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, third-person distance observing the building facade."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on an open-air high-rise construction site under a clear blue sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure shown is a multi-story concrete high-rise building typical of commercial or high-density residential development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the structural concrete framing phase with exposed columns, slabs, and formwork."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The simulated workers are positioned around the slabs as general site observers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow dump truck and a tower crane hook are visible in the scene."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "falls_from_height"
+      ],
+      "evidence": "A massive dump truck and structural concrete slabs collapse and fall directly onto the lower levels where workers are standing."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling multi-ton dump truck and collapsing concrete floors represent extreme gravitational potential energy capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly on the slabs that collapse and in the immediate path of the falling truck and debris."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Temporary wooden guardrails are visible along the open edges of the concrete slabs."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The simulated workers are wearing yellow hard hats and high-visibility orange safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing standard hard hats and vests, and no specific missing PPE rule is triggered for the simulated collapse event."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly underneath and adjacent to an unstable, falling heavy vehicle and collapsing structure instead of evacuating.",
+      "behavior_acts": [
+        "Workers | Standing on active collapse zone | Exposed to fatal crushing hazards from falling truck and structural concrete"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A computer-generated physics simulation depicting a catastrophic structural failure where a yellow dump truck falls through multiple concrete floors of a high-rise building under construction, crushing the structure and endangering several simulated workers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

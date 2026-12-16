@@ -1,0 +1,108 @@
+{
+  "video_id": "7265757804156210439",
+  "folder": "133_7265757804156210439.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4035,
+    "completion_tokens": 733,
+    "total_tokens": 4768
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The workers and environment have a cartoonish, computer-generated appearance with uniform textures and rigid movements, not resembling real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible simultaneously in multiple frames, one in foreground and one in background."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing workers from a third-person perspective throughout."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is under open sky with no ceiling or walls enclosing the space, indicating an outdoor construction site."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure features multi-story concrete framing typical of commercial buildings, not residential or heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing rebar and concrete elements, consistent with structural core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are handling rebar and concrete materials, indicating masonry or concrete work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "No power tools or heavy machinery are visible; workers appear to be using hand tools for rebar work."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are on an elevated slab with no visible edge protection, and rebar cages suggest proximity to heavy materials or equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The risk of falling from height and potential for being struck by heavy materials or equipment constitutes high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly adjacent to rebar cages and elevated edges, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, barriers, or supervision are visible in any frame."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are clearly wearing yellow hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height and are not wearing fall arrest harnesses, nor is edge protection present."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating near unprotected edges without fall protection, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker | Working near unprotected edge | No fall arrest or guardrail"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated simulation of two mason/concrete workers on an elevated slab without fall protection, wearing hard hats and vests but missing harnesses, indicating high-risk unsafe behavior in a commercial core-shell phase.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

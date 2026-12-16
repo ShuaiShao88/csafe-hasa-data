@@ -1,0 +1,107 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 21176,
+    "completion_tokens": 1546,
+    "total_tokens": 22722
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real workers performing roofing tasks on a residential roof with visible tools and materials."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible, including at least three distinct individuals on the roof."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing workers from a distance, not worn by a worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor surroundings (trees, houses) visible in all frames."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Roof of a single-family house with residential architecture in the background."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers removing old roof tiles and preparing the roof structure for new installation."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers handling roof tiles and using tools specific to roofing work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers using hand tools like shovels and rakes to remove old roofing material."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on an elevated roof surface without visible fall protection equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from roof height can result in severe injury or death, indicating high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the roof surface, within the fall hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A worker in a black shirt appears to be supervising the crew, indicating oversight."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are wearing hard hats, high-visibility vests, or other required PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers on an elevated roof (falls_from_height hazard) without hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing tasks at height without fall protection or required PPE.",
+      "behavior_acts": [
+        "Worker | working on roof | no fall protection (hard hat or harness)"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers performing roofing demolition and preparation on a residential roof, with visible safety hazards including lack of fall protection and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

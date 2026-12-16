@@ -1,0 +1,107 @@
+{
+  "video_id": "7499986214292950315",
+  "folder": "100_7499986214292950315.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 1764,
+    "total_tokens": 7334
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a worker performing a task in a real construction-like indoor environment with visible equipment and tools."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames, working on a ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned above the worker, providing a third-person view of the task."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is enclosed with walls and a ceiling, typical of an indoor work environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building (e.g., office or industrial space) rather than residential."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is performing installation or maintenance on a fixture, consistent with mechanical, electrical, or plumbing fit-out tasks."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The specific trade (e.g., electrician, plumber) is not clearly identifiable from the frames."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "The worker is using a ladder for elevation, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is elevated on a ladder, posing a risk of falling from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the ladder could result in serious injury or death, classifying the hazard as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the ladder, inside the zone where a fall could occur, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering controls are present to prevent falls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and a high-visibility vest, which are clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is elevated on a ladder (falls_from_height hazard) but is not wearing a fall arrest harness, triggering the missing PPE rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working at height without fall arrest protection, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Working on ladder without fall arrest harness | No fall protection while elevated"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in a high-visibility vest and hard hat performs maintenance on a fixture while standing on a ladder in an indoor commercial setting, with a falls-from-height hazard present due to lack of fall arrest protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

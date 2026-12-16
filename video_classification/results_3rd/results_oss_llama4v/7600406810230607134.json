@@ -1,0 +1,117 @@
+{
+  "video_id": "7600406810230607134",
+  "folder": "072_7600406810230607134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 166,
+  "usage": {
+    "prompt_tokens": 94202,
+    "completion_tokens": 692,
+    "total_tokens": 94894
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a man in a hard hat and safety gear, with a blurred face, suggesting a demonstration or educational content."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "The video primarily focuses on one individual."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is from the worker's point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The background shows a blue sky and clouds, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The sector or type of construction project is not clearly identifiable."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "unclear"
+      ],
+      "evidence": "The video shows a construction site with dirt and trenches, suggesting site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker is involved in inspecting or pointing out aspects of the site, which could align with laborer/helper roles."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No specific equipment is shown being used, only hand gestures."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "other_hazard",
+        "none"
+      ],
+      "evidence": "There's no clear hazard or machinery shown; the focus is on site inspection."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No high or low energy sources are visible or implied."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "There is no hazard source identified."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "none"
+      ],
+      "evidence": "The worker seems to be in a supervisory or inspection role, with an emphasis on safety gear."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is wearing a hard hat, safety glasses, and a vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is properly equipped with PPE for the visible tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is demonstrating safe practices by wearing PPE and inspecting the site.",
+      "behavior_acts": [
+        "Worker | inspecting site | for safety"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker in safety gear inspecting a construction site, emphasizing safety practices.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

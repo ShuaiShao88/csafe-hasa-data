@@ -1,0 +1,106 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 30,
+  "caption": null,
+  "duration": 30,
+  "usage": {
+    "prompt_tokens": 16186,
+    "completion_tokens": 697,
+    "total_tokens": 16883
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows unscripted, real-world incidents of heavy machinery tipping over in different outdoor settings, consistent with authentic construction or transport footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No workers are visible in any of the frames; only machinery and vehicles are shown."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective, observing the machinery from a distance in all scenes."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes occur outdoors, with visible snow, trees, roads, and open sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The machinery is involved in earthmoving and transport, typical of heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The excavator is digging in a snowy area (site prep), and the tipping incidents suggest demolition or site clearance activities."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The work involves operating heavy machinery, indicating the trade of equipment operator, even though no operator is visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Multiple frames show excavators, which are classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "The machinery is tipping over, creating a hazard from proximity to unstable heavy equipment and potential for uncontrolled movement."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tipping excavators represent high-energy hazards capable of causing severe injury or death due to their mass and motion."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The machinery is tipping in close proximity to the ground and surrounding environment, indicating a high-risk zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible controls such as guardrails, signage, or supervision are present in any of the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be observed as present."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE is missing according to the deterministic rules."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible, so no behavior can be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows multiple incidents of heavy machinery tipping over in outdoor settings, indicating high-energy hazards with no visible workers or safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7597302387954437407",
+  "folder": "144_7597302387954437407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 19,
+  "caption": null,
+  "duration": 19,
+  "usage": {
+    "prompt_tokens": 9108,
+    "completion_tokens": 786,
+    "total_tokens": 9894
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker measuring and moving tools in a room under renovation, consistent with authentic work activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker’s hands and feet are visible throughout the clip; no other workers are seen."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is mounted on the worker’s body or head, showing their hands and tools from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a room with wooden floors and exposed wall framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a home interior with wood flooring and standard wall framing, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ],
+      "evidence": "Exposed wall framing and debris suggest demolition/renovation; the presence of finished wood flooring indicates finish work is underway or complete."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker is measuring and organizing tools, consistent with general labor or helper tasks; no specialized trade activity is clearly visible."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "A tape measure is used, which is a hand tool; no heavy machinery, access equipment, or power tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Debris on the floor creates a trip hazard; the worker is bending and moving tools, indicating ergonomic strain."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present (tripping, manual handling) are low-energy and unlikely to cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly interacting with the floor and tools, placing them in close proximity to the slip/trip and ergonomic hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing gloves and what appear to be work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; no hard hat, vest, or eye protection is required for the observed tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing routine tasks without any clearly unsafe acts.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker in a residential renovation setting performs measuring and tool organization tasks indoors, wearing gloves and boots, with minor trip and ergonomic hazards present but no high-energy risks or missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "video_id": "7450580975668546862",
+  "folder": "030_7450580975668546862.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 30136,
+    "completion_tokens": 871,
+    "total_tokens": 31007
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video displays stylized, non-photorealistic characters and environments with exaggerated physics and visual effects, indicating it is a computer-generated animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple distinct animated workers are shown across different scenes, with at least 2-5 visible in separate segments, though not all simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera consistently shows a third-person perspective, observing the workers and environment from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The clip transitions between an outdoor construction site with machinery and an indoor warehouse/factory setting with robotic arms and shelving."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes depict factory interiors, robotic automation, and heavy material handling, consistent with an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video shows structural work, installation of equipment, and finishing activities like painting or inspection across different segments."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown operating machinery, performing manual labor, and engaging in tasks not clearly fitting standard trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A front loader, robotic arm, scaffolding, and hand tools like hammers are visible in different scenes."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between",
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are shown near operating machinery, in confined spaces, at height without guardrails, and in areas with smoke or dust."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery, robotic arms, and falls from height indicates a potential for severe injury or fatality."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly next to or interacting with machinery and equipment, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Signage is visible in some frames, guardrails are present at height, and machinery appears to have protective guards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are consistently shown wearing hard hats, high-visibility vests, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visibly missing for the tasks and hazards shown; all required PPE appears to be worn."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in close proximity to moving machinery and at height without adequate fall protection, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | standing next to operating robotic arm | risk of being caught in between",
+        "Worker | working at height without guardrail or harness | risk of fall"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety training video depicting multiple construction and industrial scenarios with workers engaging in unsafe behaviors near machinery and at height, despite wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

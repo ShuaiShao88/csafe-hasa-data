@@ -1,0 +1,112 @@
+{
+  "video_id": "7575083854365609238",
+  "folder": "082_7575083854365609238.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 809,
+    "total_tokens": 7995
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an unscripted, chaotic collapse of scaffolding with workers reacting in real time, indicating authentic footage of an incident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least four workers are visible at various points: one in orange vest, one in yellow vest, one in white hard hat, and another in yellow hard hat."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held at a fixed third-person perspective, capturing the scene from the street, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on a city street next to a building under construction, under an overcast sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building is a multi-story masonry structure with arched windows, typical of commercial or institutional architecture, not residential or industrial."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is enclosed with scaffolding and appears to be undergoing exterior work, consistent with core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are seen in general construction attire without specialized tools; one appears to be supervising or coordinating, suggesting laborer or other trade roles."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Scaffolding is clearly visible as access equipment; some workers appear to be holding or near hand tools like hammers or levels."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Scaffolding collapses from height, striking the ground and endangering workers below; heavy machinery (truck) is nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling scaffolding and debris represent a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly beneath and adjacent to the collapsing scaffolding, within the zone of impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision are present to mitigate the collapse risk; housekeeping is poor with debris on ground."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for the environment; no deterministic rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly under unstable scaffolding without adequate protection or evacuation.",
+      "behavior_acts": [
+        "Workers | Standing under collapsing scaffolding | Exposed to falling debris and structural failure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A multi-story scaffolding collapses during commercial construction, striking the ground and endangering nearby workers who were standing too close without adequate controls or evacuation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

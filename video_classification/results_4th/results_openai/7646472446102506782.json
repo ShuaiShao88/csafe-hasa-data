@@ -1,0 +1,109 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 14514,
+    "completion_tokens": 3240,
+    "total_tokens": 17754
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | handles metal electrical boxes and conduit bare-handed | sharp metal edges can cut hands",
+        "Worker | drills/fastens conduit while bracing near the bit | hands are close to the rotating tool and debris source"
+      ],
+      "evidence": "The worker uses bare hands on metal electrical components and repeatedly operates a drill close to the workpiece.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most views show the worker's own hands performing the installation from a first-person angle.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No clear barriers, warnings, edge protection, shoring, or other listed safety controls are visible around the work.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A drill/driver, tape measure, pliers/screwdrivers, and a step ladder are visible during the electrical installation.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker drills and fastens near open electrical components while handling sharp metal conduit and boxes.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_electricity",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open electrical equipment and wiring are present close to the worker's hands, which could involve high-energy electrical exposure if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker lays out and installs electrical conduit, boxes, fittings, and a control/device cover on a cinderblock wall inside an unfinished building. The clip shows measuring, drilling, fastening, and connecting conduit to equipment, with a ladder and electrical materials nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work consists of installing electrical conduit, boxes, and device components in an unfinished interior space.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker's bare hands are visible while handling metal conduit, boxes, and fittings with potentially sharp edges.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A high-visibility worker is visible in the room and the first-person worker's tan work boot is briefly visible.",
+      "labels": [
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly on the electrical components and immediately next to the active drill/driver during fastening.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished block-wall interior with conduit, panels, and building equipment appears to be a commercial building space.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The tasks shown are measuring, drilling, and installing electrical conduit, boxes, wiring, and device covers.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show actual on-site electrical installation work rather than animation or a staged training scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is performed inside an unfinished room with concrete floors and cinderblock walls.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The camera worker's hands are visible and another high-visibility worker appears in the room in one view.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

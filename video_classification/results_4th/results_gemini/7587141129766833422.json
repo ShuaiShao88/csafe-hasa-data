@@ -1,0 +1,109 @@
+{
+  "video_id": "7587141129766833422",
+  "folder": "046_7587141129766833422.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 822,
+    "thoughts_tokens": null,
+    "total_tokens": 12542
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual framing work being performed inside a building under construction."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the lower panel framing a wall."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person perspective looking down at the two workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The framing work is taking place on a concrete slab inside an enclosed structure."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The light wood-frame wall construction is typical of residential building projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are assembling the wooden wall framing, which is part of the core structure."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The workers are assembling wood studs and plates using a nail gun and a hammer."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A pneumatic or battery-powered nail gun and a hand hammer are used to assemble the frame."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker holding the stud is in close proximity to the nail gun discharge point, risking a struck-by injury from a nail or splinter."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The nail gun uses high-velocity mechanical force to drive fasteners, which can cause severe puncture wounds."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The second worker's hand is holding the wood directly adjacent to where the nail gun is being fired."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are present to isolate the workers from the nail gun hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is wearing any visible personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers are in an active construction zone without hard hats, and the worker operating the nail gun is not wearing eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker holding the stud has his hand extremely close to the nail gun's point of operation, risking a severe puncture injury.",
+      "behavior_acts": [
+        "Worker | Holding wood stud directly adjacent to nail gun discharge | Risk of accidental puncture or struck-by injury from misfired nail"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two residential carpenters are framing a wall on a concrete floor. One worker operates a nail gun while the other holds the wood stud in place with their hand dangerously close to the tool's firing point, without wearing any PPE such as safety glasses or hard hats.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

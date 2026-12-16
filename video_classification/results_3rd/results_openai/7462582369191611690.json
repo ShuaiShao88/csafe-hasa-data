@@ -1,0 +1,106 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 14168,
+    "completion_tokens": 2118,
+    "total_tokens": 16286
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works at an open electrical cabinet without a hard hat | head protection is absent in an active work area"
+      ],
+      "evidence": "The worker later performs electrical cabinet work while wearing a vest and gloves but no hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint facing the worker and electrical cabinets.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, lockout devices, or other clear safety controls are visible around the open electrical equipment.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A blue step ladder and hand tools are used while working on the electrical cabinet.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is handling cables inside open electrical switchgear at close range.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open electrical switchgear and large conductors could present lethal electrical energy if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is inside an electrical room working on open switchgear or distribution panels. She pulls and routes large colored cables, then uses hand tools to fasten or adjust cable connections, with a step ladder used early in the clip.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is installation or termination of electrical cabling in building equipment.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "During the close-up electrical work segment, the worker is in the active work area without a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly seen wearing a hard hat early in the clip, plus a high-visibility vest and gloves throughout much of the work.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly inside the open electrical cabinet and on the conductors.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be in a building electrical room with switchgear and conduit, consistent with commercial construction.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is routing and fastening electrical conductors in an electrical cabinet.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows a real person performing hands-on electrical installation work in a built electrical room.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire clip takes place indoors in a mechanical or electrical room with block walls and switchgear.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

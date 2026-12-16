@@ -1,0 +1,111 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 870,
+    "thoughts_tokens": null,
+    "total_tokens": 12590
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video starts with a presenter wearing clean PPE, followed by a comedic, staged physical gag where a worker falls face-first into a wheelbarrow of wet mortar."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The video features a presenter at the beginning, followed by two male workers at the bricklaying site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as an external observer capturing the presenter and the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The bricklaying and mortar mixing are taking place in an open outdoor construction site."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The brick masonry wall and small-scale concrete mixer suggest a residential or light commercial building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are actively laying bricks to build the structural walls of the building."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are handling wet mortar and laying bricks for a wall."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A small concrete mixer is visible in the background, and the workers are using a trowel and a wheelbarrow."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "A worker trips and falls face-first into wet mortar, exposing his face and eyes to wet cement."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The fall occurs at ground level into a wheelbarrow, representing a low-energy impact, though chemical exposure to cement is present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker makes direct physical contact with the hazard source by falling directly into the wet mortar."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no administrative or engineering controls in place to prevent the trip or the contact with the mortar."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The presenter in the intro wears a hard hat and a high-visibility vest, but the active workers do not wear standard PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The active mason workers are handling wet mortar bare-handed and without eye protection or hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker performs a theatrical, unsafe stunt by tripping and falling face-first into a wheelbarrow of wet mortar.",
+      "behavior_acts": [
+        "Worker | Tripping and falling face-first into wet mortar | Staged stunt resulting in direct contact with wet cement"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An introductory presenter transitions to a staged, comedic clip of a bricklayer tripping and falling face-first into a wheelbarrow of wet mortar.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

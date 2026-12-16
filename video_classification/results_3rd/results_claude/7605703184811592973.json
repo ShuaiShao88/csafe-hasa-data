@@ -1,0 +1,117 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 74,
+  "caption": null,
+  "duration": 74,
+  "usage": {
+    "input_tokens": 47857,
+    "output_tokens": 1256,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire clip is 3D-rendered CGI characters and environments, not live footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two to three animated workers appear together in the trench and turbine scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most shots are third-person views of the animated characters."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Excavation alley and wind-turbine nacelle scenes are all outdoors."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Trench excavation for utilities and wind-turbine maintenance indicate infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Excavation with concrete pipe placement and turbine maintenance work shown."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Excavator operator, laborers near trench, and turbine technicians at height."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A mini-excavator operates in the trench; workers use radios and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "falls_from_height",
+        "caught_in_between"
+      ],
+      "evidence": "Worker struck near excavator bucket falls, and technicians work atop a tall wind turbine."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Mobile excavator swing and work at great height on a turbine are lethal energies."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is directly beside the excavator bucket and is struck/knocked down."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "A supervisor figure gestures and directs workers; no engineering controls visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness",
+        "boots"
+      ],
+      "evidence": "Turbine workers wear helmets, hi-vis vests, gloves, harnesses; trench workers wear helmets."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Exposed workers generally wear helmets, vests and harnesses; no PPE rule clearly fires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker stands in the excavator swing zone and is struck, and a technician sits at a turbine edge on the phone."
+    },
+    "behavior_acts": [
+      "Trench worker | standing inside excavator bucket swing zone | struck and knocked down by machine",
+      "Turbine technician | sitting at nacelle edge using phone at height | distracted near fall edge"
+    ],
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety-awareness clip showing an excavator striking a worker in a trench and wind-turbine technicians working at extreme height, promoting a smart safety-harness alarm device.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

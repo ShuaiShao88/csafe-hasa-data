@@ -1,0 +1,118 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 13486,
+    "completion_tokens": 877,
+    "total_tokens": 14363
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip features computer-generated characters and environments, including a worker on a wind turbine and a surreal scene with a cow, indicating it is not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker character is visible at any point in the clip, even though the scene changes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing the worker from a third-person perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The majority of the clip is set outdoors on a wind turbine, but the final frame transitions to an indoor warehouse setting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of wind turbines and industrial equipment indicates a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "finishes"
+      ],
+      "evidence": "The worker is shown on a completed wind turbine, suggesting startup or maintenance, and the final indoor scene may imply finishing or logistics."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker’s actions (e.g., walking on turbine, interacting with equipment) do not clearly align with standard trades like electrician or carpenter; 'other' is most appropriate."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The wind turbine is heavy machinery, the worker uses a harness (access equipment), and a tool is visible in hand in some frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "other_hazard"
+      ],
+      "evidence": "The worker is on a tall turbine (falls_from_height), debris falls from above (struck_by_object), and the surreal cow interaction is an 'other_hazard'."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and falling debris represent high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the turbine and near falling debris, placing them in close proximity to the hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "none"
+      ],
+      "evidence": "No guardrails are visible on the turbine, and no other controls are apparent; 'none' is included as a fallback for uncontrolled hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat, safety vest, gloves, boots, and a fall arrest harness throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the coded hazards (falls, debris) is present; no missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is on a turbine without guardrails and is struck by falling debris, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | standing on turbine without guardrails | exposed to fall hazard",
+        "Worker | not avoiding falling debris | exposed to struck-by hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated simulation shows a worker on a wind turbine experiencing falls from height and struck-by-object hazards, with appropriate PPE but no engineering controls, ending with a surreal cow encounter and a warehouse scene.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7624568437699824918",
+  "folder": "187_7624568437699824918.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 12586,
+    "completion_tokens": 734,
+    "total_tokens": 13320
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment are rendered in 3D animation with stylized effects like glowing energy lines and unrealistic physics, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing third-person views of the action from multiple fixed angles."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set on an exterior wall of a building under construction with visible sky, trees, and power lines."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a multi-story concrete structure typical of commercial construction, not residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is applying finish material to a concrete wall on an elevated scaffold, consistent with core and shell exterior work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using a trowel to apply material to a concrete wall, which is a mason’s task."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker is on a scaffold (access equipment) and uses a trowel (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on an elevated scaffold without guardrails and is shown falling, indicating exposure to fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from height is depicted as a high-energy event capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the edge of the scaffold, within the fall zone, and ultimately falls."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other fall protection controls are visible on the scaffold edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is wearing a red hard hat and an orange fall arrest harness throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing required PPE for the task and exposure; no missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working on an unguarded scaffold edge and is shown falling, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | standing on unguarded scaffold edge | exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Animated simulation of a mason working on an unguarded scaffold edge, falling from height while wearing a harness, demonstrating fall hazard and unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

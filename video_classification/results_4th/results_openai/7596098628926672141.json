@@ -1,0 +1,109 @@
+{
+  "video_id": "7596098628926672141",
+  "folder": "093_7596098628926672141.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 40,
+  "caption": null,
+  "duration": 40,
+  "usage": {
+    "prompt_tokens": 10708,
+    "completion_tokens": 2158,
+    "total_tokens": 12866
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | keep loose tools, drill bits, and rope/cords on the lift platform floor | creates a trip hazard while working at height"
+      ],
+      "evidence": "Loose tools, an open bit case, and coiled rope/cords are visible on the elevated platform floor around the workers.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from within the lift platform near the workers’ hands and feet, like a worker-held point of view.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "The workers are inside a red elevated work platform with guardrails around the edges.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A scissor-lift style platform and cordless power tool with drill bits are visible.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are on an elevated platform with loose tools and rope/cords on the walking surface.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated work platform creates a potentially severe fall-from-height source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Workers are on an indoor elevated work platform performing overhead installation or fastening work near ceiling framing. They have cordless tools and drill bits on the platform, with guardrails and fall-protection equipment visible.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The workers appear to be doing overhead installation or fit-out work inside the building.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to have hard hats, eye protection, gloves, boots, and fall protection/guardrails for the height exposure.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The main worker is wearing a hard hat, safety glasses, gloves, boots, and a fall-arrest harness/lanyard system.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The workers are standing inside the elevated platform where the fall hazard exists.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows interior work in a large building with structural framing and overhead systems.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task involves overhead fastening or installation with a cordless drill and bits near ceiling services.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows real workers, tools, PPE, and an active indoor jobsite setting.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs inside a building under a roof with beams and ceiling systems visible.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible or partially visible on the platform at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

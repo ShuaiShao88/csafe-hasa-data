@@ -1,0 +1,104 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 1781,
+    "total_tokens": 5617
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The visual style is cartoonish and not realistic, indicating an animation or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is visible in both frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's perspective, showing the worker from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The background shows industrial structures with no outdoor elements."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The visual content does not provide enough information to determine the specific construction sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The task the worker is performing is not clearly identifiable as a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The worker's actions and tools do not clearly indicate a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A wrench is visible in the worker's hand, indicating the use of hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The visual content does not show a clear hazard exposure for the worker."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No clear hazard source is present to determine energy level."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No clear hazard source is present to determine proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The frames do not show any signage, barriers, or other safety controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a black shirt but no hard hat, vest, safety glasses, gloves, boots, or harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No hazard is coded that would require specific PPE, so no PPE is missing based on the rules."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "The worker's actions are not clearly identifiable as safe or unsafe due to the animated and blurry nature of the clip.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "Animated clip showing a worker using a hand tool in an indoor industrial setting with a warning symbol.",
+      "safety_outcome": "unclear"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unclear",
+    "adjudication_flag": "adjudicate"
+  }
+}

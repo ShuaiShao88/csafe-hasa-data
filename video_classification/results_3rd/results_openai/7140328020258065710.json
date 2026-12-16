@@ -1,0 +1,107 @@
+{
+  "video_id": "7140328020258065710",
+  "folder": "153_7140328020258065710.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 9324,
+    "completion_tokens": 2161,
+    "total_tokens": 11485
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "equipment operator | drives a wheel loader over a traffic cone | heavy machinery is operated over site traffic-control material",
+        "worker on ground | kneels directly beside the wheel loader to handle the cone | close to mobile equipment runover/crush zone"
+      ],
+      "evidence": "A worker kneels on the dirt next to the loader while handling the cone after the loader runs over it.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most of the clip is filmed from inside or immediately beside the loader cab looking out at the work area.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Traffic cones are visible on the dirt work area, including the cone being handled.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "A large yellow wheel loader with bucket and tires is operating in the work area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The kneeling worker is very close to the wheel loader and its travel path.",
+      "labels": [
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile wheel loader is a high-energy source capable of severe injury if it moves toward the worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor dirt construction area where a wheel loader drives over an orange traffic cone. Later, a worker wearing a hard hat and high-visibility shirt kneels next to the loader to handle or straighten the cone.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The outdoor dirt work area and loader activity suggest site preparation or earthwork.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker near the machinery is wearing a hard hat, high-visibility clothing, and work boots, and no deterministic missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The kneeling worker clearly wears a white hard hat, high-visibility shirt, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is kneeling within a few feet of the loader body and travel area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows outdoor earthwork with a wheel loader, dirt surface, cones, and site materials.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve operating a wheel loader and a ground worker handling a traffic cone.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real people, equipment, and a live outdoor construction site rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire construction activity occurs outdoors on a dirt surface under daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one ground worker is clearly visible at a time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

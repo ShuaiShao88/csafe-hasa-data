@@ -1,0 +1,108 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 19961,
+    "completion_tokens": 702,
+    "total_tokens": 20663
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows an animated character in a simulated environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the character, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The worker is in an indoor setting with a concrete floor and gray walls."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting and equipment suggest an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is performing a task that could be part of core shell work, such as operating machinery."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating a piece of equipment, specifically a miter saw."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power tool, specifically a miter saw."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is operating a miter saw, which poses a risk of being struck by the blade or other moving parts."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The miter saw is a high-energy source that could cause serious injury if not handled properly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the miter saw, which increases the risk of injury."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls, such as guardrails or signage, to mitigate the risk."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is wearing a hard hat, which is a required piece of PPE for this task."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is not wearing safety glasses or gloves, which are necessary for this task to prevent injury from flying debris or sharp edges."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing proper PPE and is in close proximity to the hazardous equipment.",
+      "behavior_acts": [
+        "Worker | operating miter saw without safety glasses or gloves | risk of injury from flying debris or sharp edges"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows an animated worker operating a miter saw in an indoor industrial setting without proper PPE, posing a risk of injury from the equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

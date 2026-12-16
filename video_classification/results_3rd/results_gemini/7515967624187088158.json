@@ -1,0 +1,109 @@
+{
+  "video_id": "7515967624187088158",
+  "folder": "063_7515967624187088158.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 15856,
+    "completion_tokens": 855,
+    "thoughts_tokens": null,
+    "total_tokens": 16711
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual residential roof construction work being performed by multiple workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers are visible on the roof structure during the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker's actions from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed on an open-air roof structure under an overcast sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building design, wood framing, and surrounding neighborhood indicate residential housing construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing plywood sheathing onto the roof rafters of the house frame."
+    },
+    "trade": {
+      "labels": [
+        "roofer",
+        "carpenter"
+      ],
+      "evidence": "Workers are carrying, positioning, and fastening wooden sheathing panels on a sloped roof."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A pneumatic nail gun is visible on the roof surface and is picked up by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are walking and working on a steep, elevated roof surface without active fall protection, and one worker slips and slides down the roof."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The height of the roof structure presents a fall hazard of over 10 feet, which could result in severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the steep, unprotected roof edge and subsequently slides down it."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety nets, or administrative controls visible to prevent or mitigate falls."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The primary worker is wearing protective gloves while handling the plywood sheathing."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall from height without wearing a fall arrest harness connected to an anchor, and is not wearing a hard hat in an active construction zone."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker carries a heavy sheet of plywood on a steep roof without fall protection, loses footing, and slides down the roof.",
+      "behavior_acts": [
+        "Worker | Carrying heavy plywood on a steep roof without fall protection | High risk of slipping and falling off the roof edge"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker on a residential roof construction site carries a sheet of plywood up a steep, sheathed roof slope without any fall protection. He loses his footing and slides down the roof surface, highlighting the extreme danger of working at heights without proper safety harnesses or guardrails.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

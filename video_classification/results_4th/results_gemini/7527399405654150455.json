@@ -1,0 +1,109 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 29320,
+    "completion_tokens": 765,
+    "thoughts_tokens": null,
+    "total_tokens": 30085
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated simulation showing a worker on a wind turbine."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two animated workers are visible on top of the wind turbine nacelle."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is a third-person view tracking the animated characters."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on a wind turbine in an open field."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The setting is a wind turbine farm, which falls under utility infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "It is unclear whether they are performing maintenance, inspection, or construction."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The workers are wind turbine technicians."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, access equipment, or tools are actively shown being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The workers are walking on top of a high wind turbine blade and nacelle without guardrails."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from a wind turbine nacelle or blade is a high-energy hazard that would be fatal."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker walks directly along the edge of the turbine blade and falls off."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety nets, or administrative controls are present to prevent the fall."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, and a fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a harness, but it is not anchored/tied off to any lifeline."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker walks on a high, narrow turbine blade without tying off his safety harness, leading to a fall.",
+      "behavior_acts": [
+        "Worker | Walking on wind turbine blade without anchoring fall arrest harness | Unanchored harness fails to prevent a fatal fall"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety simulation showing a worker walking on a wind turbine blade without anchoring his safety harness, resulting in a fall to the ground where he is struck by a bull.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

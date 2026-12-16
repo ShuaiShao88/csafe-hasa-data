@@ -1,0 +1,109 @@
+{
+  "video_id": "7391948393272085791",
+  "folder": "051_7391948393272085791.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 56,
+  "caption": null,
+  "duration": 56,
+  "usage": {
+    "prompt_tokens": 35048,
+    "completion_tokens": 1811,
+    "total_tokens": 36859
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing construction tasks (measuring, using power tools, electrical work) in a realistic setting with visible PPE and tools."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible in some frames (e.g., frame 23 shows a second person behind the main worker)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's perspective, showing the worker from a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place inside buildings (garage, indoor room with walls being worked on)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work appears to be in a residential setting (e.g., indoor room with walls being worked on)."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical components, which is part of mechanical, electrical, plumbing fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical components and using tools typical for an electrician (e.g., power drill, wire work)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker uses a power drill and other power tools throughout the clip."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is working with electrical components, posing a risk of electrical exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high energy that can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close contact with the electrical components being worked on."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., signage, guardrails, supervision) are evident in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a yellow hard hat, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all necessary PPE for the task, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using tools properly and wearing appropriate PPE, indicating safe behavior.",
+      "behavior_acts": [
+        "WORKER | USES POWER TOOLS WITH PPE | WEARING HARD HAT, SAFETY GLASSES, GLOVES, AND BOOTS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker performs various tasks including measuring, using power tools, and electrical work, wearing appropriate PPE in an indoor residential setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

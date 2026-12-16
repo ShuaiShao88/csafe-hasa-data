@@ -1,0 +1,110 @@
+{
+  "video_id": "7331902073237146913_s01",
+  "folder": "042_7331902073237146913_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 2179,
+    "total_tokens": 8043
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "equipment operator | moves and drops a large concrete slab with an excavator near people | exposes nearby workers to struck-by debris and machinery hazards",
+        "nearby workers | stand in the excavator/debris zone during the slab drop | no clear exclusion zone or barriers"
+      ],
+      "evidence": "Workers stand nearby while an excavator manipulates a large concrete slab that falls into an opening and throws debris.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The main incident and later person are filmed from a third-person viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, fencing, guardrails, or exclusion-zone controls are visible around the excavation or excavator work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A compact excavator is operating, and at least one worker appears to hold a hand tool near the work area.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The excavator, falling concrete slab, open excavation, and flying debris create exposure for workers standing nearby.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile excavator and large concrete slab are high-energy sources capable of serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor work area beside a brick building shows a compact excavator handling a large concrete slab at the edge of an opening. Several workers stand nearby as the slab drops and debris sprays against the wall, followed by a close-up of a person wearing a hard hat and vest.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work involves removing or breaking existing concrete next to an existing building.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers near the excavator appear to lack hard hats and hi-vis vests while in an active machinery area.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A hard hat is visible on a worker/presenter, and the close-up person wears a high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within the apparent swing/debris zone of the excavator and falling slab.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is beside a brick storefront-like building and paved area.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is excavator-assisted removal or handling of concrete with nearby helpers.",
+      "labels": [
+        "equipment_operator",
+        "demolition",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows real equipment, workers, and a worksite rather than animation or a mock-up.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The scene is outside under open sky beside a building.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible near the excavator at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

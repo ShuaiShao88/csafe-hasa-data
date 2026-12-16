@@ -1,0 +1,111 @@
+{
+  "video_id": "7598778432784239880",
+  "folder": "045_7598778432784239880.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 17086,
+    "completion_tokens": 756,
+    "total_tokens": 17842
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "A supervisor is addressing a group of workers in a structured huddle on a construction site, consistent with a safety briefing or training session."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "More than six workers are visible standing together in a group throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, showing the entire group and background, not from a first-person viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors on an open construction site under an overcast sky."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The background features large steel structures and cranes typical of an industrial plant or processing facility under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The visible steel framework and cranes indicate the project is in the structural or core shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are gathered for a briefing; no specific trade task is being performed, suggesting general laborers or unspecified roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Large cranes are visible in the background, qualifying as heavy machinery and access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are standing near large cranes, indicating exposure to proximity-to-machinery hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of large cranes and steel structures represents a high-energy hazard source capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Workers are standing on the ground at a distance from the cranes and structures, not in the immediate operational zone."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present",
+        "signage_warnings"
+      ],
+      "evidence": "A supervisor is actively briefing the crew, and safety signage is visible on the hard hats and vests, indicating administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are appropriately equipped for the environment; no PPE is missing based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are attentively listening to a supervisor during a safety briefing, indicating safe, compliant behavior.",
+      "behavior_acts": [
+        "Workers | Attending safety briefing | Following protocol"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A supervisor conducts a safety briefing for a large crew of workers on an industrial construction site, with all workers wearing appropriate PPE and standing at a safe distance from heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7472829928447249695",
+  "folder": "024_7472829928447249695.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 122,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1189,
+    "total_tokens": 55889
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction workers performing concrete finishing work on a building site with heavy machinery and typical construction activities."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible throughout the video, with more than 6 workers visible in several frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire construction site and multiple workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with visible sky and city buildings in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large-scale construction project with multiple workers and heavy equipment, typical of commercial building construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete slab pouring and finishing work being performed on the building structure."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are performing concrete finishing and pouring tasks on the building slab."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Concrete pump (heavy machinery), power trowels, and hand tools visible throughout the site."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers on elevated concrete slab (fall hazard) and near operating concrete pump (machinery hazard)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Concrete pump and height of work represent significant energy sources that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the concrete pump and working at height without visible barriers."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Blue safety fencing visible around the perimeter of the construction site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and high-visibility safety vests throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers appear to be wearing appropriate PPE for the tasks being performed."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are following safety protocols and using proper equipment for concrete finishing work.",
+      "behavior_acts": [
+        "Workers | using power trowels and hand tools for concrete finishing | following safe work procedures"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers performing concrete slab finishing on a commercial building, with proper safety equipment and procedures in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

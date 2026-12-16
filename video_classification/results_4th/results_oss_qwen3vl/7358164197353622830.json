@@ -1,0 +1,124 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 36886,
+    "completion_tokens": 982,
+    "total_tokens": 37868
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments with exaggerated physics and X-ray effects, indicating it is a simulation, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple distinct worker characters appear across scenes, including two on a ladder, two on a platform, and others on a truck, totaling between 2 and 5 visible at different times."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and environments throughout the entire clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both outdoor scenes (e.g., cable spool on cracked pavement) and indoor/industrial interior scenes (e.g., ladder in a facility with metal grating)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes large machinery, cable spools, industrial ladders, and factory-like interiors, consistent with an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "The scenes depict cable handling (mep_fit_out), ladder work in a facility (core_shell_work), and workers interacting with energized or heavy equipment (startup_energization)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are shown handling cables (electrician), climbing ladders and moving materials (laborer_helper), and driving a truck (equipment_operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A large cable spool and truck represent heavy machinery; ladders are access equipment; workers use ropes and manual handling tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "Workers fall from ladders and platforms (falls_from_height), get trapped in cable spools (caught_in_between), and work near large machinery (proximity_to_machinery); other hazards include unsafe climbing and material handling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards involve potential for severe injury or death from falls, entanglement, and machinery, indicating high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly interacting with or being trapped by machinery and falling from heights, placing them in close proximity to the hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding",
+        "none"
+      ],
+      "evidence": "Some scenes show guardrails and machine guarding, but many hazards occur without any visible controls, hence 'none' is also applicable."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, vests, gloves, boots, and fall arrest harnesses in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers shown are wearing appropriate PPE for the tasks and hazards depicted; no PPE is missing according to the deterministic rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown climbing ladders unsafely, getting trapped in machinery, and falling, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Climbing ladder without three-point contact | Risk of fall",
+        "Worker | Getting trapped in cable spool | Caught-in-between hazard",
+        "Worker | Falling from height | No guardrail or fall protection used"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety simulation showing multiple industrial hazards including falls from height, caught-in-between, and proximity to machinery, with workers exhibiting unsafe behaviors despite wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 831,
+    "total_tokens": 6666
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing concrete pouring and finishing tasks with real equipment and materials in an uncontrolled outdoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three different workers are visible across frames: one operating the mixer, one finishing concrete, and one handling a slump test."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person angle, capturing the workers and equipment from a fixed external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed under natural daylight with visible dirt ground and brick structures, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale of the concrete work and surrounding brickwork suggests a small-scale building, likely residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete is being poured and finished, which is typical of structural core and shell construction phases."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are operating a concrete mixer, pouring, and finishing concrete, which are tasks performed by mason/concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A concrete mixer (heavy machinery) is used, and hand tools like a float and slump cone are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are operating and standing near a running concrete mixer (proximity_to_machinery) and manually handling heavy concrete (manual_handling_ergonomic)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The concrete mixer and manual handling pose low-energy hazards; no high-energy sources like electricity or falls from height are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly adjacent to the operating concrete mixer and handling wet concrete, placing them within the zone of potential exposure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present; the work area appears uncontrolled."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "One worker wears a hi-vis vest, another wears gloves and rubber boots during concrete handling."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "No worker is wearing a hard hat despite being near machinery; no eye protection is worn during concrete handling, which can cause splashes."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating machinery and handling materials without required PPE (hard hat, eye protection).",
+      "behavior_acts": [
+        "Worker near mixer | no hard hat | exposed to potential head injury from moving parts or falling objects",
+        "Worker finishing concrete | no safety glasses | exposed to concrete splash in eyes"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew performs concrete pouring and finishing outdoors on a residential site. Workers are in close proximity to machinery and manually handling heavy materials without required PPE (hard hat, eye protection), indicating unsafe behavior and low-energy but present hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

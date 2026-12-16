@@ -1,0 +1,111 @@
+{
+  "video_id": "7642725054664445198",
+  "folder": "008_7642725054664445198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 6735,
+    "completion_tokens": 733,
+    "total_tokens": 7468
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker in branded construction vest and hard hat on active site with heavy equipment and unfinished buildings in background."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip, entering and sitting in equipment."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Camera is mounted inside the equipment cab, showing the worker entering from the operator’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Entire scene is outdoors on a dirt construction site with open sky and buildings under construction."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction with visible steel framing and concrete floors, typical of commercial development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Building structure is framed with visible steel and concrete floors, indicating core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker is entering equipment and appears to be performing general site duties, not specialized trade work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Worker is entering a large piece of heavy machinery (likely a telehandler or forklift) with steps for access."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is directly interacting with and entering heavy machinery, creating exposure to proximity hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery can cause severe injury or death if operated improperly or if worker falls from it."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is physically touching and climbing into the machinery, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; worker is alone and no machine guarding is apparent."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing hard hat, hi-vis vest, safety glasses, gloves, and dark work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is fully equipped with required PPE for proximity to machinery; no rule triggers for missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is entering equipment using handrails and appears to be following safe entry procedure.",
+      "behavior_acts": [
+        "Worker | Enters heavy machinery using handrails | Safe entry procedure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in full PPE safely enters heavy machinery on a commercial construction site during core and shell phase, with no visible controls or other workers present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

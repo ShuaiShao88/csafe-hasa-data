@@ -1,0 +1,107 @@
+{
+  "video_id": "7648404068574055711",
+  "folder": "035_7648404068574055711.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 7342,
+    "completion_tokens": 769,
+    "total_tokens": 8111
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a residential roof being worked on with visible debris and workers, consistent with actual construction activity rather than a staged or simulated scene."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible on the roof at the same time in multiple frames, suggesting a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the house and workers from a third-person perspective, not from a wearable or first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outside under an overcast sky, with trees and the exterior of a house visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building is a single-family house with siding, windows, and a chimney, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The roof is partially torn off with exposed underlayment and debris, indicating active demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are on the roof removing or installing roofing materials, which is the primary task of a roofer."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "No heavy machinery or power tools are visible; workers appear to be using hand tools for roof removal."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on a sloped roof without visible fall protection, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height on a roof can result in serious injury or death, qualifying as high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the roof edge and slope, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety nets, or other fall protection systems are visible on the roof edge or around the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE such as hard hats, vests, or fall arrest harnesses are clearly visible on any worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are on a roof without hard hats or fall arrest harnesses, which are required for falls_from_height exposure."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are exposed to fall hazards without using required PPE or fall protection systems.",
+      "behavior_acts": [
+        "Worker | Working on roof edge without fall arrest harness | Exposed to falls_from_height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of roofers is performing demolition/renovation on a residential roof without visible fall protection or required PPE, exposing them to high-energy falls_from_height hazards in an outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "video_id": "7611796570828229909_s01",
+  "folder": "056_7611796570828229909_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 17927,
+    "completion_tokens": 690,
+    "total_tokens": 18617
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a crane and buildings."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing it from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The video is set in an outdoor urban environment with tall buildings."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of a large crane and a tall building under construction suggests heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The video shows a building under construction with a crane, indicating multiple phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The video does not explicitly show workers but implies the presence of equipment operators and laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A crane is visible, which is a type of heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The crane poses a risk of workers being struck by objects or being in proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and its load pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The camera is at a safe distance from the crane."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The video implies the presence of controls such as signage and guardrails."
+    },
+    "ppe_present": {
+      "labels": [],
+      "evidence": "No PPE is visible in the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The absence of workers makes it impossible to assess PPE, but the context suggests potential missing PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "There are no visible workers engaging in unsafe behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a crane at a construction site with no visible workers, posing potential hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

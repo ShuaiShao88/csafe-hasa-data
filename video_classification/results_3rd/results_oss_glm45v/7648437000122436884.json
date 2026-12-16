@@ -1,0 +1,115 @@
+{
+  "video_id": "7648437000122436884",
+  "folder": "173_7648437000122436884.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 52,
+  "caption": null,
+  "duration": 52,
+  "usage": {
+    "prompt_tokens": 32736,
+    "completion_tokens": 1788,
+    "total_tokens": 34524
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction work being performed with real tools and materials"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible throughout most of the video performing various construction tasks"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker and their actions from a distance"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All work activities take place in an outdoor residential setting with visible vegetation and open sky"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction work appears to be a home improvement project in a residential backyard"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "Video shows site preparation, foundation work, and final material placement for what appears to be outdoor steps"
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "Worker is performing carpentry tasks (wood framing, cutting) and general labor tasks (digging, material handling)"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Worker uses circular saw and angle grinder (power tools), hammer and level (hand tools), and dump truck (heavy machinery) is visible"
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Worker using power tools creates struck-by hazards; lifting heavy materials presents ergonomic risks; cutting operations generate dust"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Power tools and heavy machinery present significant energy sources that could cause serious injury"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in immediate proximity to operating power tools and unloading dump truck"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineered controls like guardrails or barriers; only basic PPE being used"
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker consistently wears safety glasses, gloves, work boots, and ear protection throughout the video"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker is performing construction tasks but is not wearing a hard hat"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker uses power tools without proper push sticks or guards in some instances and works near moving machinery",
+      "behavior_acts": [
+        "WORKER | USING CIRCULAR SAW WITHOUT PROPER GUARD OR PUSH STICK | UNSAFE POWER TOOL OPERATION",
+        "WORKER | WORKING IN CLOSE PROXIMITY TO UNLOADING DUMP TRUCK | UNSAFE PROXIMITY TO MOVING EQUIPMENT"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction worker building outdoor steps/retaining wall using various tools, wearing some PPE but missing hard hat, with some unsafe work practices observed",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

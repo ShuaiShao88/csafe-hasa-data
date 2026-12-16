@@ -1,0 +1,111 @@
+{
+  "video_id": "7545676822399159574",
+  "folder": "158_7545676822399159574.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 744,
+    "total_tokens": 5679
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a real demolition event with a crane, falling debris, and workers in a high-rise construction setting under daylight."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 workers are visible across frames on different levels of the structure, wearing hard hats and vests."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing a wide third-person view of the demolition and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under clear sky, with no enclosed or indoor spaces visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building under demolition appears to be a multi-story commercial or residential high-rise, typical of urban commercial development."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The structure is actively being demolished with heavy machinery, indicating the demolition_renovation phase."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are present during demolition; one appears to be directing or observing, consistent with demolition and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A large crane and a dump truck are visible; power tools may be implied by the demolition activity, though not clearly seen."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near falling debris and heavy machinery; dust and debris create a harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling concrete, suspended loads, and heavy machinery present potential for severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone of falling debris and near the machinery performing demolition."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; workers appear exposed to the hazard zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for the exposure; no rule triggers for missing items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing close to falling debris and active demolition without adequate barriers or distance.",
+      "behavior_acts": [
+        "Workers | standing near falling concrete and debris | exposed to struck-by hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A demolition scene with workers in close proximity to falling debris and heavy machinery; PPE is worn but no engineering controls are visible, indicating high risk.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

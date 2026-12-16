@@ -1,0 +1,115 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 792,
+    "total_tokens": 43978
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated characters and machinery with uniform, stylized textures and movements, lacking real-world imperfections."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers (3-4) are visible simultaneously in several frames, wearing orange uniforms and hard hats."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and machinery throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is set under a clear blue sky with open ground and no enclosing structures."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting features large-scale steel structures and heavy machinery typical of industrial construction sites."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are lifting and positioning large structural steel beams, indicating the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker operates the crane, while others guide and signal during the lift, consistent with equipment operator and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large yellow mobile crane is central to the activity; workers use hand signals and guide ropes as tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near a large crane lifting heavy beams, creating exposure to proximity and potential impact hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane is lifting heavy steel beams, which could cause severe injury or death if dropped or swung improperly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned within the swing radius and drop zone of the suspended load, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ],
+      "evidence": "Red-and-white striped barriers are visible, a supervisor in a vest is present, and warning signs (e.g., no alcohol) are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wear yellow hard hats, high-visibility vests, gloves, and sturdy boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed tasks and exposures is visibly worn by workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers use proper signaling, maintain communication, and follow safety protocols during the lift.",
+      "behavior_acts": [
+        "Crew | Guiding crane lift with hand signals | Following safe rigging procedure",
+        "Supervisor | Reviewing checklist with crew | Ensuring pre-lift safety compliance"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated simulation of a safe industrial crane lift operation with a small crew, proper PPE, and safety controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

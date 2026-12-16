@@ -1,0 +1,117 @@
+{
+  "video_id": "7527399405654150455",
+  "folder": "007_7527399405654150455.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 14341,
+    "completion_tokens": 1725,
+    "total_tokens": 16066
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Wind-turbine worker | walks on an elevated turbine blade/structure with no visible edge protection and no clear tie-off connection | fall hazard",
+        "Press worker | climbs/reaches into the press work area while the machine appears active | caught-in-between hazard",
+        "Press operator | operates or stands at the controls while another worker is in the machine danger zone | caught-in-between hazard"
+      ],
+      "evidence": "The animation shows a worker falling from a wind turbine and another worker being trapped/ejected around a large press machine.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are shown from third-person viewpoints rather than a worker-worn perspective.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The press has visible yellow guarding/striping and side safety columns, but workers still enter the danger area.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A wind turbine and a large industrial press machine are shown, along with a pallet jack-like handling device early in the indoor scene.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to a high elevated fall on a turbine and to the moving/closing parts of a large press machine.",
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated turbine fall and industrial press could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a 3D animated safety scenario showing a worker on a wind turbine blade who falls from height, followed by an indoor scene around a large industrial press. In the press scene, workers enter or work near the machine danger zone and one appears to be crushed or trapped.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows turbine/industrial equipment work rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Indoor workers near the press lack hard hats and high-visibility vests, and at least one appears to wear sneaker-like footwear.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The wind-turbine workers clearly wear hard hats, orange vests, gloves, boots, and fall-arrest harnesses.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly on the elevated turbine surface and inside/adjacent to the press danger zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows wind-energy infrastructure and an industrial press/factory setting.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks involve operating or working around industrial equipment rather than a clearly identifiable construction trade.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The people, animals, turbine, and machinery are computer-rendered rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes an outdoor wind-turbine scene and an indoor factory/industrial scene.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible at the same time in the turbine and press scenes.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

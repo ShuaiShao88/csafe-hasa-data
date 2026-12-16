@@ -1,0 +1,115 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 19848,
+    "completion_tokens": 894,
+    "thoughts_tokens": null,
+    "total_tokens": 20742
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows compilation clips of a female electrician performing real electrical installations and service work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple clips show a single worker, but the outdoor utility pole clip shows up to four workers visible at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, filming the worker from a third-person perspective across all clips."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between outdoor utility pole work and indoor residential electrical installations."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The indoor clips feature electrical panel wiring, kitchen under-cabinet lighting, and ceiling installations inside residential homes."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is installing electrical wiring, panels, and light fixtures, which are part of MEP fit-out and finishes."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is shown wiring electrical panels, pulling electrical cables, and installing light fixtures."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The worker uses ladders to reach ceilings, hand tools like wire strippers and pliers, and a power drill."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker stands on ladders to reach ceilings and works directly inside live or open electrical service panels."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working inside main electrical service panels and on ladders presents high-energy hazards of electrocution and falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in direct physical contact with electrical panels, wiring, and is standing on a ladder."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering safety controls are visible in the work areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots",
+        "gloves"
+      ],
+      "evidence": "The worker wears work boots in several clips and gloves during the electrical panel work."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is drilling and working under ceilings without safety glasses, and works in active construction zones without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands on the top cap/step of an A-frame ladder and works on electrical systems without eye protection.",
+      "behavior_acts": [
+        "Worker | Standing on the top cap of an A-frame ladder | Risk of losing balance and falling from height",
+        "Worker | Working on electrical wiring without safety glasses | Risk of eye injury from debris or electrical arcing"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A compilation of clips showing a female electrician performing various tasks including outdoor utility work, residential panel wiring, and fixture installation. Several safety infractions are visible, including standing on the top step of a ladder and working without eye protection or a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

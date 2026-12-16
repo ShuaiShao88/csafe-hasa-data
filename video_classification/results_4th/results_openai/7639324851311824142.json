@@ -1,0 +1,107 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1065,
+    "total_tokens": 6583
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | stands on a flatbed next to large coil while using a hand tool | close crush/struck-by and fall exposure with no visible edge protection"
+      ],
+      "evidence": "The worker is on the trailer bed directly beside a large coil and the open trailer edge while prying or handling the coil.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from an external third-person angle focused on the worker and trailer.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, chocks, or other visible controls are shown around the flatbed or coils.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker is holding a red-handled manual tool while standing among large coils on a flatbed.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to an open trailer edge and large heavy coils that could shift or roll.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The large coil and elevated flatbed present high-energy crush and fall hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated outdoor scene shows one worker standing on a flatbed trailer loaded with large coils. The worker uses a red-handled tool close to a coil near the unprotected trailer edge.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows material handling rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker has no visible hard hat or fall-arrest harness while working in an active area on an unprotected elevated flatbed.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "White gloves are clearly worn on the worker's hands.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly beside the large coil and near the trailer edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting shows material handling on a trailer but no specific project type is visible.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is general material handling with a hand tool.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The visuals are stylized 3D rendered characters and objects rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "Trees, sky, and an outdoor flatbed trailer are visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

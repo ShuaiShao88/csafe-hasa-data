@@ -1,0 +1,110 @@
+{
+  "video_id": "7646526996100418830",
+  "folder": "125_7646526996100418830.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 822,
+    "thoughts_tokens": null,
+    "total_tokens": 11442
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual excavation work on a construction site where a utility line has been struck."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An excavator operator is filming and at least one ground worker in a high-visibility vest is visible nearby."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from the first-person perspective of the excavator operator inside the cab."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being conducted in an open outdoor excavation area near a building."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large concrete drainage pipes and buried utility lines indicates civil infrastructure or utility work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is undergoing excavation and utility installation or relocation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The crew consists of an excavator operator and a ground laborer assisting with the utility excavation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is being operated to dig and pull up soil."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The excavator bucket has snagged and severed a multi-strand telecommunications or utility cable, creating utility strike hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator is actively pulling on a high-tension utility cable that could snap or carry electrical energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator bucket is directly hooked onto and pulling the severed utility cable."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "A black silt fence and some caution tape are visible in the background of the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The visible ground worker is wearing a hard hat and a high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker is wearing standard required PPE for the observed hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator has struck and snagged a buried utility line with the excavator bucket and continues to pull it.",
+      "behavior_acts": [
+        "OPERATOR | Pulling a snagged utility cable with the excavator bucket | Risk of snapping the cable under tension or contacting live electrical lines"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An excavator operator has struck and severely damaged a multi-strand underground utility cable (likely telecommunications or fiber optic) during excavation work, with the bucket caught on the exposed wires.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

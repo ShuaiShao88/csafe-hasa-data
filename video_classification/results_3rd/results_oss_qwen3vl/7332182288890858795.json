@@ -1,0 +1,126 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 38686,
+    "completion_tokens": 965,
+    "total_tokens": 39651
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments with exaggerated physics, such as a worker falling into water and being struck by machinery, indicating it is a simulation, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Each scene features only one worker at a time, with no other workers visible in the same frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the worker and environment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows scenes inside a factory (indoor) and outside near a crane and power lines (outdoor)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings include factory machinery, large industrial tanks, and heavy equipment, consistent with an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "The video depicts activities such as machinery operation, working on large tanks, and near power lines, which align with core shell, MEP fit-out, and startup energization phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown operating machinery, performing general labor tasks, and engaging in unspecified activities like climbing ladders or inspecting tanks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video includes robotic arms, cranes, ladders, and tools used by workers, covering all four equipment/tool categories."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown falling from heights, being struck by machinery, caught between objects, near power lines, and in close proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards involve falls from height, heavy machinery, and exposure to electricity, all of which can realistically cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are consistently shown within the zone where the energy source (e.g., machinery, falling height, electricity) can reach them."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "machine_guarding"
+      ],
+      "evidence": "The video shows warning tape, guardrails, barriers, and machine guards, indicating some safety controls are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, and boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are shown at heights without fall arrest harnesses, and no guardrails protect the edges, triggering the fall_arrest_harness rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown engaging in unsafe acts such as working near unguarded machinery, climbing without fall protection, and being too close to power lines.",
+      "behavior_acts": [
+        "Worker | Climbing ladder without fall arrest harness | Exposed to falls_from_height",
+        "Worker | Standing near operating machinery without guarding | Exposed to struck_by_object",
+        "Worker | Touching power lines from lift | Exposed to exposure_to_electricity"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video is a safety training simulation showing multiple hazardous scenarios in industrial settings, including falls from height, machinery strikes, and electrical exposure, with workers often lacking proper PPE and engaging in unsafe behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

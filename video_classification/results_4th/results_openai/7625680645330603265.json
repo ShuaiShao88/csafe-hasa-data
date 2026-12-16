@@ -1,0 +1,104 @@
+{
+  "video_id": "7625680645330603265",
+  "folder": "049_7625680645330603265.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 6902,
+    "completion_tokens": 2143,
+    "total_tokens": 9045
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Visible people | stand and walk near the parking/sidewalk area without interacting with the damaged pole"
+      ],
+      "evidence": "The visible people appear to be observing or walking past rather than performing an unsafe work act.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint overlooking a parking lot and roadway.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No cones, barriers, guardrails, or warning signs are visible around the damaged pole and debris.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Only parked/moving road vehicles and a damaged pole are visible, with no construction tools or equipment in use.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "Loose dirt/debris and a low protruding pole are present near the sidewalk and parking spaces where people pass nearby.",
+      "labels": [
+        "slips_trips_same_level",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are mainly debris and a stationary low pole rather than active machinery or a fall/electrical source.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor parking lot and sidewalk area with a red SUV near a horizontal damaged pole or barrier and scattered dirt/debris. Several people are visible nearby, and a partially built structure is visible across the road in the background.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "A partially constructed multi-story structure with exposed framing is visible in the background.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "No deterministic PPE-missing rule clearly fires because no active construction task or machinery exposure is shown for the nearby people.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, vests, gloves, safety glasses, boots, or harnesses are clearly worn by visible people.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "People are shown near the sidewalk and parking edge close enough to encounter the debris or protruding pole area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The visible construction in the background appears to be a multi-story building project rather than residential or heavy civil work.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "No specific construction trade task is being performed in the sampled frames.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be a real outdoor scene recorded in a parking lot rather than a staged or animated clip.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible activity occurs outside in a parking lot, sidewalk, and roadway area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several adults who may be workers or staff are visible at the sidewalk and parking area at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

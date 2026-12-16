@@ -1,0 +1,105 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 1574,
+    "total_tokens": 6746
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | cuts PVC pipe with a reciprocating saw while holding the pipe close to the blade | bare hand is close to the moving blade and eye protection is not visible"
+      ],
+      "evidence": "The worker holds a PVC pipe by hand while operating a reciprocating saw at close range.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from an outside viewpoint looking down at the worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guards, barriers, signage, or other listed controls are visible around the cutting task.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A yellow reciprocating saw is being used to cut PVC pipe.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker's hand is close to the reciprocating saw blade during cutting.",
+      "labels": [
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered saw blade could cause a serious laceration or amputation.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A worker outdoors beside a foundation or utility trench cuts a vertical PVC pipe with a reciprocating saw. Several PVC pipes are stubbed up from the dirt, and the worker is wearing a hard hat, vest, and work boots.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to be cutting or fitting PVC utility piping/conduit at ground level.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is cutting with a power saw and no eye protection is clearly visible.",
+      "labels": [
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing a hard hat, hi-vis vest, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hand is within inches of the saw blade while cutting.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is next to a building foundation, but the project type is not clearly identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The worker is cutting PVC conduit or pipe, but the exact MEP trade is not fully certain.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real worker performing an actual cutting task on a construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker and materials are outside on exposed dirt beside a foundation.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7597690569070005534",
+  "folder": "075_7597690569070005534.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 751,
+    "thoughts_tokens": null,
+    "total_tokens": 5871
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a first-person perspective of a worker cleaning or prepping a metal automotive differential cover."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the hands and torso of the person filming are visible."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is mounted on the worker's chest or head, showing a first-person view of their hands."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The ground surface appears to be outdoor asphalt or concrete."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The work is automotive maintenance, which does not clearly belong to a standard construction sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The task is mechanical maintenance, not a standard construction phase."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker is performing automotive mechanic work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a handheld power tool with a rotary attachment to clean the metal part."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Using a rotary power tool on metal creates flying debris and sparks that present a struck-by hazard to the eyes."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The rotary tool creates low-energy flying particles."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's hands and face are directly over the spinning tool."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing black protective gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is using a rotary power tool for grinding/cleaning without visible eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a high-speed rotary cleaning tool directly on their lap/legs, risking severe contact injury.",
+      "behavior_acts": [
+        "Worker | Operating a rotary power tool directly on their lap | High risk of the tool slipping and causing severe lacerations to the legs"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is shown from a first-person perspective using a rotary power tool to clean a metal differential cover. They are performing this task directly on their lap, presenting a severe risk of tool slippage and self-injury.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 5345,
+    "completion_tokens": 1643,
+    "total_tokens": 6988
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | walks onto/along the tanker access area during a visible vapor release without visible hard hat or hi-vis vest | exposed to harmful atmosphere, vehicle/equipment, and elevated-work hazards"
+      ],
+      "evidence": "A single worker in dark clothing is seen near and on the tanker while a large smoke or vapor plume rises from it.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person angle looking across the yard at the tanker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A guardrail is visible along the elevated tanker access walkway, but no other controls are clearly shown.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "A tanker truck/trailer and a blue access ladder or structure are visible in the yard.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is close to a tanker releasing heavy vapor, with a hose on the ground and an elevated tanker walkway present.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The tanker/vehicle, elevated work area, and vapor release are high-energy sources that could seriously injure a nearby worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor industrial yard with a large tanker trailer and access structure. A visible vapor or smoke plume rises from the tanker, and one worker approaches or stands on the tanker access area nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity appears related to operating or servicing industrial equipment rather than a clearly identifiable building phase.",
+      "labels": [
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker is in an active equipment area without a hard hat or hi-vis vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, vest, eye protection, gloves, boots, or harness are clearly visible on the worker.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly beside or on the tanker while the vapor release is occurring.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be an industrial yard with a tanker and utility/equipment structures.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The worker appears to be attending to or moving around the tanker rather than using a specific trade tool.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The scene has a rendered, simulation-like appearance rather than natural camera footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The tanker and worker are outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7647486305307331872",
+  "folder": "200_7647486305307331872.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1156,
+    "total_tokens": 6674
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | walk and stand close to a suspended rebar bundle and crane | exposed to struck-by and caught-in/crush zone",
+        "Crane/rigging crew | moves a long suspended rebar bundle without a visible exclusion zone | load could swing or drop onto nearby workers"
+      ],
+      "evidence": "Several workers approach the crane while a large bundle of rebar hangs and then drops/sets down very close to the machine.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person handheld viewpoint outside the work activity.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barricades, spotter-controlled exclusion zone, signage, guardrails, or other controls are visible around the lifting area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A yellow mobile crane is lifting a long bundle of rebar with rigging straps.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near a mobile crane and suspended/dropping rebar bundle that could strike or crush them.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended rebar bundle and mobile crane represent high-energy sources capable of fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction/material yard shows a yellow crane lifting a large bundle of steel rebar with red slings. Several workers in regular clothing walk near the crane and suspended load as the bundle swings or is lowered/dropped close to the crane.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves handling reinforcing steel for structural concrete work rather than finishing or MEP activities.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are in an active crane lifting area without visible hard hats or high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, high-visibility vests, eye protection, gloves, harnesses, or clearly protective boots are visible on the workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers walk within a few feet of the crane and beneath or beside the suspended rebar bundle's swing/drop zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows an open construction/material yard with rebar and a crane, but the final project type is not identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task shown is crane lifting/rigging and handling reinforcing steel materials.",
+      "labels": [
+        "equipment_operator",
+        "ironworker_welder",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be real handheld recording of an active crane lift in a yard.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The activity takes place outside on a dirt yard under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three workers are visible near the crane at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

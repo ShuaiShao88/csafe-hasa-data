@@ -1,0 +1,105 @@
+{
+  "video_id": "7583789190714887437",
+  "folder": "157_7583789190714887437.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 8805,
+    "completion_tokens": 2082,
+    "total_tokens": 10887
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | works immediately beside an open electrical panel | potential electrical contact or arc exposure"
+      ],
+      "evidence": "The worker kneels close to an open electrical cabinet with exposed components while installing a metal cover or panel.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint beside the worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A warning label is visible on the electrical cabinet, but no barriers or lockout controls are visible.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "No heavy machinery, access equipment, or active tools are clearly visible; the worker appears to handle a metal panel by hand.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is within arm’s reach of an open electrical enclosure with exposed components.",
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open electrical cabinet could present severe electrical energy if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "One worker is kneeling indoors in front of electrical equipment mounted on a plywood wall. He appears to lift or install a long metal panel or cover near an open electrical enclosure with exposed internal components.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task appears to be electrical equipment installation or fit-out work.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area and is not wearing a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing safety glasses and dark work gloves.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker’s body and hands are very close to the exposed electrical cabinet.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting shows electrical gear in an unfinished interior, but the project type is not clear.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task involves working at an electrical cabinet and related metal paneling.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real person performing a hands-on construction or electrical installation task.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place inside an unfinished room or equipment area.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

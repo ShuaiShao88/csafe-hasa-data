@@ -1,0 +1,110 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11560,
+    "completion_tokens": 798,
+    "thoughts_tokens": null,
+    "total_tokens": 12358
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an actual worker on a construction site performing a routine task of cutting conduit."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frame performing the task."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a third-person perspective looking down at the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is standing on dirt ground next to a concrete foundation wall outdoors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The concrete foundation, heavy-duty conduits, and worker's safety gear suggest a commercial or light industrial site."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is trimming PVC electrical conduits protruding from the ground."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is cutting PVC electrical conduits, which is typical work for an electrician or utility installer."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a battery-powered reciprocating saw (sawzall)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is cutting PVC pipe with a reciprocating saw, creating flying plastic chips and dust."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The reciprocating saw and flying plastic chips represent a low-energy hazard that is unlikely to cause fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's face and eyes are in close proximity to the cutting point where plastic debris is generated."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a white hard hat, a high-visibility safety vest, safety glasses, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is operating a power tool and handling rough materials bare-handed without safety gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a reciprocating saw bare-handed and holding the pipe close to the moving blade.",
+      "behavior_acts": [
+        "Worker | Operating reciprocating saw bare-handed | Risk of hand lacerations from the blade or sharp pipe edges"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician wearing a hard hat, safety glasses, and a safety vest uses a reciprocating saw to cut PVC conduit in the dirt next to a foundation wall, but performs the task bare-handed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

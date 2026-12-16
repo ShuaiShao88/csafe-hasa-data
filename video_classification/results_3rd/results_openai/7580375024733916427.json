@@ -1,0 +1,106 @@
+{
+  "video_id": "7580375024733916427",
+  "folder": "149_7580375024733916427.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 5864,
+    "completion_tokens": 1607,
+    "total_tokens": 7471
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "visible workers | remain/watch near a tower crane as it collapses | within potential struck-by/collapse zone"
+      ],
+      "evidence": "Workers are standing near the perimeter while the tower crane tips and collapses beside the building.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person ground-level viewpoint looking at the workers, crane, and building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A perimeter fence/tarp and guardrails on the building edges are visible.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A large tower crane is visible at the construction site.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The tower crane collapses near workers and the partially built structure, creating debris and impact exposure.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A collapsing tower crane is a high-energy source capable of fatal impact or crushing injuries.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Outdoor footage shows a multi-story building under construction during stormy weather. A tower crane suddenly tips over and collapses against or near the structure while workers in hard hats and vests stand nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure is an unfinished concrete frame with open floors and edge guardrails.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to be wearing hard hats and high-visibility vests, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible workers are wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are close enough to the collapsing crane and debris zone to be exposed if it falls toward them.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site appears to be a large multi-story building project rather than a single-family residential or heavy civil project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "No specific construction task by a worker is clearly shown beyond observing and moving away from the crane collapse.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent live handheld footage of an actual crane collapse at a construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The crane, workers, and building frame are outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible at the same time in the foreground, with another possibly visible later near the fence.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 40320,
+    "completion_tokens": 828,
+    "thoughts_tokens": null,
+    "total_tokens": 41148
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker using a rotary hammer to chisel out a wall opening and installing an electrical panel enclosure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible performing the chiseling, leveling, and plastering tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective observing the worker and the wall."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed inside a building room with finished concrete ceilings and plastered walls."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The layout and installation of an in-wall electrical distribution board are typical of residential apartment renovations."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker chisels out brickwork (renovation/demolition) to fit an electrical junction box (MEP installation)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "The worker prepares the wall cavity and installs an electrical panel enclosure, combining masonry prep and electrical rough-in tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses an electric rotary hammer, a hand level, a hammer, and a putty knife/spatula."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The dry chiseling of brick and plaster generates airborne silica dust, exposing the worker to respiratory hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is low-energy dust exposure and minor impact hazards from hand tools."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly holding the power tool and working inside the dust cloud."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No dust extraction, local exhaust ventilation, or administrative controls are implemented during the dusty work."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing protective work gloves throughout the process."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific deterministic PPE rules are triggered for the observed tasks, though respiratory protection would be recommended."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker performs the tasks methodically, uses gloves, checks alignment with a level, and secures the box properly without any clear safety violations.",
+      "behavior_acts": [
+        "Worker | Chiseling wall and installing electrical box | Safe execution of trade tasks using hand and power tools"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician chisels a cavity into a brick wall using a rotary hammer, cleans and wets the opening, applies plaster, and mounts a plastic electrical panel enclosure using a level and hammer.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

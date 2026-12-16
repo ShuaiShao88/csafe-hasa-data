@@ -1,0 +1,107 @@
+{
+  "video_id": "7596024435136613646",
+  "folder": "139_7596024435136613646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 5385,
+    "completion_tokens": 720,
+    "total_tokens": 6105
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is wearing standard construction PPE (hi-vis vest, work pants, boots) on a dirt site with tire tracks, suggesting an active work environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible across all frames; no other personnel are shown."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is focused tightly on the worker’s torso and wrist, suggesting a first-person or body-worn perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The ground is exposed dirt with tire tracks, and natural sunlight is visible, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "No building, structure, or project-specific context is visible to determine the construction sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is on bare earth with tire tracks, consistent with early site work or foundation preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is wearing general PPE and no specialized tools or equipment are visible, suggesting a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No equipment or tools are visible in the frames; the focus is on the worker’s clothing and wrist."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No active hazard exposure is visible; the worker is standing still with no machinery, height, or energy sources present."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazard source is present, so no energy level can be assigned."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard source is present, so proximity is not applicable."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No signage, supervision, barriers, guardrails, or other controls are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is clearly wearing a hi-vis vest and work boots in all frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No hazard exposure is present that would trigger a PPE-missing rule; worker is wearing vest and boots, and no other PPE is required for the observed context."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is standing still with no unsafe acts observed; no tools or hazardous actions are visible.",
+      "behavior_acts": [
+        "Worker | standing still | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a hi-vis vest and boots stands outdoors on a dirt site, likely during site preparation; no hazards, equipment, or unsafe behavior are visible.",
+      "safety_outcome": "safe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "safe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7642893155540421902",
+  "folder": "128_7642893155540421902.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 15107,
+    "completion_tokens": 2125,
+    "total_tokens": 17232
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "POV worker | Installs overhead electrical conduit using drill, level, and hand tools"
+      ],
+      "evidence": "The worker is shown installing conduit and fittings overhead while wearing gloves, with no clearly unsafe act visible.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's own hands/feet while performing the task.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No barricades, signage, guardrails, or other explicit safety controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill, level, tape/hand tools, and a ladder/access equipment are visible during the conduit installation.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker performs overhead installation from an elevated position above the floor, with floor clutter and workers below in the area.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated work position appears high enough that a fall could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker installs electrical conduit and a box inside a partially finished commercial space. The clip shows drilling, attaching conduit/fittings overhead, measuring/leveling, and other workers standing on the floor below.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task is installation of electrical conduit and boxes in an unfinished interior space.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to have hard hats/high-visibility clothing, and no deterministic missing-PPE rule can be confirmed from the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Gloves and boots are visible on the POV worker, and other workers below wear hard hats and high-visibility clothing.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The POV worker is directly within the fall hazard zone while working at height.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The interior appears to be a large nonresidential build-out with exposed ceiling systems.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is installing electrical conduit and junction boxes.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual worker performing conduit installation on a jobsite.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All work is shown inside an unfinished building interior.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The POV worker and two other workers are visible in the same work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

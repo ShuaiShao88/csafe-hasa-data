@@ -1,0 +1,107 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 9038,
+    "completion_tokens": 1714,
+    "total_tokens": 10752
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Urban street scene with workers, collapsed structure, and emergency vehicles, indicating real construction incident footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers in high-visibility vests visible in initial frames, with 3-5 individuals clearly present."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective with visible camera holder’s arm and movement, indicating worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open urban street with buildings, traffic lights, and no indoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Urban setting with tall commercial buildings in the background, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Collapsed scaffolding/structure on the street, indicating demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers in high-visibility vests with no specific trade tools visible, suggesting general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large crane-like structure visible in initial frames, indicating heavy machinery presence."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Collapsed scaffolding/structure on the street poses a risk of workers being struck by falling debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large collapsed structure could cause severe injury or death, indicating high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned near the collapsed structure, within the zone where debris could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering or administrative controls (e.g., guardrails, barriers, signage) to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers in initial frames are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE (hard hats, vests) with no missing items per the rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers standing near a high-energy hazard (collapsed structure) without clear controls, increasing risk of injury.",
+      "behavior_acts": [
+        "Workers | standing near collapsed structure | exposed to struck-by hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Urban construction site with a collapsed structure, workers in high-visibility gear, and emergency response present, indicating a recent incident.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

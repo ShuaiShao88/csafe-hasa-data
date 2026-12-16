@@ -1,0 +1,110 @@
+{
+  "video_id": "7435041455095155999",
+  "folder": "191_7435041455095155999.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 57,
+  "caption": null,
+  "duration": 57,
+  "usage": {
+    "prompt_tokens": 13649,
+    "completion_tokens": 1637,
+    "total_tokens": 15286
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Electrical worker(s) | reach into and manipulate an open electrical panel with bare hands/tools | close contact with exposed conductors creates shock/arc-flash exposure"
+      ],
+      "evidence": "Workers handle wires and breakers inside an open electrical panel with exposed conductors visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most of the clip is filmed from the worker's own viewpoint with their hands visible while working.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Electrical warning labels are visible on the panels, and yellow bollards/rails are present in the indoor work area.",
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows screwdrivers, a clamp meter/tester, tool bags, and a drill/driver being used at the panel.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are working directly inside an open electrical panel with exposed wiring and breakers.",
+      "labels": [
+        "exposure_to_electricity",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open electrical distribution panel presents potentially lethal electrical energy.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip begins with workers gathering tools near a red vehicle, then moves indoors to an electrical room or service area. Workers open an electrical panel, test circuits, handle breakers and wiring, and use hand and power tools around exposed conductors.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work consists of electrical panel testing, wiring, and breaker installation or replacement.",
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers do not trigger the deterministic missing-PPE rules beyond the electrical exposure shown.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "One visible worker wears a hard hat and hi-vis vest, and work boots are visible on workers.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers' hands and tools are inside the open panel adjacent to wiring and breaker terminals.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a large indoor commercial building service area with electrical panels and utility spaces.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is electrical panel testing, wiring, and breaker work.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows real workers and tools in an active work setting rather than an animation or staged graphic.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip starts outdoors by a vehicle and then continues indoors in an electrical room or service area.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible at the vehicle and in the indoor work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

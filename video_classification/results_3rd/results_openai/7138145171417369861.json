@@ -1,0 +1,111 @@
+{
+  "video_id": "7138145171417369861",
+  "folder": "174_7138145171417369861.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 29,
+  "caption": null,
+  "duration": 29,
+  "usage": {
+    "prompt_tokens": 8805,
+    "completion_tokens": 1655,
+    "total_tokens": 10460
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Operates a concrete saw/cutoff saw at the doorway | No safety glasses or goggles are visible during cutting, and hoses/cords lie around the work area creating trip exposure"
+      ],
+      "evidence": "The worker cuts the concrete threshold with a powered saw while hoses and cords are on the ground and no eye protection is clearly visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint facing the worker and doorway.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A red barrier tape/strap spans the doorway and the saw appears to have a blade guard.",
+      "labels": [
+        "barriers_fencing",
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A red powered concrete saw/cutoff saw with a vacuum hose is visible at the threshold.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is cutting concrete with a rotating saw near his body while cords and hoses cross the walking surface.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered rotating saw blade could cause severe injury if contacted.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker at an industrial doorway uses a powered concrete saw/cutoff saw with a vacuum hose to cut or modify the concrete threshold. He is wearing a hard hat, high-visibility vest, mask, gloves, and work boots, with cords and hoses lying across the floor and sidewalk area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to be cutting an existing concrete threshold for modification or repair.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is cutting concrete and no safety glasses or goggles are clearly visible.",
+      "labels": [
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a hard hat, high-visibility vest, red gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and feet are close to the powered saw and hoses during cutting.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a warehouse or industrial facility doorway with stored materials and equipment inside.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task is concrete cutting at a doorway threshold.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an actual worker performing a cutting task in a real facility doorway.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip shows the worker at a doorway between the indoor shop/warehouse space and the outdoor concrete apron.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at a time throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

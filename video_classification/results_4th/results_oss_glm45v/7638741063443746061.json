@@ -1,0 +1,107 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 8322,
+    "completion_tokens": 1936,
+    "total_tokens": 10258
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers engaged in construction tasks in a real-world setting with visible framing and electrical components."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the frames, with at least four workers present in the first frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, capturing their actions from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The construction site is inside a building with visible walls and framing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be for a residential building, as indicated by the framing and layout."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are handling electrical wires and boxes, which is part of mechanical, electrical, and plumbing (MEP) fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are performing tasks related to electrical installation, such as handling wires and boxes."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers are using tools for electrical work, including power tools and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are in close contact with electrical wires and components, posing an electrical hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high energy that can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with electrical sources (wires, boxes), within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear engineering or administrative controls (e.g., signage, barriers) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "At least one worker is wearing a hard hat, visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "A worker in the active work area is not wearing a hard hat, as seen in the first frame."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is performing tasks without required PPE (hard hat), which is unsafe.",
+      "behavior_acts": [
+        "Worker (in gray) | not wearing hard hat | in active work area"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers performing electrical work in an indoor residential setting, with some workers wearing hard hats and one worker missing a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

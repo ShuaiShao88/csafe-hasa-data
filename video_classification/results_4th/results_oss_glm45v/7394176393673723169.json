@@ -1,0 +1,108 @@
+{
+  "video_id": "7394176393673723169",
+  "folder": "182_7394176393673723169.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 39672,
+    "completion_tokens": 1291,
+    "total_tokens": 40963
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction work with a worker performing electrical tasks in a real construction site setting"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the video frames"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective following the worker as they move around the construction site"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Construction work is taking place inside a building with concrete block walls"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The site appears to be a commercial building under construction with electrical infrastructure being installed"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is installing electrical components and conduit, indicating mechanical, electrical, and plumbing fit-out work"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is performing electrical work and wearing a vest with 'ELECTRICAL' logo visible in some frames"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Multiple power tools (drills) and hand tools are visible on the floor near the worker"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is handling electrical components and working near live electrical infrastructure"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work presents high energy hazard that could cause serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in direct contact with electrical components and infrastructure"
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "Worker appears to be demonstrating or explaining work, suggesting supervision or training context"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker is clearly wearing a hard hat and high-visibility safety vest throughout the video"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker has appropriate PPE for electrical work (hard hat and hi-vis vest) with no missing required items visible"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is performing electrical work while wearing proper PPE and appears to be following safe work procedures",
+      "behavior_acts": [
+        "WORKER | INSTALLING ELECTRICAL COMPONENTS | USING APPROPRIATE PPE AND SAFE WORK PRACTICES"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction electrician wearing proper PPE is performing electrical installation work in an indoor commercial construction site, demonstrating safe work practices while working with electrical components",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

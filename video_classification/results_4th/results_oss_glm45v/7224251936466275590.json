@@ -1,0 +1,106 @@
+{
+  "video_id": "7224251936466275590",
+  "folder": "032_7224251936466275590.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 12506,
+    "completion_tokens": 1634,
+    "total_tokens": 14140
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "A worker is performing a construction task in a site with visible framing and wiring."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible working throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera view is from behind the worker, showing a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is inside a building under construction with interior framing and wiring."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure appears to be a residential building’s interior framing."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical components (wiring, box) typical of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical boxes and wiring, a task for electricians."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a hammer and screwdriver, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is working near multiple exposed electrical wires."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Exposed electrical wires pose a high risk of electrocution (can cause serious injury)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is working directly next to the exposed electrical wires."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., guardrails, signage) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE items (hard hat, vest, safety glasses, etc.)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active construction area with electrical hazards and is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working near exposed electrical wires without proper PPE.",
+      "behavior_acts": [
+        "WORKER | WORKING NEAR EXPOSED ELECTRICAL WIRES | WITHOUT HARD HAT OR SAFETY GLASSES"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker installs an electrical box in a residential construction site, working near exposed electrical wires without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

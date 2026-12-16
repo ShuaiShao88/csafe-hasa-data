@@ -1,0 +1,106 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 765,
+    "thoughts_tokens": null,
+    "total_tokens": 12485
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows standard quality control testing of concrete mixtures being performed by workers."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible performing and observing the concrete slump tests."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by an observer filming the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The testing is conducted on a concrete floor inside a facility or sheltered construction bay."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting and testing equipment indicate a concrete production facility or material testing laboratory."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete quality testing is associated with structural concrete placement phases."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are performing concrete slump and flow tests."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Slump cones, base plates, and trowels are used to perform the tests."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are handling wet concrete, which is highly alkaline and can cause chemical burns upon skin contact."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is chemical exposure from wet concrete, which is a low-energy contact hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the concrete and testing apparatus."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate testing area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker in the first segment wears protective gloves while handling the concrete apparatus."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker in the second segment handles the concrete cone bare-handed with no gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker handles wet concrete testing equipment bare-handed, risking chemical burns.",
+      "behavior_acts": [
+        "Worker | Lifting concrete slump cone bare-handed | Exposure to wet concrete can cause severe skin irritation or chemical burns"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video demonstrates concrete slump and flow testing. In the first segment, a worker wearing gloves lifts a cone to test highly fluid self-consolidating concrete. In the second segment, a worker bare-handedly lifts a slump cone to test a stiffer concrete mix, representing unsafe skin exposure to wet cement.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

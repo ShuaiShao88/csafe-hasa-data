@@ -1,0 +1,111 @@
+{
+  "video_id": "7591124671781686542",
+  "folder": "083_7591124671781686542.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 847,
+    "total_tokens": 8193
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows unscripted, unpolished action with real workers and machinery in a natural outdoor setting, consistent with actual construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers are visible at various points: one directing near the excavator, and two standing near the concrete wall later in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing the entire scene from a third-person perspective, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place in an open field with no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large concrete structures, earthworks, and heavy machinery suggests civil infrastructure work, not residential or commercial."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The work involves grading earth and positioning concrete structures, consistent with site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is operating the excavator; others are observing or directing, consistent with equipment operator and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large excavator is the primary equipment; no power tools are visible, but hand tools may be implied by laborer presence (though not clearly seen)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near a large excavator on a slope, and the machine itself is at risk of falling or tipping, exposing workers to both machinery proximity and fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is large, heavy, and on an unstable slope — its potential energy could cause serious injury or death if it falls or tips."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the potential fall zone of the excavator and near its moving parts, placing them in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Orange traffic cones are visible, indicating signage/warnings; a concrete wall acts as a barrier/fencing near the excavator’s path."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and high-visibility vests throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing required PPE for the hazards present (hard hats and vests); no rule for missing PPE is triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing near a large excavator on a steep, unstable slope without adequate fall protection or machine stabilization.",
+      "behavior_acts": [
+        "Workers | Standing near excavator on unstable slope | Risk of being struck or caught if machine tips"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An excavator is operating dangerously on a steep, unstable slope near workers; despite some controls (cones, vests), the proximity to high-energy machinery and lack of fall protection constitutes unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

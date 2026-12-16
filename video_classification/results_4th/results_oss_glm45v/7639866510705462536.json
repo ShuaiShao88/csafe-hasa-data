@@ -1,0 +1,108 @@
+{
+  "video_id": "7639866510705462536",
+  "folder": "183_7639866510705462536.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 11794,
+    "completion_tokens": 1977,
+    "total_tokens": 13771
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction work with equipment and workers in a real-world setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible at different points (one filming, another with feet/hands visible in some frames)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from a first-person perspective, consistent with a worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on a paved street with grass and trees visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work occurs on a residential street with houses in the background."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The work involves utility equipment (e.g., pipe clearing) typical of mechanical, electrical, or plumbing fit-out tasks."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating heavy machinery (e.g., vacuum/hydro jet equipment) to perform utility work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large yellow construction equipment is prominently featured and used in the work."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in close proximity to heavy machinery, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (e.g., the yellow equipment) poses a high risk of injury or death if contact occurs."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the zone where machinery energy could reach, as seen in frames with equipment near workers."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Traffic cones and barriers are visible to mark the work area and warn pedestrians/vehicles."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Workers wear high-visibility vests (orange/yellow stripes) and gloves (yellow) in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "A worker handling equipment near heavy machinery is not wearing a hard hat, violating PPE rules for proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker operates equipment near heavy machinery without a hard hat, creating an unsafe condition.",
+      "behavior_acts": [
+        "Worker | Handling equipment near heavy machinery without a hard hat | Lack of head protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction crew performs utility work (pipe clearing) on a residential street using heavy machinery, with safety controls like cones/barriers but missing hard hats for workers near machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

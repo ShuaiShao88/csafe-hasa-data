@@ -1,0 +1,104 @@
+{
+  "video_id": "7483272613100375339",
+  "folder": "147_7483272613100375339.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 1057,
+    "total_tokens": 5883
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "equipment operator | operates skid-steer loader in an unstable tilted position | rollover/crush hazard"
+      ],
+      "evidence": "The skid-steer tips forward and rolls onto its side/roof while the operator is inside the cab.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a fixed third-person viewpoint beside the work area.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The skid-steer has an enclosed protective cage around the operator, but no external barriers or spotter are visible.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked skid-steer loader is operating on a dirt area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The operator is inside a skid-steer as it overturns, creating a crush/rollover exposure.",
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "An overturning tracked loader is a high-energy source capable of serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor dirt work area near trees shows a tracked skid-steer loader becoming unstable and overturning. One operator appears to be inside the cab as the machine rolls onto its side/roof.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task involves earthmoving or grading on exposed soil.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The operator is visible in the active work area, but headwear and high-visibility clothing cannot be clearly confirmed through the cab.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No worn PPE is clearly identifiable through the skid-steer cab and mesh.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operator is inside the machine as it overturns, within the rollover/crush zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site is an outdoor dirt work area with trees, but the type of project is not visible.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible work is operating a skid-steer loader.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to capture a real skid-steer rollover outdoors rather than an animation or formal training scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The machine is operating outside on soil next to dense trees.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the skid-steer operator is visible in the cab.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

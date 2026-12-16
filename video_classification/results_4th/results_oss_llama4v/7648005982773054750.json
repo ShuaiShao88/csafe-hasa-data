@@ -1,0 +1,119 @@
+{
+  "video_id": "7648005982773054750",
+  "folder": "196_7648005982773054750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 163,
+  "usage": {
+    "prompt_tokens": 94202,
+    "completion_tokens": 746,
+    "total_tokens": 94948
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world construction site with workers and equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 3-4 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers and house from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors in a residential area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential house."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The house is undergoing renovation, with workers removing the roof."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The workers are removing shingles and repairing the roof."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Workers are using hand tools and power tools to remove shingles and repair the roof."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at risk of falling from the roof, being struck by falling objects, and are working near machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are exposed to high-energy hazards from the roof and equipment."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the hazardous energy sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are warning signs, supervisors present, guardrails, and barriers in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers are wearing hard hats, safety glasses, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers are not wearing required PPE such as hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols and using caution.",
+      "behavior_acts": [
+        "Worker 1 | removing shingles | using caution",
+        "Worker 2 | inspecting roof | wearing safety glasses"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a residential construction site with workers removing the roof and repairing it. Workers are exposed to hazards but appear to be following safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7581407883418537234_s02",
+  "folder": "003_7581407883418537234_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 13859,
+    "completion_tokens": 680,
+    "total_tokens": 14539
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with no indication of staging or simulation."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The video primarily shows an outdoor setting with a construction site, but some frames are unclear."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, such as a road or utility work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "unclear"
+      ],
+      "evidence": "The site appears to be in the early stages of preparation, but the exact phase is not clear."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "unclear"
+      ],
+      "evidence": "There is no clear indication of a specific trade, but the presence of a construction site suggests laborer or helper roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "none"
+      ],
+      "evidence": "There is no heavy machinery visible, but the site appears to be prepared for large equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The site has potential hazards such as exposed environments and possible machinery proximity."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present do not appear to be high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "There are no workers visible, so proximity to sources is not a concern."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing",
+        "none"
+      ],
+      "evidence": "There are some signs and barriers visible, but their effectiveness is unclear."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "There are no workers visible to assess PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "There are no workers visible, so behavior cannot be assessed.",
+      "behavior_acts": []
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a construction site with no workers, likely in the early stages of site preparation for a heavy civil infrastructure project.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

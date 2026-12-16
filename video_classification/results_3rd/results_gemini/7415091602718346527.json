@@ -1,0 +1,110 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 17220,
+    "completion_tokens": 870,
+    "thoughts_tokens": null,
+    "total_tokens": 18090
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "A woman is shown building a wooden shed structure in a backyard setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "A female worker is on the ladder, and a male worker briefly enters the frame to assist her."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned on a tripod or held by a third person, capturing the entire scene from a fixed perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors in a wooded residential yard."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction of a small backyard utility shed is typical of residential DIY or light contracting."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is installing wire mesh or fencing material onto the framing of the shed structure."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing basic carpentry, framing, and utility installation tasks on a wooden shed."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "An A-frame stepladder is used for access, and a cordless power drill is used to fasten the wire mesh."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is standing near the top cap of an A-frame ladder, creating a fall hazard, and is reaching overhead to work."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The fall height from the ladder is under 4 feet, and the hand-held power tools represent low-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the ladder while performing the task."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are present to mitigate the fall or tool hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing casual clothing and sneakers, with no personal protective equipment visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is using a power drill to fasten materials overhead without wearing safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands on the top steps of the ladder and reaches awkwardly, while another worker holds her hips instead of securing the ladder.",
+      "behavior_acts": [
+        "Worker | Standing on the top step/cap of an A-frame ladder | Unstable footing and high risk of losing balance",
+        "Helper | Holding the worker's hips instead of securing the ladder | Fails to stabilize the climbing equipment properly"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A female worker stands on the top steps of an A-frame ladder to secure wire mesh to a backyard shed using a cordless drill. She lacks eye protection and proper ladder safety practices, and a helper briefly assists by holding her hips rather than stabilizing the ladder.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

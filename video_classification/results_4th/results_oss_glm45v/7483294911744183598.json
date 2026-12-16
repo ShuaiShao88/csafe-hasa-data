@@ -1,0 +1,116 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "prompt_tokens": 43718,
+    "completion_tokens": 1207,
+    "total_tokens": 44925
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows cartoon-style characters with exaggerated movements and visual effects typical of animations rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible throughout the video, with 2-5 workers appearing in different scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera follows workers from a third-person perspective, showing them from various angles rather than from a first-person viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both indoor scenes (inside buildings with industrial interiors) and outdoor scenes (near construction equipment and open areas)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes industrial buildings, heavy machinery, and construction activities typical of industrial projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows various construction phases including site work, building structure, and what appears to be mechanical/electrical installations."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown operating heavy machinery and performing general labor tasks throughout the video."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "The video prominently features cranes and other heavy machinery, as well as what appears to be access equipment like lifts."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are shown near heavy machinery, there are falling objects, and some workers appear to be at height, creating multiple hazard exposures."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards involve heavy machinery and potential falls that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown operating and standing very close to heavy machinery and other hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear safety controls like guardrails, barriers, or proper signage are visible in the scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are clearly wearing red hard hats, and some appear to be wearing high-visibility safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "At least one worker is shown wearing sandals instead of appropriate work boots in some scenes."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple workers engage in risky behaviors including working near moving machinery and failing to maintain safe distances.",
+      "behavior_acts": [
+        "Worker | Operating near moving crane | Without maintaining safe distance",
+        "Worker | Walking under suspended load | Without hard hat or safety gear",
+        "Worker | Handling materials near heavy equipment | Without proper PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows animated construction workers engaging in various tasks around heavy machinery, demonstrating multiple safety hazards and some workers wearing inadequate PPE while performing risky behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

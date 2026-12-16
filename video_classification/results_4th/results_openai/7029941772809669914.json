@@ -1,0 +1,107 @@
+{
+  "video_id": "7029941772809669914",
+  "folder": "053_7029941772809669914.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4307,
+    "completion_tokens": 1598,
+    "total_tokens": 5905
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | leaves or drops a hand tool on an elevated curved surface | tool can slide/fall to a lower level and strike someone"
+      ],
+      "evidence": "A red hand tool is shown on the elevated curved surface and later appears over the side below the top edge.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking at the worker and platform.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Yellow guardrails surround the elevated work area.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "An elevated guarded access platform and a red hand tool are visible.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is on an elevated structure and a hand tool appears to fall or slide over the edge.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the elevated structure or a falling tool from height could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A worker in high-visibility clothing is on top of an elevated industrial structure with yellow guardrails. A red hand tool lies on the curved surface near the edge and later appears down the side, suggesting it slid or fell from height.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The exact construction phase is not clear from the limited view of the industrial structure.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker appears to have high-visibility clothing and boots, and the fall edge is protected by guardrails so no deterministic missing PPE rule fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing a high-visibility vest and work boots, with a hard hat partially visible.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker and loose hand tool are within the elevated work area where the tool can slide off the edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting shows large industrial-looking structures and yellow access railings.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "No specific trade task is clearly shown beyond a worker being present near a hand tool.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames look like real footage of a worker on an industrial platform rather than animation or a staged classroom demonstration.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work area is outside with open surroundings visible beyond the platform.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

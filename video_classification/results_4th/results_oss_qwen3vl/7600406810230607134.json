@@ -1,0 +1,111 @@
+{
+  "video_id": "7600406810230607134",
+  "folder": "072_7600406810230607134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 154,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 809,
+    "total_tokens": 43995
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a genuine construction site with active earthwork, trenches, and a worker in PPE, filmed in a casual, unscripted manner."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the video, appearing in the final frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is held from a first-person perspective, with the worker's hand and arm visible, indicating a body-worn or handheld point-of-view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under a blue sky with palm trees and open dirt ground."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The site features large-scale earthwork, trenches, and utility installations typical of civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is in the early phase with grading, trenching, and utility pipe installation, consistent with site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is inspecting trenches and utilities, a task typically performed by a laborer or helper on a civil site."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A bulldozer is visible in the background, and the worker uses hand gestures to point at features, implying hand tool use or inspection."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The uneven, muddy ground creates slip/trip hazards, and heavy machinery is operating in the background."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are slips/trips and proximity to machinery, which are low-energy risks compared to falls or electricity."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is not near the operating machinery and is standing at a safe distance from trenches and equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Green utility markers are visible, and materials are laid out in an organized manner, indicating some controls are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is fully equipped with required PPE for the visible tasks and environment."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is inspecting the site and pointing out features without engaging in any unsafe acts.",
+      "behavior_acts": [
+        "Worker | Inspecting trenches and utilities | Safe, observational behavior"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in full PPE conducts a site inspection on a heavy civil infrastructure project during the site preparation phase, with visible trenches, utility pipes, and heavy machinery in the background. The environment is outdoor and muddy, with some controls in place. No unsafe behavior is observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

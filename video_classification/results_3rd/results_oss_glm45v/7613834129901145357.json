@@ -1,0 +1,110 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 17666,
+    "completion_tokens": 1833,
+    "total_tokens": 19499
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers performing construction tasks like bending, measuring, and installing metal pipes, which is consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible: one in a high-visibility vest and hard hat, and another (camera operator) with red gloves."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the camera operator’s hands, feet, and tools."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene features brick walls, concrete flooring, and visible sky, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction site appears to be part of a commercial building, with industrial equipment and brick walls visible."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are installing metal pipes/conduit along walls, which is typical of mechanical, electrical, or plumbing (MEP) fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Workers are bending and installing metal pipes, a task associated with plumbing or HVAC trades."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Workers use hand tools (pipe bender, tape measure) and power tools (drill) for installation tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "A worker is standing on a ladder to install pipes, posing a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling from a ladder is a high-energy hazard that could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker on the ladder is in close proximity to the ground, where a fall would occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or supervision are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "One worker wears a hard hat, high-visibility vest, and boots; the camera operator wears red gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker on the ladder is wearing all required PPE (hard hat, vest, boots), so no PPE is missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing tasks with appropriate PPE and using ladders safely.",
+      "behavior_acts": [
+        "WORKER ON LADDER | INSTALLING PIPE | USING LADDER WITH ASSISTANCE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers installing metal pipes on the exterior of a commercial building, with one worker on a ladder and another assisting, using various tools and wearing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

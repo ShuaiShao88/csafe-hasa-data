@@ -1,0 +1,106 @@
+{
+  "video_id": "7590893364506103095",
+  "folder": "099_7590893364506103095.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 48,
+  "caption": null,
+  "duration": 48,
+  "usage": {
+    "prompt_tokens": 12092,
+    "completion_tokens": 1097,
+    "total_tokens": 13189
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | cuts/strips electrical conductors with pliers | no visible eye protection in an active electrical work area",
+        "worker | works in exposed metal-stud construction area | no visible hard hat"
+      ],
+      "evidence": "The worker is manipulating and cutting/stripping wires with pliers near an electrical box without visible hard hat or eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint looking at the worker.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, or other listed controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill/driver, pliers, and a screwdriver-like hand tool are visible while the worker works on wiring.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker directly handles exposed electrical conductors in an unfinished wall/ceiling area.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible source is electrical wiring, which can be high energy if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "One worker is inside an unfinished building space with metal studs, conduit, ceiling wires, and an electrical box. He uses pliers and hand tools to cut or strip electrical wires and appears to install or connect wiring.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is installation/connection of electrical wiring in an unfinished interior space.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and is cutting/stripping wire without visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, safety glasses, gloves, boots, or harness are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly on the electrical conductors and box.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished metal-stud interior and overhead MEP systems suggest a nonresidential building fit-out.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is handling and connecting electrical conductors at an electrical box.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows a person performing real wiring work in an unfinished construction area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker is inside an unfinished interior space with ceiling framing and MEP systems overhead.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

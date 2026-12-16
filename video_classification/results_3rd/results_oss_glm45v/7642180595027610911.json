@@ -1,0 +1,109 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 112,
+  "usage": {
+    "prompt_tokens": 15820,
+    "completion_tokens": 1991,
+    "total_tokens": 17811
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows workers in a trench with construction equipment, typical of real construction footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum of 2-3 workers visible at once (one in trench, 1-2 on edge)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the worker and trench from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open trench with natural light, no indoor structures."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Trench work for underground utilities, typical of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Trench excavation, part of site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing trench excavation tasks, typical of laborers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Excavator visible in background; workers using hand tools in trench."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker in deep trench (fall hazard); heavy machinery (excavator) nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Deep trench (>4ft fall) and heavy machinery are high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker inside trench, close to edge (fall zone) and machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or shoring in the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker wearing white hard hat and orange high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker in deep trench (falls_from_height hazard) has no harness and no guardrail."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker in deep, unprotected trench with unstable walls.",
+      "behavior_acts": [
+        "WORKER | working in a deep trench without fall arrest harness or guardrail | no fall protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers performing trench excavation with a worker in a deep, unprotected trench, exposing them to fall hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

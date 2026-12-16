@@ -1,0 +1,107 @@
+{
+  "video_id": "7649073239230139656",
+  "folder": "048_7649073239230139656.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 40301,
+    "completion_tokens": 638,
+    "total_tokens": 40939
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real demolition site with heavy machinery and a building being torn down."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the demolition from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The demolition site is outdoors, but the environment is not clearly shown due to the focus on the building and machinery."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The video shows the demolition of a large building, which is part of heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The video clearly shows a building being demolished."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The task being performed is demolition."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow excavator is being used for demolition."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The excavator poses a risk to people who might be struck by falling objects or the machinery itself."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator and falling debris represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Although workers are not visible, the camera maintains a safe distance from the demolition site."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "shoring_trench_protection"
+      ],
+      "evidence": "There are barriers and shoring present to protect against falling debris and structural collapse."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible in the video frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so PPE cannot be assessed."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "There are no visible workers engaging in unsafe behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A large building is being demolished using a yellow excavator, with no workers visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

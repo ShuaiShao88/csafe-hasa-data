@@ -1,0 +1,112 @@
+{
+  "video_id": "7624934957844024579",
+  "folder": "018_7624934957844024579.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 47,
+  "caption": null,
+  "duration": 47,
+  "usage": {
+    "input_tokens": 30847,
+    "output_tokens": 1143,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D rendered characters and pumpjack with watermark; clearly CGI simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two to three red-suited workers visible at the wellhead site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of the animated workers and pumpjack."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open desert oilfield with sky visible throughout."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Oil well pumpjack and wellhead equipment indicate industrial oil/gas operation."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers servicing/dismantling wellhead and pump components."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "Oilfield operators working on pumpjack and wellhead, not a standard building trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Large pumpjack with moving beam and workers using wrenches on the polished rod."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between",
+        "falls_from_height"
+      ],
+      "evidence": "Workers near moving pumpjack belts/gears and climbing on elevated structure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Moving mobile machinery (pumpjack beam, belt drive) can kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand directly beside and handle the moving machinery."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning sign board and yellow railing/fencing visible around the site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wear red hard hats, coveralls, gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near operating machinery lack hi-vis vests over red coveralls."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker climbs elevated pumpjack structure near moving parts without fall protection."
+    },
+    "your_confidence": "2 - Slightly confident",
+    "behavior_acts": [
+      "Worker | climbing on pumpjack structure near moving belt/gears | exposed to caught-in and fall hazards without harness",
+      "Worker | handling wellhead components close to machinery | proximity to moving equipment"
+    ],
+    "overall": {
+      "scene_summary": "Animated oilfield scene showing red-suited workers servicing a pumpjack and wellhead, operating near moving machinery and climbing elevated structures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

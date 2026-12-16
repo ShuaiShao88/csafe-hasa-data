@@ -1,0 +1,106 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "input_tokens": 3757,
+    "output_tokens": 1064,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "First two frames are 3D-rendered animation of a warehouse forklift scene; last two are a stylized talking presenter."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One animated worker near the paper rolls plus a forklift operator; presenter appears separately."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the warehouse scene and the presenter."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Animated scene is inside a warehouse with roof and framing."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Warehouse with large paper rolls and forklift handling indicates industrial/manufacturing storage."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Material handling in a warehouse, not a clear construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A forklift operator and a laborer moving/handling paper rolls."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A forklift and overhead crane are present in the animated warehouse."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "A worker is being crushed/pinned between rolling paper rolls near a forklift."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Mobile forklift and heavy rolling paper rolls capable of crushing a worker."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly between the rolls and the forklift, inside the crush zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No barriers, guarding, or supervision visible in the animated scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Animated worker wears a hard hat; presenter wears hard hat and hi-vis vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Visible workers wear hard hats; no PPE rule clearly fires from the animation."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker stands in the path of a moving forklift and rolling heavy rolls."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated safety demonstration showing a warehouse worker being crushed between paper rolls near a forklift, followed by a stylized presenter in hard hat and hi-vis vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

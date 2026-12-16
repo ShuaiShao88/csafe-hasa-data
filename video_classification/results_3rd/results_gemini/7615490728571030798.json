@@ -1,0 +1,111 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 797,
+    "thoughts_tokens": null,
+    "total_tokens": 12517
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers on an active excavation site with heavy machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are four workers visible on the ground near the trench."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is from the operator's seat inside the excavator cab, showing the controls and operator's boots."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outside in an open dirt area."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The crew is performing trenching and excavation work around utility lines."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The workers are excavating and preparing a trench."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "A laborer is digging inside the trench with a hand shovel while an equipment operator records from the cab."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is being operated, and a worker is using a manual shovel."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "A worker is inside an unprotected trench directly in front of an active excavator bucket."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator bucket and the potential for trench cave-in represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly inside the trench near the excavator bucket."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no trench shields, shoring, or physical barriers protecting the worker in the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker in the trench is wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing the standard required PPE for general site presence."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is working inside an un-shored trench directly in the path of heavy machinery.",
+      "behavior_acts": [
+        "Worker | Digging inside an unprotected trench | Risk of trench collapse and being struck by the excavator bucket"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric view from an excavator cab shows a laborer digging with a shovel inside an unprotected, un-shored trench directly in front of the machine's bucket, while other crew members watch from above.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

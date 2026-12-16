@@ -1,0 +1,114 @@
+{
+  "video_id": "7524724398935313694",
+  "folder": "089_7524724398935313694.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 934,
+    "total_tokens": 8120
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a large-scale, complex concrete lift operation with multiple workers, cranes, and debris, consistent with real construction activity rather than a staged or simulated event."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "At least 8 workers are visible across the frames: 3 on the lifted structure, 1 on the crane platform, and 4+ on the ground level."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed, third-person viewpoint, capturing the entire operation from a distance, not from a worker’s perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an overcast sky, with no visible indoor structures enclosing the work area."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the building under construction, with multiple floors and large concrete elements, suggests a commercial project rather than residential or industrial."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The work involves lifting a large precast concrete element into place on a multi-story structure, which is characteristic of core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are guiding a crane-lifted element (equipment operator role), others are on the ground assisting (laborer/helper), and some roles are indistinct (other)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Two large tower cranes (heavy machinery) are lifting the structure, and workers are standing on scaffolding and the lifted element (access equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are on an elevated, suspended concrete structure (falls_from_height), the structure itself is a potential falling object (struck_by_object), and they are near large cranes (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended concrete structure, if it fell, could cause death or serious injury, and the cranes represent high-energy machinery capable of catastrophic failure."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly on the suspended concrete element and near the crane’s lifting cables, placing them within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "supervision_present"
+      ],
+      "evidence": "The lifted structure has temporary guardrails, and at least one worker appears to be observing from a crane platform, suggesting supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules: workers are on height but have guardrails (no fall harness required), and no grinding/cutting without eye protection is observed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing on a suspended, unsecured concrete element without fall arrest harnesses, which is unsafe despite the presence of guardrails.",
+      "behavior_acts": [
+        "Workers on lifted structure | Standing on suspended concrete element without fall arrest harness | Exposed to fall risk despite being above 4ft"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A large crew is lifting a heavy concrete structure with cranes on a commercial site; workers are exposed to high-energy hazards including falls and struck-by, with some unsafe behavior observed despite PPE and guardrails.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

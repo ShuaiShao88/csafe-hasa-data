@@ -1,0 +1,106 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 693,
+    "total_tokens": 5178
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a roof with a worker's shadow, suggesting authentic on-site recording."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker’s shadow is visible across all frames, indicating a single person present."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The shadow of the person holding the camera is visible, indicating a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors, showing a roof, grass, and a wooden fence under daylight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The roof and surrounding fence suggest a single-family home, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The roof is fully shingled and appears complete, indicating the finishes phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is on a roof, implying they are performing roofing work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No tools or equipment are visible in the frames, only the roof surface and a vent pipe."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a roof with no visible edge protection, exposing them to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height on a roof can cause serious injury or death, qualifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s shadow is on the roof near the edge, indicating they are in the fall hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, signage, or supervision are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible on the worker; only their shadow is seen, and no gear can be confirmed."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls from height and has no visible harness or guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is on a roof without fall protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | standing on roof edge without fall arrest | exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single roofer is working on a residential roof without fall protection, exposing them to high-energy fall hazard; no PPE or controls are visible, and the behavior is unsafe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

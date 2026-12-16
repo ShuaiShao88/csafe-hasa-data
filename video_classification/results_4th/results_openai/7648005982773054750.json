@@ -1,0 +1,115 @@
+{
+  "video_id": "7648005982773054750",
+  "folder": "196_7648005982773054750.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 163,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 2782,
+    "total_tokens": 22140
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Roof workers | work on sloped roof edges without visible fall protection | fall hazard over 4 ft",
+        "Ground crew | stand and work near an unstable roof/porch section and loose materials | struck-by or caught-in collapse hazard",
+        "Workers near street/driveway | work around moving/parked vehicles with some workers lacking hi-vis | traffic visibility hazard"
+      ],
+      "evidence": "Workers are on the roof and on the lawn while roof sections and materials appear unstable and exposed, with no guardrails or harnesses visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a handheld third-person viewpoint across the yard and street.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No roof guardrails, exclusion barriers, or organized barricaded drop zone are visible around the active work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Ladders, hoses, and a red portable compressor/generator-like unit are visible at the residential work site.",
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to roof-edge falls, loose or collapsing roof/porch materials, cluttered hoses/tarps, and nearby vehicle traffic.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The roof work and apparent structural collapse potential involve fall heights and heavy building components that could seriously injure or kill.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A crew is working on the exterior roof and front porch roof of a residential house. Several workers are on the ground and at least one or two are on the roof while materials, ladders, tarps, hoses, and vehicles are around the site.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The existing house roof and porch area are being repaired or replaced during exterior renovation work.",
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers in the active area lack hard hats, roof workers lack visible harnesses, and some workers near traffic lack hi-vis clothing.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some ground workers wear high-visibility shirts or vests, and at least one worker appears to wear work boots.",
+      "labels": [
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly on the roof edges and under or near the unstable roof/porch materials and street-side vehicle area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is being performed on a single-family-style house in a neighborhood.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is roof and exterior renovation work with ground helpers supporting the job.",
+      "labels": [
+        "roofer",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows an active jobsite with workers, vehicles, materials, and no signs of animation or staged instruction.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs outside around the house, roof, yard, sidewalk, and street.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple roof and ground workers are visible at the same time, reaching at least six people in wider shots.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

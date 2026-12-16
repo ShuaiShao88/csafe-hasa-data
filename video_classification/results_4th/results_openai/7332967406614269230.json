@@ -1,0 +1,106 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4307,
+    "completion_tokens": 1582,
+    "total_tokens": 5889
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers near the crane area | stand or walk close to an overhead suspended load | struck-by/crush risk if the load or hook drops or swings"
+      ],
+      "evidence": "Workers are visible on the floor near an overhead crane hook and suspended load.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint looking across the work area.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Yellow railings and elevated platform guardrails are visible around parts of the industrial work area.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "An overhead crane and hook block are visible above the work area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near an overhead crane and suspended load that could swing or fall.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The overhead crane and suspended load represent a high-energy source capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an indoor industrial facility with an overhead crane operating above floor-level workers. Workers are also shown near a large pile of loose material and structural elements inside the facility.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The exact construction phase is not clear from the sampled frames.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers near the machinery do not appear to be wearing high-visibility vests, and some workers in the active work area appear to lack hard hats.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least some workers near the crane are clearly wearing yellow hard hats.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the potential drop or swing zone of the overhead crane load.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a large industrial building with overhead crane rails and heavy process structures.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task appears to involve general material handling around industrial equipment rather than a specialized trade task.",
+      "labels": [
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real workers and industrial equipment in a physical facility.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work takes place inside a large enclosed industrial building.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to two workers are visible at the same time in the sampled frames.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

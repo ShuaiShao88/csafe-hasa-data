@@ -1,0 +1,108 @@
+{
+  "video_id": "7625680645330603265",
+  "folder": "049_7625680645330603265.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 10786,
+    "completion_tokens": 736,
+    "total_tokens": 11522
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The clip shows a parking lot incident with vehicles and bystanders, but lacks context to determine if it is real work footage, staged, or promotional."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple individuals are visible in the background and near vehicles, appearing to be 2-5 people at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person angle, capturing the scene from a fixed external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors in a parking lot with grass, pavement, and vehicles."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The background includes a multi-story building under construction, suggesting a commercial development site."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building in the background is in the structural framing phase, consistent with core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Individuals appear to be bystanders or general laborers; no specific trade activity is clearly visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Vehicles (SUVs, van) are present, and a metal pole is being handled, suggesting hand tool use or vehicle-related work."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Vehicles are parked near people, and loose dirt/debris on the pavement creates a trip hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard sources (parked vehicles, loose dirt) are unlikely to cause severe injury, indicating low energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "People are standing near parked vehicles and walking over debris, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Yellow parking lines and black-and-yellow wheel stops act as visual warnings and physical barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visibly wearing any PPE; individuals appear to be bystanders or non-workers."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are engaged in hazardous tasks requiring PPE; bystanders are not expected to wear it."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No clearly unsafe or safe work-related behavior is observed; people are standing or walking casually.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Outdoor commercial construction site parking lot with vehicles, bystanders, and debris; low-energy hazards present but no clear unsafe work behavior or PPE use.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

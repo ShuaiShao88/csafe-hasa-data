@@ -1,0 +1,109 @@
+{
+  "video_id": "7628015513368595719",
+  "folder": "096_7628015513368595719.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 8086,
+    "completion_tokens": 758,
+    "total_tokens": 8844
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Man is deliberately positioning wood on a table saw in a clean, organized garage setting, suggesting a demonstration rather than active work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one man is visible throughout the entire clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned in front of the worker, providing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is clearly inside a garage or workshop with shelves and stored items in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential garage, not a commercial or industrial site."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is cutting wood, likely for a finishing or trim task, not structural or foundational work."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using a table saw to cut wood, which is a core carpentry task."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A table saw, which is a power tool, is being used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "struck_by_object"
+      ],
+      "evidence": "Sawdust is visible in the air and on surfaces, indicating exposure to harmful particulates; the spinning blade poses a struck-by hazard if contact occurs."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The table saw blade is spinning and capable of causing severe injury or amputation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are within inches of the spinning blade, placing him in the zone of potential injury."
+    },
+    "controls": {
+      "labels": [
+        "machine_guarding"
+      ],
+      "evidence": "The table saw has a visible blade guard and splitter, which are forms of machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any visible PPE such as safety glasses, gloves, or a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is cutting wood without eye protection (safety_glasses_goggles) and handling material bare-handed (gloves)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a table saw without required PPE and with hands too close to the blade.",
+      "behavior_acts": [
+        "Worker | Operating table saw without safety glasses | Risk of eye injury from flying debris",
+        "Worker | Handling wood bare-handed near spinning blade | Risk of laceration or amputation"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a residential garage demonstrates cutting wood on a table saw without required PPE, exhibiting unsafe behavior with high-energy hazard exposure despite some machine guarding.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "video_id": "7358164197353622830",
+  "folder": "198_7358164197353622830.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 46608,
+    "completion_tokens": 1722,
+    "total_tokens": 48330
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video has a stylized, computer-generated appearance with exaggerated movements and safety scenarios typical of animations rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible throughout the video, with a maximum of 2 workers visible at the same time in several scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera shows the workers from an external, third-person perspective rather than a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both outdoor scenes with large equipment and industrial areas, as well as indoor scenes with ladders and industrial interiors."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting features heavy industrial equipment, machinery, and industrial buildings typical of an industrial construction site."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video shows various construction activities but doesn't clearly indicate a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "unclear"
+      ],
+      "evidence": "Workers appear to be performing general labor tasks, but specific trade identification is unclear from the visual content."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows large cable spools (heavy machinery), ladders (access equipment), and what appear to be power tools or hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "manual_handling_ergonomic",
+        "caught_in_between"
+      ],
+      "evidence": "Workers are shown near heavy machinery, at heights without proper protection, handling unstable loads, and in positions where they could be caught in machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown (heavy machinery, falls from height) could realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown in immediate danger zones near machinery, heights, and unstable loads."
+    },
+    "controls": {
+      "labels": [
+        "none",
+        "unclear"
+      ],
+      "evidence": "No clear safety controls like guardrails or proper supervision are consistently visible throughout the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "gloves"
+      ],
+      "evidence": "Some workers are seen wearing hard hats, fall arrest harnesses, and gloves in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Workers are shown wearing inappropriate footwear (sandals) instead of safety boots in several scenes."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple unsafe acts are visible including working near machinery without proper PPE, working at height without fall protection, and handling unstable loads.",
+      "behavior_acts": [
+        "WORKER | working near heavy machinery without proper PPE | exposure to caught-in hazard",
+        "WORKER | climbing ladder without fall protection | falls from height hazard",
+        "WORKER | standing on unstable load of bags | manual handling ergonomic hazard",
+        "WORKER | wearing sandals instead of safety boots | foot injury hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows animated construction workers performing various tasks with multiple safety hazards and unsafe behaviors, including working near heavy machinery, at heights, and on unstable loads without proper safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

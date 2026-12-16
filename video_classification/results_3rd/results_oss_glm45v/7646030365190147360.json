@@ -1,0 +1,107 @@
+{
+  "video_id": "7646030365190147360",
+  "folder": "199_7646030365190147360.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8640,
+    "completion_tokens": 1259,
+    "total_tokens": 9899
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with heavy machinery and a worker visible."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is seen walking near the excavator in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and natural landscape are visible, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Construction site with heavy machinery (excavator) typical of industrial projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Dirt ground and equipment setup suggest early construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Excavator is being operated, indicating equipment operator trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large excavator is the primary equipment visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is walking near the moving excavator, exposing them to machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator is a high-energy source that could realistically cause harm or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is within the vicinity of the moving excavator, inside the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety barriers, guardrails, or other engineering controls around the machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing casual clothes (t-shirt, shorts) with no PPE visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker near heavy machinery (proximity_to_machinery) without a hard hat or high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is near moving heavy machinery without required PPE.",
+      "behavior_acts": [
+        "Worker | walking near moving excavator | no PPE (hard hat, vest) while near heavy machinery"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site with an excavator moving near a worker who is not wearing PPE (hard hat, vest).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

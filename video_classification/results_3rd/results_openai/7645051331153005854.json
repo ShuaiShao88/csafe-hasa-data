@@ -1,0 +1,108 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 9497,
+    "completion_tokens": 1140,
+    "total_tokens": 10637
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works at an open electrical panel and receptacle wiring with bare hands and no visible lockout | exposure to energized electrical components",
+        "Worker | uses a power drill near wood and electrical boxes without visible eye protection | risk of eye injury from debris"
+      ],
+      "evidence": "The worker handles wiring at an open breaker panel and uses a drill while no eye protection or lockout controls are visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed by another person or handheld camera viewing the worker from outside his body.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No lockout/tagout, barriers, signage, guarding, or other visible safety controls are shown around the electrical work.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill, electrical tester/meter, and small hand tools are visible during the installation work.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is exposed to open electrical panels, wiring, receptacles, and testing equipment.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open electrical service equipment and receptacle wiring present a potentially lethal electrical-energy source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker performs electrical work at a residential exterior panel and inside an exposed wall or garage/storage area. He removes and installs wiring, drills near studs and boxes, mounts receptacles, and tests the outlet with a meter.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is installing and connecting electrical wiring and receptacles in an existing structure.",
+      "labels": [
+        "mep_fit_out",
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat and drills without visible safety glasses.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, hi-vis vest, safety glasses, gloves, boots, or fall-arrest harness are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly at the open panel and receptacle wiring.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work occurs on a house-like exterior wall and garage/storage area.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The worker opens a breaker panel, routes conduit and wire, installs receptacles, and uses electrical test equipment.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows ordinary on-site work with a real person, tools, wiring, and building surfaces rather than animation or a formal demonstration setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip begins outdoors at an exterior wall panel and continues inside an exposed wall or garage/storage space.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

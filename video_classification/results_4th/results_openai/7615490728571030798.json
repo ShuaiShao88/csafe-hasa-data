@@ -1,0 +1,110 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 2173,
+    "total_tokens": 7345
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in trench | works inside an unshored excavation near equipment | cave-in/caught-in and machinery proximity hazard",
+        "Workers at excavation edge | stand near an unguarded trench edge | fall hazard"
+      ],
+      "evidence": "A worker is down in the excavation while others stand at the edge and no shoring or edge protection is visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most of the visible action is shown from a third-person view overlooking the excavation, with a smaller cab view also present.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, fencing, trench shoring, warning signage, or other protective controls are visible around the excavation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows a heavy-equipment cab with controls and a worker using a shovel in the trench.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to an open excavation, possible cave-in, and nearby heavy machinery.",
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open trench and heavy machinery present high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Outdoor workers in high-visibility clothing are around an open excavation or trench. One worker is inside the trench using a shovel while other workers stand near the edge, and the lower view shows a heavy-equipment operator position.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity shown is excavation/trenching in soil.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers near the unguarded excavation edge have no visible fall-arrest harness, while hard hats and vests are visible.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers are clearly wearing hard hats, high-visibility vests, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A worker is inside the trench and within the working area of the excavation and nearby machinery.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows outdoor trenching/earthwork, but the specific project type is not fully identifiable.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "One worker is manually digging while a heavy-equipment operator position is visible.",
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to show an actual active worksite with workers, vehicles, and equipment.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation and workers are outdoors in daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to several workers are visible at once, including workers at the edge, one in the trench, and the equipment operator's boots.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

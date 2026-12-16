@@ -1,0 +1,114 @@
+{
+  "video_id": "7587141129766833422",
+  "folder": "046_7587141129766833422.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 647,
+    "total_tokens": 11455
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration with a man speaking in the foreground and workers in the background."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The workers are in an indoor construction site."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are installing floor joists."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing carpentry tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using a circular saw and a hammer."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are using power tools and are near each other."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tools being used do not appear to have high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are near each other and the power tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures being used."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "none"
+      ],
+      "evidence": "One worker is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are not wearing high-visibility vests, safety glasses, gloves, or proper footwear."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be working safely, but there is room for improvement.",
+      "behavior_acts": [
+        "Worker 1 | using circular saw | ",
+        "Worker 2 | holding wood | "
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Two workers are installing floor joists in a residential construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

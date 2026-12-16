@@ -1,0 +1,113 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 14818,
+    "completion_tokens": 2177,
+    "total_tokens": 16995
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing construction tasks like roofing, concrete work, and pool renovation in outdoor settings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum 3-4 workers visible at the same time across scenes (e.g., pool area with 3-4 workers, roof scenes with 2-3 workers)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective used in all frames, showing workers and their actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are outdoors with visible trees, buildings, and open sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work on residential structures like roofs and pools, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes",
+        "site_preparation_foundation"
+      ],
+      "evidence": "Roofing tasks (finishes) and concrete work (site_preparation_foundation) are visible in multiple frames."
+    },
+    "trade": {
+      "labels": [
+        "roofer",
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing roofing (installing materials), concrete (pool and foundation work), and general labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Hand tools (trowels, shovels) and a power tool (red equipment) are visible in various scenes."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers on roofs without fall protection (falls_from_height) and handling heavy materials (manual_handling_ergonomic)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (roof work) can realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the edge of roofs, within the zone where fall hazards could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, fall protection, or other engineering controls are visible in roof scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wearing high-visibility vests, gloves, and boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some workers (e.g., in frames 1, 4-6) are not wearing hard hats while working on roofs."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers on roofs without fall protection (no harness or guardrails).",
+      "behavior_acts": [
+        "Worker on roof | no fall protection | no harness or guardrails"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers engaged in roofing, concrete, and pool work with varying safety practices, including some workers lacking fall protection and hard hats.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

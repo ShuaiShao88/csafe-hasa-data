@@ -1,0 +1,113 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 24080,
+    "completion_tokens": 841,
+    "thoughts_tokens": null,
+    "total_tokens": 24921
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video compiles multiple clips of a real female electrician performing various installation and wiring tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Most clips show one worker, but some outdoor utility scenes show other crew members standing nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is placed on a tripod or held by another person, capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between indoor residential electrical tasks and outdoor utility work."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The indoor scenes show residential kitchens, bathrooms, and basements where electrical work is being performed."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker is installing under-cabinet lighting, wiring panels, and pulling cables through finished walls."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is shown wiring electrical panels, pulling cables, and installing light fixtures."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses an A-frame ladder to reach ceilings and utilizes hand tools like wire strippers and pliers."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "The worker is exposed to electrical panels and works from an A-frame ladder."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working inside active electrical panels and on ladders presents high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly touching electrical components and standing on the upper steps of a ladder."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are visible in the work areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker wears work boots and protective gloves in several clips."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker does not wear a hard hat or safety glasses while working on overhead electrical boxes and panels."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker stands on the top cap/step of an A-frame ladder and works on electrical panels without eye protection.",
+      "behavior_acts": [
+        "Worker | Standing on the top step of an A-frame ladder | Loss of balance and fall hazard",
+        "Worker | Working inside electrical panels and ceilings without safety glasses | Debris or electrical arc eye injury hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A compilation of clips showing a female electrician performing residential and utility electrical work, demonstrating some unsafe practices such as standing on the top step of a ladder and working without eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 14514,
+    "completion_tokens": 3508,
+    "total_tokens": 18022
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | holds metal conduit/box components with bare hands close to an operating drill/driver | pinch, cut, and rotating-bit contact risk"
+      ],
+      "evidence": "The worker's bare hands are repeatedly close to the drill bit while fastening conduit and electrical boxes.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's perspective with their hands and tools in the foreground.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No visible barriers, guardrails, signage, or other formal safety controls are shown around the work.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A drill/driver, pliers, tape measure, screwdrivers, and a step ladder are visible.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker drills and fastens electrical conduit and boxes while handling exposed electrical components and metal parts.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Electrical equipment and conduit are being worked on at close range, which could involve lethal energy if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A worker in a partially finished indoor masonry-walled space measures, drills, and installs electrical conduit, boxes, and fittings. The clip is mostly first-person and shows power-tool use and hand-tool work around electrical components.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task is installation of conduit, boxes, and electrical-related equipment during building fit-out.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker handles metal conduit and electrical box components bare-handed.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A work-style boot is visible on the worker, but other PPE is not clearly shown.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly on the electrical components and next to the drill/driver bit.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished CMU interior with utility equipment and high ceilings appears to be a commercial space.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is installing electrical conduit, boxes, and related fittings.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows real hands, tools, walls, and equipment during an actual installation task.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs inside a partially finished building room with concrete block walls.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The camera wearer is doing the work and one other high-visibility worker appears briefly in the space.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

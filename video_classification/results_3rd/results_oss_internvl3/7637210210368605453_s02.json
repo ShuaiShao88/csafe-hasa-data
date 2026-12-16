@@ -1,0 +1,104 @@
+{
+  "video_id": "7637210210368605453_s02",
+  "folder": "002_7637210210368605453_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4271,
+    "completion_tokens": 558,
+    "total_tokens": 4829
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Construction activity is visible with machinery and vehicles."
+    },
+    "worker_count": {
+      "label": "unclear",
+      "evidence": "No workers are visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from inside a vehicle, showing the construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction is taking place outside."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure being demolished appears to be a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "A structure is being demolished."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Demolition activity is visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A crane is visible, indicating heavy machinery use."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Heavy machinery is in use near the structure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and demolition activity suggest high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "No workers are visible near the machinery."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Barriers are visible around the construction site."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess missing PPE."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No workers are visible to assess behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Demolition of a commercial structure with heavy machinery and barriers in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

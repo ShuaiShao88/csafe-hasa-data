@@ -1,0 +1,111 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 1782,
+    "total_tokens": 5618
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual construction tasks (concrete finishing, roofing) in real-world settings."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in each frame, with no other workers present."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers’ perspective, showing them from a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Both frames show outdoor work environments (near a house, on a roof)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is being performed on a residential structure (house, roof)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "First frame shows concrete slab work (site preparation/foundation); second frame shows roofing (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "roofer"
+      ],
+      "evidence": "First worker is performing concrete finishing (mason); second worker is working on a roof (roofer)."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using hand tools (trowel, roofing tool) for their tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Roof worker is exposed to falls from height; concrete worker is performing manual handling tasks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (roof worker) is a high-energy hazard that could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Roof worker is positioned close to the roof edge, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering controls are present to mitigate fall hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Roof worker is wearing a high-visibility vest, gloves, and boots; concrete worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Concrete worker is not wearing a hard hat in an active work area."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Roof worker is working at height without fall protection (harness or guardrails).",
+      "behavior_acts": [
+        "Worker on roof | working without fall protection | no harness or guardrails"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two construction workers performing tasks: one finishing concrete slabs, another working on a residential roof without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

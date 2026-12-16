@@ -1,0 +1,108 @@
+{
+  "video_id": "7522148508015627534",
+  "folder": "101_7522148508015627534.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 171,
+  "usage": {
+    "input_tokens": 20317,
+    "output_tokens": 1120,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Fixed CCTV timestamp overlay shows a genuine industrial facility with real activity and an incident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two to three workers are visible walking and working together throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Elevated fixed surveillance camera showing the scene from third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Large enclosed fabrication/rail workshop with roof structure and machinery."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Heavy fabrication plant with rail cars, large fans, and metal fabrication equipment."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers moving and handling fabricated metal components inside an industrial plant."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "ironworker_welder"
+      ],
+      "evidence": "Workers manually move and handle large steel fabricated pieces."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Workers carry hand tools; large rail cars and machinery are present in the workshop."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "A large heavy metal object topples over onto a worker near the end of the clip."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A heavy steel fabricated structure tips and falls onto a worker, capable of causing serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker is directly beneath the toppling steel component and is struck."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, restraints, or securing of the heavy component are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Several workers wear red/orange hard hats with coveralls."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "At least one worker in the active area appears without a hard hat (white-shirted worker)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handle/position a large unstable steel structure that tips over onto one of them."
+    },
+    "behavior_acts": [
+      "Worker | manually moving/positioning a large unstable steel component | unsecured heavy object can topple and strike workers"
+    ],
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "CCTV footage in an industrial fabrication workshop with rail cars; workers move and handle heavy steel components, and near the end a large metal structure topples and strikes a worker.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

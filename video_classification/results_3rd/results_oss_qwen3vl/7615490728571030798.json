@@ -1,0 +1,111 @@
+{
+  "video_id": "7615490728571030798",
+  "folder": "154_7615490728571030798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 773,
+    "total_tokens": 7058
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing manual excavation in a trench with heavy machinery nearby, consistent with real on-site work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible: one in the trench, two standing nearby."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside a vehicle cab, showing operator’s feet and controls, indicating a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is entirely outdoors with dirt, sky, and open ground visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Excavation work with heavy machinery and utility trenching suggests civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are digging a trench, likely for utilities or footings, which occurs during site prep/foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are manually digging with shovels (laborer/helper) and operating heavy equipment (equipment operator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A vehicle cab and excavator bucket are visible (heavy machinery); workers use shovels (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is in a trench with heavy machinery operating nearby, creating risk of being caught or struck."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery and trench work present potential for severe injury or fatality."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is inside the trench directly adjacent to the excavator bucket and machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible shoring, guardrails, signage, or supervision to mitigate trench or machinery hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers wear hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for the tasks and exposures shown; no rule triggers for missing PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is in an unshored trench with heavy machinery operating nearby, violating safety protocols.",
+      "behavior_acts": [
+        "Worker in trench | standing near excavator bucket | risk of being caught or struck by moving machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Three workers are excavating a trench outdoors with heavy machinery; one worker is in the trench with no shoring or guardrails, creating high-risk exposure to caught-in-between and proximity-to-machinery hazards. All wear hard hats, vests, and boots. The scene is captured from an egocentric perspective inside the machinery cab.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

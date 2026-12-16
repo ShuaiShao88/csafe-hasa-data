@@ -1,0 +1,110 @@
+{
+  "video_id": "7624568437699824918",
+  "folder": "187_7624568437699824918.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 15396,
+    "completion_tokens": 2241,
+    "total_tokens": 17637
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The characters and environment are stylized and not photorealistic, indicating animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is an external third-person view, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and vegetation are visible in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure being built resembles a commercial building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is applying material to a concrete wall, typical of core_shell_work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is using a trowel to apply material to a concrete wall, indicating masonry work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker is using a trowel (hand tool) and standing on a scaffold (access equipment)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a scaffold above ground level, with a risk of falling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from height can result in serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is near the edge of the scaffold, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails or other engineering controls; the worker relies on PPE."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a red hard hat, orange fall arrest harness, white gloves, and blue boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the hazard is present; no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is properly equipped with fall protection (fall arrest harness).",
+      "behavior_acts": [
+        "WORKER | USING FALL ARREST HARNESS | PREVENTS FALLS FROM HEIGHT"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated construction worker on a scaffold, wearing PPE (hard hat, fall arrest harness, gloves, boots), performing masonry work on a concrete wall, with a hazard of falls from height.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

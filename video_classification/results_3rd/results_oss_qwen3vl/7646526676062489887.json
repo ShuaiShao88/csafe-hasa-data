@@ -1,0 +1,111 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 772,
+    "total_tokens": 5707
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing a task on a scaffold in an unfinished interior space with exposed ceiling grid and construction materials."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames, standing on a scaffold platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the worker and scaffold from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is entirely indoors, with finished walls, exposed ceiling grid, and no visible outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The interior space with drop ceiling grid, large open areas, and multiple doorways suggests a commercial building under renovation or fit-out."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Exposed ceiling grid and visible ductwork suggest MEP fit-out; worker applying material to wall suggests finishing work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Worker is applying material to a wall using a hand tool; could be a laborer or a finisher (other)."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Worker is on a mobile scaffold (access_equipment) and using a red hand tool (hand_tools) on the wall."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is elevated on a scaffold platform, creating exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from scaffold height (approx. 6-8 ft) constitutes high energy capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is standing directly on the scaffold platform, within the fall zone, with no guardrails or fall arrest system visible."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, fall arrest, signage, supervision, or other controls are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing work boots and gloves; hard hat, vest, and eye protection are not clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker is exposed to falls from height and has no visible hard hat or fall arrest harness; no guardrail is present to negate the harness requirement."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is elevated without fall protection or hard hat, violating basic safety protocols.",
+      "behavior_acts": [
+        "Worker | Standing on scaffold without fall arrest or guardrails | Exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a commercial interior performs finishing work from a scaffold without fall protection or hard hat, exhibiting unsafe behavior with high-energy fall hazard in close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

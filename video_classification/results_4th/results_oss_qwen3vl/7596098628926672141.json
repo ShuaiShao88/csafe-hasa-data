@@ -1,0 +1,113 @@
+{
+  "video_id": "7596098628926672141",
+  "folder": "093_7596098628926672141.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 40,
+  "caption": null,
+  "duration": 40,
+  "usage": {
+    "prompt_tokens": 20686,
+    "completion_tokens": 774,
+    "total_tokens": 21460
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker on a lift performing tasks with tools and PPE, consistent with authentic work activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the clip, seen from an egocentric perspective."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, showing the worker’s hands, feet, and tools from their own viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is clearly indoors, with ceiling structures, ductwork, and artificial lighting visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The environment features commercial-style ceiling systems and ductwork, typical of commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or adjusting ceiling-mounted mechanical or electrical components, consistent with MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is handling ductwork and electrical components, suggesting involvement in both electrical and HVAC trades."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker is on a scissor lift (access equipment), using a power drill and a socket set (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is elevated on a scissor lift, creating exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height on a lift constitute high-energy exposure capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the lift platform, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The scissor lift has guardrails, providing edge protection for the worker."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat, safety glasses, gloves, work boots, and a fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the identified hazards (falls from height, handling tools) is visibly worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using proper PPE and equipment, and no unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | Uses fall arrest harness and guardrails on lift | Safe work at height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a commercial indoor setting performs MEP fit-out tasks from a scissor lift, wearing full PPE including a harness, hard hat, and gloves. The scene shows safe behavior with engineering controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

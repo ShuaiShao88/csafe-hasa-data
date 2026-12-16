@@ -1,0 +1,114 @@
+{
+  "video_id": "7597758353611230478",
+  "folder": "165_7597758353611230478.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 30586,
+    "completion_tokens": 888,
+    "total_tokens": 31474
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing manual asphalt paving with heavy machinery and tools in various outdoor urban and roadside settings, consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Typically 3-5 workers are visible together in multiple frames, working in coordinated teams on paving tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is consistently positioned as a third-person observer, capturing wide shots of the workers and environment, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are outdoors, showing open sky, roads, buildings, and natural landscapes; no indoor environments are depicted."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Work involves road and pavement construction in public spaces, including highways and urban streets, which falls under heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "Workers are laying and smoothing asphalt, which is a finishing activity, but also preparing the ground surface, indicating site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are manually spreading and smoothing asphalt with shovels and rakes, which is characteristic of laborer/helper tasks in paving."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An asphalt paver machine is visible, and workers use hand tools like shovels and rakes to spread the material."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to hot asphalt (206.5°C shown), performing repetitive kneeling and lifting, and working near heavy paving machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hot asphalt (over 200°C) and proximity to heavy machinery constitute a high-energy hazard capable of causing severe burns or crushing injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are kneeling and working directly on the hot asphalt and within arm's reach of the paving machine, placing them in the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; workers are directly exposed to hazards without engineering or administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing gloves and sturdy work boots; no other PPE is clearly visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are shirtless and lack hard hats and high-visibility vests despite proximity to machinery and traffic; no eye protection is worn while handling hot material."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shirtless and lack required PPE while handling hot asphalt and working near heavy machinery, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Working shirtless with hot asphalt | Exposed to severe burn risk and lacking required PPE",
+        "Worker | No hard hat near heavy machinery | Risk of head injury from falling objects or equipment"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of laborers is manually paving roads with hot asphalt in various outdoor urban settings, working in close proximity to heavy machinery without required PPE, indicating multiple safety violations and high-risk exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 8536,
+    "completion_tokens": 753,
+    "total_tokens": 9289
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual construction tasks on a partially built wooden structure with tools and materials present."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "One worker is consistently visible on the ladder; a second worker briefly appears at the bottom to assist or hand tools."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a third-person angle, capturing the full scene without any first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The structure is built on dirt ground with trees and natural light visible in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure appears to be a small shed or outbuilding, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing wire mesh on the frame of a wooden structure, indicating framing and enclosure work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general framing and installation tasks without specialized tools or materials indicating a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A ladder is used for access, and a power drill is being operated by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing on a ladder at an elevated position without any fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from the ladder poses a high-energy hazard capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the ladder, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety nets, or other fall protection controls are visible around the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing dark, sturdy footwear consistent with work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker has no hard hat and no fall arrest harness while working at height, triggering the deterministic rules for these missing PPE items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is using a ladder at height without fall protection or a hard hat, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Standing on ladder at height without fall arrest harness or hard hat | Exposed to fall risk and head injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker on a ladder installs wire mesh on a wooden structure outdoors, exposed to fall hazards with no fall protection or hard hat, while wearing boots. A second worker briefly assists from below. The scene is a residential core-shell phase with no visible safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

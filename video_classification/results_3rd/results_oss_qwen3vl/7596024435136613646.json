@@ -1,0 +1,109 @@
+{
+  "video_id": "7596024435136613646",
+  "folder": "139_7596024435136613646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 676,
+    "total_tokens": 6961
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker is in full PPE on a dirt site with heavy equipment, suggesting authentic work context."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera is third-person, filming the worker from outside, not from a body-worn perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open dirt field under blue sky with no structures enclosing the worker."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Dirt grading site with heavy equipment and no buildings suggests civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Worker is on bare earth with tire tracks, consistent with site prep or grading."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Worker is standing on or near heavy machinery, likely operating or inspecting it."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Worker is standing on a large piece of heavy equipment, visible in later frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker is standing directly on heavy machinery, creating exposure to machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery can cause severe injury or death if it moves or fails, qualifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is standing on the machinery, within the zone where energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a hard hat, high-vis vest, safety glasses, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is fully equipped for the exposure; no PPE rules are triggered for missing items."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is standing still on equipment, not performing any clearly unsafe act.",
+      "behavior_acts": [
+        "Worker | standing on equipment | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "One worker in full PPE stands on heavy machinery at an outdoor civil site during site prep; no unsafe acts observed, but proximity to high-energy source is present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

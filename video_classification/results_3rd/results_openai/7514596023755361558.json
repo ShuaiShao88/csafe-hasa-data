@@ -1,0 +1,123 @@
+{
+  "video_id": "7514596023755361558",
+  "folder": "166_7514596023755361558.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 14341,
+    "completion_tokens": 1780,
+    "total_tokens": 16121
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Concrete crew | work and stand at the edge of collapsing elevated slab/formwork | exposed to falls, struck-by debris, and caught-in collapse",
+        "Demolition observers | stand close to falling concrete and dust plume | exposed to struck-by debris and harmful dust",
+        "Roofing crew | work on elevated sloped roof panels without clearly visible harnesses at open edges | fall hazard"
+      ],
+      "evidence": "Workers are shown on elevated slabs and roofs while concrete or debris falls from edges and a demolition facade sheds large debris nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are filmed from third-person and drone-like viewpoints rather than a worker-worn view.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some scaffold/perimeter rails and partial barriers are visible, but several exposed edges remain open.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows cranes or concrete equipment, scaffolding, and workers using rakes, shovels, and screeds.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to elevated edges, collapsing concrete/debris, dust, wet surfaces, material handling, and nearby construction machinery.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Multi-story falls, collapsing concrete slabs, falling demolition debris, and mobile equipment are high-energy sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of outdoor construction and demolition scenes, including concrete slab pours, slab/formwork failures, a building demolition debris fall, and metal roof panel installation. Multiple crews are visible working at height and around heavy construction activity.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The frames include active concrete structural work, demolition of an existing building, and roof/envelope installation.",
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers in active high-risk areas lack hard hats or high-visibility vests, and fall exposure is shown without clearly visible harnesses at unprotected edges.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Many workers are clearly wearing hard hats, high-visibility vests, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Several workers are within the reach zone of collapsing slabs, falling debris, unprotected edges, or nearby equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scenes show multi-story building construction and urban building demolition rather than residential or infrastructure work.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "Tasks include concrete placement/finishing, demolition exposure, roof panel installation, equipment-supported work, and general labor.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "roofer",
+        "demolition",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to show real construction sites and workers, though it is edited as a montage.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All shown work occurs outside on building decks, streets, or roof structures.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several frames show more than six workers visible at the same time across the active site.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

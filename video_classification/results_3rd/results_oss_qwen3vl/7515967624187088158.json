@@ -1,0 +1,110 @@
+{
+  "video_id": "7515967624187088158",
+  "folder": "063_7515967624187088158.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 9430,
+    "completion_tokens": 821,
+    "total_tokens": 10251
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows unpolished, continuous action of workers on a roof with natural lighting and background site conditions, consistent with authentic construction work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible simultaneously on the roof structure at multiple points in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, observing the workers from a distance, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an open sky with visible trees and dirt lot in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure being built is a single-family house with a pitched roof and visible porch, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing roof sheathing on exposed trusses, which is part of the core shell framing phase."
+    },
+    "trade": {
+      "labels": [
+        "roofer",
+        "carpenter"
+      ],
+      "evidence": "Workers are installing roof decking, a task performed by roofers and carpenters during framing."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "A nail gun (power tool) is visible on the roof, and workers are manually handling and positioning sheathing (hand tool activity)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on an unguarded roof slope at significant height with no visible edge protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height on an unguarded roof pose a high-energy risk capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on the roof edge and slope, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety nets, signage, supervision, or other controls are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The foreground worker is wearing work boots and has a visible harness with lanyard attached to a roof anchor point."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The visible worker is not wearing a hard hat or high-visibility vest, which are required for fall exposure and proximity to machinery/traffic on site."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is working at height without required PPE (hard hat, vest) and appears to be moving without securing the harness to a new anchor point after repositioning.",
+      "behavior_acts": [
+        "Worker | Carrying sheathing on sloped roof without hard hat or vest | Exposed to fall hazard and head strike risk without required PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers installing roof sheathing on a residential home at height; one is wearing a harness and boots but no hard hat or vest, with no guardrails or other fall protection visible. High-risk activity with missing PPE and controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

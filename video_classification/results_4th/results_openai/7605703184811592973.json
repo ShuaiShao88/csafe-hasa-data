@@ -1,0 +1,108 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 2367,
+    "total_tokens": 6847
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in excavation | Works immediately beside the excavator bucket/arm | Could be struck or caught by moving machinery",
+        "Worker on ground | Stands within the mini-excavator work/swing area | Too close to operating machinery"
+      ],
+      "evidence": "A worker is bent down in the excavation directly next to the mini-excavator arm while another worker stands beside the machine.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from an external viewpoint looking at the workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, trench protection, machine separation, or other clear controls are visible around the excavation and excavator.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A yellow mini-excavator/backhoe is visible working next to the building.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are very close to the excavator arm and excavation area where they could be struck or caught by the machine.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile excavator and moving arm/bucket represent high-energy equipment capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor construction area beside a building with a mini-excavator working at an excavation. One worker stands near the machine and another appears to be down in or beside the trench area close to the excavator bucket.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work is excavation/digging next to an existing structure.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are near operating heavy machinery but no high-visibility vest is clearly worn.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one worker clearly wears a hard hat and gloves.",
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker in the excavation is within reach of the excavator arm/bucket.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be beside a small building in a residential-style courtyard.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The tasks shown involve operating excavation equipment and ground support around the dig.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show apparent live outdoor work with real workers and a mini-excavator.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work area is outside in daylight beside a building and brick wall.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible at the same time in the first frame.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

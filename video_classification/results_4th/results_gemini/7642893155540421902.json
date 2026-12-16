@@ -1,0 +1,109 @@
+{
+  "video_id": "7642893155540421902",
+  "folder": "128_7642893155540421902.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 55056,
+    "completion_tokens": 781,
+    "thoughts_tokens": null,
+    "total_tokens": 55837
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing real electrical installation tasks on a construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The main worker filming is visible, and at least two other workers are seen on the floor below."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from a first-person perspective, showing the worker's hands, tools, and feet."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed inside a commercial building with finished drywall and exposed ceiling structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The layout, exposed steel decking, and electrical conduit systems are typical of a commercial office or retail space."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit, junction boxes, and fittings."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is bending conduit, mounting junction boxes, and securing electrical fittings."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless drill/driver, a level, a tape measure, and pliers."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is working at an elevated height near an open ceiling structure, looking down at other workers below."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is working at an elevated height where a fall could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned directly at the elevated edge/height while working."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or fall protection systems are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing work gloves and leather work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall hazard from height without wearing a fall arrest harness or having guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working at an elevated height near an unprotected edge without fall protection.",
+      "behavior_acts": [
+        "Worker | Working at height near an open edge | No fall arrest harness or edge protection is used"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician works on installing conduit and junction boxes inside a commercial building, using power and hand tools at an elevated height without visible fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

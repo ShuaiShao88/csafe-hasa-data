@@ -1,0 +1,111 @@
+{
+  "video_id": "7617535246719896852",
+  "folder": "079_7617535246719896852.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 849,
+    "thoughts_tokens": null,
+    "total_tokens": 12569
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real demolition operation involving a crane and suspended excavator."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An operator is inside the suspended excavator, and ground crew members are visible near the crane base."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned on the ground, filming the entire demolition scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition is taking place in an open outdoor field with hills in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The brick chimney structure being demolished is typical of an old industrial site or factory."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator suspended by a crane is actively breaking down a tall brick chimney."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "The workers are operating heavy machinery to demolish a brick structure."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A mobile crane and a suspended hydraulic excavator with a breaker attachment are being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The excavator operator is suspended high in the air, falling bricks pose a struck-by hazard, and ground crew are near heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is suspended at a high elevation, and falling heavy brick debris poses a fatal hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the suspended machine, and ground workers are standing near the fall zone of the debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, warning signs, or safety controls are visible around the active demolition zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is clearly visible on the ground workers or the operator from this distance."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Ground workers are working near active heavy machinery and falling debris without hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "An excavator is being suspended in mid-air by a crane to perform demolition work, which is an extremely unsafe and non-standard practice.",
+      "behavior_acts": [
+        "OPERATOR | Operating an excavator suspended in mid-air by a crane | Extreme fall and structural failure hazard",
+        "GROUND WORKERS | Standing near the drop zone of falling brick debris and heavy machinery | Struck-by hazard from falling objects"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An extremely hazardous demolition operation where a hydraulic excavator is suspended high in the air by a mobile crane to break down a tall brick chimney, while ground workers stand nearby without visible PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "video_id": "7646735816550649102",
+  "folder": "001_7646735816550649102.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 11686,
+    "completion_tokens": 831,
+    "total_tokens": 12517
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a real-time, unscripted highway repair operation with heavy machinery and workers in standard PPE, consistent with actual field work."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible at the end of the clip walking on the repaired surface; operators inside machinery are not clearly countable but imply a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed high angle, observing the scene from a third-person perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on an open highway under daylight with no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves repairing a major highway, which falls under heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "The clip shows removal of damaged pavement (site preparation) and laying and compacting new asphalt (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Operators are running excavators, dump trucks, and rollers; two workers are seen walking on the finished surface, likely inspecting or assisting."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Excavator, dump truck, and road roller are heavy machinery; the roller is also access equipment; power tools are implied by the nature of the work."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are near operating heavy machinery; exposure to fumes and heat from fresh asphalt constitutes harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (excavator, roller) and moving vehicles on adjacent lanes represent high-energy sources capable of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers and machinery are operating within the active work zone, directly adjacent to the energy source (machinery and traffic)."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Concrete median barrier separates work zone from traffic; white lines and likely signage (implied by standard practice) mark the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers at the end of the clip are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No worker is visible without required PPE for the tasks and exposures shown; hard hats and vests are present where needed."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers and operators follow standard procedures; no unsafe acts are observed.",
+      "behavior_acts": [
+        "Workers | Walking on repaired surface | Inspection after compaction"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Highway pavement repair using heavy machinery including excavator, dump truck, and roller; workers in PPE inspect the finished surface; work zone controlled by barriers and signage; high-energy hazards present but managed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

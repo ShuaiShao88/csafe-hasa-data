@@ -1,0 +1,106 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1969,
+    "total_tokens": 6961
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The scene shows a person performing a stunt with a lawnmower and truck, which is likely staged for entertainment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two individuals are visible in the frames: one on the lawnmower and one standing nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera view is from a fixed third-person perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open area with trees and a driveway, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The background includes a house and driveway, typical of a residential area."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The activity shown (a stunt with a lawnmower) is not related to any construction phase."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No construction trade work is being performed; the activity is a stunt with a lawnmower."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No construction equipment or tools are visible; the lawnmower is a non-construction vehicle."
+    },
+    "hazard": {
+      "labels": [
+        "other_hazard"
+      ],
+      "evidence": "The activity involves a person riding a lawnmower onto a truck, which is an unsafe stunt with potential for injury."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard source (lawnmower stunt) is not a high-energy source that could cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the lawnmower, which is the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (signage, supervision, guardrails, etc.) are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is wearing any personal protective equipment (hard hat, vest, safety glasses, etc.)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is required based on the coded hazards, so no missing PPE items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing a dangerous stunt by riding a lawnmower onto a truck, which is unsafe.",
+      "behavior_acts": [
+        "Worker on lawnmower | riding lawnmower onto truck | stunt is unsafe and could cause injury"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker performs a dangerous stunt by riding a lawnmower onto a truck in a residential driveway, with another person watching.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

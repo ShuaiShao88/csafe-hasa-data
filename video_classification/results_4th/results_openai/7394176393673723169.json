@@ -1,0 +1,106 @@
+{
+  "video_id": "7394176393673723169",
+  "folder": "182_7394176393673723169.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 14860,
+    "completion_tokens": 2103,
+    "total_tokens": 16963
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | walks through a cluttered work area with tools on the floor | trip hazard"
+      ],
+      "evidence": "The worker walks and stands among scattered drills, hand tools, boxes, and plastic on the floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed by another person from a handheld third-person viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, guardrails, organized storage, or other clear safety controls are visible around the cluttered floor area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Cordless drills and hand tools are visible on the floor, along with a tripod-mounted laser level.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Scattered tools and materials lie in the walking path where the worker moves.",
+      "labels": [
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard is mainly a same-level trip hazard from floor clutter.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "One worker in PPE appears to be giving a walkthrough of electrical fit-out work inside an unfinished block-wall room. The area contains wall-mounted cable tray, conduit, panels, blue cabling, and several tools and materials spread across the floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Electrical conduit, cable tray, panels, and cabling are being shown in an unfinished interior space.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is wearing a hard hat and hi-vis vest, and no deterministic missing-PPE rule is triggered by the observed activity.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a hard hat, high-visibility vest, and work-style boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is inside the walking path containing the trip hazards.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished interior MEP/electrical room appears to be part of a nonresidential building project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is showing electrical cable tray, conduit, panels, and bundled cabling.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "A real worker on an active unfinished site points out installed components as if giving a walkthrough.",
+      "label": "training_educational"
+    },
+    "workenv": {
+      "evidence": "All frames show an unfinished interior room with block walls and overhead services.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

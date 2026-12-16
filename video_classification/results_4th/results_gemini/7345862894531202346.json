@@ -1,0 +1,108 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 21620,
+    "completion_tokens": 747,
+    "thoughts_tokens": null,
+    "total_tokens": 22367
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety simulation depicting a worker and a chop saw."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker is shown operating the chop saw."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person view observing the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is an indoor workshop or warehouse floor with concrete flooring and windows."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The workshop setting and metal pipe cutting task are typical of industrial fabrication."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video is set inside a generic workshop, making the specific construction phase unclear."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing a basic material preparation task by cutting a pipe with a chop saw."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "An electric chop saw is used to cut the metal pipe."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The video highlights the hazard of a cracked cutting disc shattering and striking the operator."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A high-speed rotating abrasive disc shattering can release high-velocity projectiles capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker stands directly in front of and leans over the chop saw while operating it."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are present to mitigate the hazard of the cracked disc."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The animated worker is wearing a yellow hard hat and protective eyewear."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is handling the metal pipe and operating the cutting tool bare-handed without gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates a chop saw with a cracked abrasive wheel, which is extremely dangerous.",
+      "behavior_acts": [
+        "Worker | Operating chop saw with a cracked abrasive disc | The disc can shatter at high speed and cause severe injury"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "This safety animation demonstrates the danger of using damaged equipment, specifically showing a worker operating a chop saw with a cracked abrasive disc that is prone to shattering.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

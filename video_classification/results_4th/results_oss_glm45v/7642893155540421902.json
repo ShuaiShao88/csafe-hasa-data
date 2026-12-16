@@ -1,0 +1,108 @@
+{
+  "video_id": "7642893155540421902",
+  "folder": "128_7642893155540421902.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 23946,
+    "completion_tokens": 1567,
+    "total_tokens": 25513
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction tasks (electrical work) in a real indoor setting, not staged or animated."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in some frames (e.g., frames 35-36), indicating a small crew."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames are from a first-person perspective, showing the worker’s view of tasks."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place inside a building with concrete floors and walls."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial building under construction (e.g., open office space with large windows)."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Tasks include installing electrical conduit and boxes, which are part of mechanical, electrical, and plumbing fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing electrical conduit and boxes, typical of electrical trade work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill (power tool) and a level/pliers (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hazard exposures (e.g., falls, machinery, electricity) are present in the frames."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazard is coded, so hazard energy is not applicable."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazard is coded, so proximity to source is not applicable."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker wears a high-visibility vest (neon yellow sleeves) and gloves throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The main worker (filming) is not wearing a hard hat in active work areas, triggering the hard_hat rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is not wearing a hard hat, which is unsafe in an active construction area.",
+      "behavior_acts": [
+        "WORKER | NOT WEARING HARD HAT | IN AN ACTIVE WORK AREA"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician installs electrical conduit and boxes in an indoor commercial construction site, with unsafe behavior (missing hard hat) and visible PPE (vest, gloves).",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

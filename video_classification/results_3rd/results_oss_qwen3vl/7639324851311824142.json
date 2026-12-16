@@ -1,0 +1,123 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 38686,
+    "completion_tokens": 939,
+    "total_tokens": 39625
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments, including exaggerated physics like a worker being crushed by a coil and a tank exploding, which are not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple distinct animated workers appear across different scenes, including one on a truck, two near a tank, and others in industrial settings, totaling between 2 and 5 visible at different times."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned as a third-person observer throughout, showing the workers and environment from an external viewpoint, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The video shows scenes both outdoors (e.g., truck loading, tank explosion) and indoors (e.g., office, industrial facility with brick walls)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes involve industrial settings such as large storage tanks, factory interiors, and heavy material handling, consistent with an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "The video depicts activities like material handling (core shell), equipment operation (MEP fit-out), and a tank explosion (startup energization)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "Workers are shown handling materials (laborer/helper), operating equipment (equipment operator), and performing unspecified tasks (other)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "A truck and tank suggest heavy machinery; a worker uses red-handled tools (hand tools); some scenes show no equipment."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is struck by a coil, a tank explodes (harmful environment), a worker falls from a ladder, and workers are near heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The explosion and falling worker from height indicate high-energy hazards capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown directly interacting with or near hazardous sources, such as the exploding tank and falling from a ladder."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "none"
+      ],
+      "evidence": "Warning signs are visible in some scenes, but no other controls like guardrails or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing hard hats, gloves, and boots in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers near machinery lack hi-vis vests, no eye protection is seen during tasks, and no fall arrest harness is used when falling from height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in unsafe acts such as not using fall protection and being too close to hazardous machinery.",
+      "behavior_acts": [
+        "Worker | Handling large coil without proper securing | Risk of being struck",
+        "Worker | Climbing ladder without fall arrest | Risk of fall from height",
+        "Worker | Standing near exploding tank | Risk of exposure to harmful environment"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated simulation showing multiple construction safety hazards including struck-by-object, falls from height, and exposure to harmful environments, with workers exhibiting unsafe behaviors and missing critical PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

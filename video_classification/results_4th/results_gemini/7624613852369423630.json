@@ -1,0 +1,122 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 72220,
+    "completion_tokens": 949,
+    "thoughts_tokens": null,
+    "total_tokens": 73169
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video consists of 3D computer-generated safety training animations."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated scenes show small groups of 2 to 3 workers performing tasks."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person perspective throughout all simulated scenarios."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The simulation features both indoor electrical rooms and outdoor industrial/excavation yards."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings depict heavy industrial operations, including high-voltage electrical rooms and material processing yards."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "startup_energization"
+      ],
+      "evidence": "The scenes show waste disposal, heavy machinery operations, and high-voltage electrical panel testing."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The animated characters perform electrical panel operations, operate a front loader, and push wheelbarrows."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A large front-end loader is operated, and a power drill is shown falling down a shaft."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The simulation depicts workers falling into molten material, a falling drill striking a worker, a heavy stone falling on a cab, and an electrical arc flash explosion."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards include high-voltage electrical arc flashes, falls from heights, and heavy falling objects."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly inside the hazard zones, resulting in direct contact with electrical arcs, falling tools, and machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls or administrative barriers are present to prevent the depicted accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The animated workers are modeled wearing standard PPE including hard hats, high-visibility vests, gloves, and harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The animated characters are wearing the standard required PPE for their tasks within the simulation."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The simulated workers repeatedly perform unsafe actions such as operating under suspended loads, dropping tools, and working on live electrical panels without isolating power.",
+      "behavior_acts": [
+        "Worker | Pushing wheelbarrow into open furnace | Fails to stop at edge",
+        "Operator | Lifting heavy stone over operator cab | Causes stone to fall and crush cab",
+        "Worker | Dropping power tool down shaft | Strikes worker below on head",
+        "Electrician | Operating live electrical panel with bare hands | Triggers arc flash explosion"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational safety compilation showing various animated industrial accident scenarios, including falling into molten material, a crushing incident with a front loader, a dropped tool striking a worker on a ladder, and a severe electrical arc flash explosion.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

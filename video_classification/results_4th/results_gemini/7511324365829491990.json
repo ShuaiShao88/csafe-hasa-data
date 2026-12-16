@@ -1,0 +1,110 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 798,
+    "thoughts_tokens": null,
+    "total_tokens": 12518
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D physics-based computer animation showing a catastrophic crane collapse and falling debris."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Dozens of animated worker figures are visible on the floors of both high-rise structures."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, looking up at the two towers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The structures are open to the sky and outdoors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structures are multi-story high-rise concrete buildings."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The concrete structural columns and slabs are being erected."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A crane is lifting a large concrete slab while workers stand on the building edges."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tower crane is lifting a heavy concrete panel."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "The concrete slab breaks apart, sending massive debris falling onto workers below, and several workers fall from the building edges."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A massive concrete slab suspended high in the air breaks apart and falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly on the edges of the buildings immediately adjacent to the falling slab and debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety netting, or exclusion zones are present to protect workers from the falling load or edge falls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The animated figures are depicted wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height at the unprotected edges of the high-rise buildings without wearing fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly on the unprotected edges of high-rise structures under a suspended load.",
+      "behavior_acts": [
+        "Workers | Standing on unprotected building edges directly under a suspended load | Exposed to falls from height and struck-by hazards from falling debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated simulation depicting a catastrophic failure during a crane lift, where a large concrete slab breaks apart and falls between two high-rise buildings, striking workers and causing several to fall from the unprotected building edges.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

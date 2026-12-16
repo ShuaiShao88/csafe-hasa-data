@@ -1,0 +1,113 @@
+{
+  "video_id": "7600406810230607134",
+  "folder": "072_7600406810230607134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 166,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 914,
+    "total_tokens": 44100
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "A single worker in full PPE is speaking directly to the camera and pointing out features on a construction site, consistent with an educational or training video."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, speaking to the camera and gesturing."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, with the worker's hand and feet occasionally visible, indicating a body-worn or handheld camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under a blue sky with clouds, palm trees, and an open dirt construction site."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The site features large-scale earthwork, trenches, and utility installations (pipes, catch basins), typical of civil infrastructure projects like roads or utilities."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is in the early stages with grading, trenching, and utility installation, which falls under site preparation and foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker is inspecting or explaining site conditions and utilities, which is not a specific trade but aligns with a laborer/helper or general site supervisor role."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A bulldozer is visible in the background, and the worker uses hand gestures to point out features, which qualifies as hand tools in this context."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The uneven, muddy ground with tire tracks creates a slip/trip hazard, and a bulldozer is visible in the background, indicating proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are slips/trips and proximity to machinery, which are low-energy risks compared to falls from height or electrocution."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is not near the bulldozer or in the trenches, maintaining a safe distance from the identified hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Blue construction fencing is visible around the perimeter, and green utility markers are placed in the ground, serving as signage and barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, safety glasses, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is fully equipped with all required PPE for the visible conditions; no PPE is missing based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is standing at a safe distance from hazards, wearing full PPE, and appears to be conducting a safety inspection or training, which is a safe behavior.",
+      "behavior_acts": [
+        "Worker | Inspecting site and pointing out features | Safe, educational behavior"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in full PPE conducts a site inspection or training video on a heavy civil infrastructure project, highlighting earthwork and utility trenches while maintaining safe distances from machinery and hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

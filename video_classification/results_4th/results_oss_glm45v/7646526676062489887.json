@@ -1,0 +1,108 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 2332,
+    "total_tokens": 7902
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker on a scaffold in a real construction setting with visible ceiling work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker on the scaffold."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Indoor setting with exposed ceiling tiles and construction materials."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Looks like a commercial building (e.g., office) under renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Ceiling tiles are partially removed, indicating demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "painter"
+      ],
+      "evidence": "Worker using a tool (likely a trowel) for surface work on the wall/ceiling."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Mobile scaffold (access equipment) and hand tool (trowel) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on a scaffold at height, exposed to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the scaffold, within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other fall protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Worker is wearing work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker has no hard hat and no fall arrest harness while working at height."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing a task at height without required fall protection.",
+      "behavior_acts": [
+        "WORKER | STANDING ON SCAFFOLD WITHOUT FALL ARREST HARNESS OR GUARDRAIL | EXPOSED TO FALLS FROM HEIGHT"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker on a mobile scaffold in an indoor commercial space, performing a task on the ceiling without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

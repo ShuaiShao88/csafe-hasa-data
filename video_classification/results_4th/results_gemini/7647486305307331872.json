@@ -1,0 +1,111 @@
+{
+  "video_id": "7647486305307331872",
+  "folder": "200_7647486305307331872.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 859,
+    "thoughts_tokens": null,
+    "total_tokens": 14779
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video captures a real mobile crane tipping over during a material lifting operation on a construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least four workers are visible running away as the crane begins to tip over."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a third-person perspective by an observer standing nearby."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors in an open dirt yard with trees visible in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The large storage yard of steel rebar and heavy machinery suggests an industrial or material supply yard."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The handling and staging of bulk rebar bundles is typical of early-stage foundation preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An operator is inside the crane, and several laborers are working on the ground assisting with the lift."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A mobile crane is being used to lift a heavy bundle of steel rebar."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in close proximity to a tipping crane and a falling suspended load of heavy steel rebar."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tipping crane and falling multi-ton bundle of rebar represent massive kinetic and gravitational energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly next to the crane and under the path of the falling load before running away."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, outrigger pads, or warning signs are visible to prevent the tip-over or keep workers clear."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The workers are wearing closed-toe shoes/boots, but no other protective equipment is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in active proximity to heavy mobile machinery and suspended loads without wearing hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The crane is operated without proper stabilization, and ground workers are standing directly in the fall zone of a suspended load.",
+      "behavior_acts": [
+        "OPERATOR | Operating crane without deploying outriggers or stabilizing on soft ground | Crane tips over completely",
+        "GROUND WORKERS | Standing directly under and next to a heavy suspended load | Exposed to crushing injuries from falling load and tipping crane"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A mobile crane attempting to lift a heavy bundle of steel rebar tips over completely into a trench or soft ground because it is unstable, sending the heavy load crashing down as nearby workers flee for safety.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

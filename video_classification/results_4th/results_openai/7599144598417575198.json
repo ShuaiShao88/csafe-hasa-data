@@ -1,0 +1,105 @@
+{
+  "video_id": "7599144598417575198",
+  "folder": "022_7599144598417575198.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1090,
+    "total_tokens": 6608
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Roofer at roof edge | steps from sloped roof/ladder area and loses balance | no fall protection at an unguarded roof edge",
+        "Roof workers | work on a sloped residential roof | exposed to fall hazard without visible harnesses or guardrails"
+      ],
+      "evidence": "A worker at the roof edge falls from the ladder/roof area onto stacked roofing materials below.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from the yard by a separate observer facing the house and workers.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, or other visible fall-protection controls are present around the roof edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "An extension ladder is set against the roof for access.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are on a sloped roof and one worker falls from the roof/ladder area to the ground.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The roof edge and ladder height are sufficient for a potentially severe fall.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Several roofers are working on a residential house roof while an extension ladder rests against the eave. One worker near the ladder loses balance and falls off the roof/ladder area onto stacks of roofing materials on the lawn.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves roofing materials being installed or handled on the house roof.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The workers on the active roof area lack hard hats and visible fall-arrest harnesses at an unguarded edge.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The falling worker is clearly wearing a high-visibility vest.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly at the unprotected sloped roof edge and ladder where the fall occurs.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on a single-family style house with siding, garage, and lawn.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "Workers are positioned on the roof with roofing material bundles nearby.",
+      "labels": [
+        "roofer"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an unstaged outdoor work incident captured from a phone-like camera.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The scene takes place outside in the yard of a house under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least three workers are visible on or near the roof at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

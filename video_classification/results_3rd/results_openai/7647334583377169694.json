@@ -1,0 +1,107 @@
+{
+  "video_id": "7647334583377169694",
+  "folder": "121_7647334583377169694.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 26,
+  "caption": null,
+  "duration": 26,
+  "usage": {
+    "prompt_tokens": 10288,
+    "completion_tokens": 3023,
+    "total_tokens": 13311
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Camera wearer | carries a power nailer while walking over uneven gravel with a finger on/near the trigger | trip or accidental-discharge risk"
+      ],
+      "evidence": "The first-person worker walks across rough gravel while handling a red power nailer with the trigger area in hand.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker’s own perspective with their hands and tool visible in front of them.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Orange perimeter fencing is visible, and some lumber and metal materials are stacked in organized piles.",
+      "labels": [
+        "housekeeping_organized_storage",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A red power nailer is carried through the site.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker walks on uneven gravel and near scattered boards while carrying a powered nailer.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main visible hazards are same-level trip conditions and a handheld power tool rather than mobile machinery or height exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor construction site with a gravel work area, foundation/slab area, stacked lumber, and scattered materials. A first-person worker wearing gloves carries a red power nailer while walking across the site, with a few other workers visible in the distance.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The site shows a foundation/slab area along with framing lumber staged for wood construction.",
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Gloves and boots are visible, and no deterministic missing-PPE rule clearly fires from the shown activity.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The camera wearer clearly has work gloves on and tan work boots are briefly visible.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is holding the power tool and walking directly on the uneven gravel surface.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The wooded site with a slab and wood framing materials appears consistent with a residential build.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task involves carrying a nailer near stacked framing lumber.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames appear to show an actual active construction site from a worker’s point of view.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible activity occurs outdoors on an open construction site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The camera wearer and several distant workers are visible at points in the clip.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

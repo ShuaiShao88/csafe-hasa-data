@@ -1,0 +1,104 @@
+{
+  "video_id": "7190515955745787179",
+  "folder": "097_7190515955745787179.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 8113,
+    "completion_tokens": 2579,
+    "total_tokens": 10692
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker in red sneakers | stands on active wood-framing deck | clearly inappropriate footwear for construction work"
+      ],
+      "evidence": "A worker's red athletic shoe is visible on the sheathed construction floor while others handle a punctured glove and pliers.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is a close handheld point-of-view focused on the worker's own gloved hand and nearby hands.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, shoring, or other clear controls are visible in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers use a pair of pliers on a small metal fastener or object near the glove.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "A sharp metal object appears to have punctured or contacted the glove, and loose lumber is scattered on the sheathed floor.",
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are a sharp hand-level object and floor clutter rather than mobile machinery, electricity, or a major fall exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a close-up of workers on an OSB/plywood construction deck using pliers around a gloved hand that appears to be punctured by a small metal fastener or nail. Loose lumber and tools are visible on the floor, and at least one worker is wearing athletic shoes.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene shows wood framing materials and OSB/plywood floor sheathing under construction.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker's red athletic sneaker is clearly visible in the active work area.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A black work glove is clearly worn on the hand being handled in the close-up.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hand is directly in contact with the sharp metal object and tool, and feet are near loose boards.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The wood framing, OSB sheathing, and dimensional lumber are consistent with residential construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task involves wood-framing materials, fasteners, and hand-tool work on a sheathed deck.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real handheld footage from an active construction area rather than an animation or formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The wood-framed deck appears open to the outside with exposed framing and daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple hands and several pairs of feet from workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

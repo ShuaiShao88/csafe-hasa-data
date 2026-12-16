@@ -1,0 +1,114 @@
+{
+  "video_id": "7648272868085599518_s01",
+  "folder": "092_7648272868085599518_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 704,
+    "total_tokens": 7444
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a realistic construction site with workers performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The work is being done inside a building with limited space."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are installing flooring, which is a finishing task."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The workers are performing tasks that could be associated with laborers or helpers, and the specific trade is not clearly identifiable."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The workers are using hand tools and possibly power tools for the flooring installation."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are working on a floor with potential slip hazards and are manually handling materials."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards present are not high-energy (e.g., no heavy machinery or electrical sources)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the hazards they are working with."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The workspace appears to have some level of organized storage, but other controls are not clearly visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "At least one worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "The workers are not wearing hard hats, vests, safety glasses, or appropriate boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be performing their tasks safely, with no clearly unsafe acts observed.",
+      "behavior_acts": [
+        "Worker 1 | handling material | ",
+        "Worker 2 | supervising | "
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Two workers are installing flooring in a residential construction site, with one worker actively laying flooring and the other supervising.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

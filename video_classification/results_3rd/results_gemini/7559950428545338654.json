@@ -1,0 +1,112 @@
+{
+  "video_id": "7559950428545338654",
+  "folder": "019_7559950428545338654.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 909,
+    "thoughts_tokens": null,
+    "total_tokens": 14629
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with active workers, a tower crane, and a sudden structural collapse."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are approximately four workers visible on the ground level of the site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is captured from a fixed, elevated security camera perspective overlooking the entire site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work area is an open-air outdoor construction site under a clear sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the concrete structure, scaffolding, and tower crane indicates a commercial or multi-story building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are constructing the concrete and steel structural frame of the building."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Ground workers are assisting with rigging and site operations, while a crane operator is controlling the tower crane overhead."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large yellow tower crane is lifting a steel beam, and extensive scaffolding is erected around the structure."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A heavy steel beam is suspended overhead by a crane, and a sudden structural collapse of the concrete formwork/scaffolding occurs, creating extreme struck-by and caught-in-between hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended heavy steel beam and the massive structural collapse of the building frame represent high-energy hazards capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly underneath the path of the suspended load and immediately adjacent to the collapsing concrete structure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible engineering or administrative controls preventing workers from standing directly under the suspended load or near the unstable structure."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The visible ground workers are wearing hard hats and high-visibility safety vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing basic required PPE (hard hats and vests) for their proximity to machinery, and no specific rules for other missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly underneath a suspended load and in the immediate collapse zone of an unstable structure.",
+      "behavior_acts": [
+        "Workers | Standing directly under a suspended crane load | High risk of being crushed if the rigging fails",
+        "Workers | Standing immediately next to an unstable concrete structure | Exposed to severe injury from the sudden structural collapse"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An outdoor commercial construction site shows a tower crane lifting a heavy steel beam overhead. As ground workers stand nearby, a major structural collapse of the concrete formwork and scaffolding suddenly occurs on the left side of the frame, sending up a massive cloud of dust and debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

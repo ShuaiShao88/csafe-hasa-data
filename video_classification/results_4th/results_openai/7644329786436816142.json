@@ -1,0 +1,109 @@
+{
+  "video_id": "7644329786436816142",
+  "folder": "067_7644329786436816142.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 14514,
+    "completion_tokens": 1657,
+    "total_tokens": 16171
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Ground worker | stands in an excavation within reach of the active excavator bucket | struck-by/caught-between risk",
+        "Operator | operates the excavator bucket immediately beside the ground worker | exposes worker to moving machinery",
+        "Crew | works in an unsupported trench/excavation | potential cave-in/caught-in-between risk"
+      ],
+      "evidence": "A ground worker in high-visibility clothing is repeatedly positioned in the trench beside the moving excavator bucket.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from inside the excavator cab looking over the operator and controls rather than from the operator's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Temporary fence panels are visible around parts of the site, but no shoring or separation is visible at the trench.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "An excavator is digging and loading soil, with a site dumper also visible.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The ground worker is close to the moving excavator bucket and in an unsupported excavation.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The excavator, moving bucket, and potential trench collapse are high-energy hazards capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an excavator operator digging and moving soil on an outdoor residential construction site. A ground worker in high-visibility clothing and a hard hat stands in or beside the trench while the excavator bucket works very close to them.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work shown is excavation/trenching in a dirt construction area before structures are built.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible excavator operator is in an active work area without a hard hat, while the ground worker near machinery appears to have high-visibility clothing.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The ground worker clearly wears a hard hat and high-visibility vest/clothing.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The ground worker is inside the reach zone of the moving excavator bucket.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site is surrounded by newly built houses and residential-style buildings.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The primary task is machine excavation with a ground worker assisting near the trench.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live excavation activity on an active construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation work is taking place outdoors on an open dirt site.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The excavator operator and one ground worker are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

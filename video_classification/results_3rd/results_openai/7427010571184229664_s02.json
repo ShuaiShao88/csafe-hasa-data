@@ -1,0 +1,109 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4480,
+    "completion_tokens": 2103,
+    "total_tokens": 6583
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on foot | stands or crouches in the path/pinch zone of a large moving roll near a forklift | crush/struck-by exposure",
+        "Forklift operator | moves a large cylindrical load with a pedestrian immediately beside it | pedestrian could be struck or caught between load and equipment"
+      ],
+      "evidence": "The animated worker is shown down at floor level beside a large roll and a forklift, creating an obvious crush/struck-by situation.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is viewed from an external third-person perspective, including a staged presenter shot.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, marked separation, guardrails, or other listed controls are visible around the forklift and large rolls.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A forklift and large material-handling setup are visible in the animated warehouse scene.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A pedestrian worker is positioned next to a forklift and large cylindrical loads, with the load apparently striking or pinning the worker.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The forklift and large rolls represent high-energy sources capable of severe crushing injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an animated industrial material-handling incident involving large rolls and a forklift, followed by a presenter wearing construction PPE in front of cranes. The main safety issue is a pedestrian worker being in the path of mobile equipment and large loads.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is industrial material handling rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The workers near the forklift and large rolls do not appear to be wearing high-visibility vests despite proximity to machinery.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Hard hats are visible on the animated worker and presenter, and the presenter is wearing a high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is immediately beside the large roll and forklift, inside the equipment/load hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The animated work area resembles an industrial warehouse or manufacturing facility with forklifts and overhead handling equipment.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible work involves operating a forklift and assisting with material handling around large rolls.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The incident portion is computer-generated and followed by a presenter-style safety segment.",
+      "label": "training_educational"
+    },
+    "workenv": {
+      "evidence": "The clip shows an indoor warehouse scene and later an outdoor crane-site background behind the presenter.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least a pedestrian worker and a forklift operator are visible at the same time in the animated scene.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

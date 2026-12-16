@@ -1,0 +1,114 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 66,
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "prompt_tokens": 32386,
+    "completion_tokens": 849,
+    "total_tokens": 33235
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a worker performing typical electrical installation tasks in an unfinished wooden-framed building, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the entire clip, performing all tasks alone."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, observing the worker from a distance, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside an unfinished building with exposed wooden framing and no visible outdoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale and framing style (wooden studs, standard ceiling height) are consistent with a single-family residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit and wiring within the structural framing, which occurs during core shell and MEP fit-out phases."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical conduit, pulling wire, and working on junction boxes, which are tasks specific to an electrician."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a step ladder (access equipment), a power drill, and hand tools like pliers and wire cutters."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is on a ladder working at height, and is handling electrical wiring, creating exposure to falls and electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The combination of working at height (potential for serious fall injury) and handling live or potentially live electrical systems constitutes high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling electrical wires and is positioned on a ladder within the fall zone, placing him in close proximity to both energy sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or machine guarding is present in the frames; the worker is alone and unprotected."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing gloves and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker has no hard hat in an active work area, no eye protection while handling wires, and no fall arrest harness while working at height on a ladder."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks at height without fall protection and without required PPE, which constitutes unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Working on ladder without fall arrest harness | Exposed to fall hazard",
+        "Worker | Handling electrical wiring without hard hat or safety glasses | Exposed to head and eye injury risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single electrician performs wiring tasks inside a residential framing structure, working at height on a ladder without fall protection or required PPE, exposing him to high-energy hazards including falls and electricity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

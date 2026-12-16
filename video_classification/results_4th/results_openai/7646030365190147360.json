@@ -1,0 +1,104 @@
+{
+  "video_id": "7646030365190147360",
+  "folder": "199_7646030365190147360.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1068,
+    "total_tokens": 6586
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Pedestrian worker | walks in the travel area of a moving excavator | close to mobile heavy machinery without visible separation or hi-vis PPE"
+      ],
+      "evidence": "A worker on foot is near the dirt roadway while an excavator drives forward toward the building.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person position outside the equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible barriers, spotter, warning signs, or segregated pedestrian route are shown around the moving excavator.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked excavator is operating and another piece of heavy equipment is parked nearby.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A pedestrian worker is near the path of a moving excavator with its bucket raised forward.",
+      "labels": [
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The moving tracked excavator is a high-energy source capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor dirt work area shows a tracked excavator driving forward toward the camera and close to a roofed structure. A worker on foot walks nearby along the road, with no visible pedestrian barriers or high-visibility clothing.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The outdoor dirt roadway and excavator movement suggest site preparation or earthwork activity.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker in the active equipment area has no hard hat or high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE is clearly visible on the worker on foot.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is within the active travel area of the excavator as it moves along the dirt road.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows earthmoving equipment in an open rural work area, but the project type is not clearly identifiable.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The only clear work activity is operation of a tracked excavator.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show actual outdoor equipment operation rather than a staged or animated scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavator and worker are outside under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "One worker on foot is clearly visible at the same time; the operator is not clearly visible through the cab.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1509,
+    "total_tokens": 56209
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated animation of construction and industrial scenes with animated characters and machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible throughout the video in various scenes, but never more than 5 at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most scenes show third-person views of the overall work area and machinery, with wide shots of the environment."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both outdoor construction sites and indoor factory/workshop settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes depict industrial facilities with heavy machinery, manufacturing equipment, and industrial processes."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video is a compilation of various safety scenarios rather than showing a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "Workers are shown performing various tasks across different trades including machinery operation, material handling, and equipment use."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows heavy machinery like conveyor systems and trucks, power tools like nail guns, and various hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are shown in close proximity to moving machinery and there are scenes depicting workers being struck by objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown (heavy machinery, power tools) represent sources that could realistically kill or maim workers."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown operating and working in immediate proximity to hazardous machinery and equipment."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or proper supervision are demonstrated in the scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some workers are shown wearing hard hats in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "vest"
+      ],
+      "evidence": "Workers are shown near hazards without safety glasses and without high-visibility vests in proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The video demonstrates multiple unsafe acts including working near moving machinery without proper protection.",
+      "behavior_acts": [
+        "Worker | Operating near moving conveyor | Without proper guarding or distance",
+        "Worker | Using power tool | Without safety glasses",
+        "Worker | Working near heavy machinery | Without high-visibility vest"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated compilation demonstrating various construction and industrial safety hazards, unsafe practices, and accident scenarios in both indoor and outdoor settings.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7101491115357932843",
+  "folder": "140_7101491115357932843.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 18320,
+    "completion_tokens": 833,
+    "thoughts_tokens": null,
+    "total_tokens": 19153
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers performing electrical and rough-in tasks on a real residential jobsite."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are shown in sequence working in different rooms of the house under construction."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person walking through the house to document the progress of the workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All shown activities take place inside the framed structure of a residential building."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, layout, and staircase are characteristic of a single-family residential home construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The wood framing is complete, and workers are installing electrical wiring and roughing in utilities."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are seen pulling and routing electrical cables through the wooden studs and ceiling joists."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "An A-frame stepladder is used by one of the electricians to reach the ceiling joists."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "A worker is standing high on an A-frame ladder, and there are loose cables and debris on the floor creating trip hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the upper steps of the ladder or down the open-sided staircase could result in serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is actively standing on the ladder and walking up the framed staircase."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are visible in the active work areas shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The workers are wearing work boots, but no other personal protective equipment is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are visible in an active construction zone with overhead hazards but are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are working at heights and in active construction zones without basic PPE such as hard hats.",
+      "behavior_acts": [
+        "Worker | Standing on a ladder working overhead | No hard hat or eye protection worn",
+        "Worker | Walking up stairs carrying materials | No hard hat worn in active construction zone"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video walks through a residential construction site during the rough-in phase, showing electricians routing cables. The workers are not wearing hard hats or other standard PPE while working on ladders and walking through the active jobsite.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

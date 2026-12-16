@@ -1,0 +1,109 @@
+{
+  "video_id": "7585593234668260622",
+  "folder": "064_7585593234668260622.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 60,
+  "caption": null,
+  "duration": 60,
+  "usage": {
+    "prompt_tokens": 14168,
+    "completion_tokens": 1140,
+    "total_tokens": 15308
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on high-rise steel frame | walks along narrow structural beams at height | no visible fall arrest or guardrail protection",
+        "Workers on exposed high-rise steel | sit/stand near open edges | fall hazard without visible edge protection"
+      ],
+      "evidence": "Several workers are shown standing, walking, or sitting on exposed steel beams high above the city without visible guardrails or tie-off in the archival/color sequences.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are filmed from third-person viewpoints looking at workers on the steel frame.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, or other site controls are visible around the exposed steel walking areas.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The modern worker is using a powered drill on a steel connection.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed on narrow steel members many stories above ground with open edges below.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the high-rise steel frame could realistically be fatal.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a montage of high-rise steel construction, including archival footage of ironworkers on exposed beams and a modern worker drilling a steel member. The main safety exposure is work at extreme height, with some scenes showing no visible fall protection and a later scene showing a worker tied off while using a drill.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves erecting and working on the structural steel frame of a high-rise.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some exposed workers on high steel have no visible hard hats or fall-arrest harnesses and there are no guardrails protecting the edges.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The modern worker is wearing a hard hat, high-visibility jacket, gloves, boots, and a fall-arrest harness/lanyard.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly on the unprotected beams and within the fall zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The steel frame appears to be part of a high-rise building in an urban area.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The tasks shown are steel-frame walking and drilling connections on structural members.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to combine real footage of workers on high-rise steel, including archival and modern scenes.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs outdoors on high-rise steel framing above a city.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "One archival scene shows a line of more than six workers sitting together on a beam.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

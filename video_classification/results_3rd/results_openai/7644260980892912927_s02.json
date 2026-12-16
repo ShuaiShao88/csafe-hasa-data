@@ -1,0 +1,111 @@
+{
+  "video_id": "7644260980892912927_s02",
+  "folder": "134_7644260980892912927_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 45,
+  "caption": null,
+  "duration": 45,
+  "usage": {
+    "prompt_tokens": 11573,
+    "completion_tokens": 2660,
+    "total_tokens": 14233
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Indoor ladder worker | works elevated on a step ladder without visible fall protection | fall-from-height exposure",
+        "Indoor crew | stands in an active open-ceiling/ladder work area without hard hats | head-injury exposure"
+      ],
+      "evidence": "Workers are gathered in an active indoor work area with an open ceiling and one person on a ladder without visible fall protection or hard hats on several workers.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most frames are from the worker's point of view, with the camera wearer's hands and vest occasionally visible.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "A physical warning placard is visible on the rooftop equipment, but no barriers or guardrails are apparent around the work.",
+      "labels": [
+        "signage_warnings"
+      ]
+    },
+    "equip": {
+      "evidence": "A step ladder is set up indoors and small tools/materials are visible around the work area.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The clip shows open electrical/HVAC panels, a worker elevated on a ladder, and tools or cords on the indoor floor.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe sources are exposed electrical equipment and an elevated ladder fall that could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip begins on a rooftop where a worker inspects or works inside HVAC/electrical equipment with exposed wiring. It then moves indoors to a small commercial work area where several workers are gathered around ceiling work and a ladder, with tools and materials on the floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible tasks involve HVAC/electrical equipment and ceiling-area service or installation work.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Several visible workers in the active indoor work area lack hard hats, and the elevated ladder worker has no visible harness or guardrail protection.",
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The camera wearer clearly has a hard hat and high-visibility vest, and other workers also wear high-visibility clothing.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly beside the open panels and the ladder work zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The rooftop equipment and indoor corridor/workroom appear to be part of a commercial building rather than a home or civil site.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible work centers on HVAC equipment, electrical/control wiring, and ceiling service access.",
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be live first-person worksite documentation rather than an animation or staged training scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip shows both an outdoor rooftop and an indoor workroom or corridor.",
+      "labels": [
+        "outdoor",
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible together in the indoor portion.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

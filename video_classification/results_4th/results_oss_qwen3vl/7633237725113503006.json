@@ -1,0 +1,110 @@
+{
+  "video_id": "7633237725113503006",
+  "folder": "126_7633237725113503006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 144,
+  "usage": {
+    "prompt_tokens": 43186,
+    "completion_tokens": 794,
+    "total_tokens": 43980
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view of a worker on a high steel beam with city traffic below, consistent with authentic construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible in the egocentric view; other distant figures are too blurry to confirm as workers."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a head-mounted camera, showing the worker’s hands, harness, and direct point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is entirely outdoors, with open sky, city buildings, and a highway visible below."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting is a high-rise building in a dense urban area with glass facades, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing structural steel on an unfinished building frame, indicating core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "The worker is handling structural steel beams at height, which is the primary task of an ironworker."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "heavy_machinery"
+      ],
+      "evidence": "A crane is visible lifting materials, and the worker is on a suspended beam, indicating use of access equipment and heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is at extreme height with no visible guardrails, and a crane is operating nearby, creating exposure to falls and machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall height is significant (multiple stories), and the crane represents a high-energy source capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the steel beam being lifted and is within the operational zone of the crane, indicating close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, signage, or visible supervision are present in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and a full-body fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE for the identified hazards (falls, proximity to machinery); no missing items per the deterministic rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is positioned at extreme height without guardrails or edge protection, which is an unsafe act.",
+      "behavior_acts": [
+        "Worker | Working at height without guardrails | Exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Egocentric view of an ironworker installing steel at extreme height on a commercial building, exposed to falls and machinery hazards, wearing full PPE but lacking engineering controls like guardrails.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

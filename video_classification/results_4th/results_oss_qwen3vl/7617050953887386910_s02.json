@@ -1,0 +1,109 @@
+{
+  "video_id": "7617050953887386910_s02",
+  "folder": "110_7617050953887386910_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 789,
+    "total_tokens": 5724
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows unpolished, real-world demolition activity with natural lighting, debris, and a worker operating machinery without staging or production cues."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible inside the excavator cab across all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, capturing a third-person view of the worker and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors, surrounded by trees and natural daylight, with no indoor structures visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure being demolished is a small, single-story house with siding, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The excavator is actively tearing down a portion of the building, indicating demolition phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "The worker is operating heavy machinery to demolish a structure, fitting both equipment_operator and demolition trade codes."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A red excavator (heavy machinery) is the primary tool being used in the clip."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is operating heavy machinery near a structure, creating exposure to proximity_to_machinery and potential struck_by_object from falling debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source capable of causing serious injury or death if misused or if debris falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the excavator, directly operating it in contact with the structure, placing them in close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker’s PPE is not clearly visible due to blurring and distance; no hard hat, vest, or other PPE can be confirmed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker is operating heavy machinery near a structure (proximity_to_machinery exposure) and no hard hat or hi-vis vest is visible, triggering both PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is operating heavy machinery without visible PPE (hard hat, vest) in a demolition setting, which is unsafe.",
+      "behavior_acts": [
+        "Worker | Operating excavator without hard hat or hi-vis vest | Exposed to proximity_to_machinery hazard without required PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker operates an excavator to demolish a residential structure outdoors, with no visible PPE or safety controls, creating high-energy hazards and unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

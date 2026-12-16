@@ -1,0 +1,106 @@
+{
+  "video_id": "7645326051060550942",
+  "folder": "014_7645326051060550942.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 7882,
+    "completion_tokens": 1891,
+    "total_tokens": 9773
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a construction site with a worker and electrical equipment, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A worker wearing a hard hat is visible in multiple frames."
+    },
+    "camera": {
+      "label": "unclear",
+      "evidence": "Frames are blurry and mixed, making it difficult to determine if the camera is egocentric or allocentric."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting includes walls, a ceiling, and indoor construction elements."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The site features industrial-looking walls and electrical installations typical of industrial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical boxes and wiring suggest mechanical, electrical, or plumbing fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The work involves electrical installations, indicating an electrician trade."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, access equipment, power tools, or hand tools are clearly visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "A worker is near electrical boxes, indicating exposure to electricity."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Exposure to electricity is a high-energy hazard that could cause serious harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to electrical boxes, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage, guardrails, or barriers are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is wearing a hard hat in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a hard hat, and no other PPE rules apply (no proximity to machinery, etc.)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing a hard hat, which is a safe practice.",
+      "behavior_acts": [
+        "WORKER | wearing hard hat | for head protection"
+      ]
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "Indoor construction site with electrical work, a worker wearing a hard hat, and blurry footage limiting visibility.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

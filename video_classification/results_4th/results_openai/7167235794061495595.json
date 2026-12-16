@@ -1,0 +1,105 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4307,
+    "completion_tokens": 1059,
+    "total_tokens": 5366
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | carries a stack of bricks through an area with scattered materials on the ground | manual handling and trip exposure"
+      ],
+      "evidence": "The worker walks while holding bricks near loose bricks and materials on the floor.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person perspective facing the worker and scaffold.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear barriers, guardrails, signage, or organized storage controls are visible around the walking area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Scaffolding is visible around the building facade, with no powered tools or machinery shown.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker carries bricks near scattered bricks and ground-level materials that could create lifting and tripping exposure.",
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards involve ground-level tripping and hand-carried masonry rather than machinery or height exposure.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated construction worker in a hard hat and vest stands/walks at an outdoor building site with scaffolding and stacked bricks nearby. The worker appears to be carrying bricks through a cluttered ground-level work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "Scaffolding, open wall openings, and masonry materials suggest ongoing structural or shell construction work.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker appears to handle rough brick material without clearly visible gloves.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears a yellow hard hat and orange high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly carrying the bricks and walking next to loose ground materials.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The facade with scaffolding and large openings suggests a non-residential building, but the exact sector is not fully certain.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is handling bricks at a site with stacked masonry materials.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The worker and construction scene appear computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The scene is in an open-air construction area with sunlight and exterior scaffolding.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

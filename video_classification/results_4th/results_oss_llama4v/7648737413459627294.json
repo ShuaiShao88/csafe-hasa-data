@@ -1,0 +1,120 @@
+{
+  "video_id": "7648737413459627294",
+  "folder": "066_7648737413459627294.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 20978,
+    "completion_tokens": 797,
+    "total_tokens": 21775
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world construction site with heavy machinery and workers."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the construction site from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The construction site is located outdoors, but appears to be in a somewhat confined area surrounded by trees."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for heavy civil infrastructure, possibly a road or land clearing project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The video shows site preparation and demolition/renovation activities, such as land clearing and tree removal."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The video shows heavy equipment operators and possibly laborer/helpers, but no specific trade is clearly visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows heavy machinery, access equipment, and power tools, such as excavators and bulldozers."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The video shows workers in proximity to heavy machinery and in a harmful environment with smoke and fire."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows high-energy hazards, such as heavy machinery and open flames."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown in close proximity to the heavy machinery and hazardous materials."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The video shows some controls, such as signage and supervision, but they appear to be limited."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are shown wearing hard hats and vests, but not all workers are visible or wearing PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Some workers appear to be missing PPE, such as hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be behaving safely, but the video is not clear enough to determine all behavior.",
+      "behavior_acts": [
+        "WORKER | operating machinery | safely",
+        "WORKER | monitoring environment | safely"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a construction site with heavy machinery and workers, with some safety concerns and hazards present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

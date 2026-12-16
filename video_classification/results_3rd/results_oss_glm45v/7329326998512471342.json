@@ -1,0 +1,105 @@
+{
+  "video_id": "7329326998512471342",
+  "folder": "141_7329326998512471342.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 11350,
+    "completion_tokens": 2058,
+    "total_tokens": 13408
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with framing and a speaker present."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One person is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site and speaker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene includes both the interior of the building frame and outdoor trees visible through the walls."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure appears to be a house under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the framing stage, which is part of core shell work."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The person is not performing any specific trade task (e.g., carpentry, electrical) and is only speaking."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "A green ladder is visible in the background."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The person is standing on an elevated platform (the building floor) without fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height over 4ft are considered high energy and could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The person is on the elevated platform, inside the fall hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The person is wearing a suit and not any PPE like a hard hat or high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The person is in an active work area (construction site) and not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The person is not performing any unsafe acts (only speaking).",
+      "behavior_acts": []
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A person speaks at a residential construction site during core shell framing, with a ladder present and no hard hat worn.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

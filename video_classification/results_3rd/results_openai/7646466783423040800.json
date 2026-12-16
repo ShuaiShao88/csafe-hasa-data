@@ -1,0 +1,109 @@
+{
+  "video_id": "7646466783423040800",
+  "folder": "106_7646466783423040800.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 2071,
+    "total_tokens": 7589
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Visible person | stands near an unprotected eroding embankment edge during crane recovery | exposed to fall/slide hazard without edge protection or fall arrest",
+        "Crane crew | attempts to lift a dump truck from a steep canal bank while cranes and rigging are close to the unstable edge | suspended-load and machinery failure danger zone"
+      ],
+      "evidence": "A person stands at the unprotected road edge while cranes lift a truck and the embankment collapses with dust and rigging movement.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint beside the road looking toward the cranes and canal.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, fencing, or warning controls are visible around the embankment edge or crane lift area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Two mobile cranes are operating to lift or recover a dump truck from the canal bank.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers/personnel are near mobile cranes, a suspended truck/rigging, and an unprotected collapsing embankment edge.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile cranes, suspended truck, rigging, and high embankment collapse are all high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Outdoor footage shows two mobile cranes attempting to recover or lift a dump truck from a steep canal embankment beside a road. During the lift, the soil bank collapses and the rigging/boom area drops toward the canal while a person stands near the unprotected edge.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows vehicle recovery or crane lifting near an embankment, but no clear construction phase is identifiable.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible person in the active work area has no hard hat, hi-vis vest, harness, or protective work footwear while near machinery and an unprotected height edge.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No PPE items are clearly worn by the visible person or distant crew in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The visible person is close to the embankment edge and cranes/rigging are operating immediately beside the hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work occurs along a road and drainage canal/embankment using heavy crane equipment.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is operation of mobile cranes for lifting/recovery.",
+      "labels": [
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show realistic outdoor machinery operation and an apparent real embankment failure.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire scene is outside beside a road, canal, and open fields under daylight.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least the foreground person and small distant personnel near the crane operation are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

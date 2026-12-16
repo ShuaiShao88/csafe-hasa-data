@@ -1,0 +1,107 @@
+{
+  "video_id": "7468418343222054190",
+  "folder": "118_7468418343222054190.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 23012,
+    "completion_tokens": 547,
+    "total_tokens": 23559
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration of a process."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera appears to be worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is taking place indoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work appears to be in a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The work appears to be in the finishing phase."
+    },
+    "trade": {
+      "labels": [
+        "painter"
+      ],
+      "evidence": "The worker appears to be painting."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is near a machine."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The machine appears to be a low-energy source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the machine."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat or safety glasses."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be behaving safely.",
+      "behavior_acts": [
+        "Worker | using power tool | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker is using a power tool indoors in a residential setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7460554488261135621",
+  "folder": "129_7460554488261135621.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 29236,
+    "completion_tokens": 848,
+    "total_tokens": 30084
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a worker in standard PPE walking on an active dirt site with heavy machinery, interacting with another worker and entering an excavator cab, consistent with real construction activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are clearly visible interacting near the excavator; no more than two are present at any single moment."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person, fixed viewpoint, capturing the worker and machinery from a distance, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under a clear blue sky, on an open dirt lot with no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of large tracked excavators and a wide, open dirt site suggests civil infrastructure work rather than residential or commercial building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The ground is bare earth with no structures, and heavy earth-moving equipment is present, indicating site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker enters the excavator cab, indicating equipment operation; the other worker interacts with them, suggesting a helper or supervisor role."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A large tracked excavator and a front-end loader are visible (heavy_machinery); the worker carries a yellow tool case (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker walks directly alongside and interacts with a large excavator, exposing them to potential machinery hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a large, heavy machine capable of causing severe injury or death if it moves or rotates unexpectedly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker stands directly next to the excavator’s tracks and cab, well within the zone where the machine’s movement could strike or crush them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present to mitigate the proximity hazard; the worker is unsupervised and unguarded."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker wears a high-visibility vest and sturdy work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active work area with heavy machinery and no hard hat is visible, triggering the hard_hat missing rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker approaches and interacts with heavy machinery without a hard hat and stands in close proximity to a potential energy source.",
+      "behavior_acts": [
+        "Worker | walks directly alongside excavator tracks without hard hat | exposed to struck-by and caught-in-between hazards"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a high-visibility vest and boots, but without a hard hat, walks across a dirt site and interacts closely with a large excavator before entering its cab, demonstrating unsafe behavior due to proximity to high-energy machinery and missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

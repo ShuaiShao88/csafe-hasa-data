@@ -1,0 +1,107 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 2154,
+    "total_tokens": 9458
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a structured, controlled process of pouring concrete into a mold, typical of a demonstration rather than real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: one in red pants and another in blue jeans."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing the workers and the task from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting has a concrete floor and enclosed space, indicating an indoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The task involves concrete work, which is common in industrial construction settings."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Pouring concrete is part of site preparation and foundation work, as shown in the video."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The task of handling and pouring concrete is typical of masonry or concrete work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using a bucket and a mold, which are hand tools for concrete handling."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are lifting and pouring concrete, which can cause ergonomic strain from manual handling."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Concrete handling is not a high-energy hazard compared to heavy machinery or electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling the concrete, which is the source of the ergonomic hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage, guardrails, or supervision are present in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers are clearly wearing blue gloves while handling concrete."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers are not wearing hard hats in an active work area, and one worker is wearing sneakers (inappropriate footwear)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are handling concrete without required PPE (hard hats, appropriate footwear).",
+      "behavior_acts": [
+        "Worker | Handling concrete without hard hat and wearing sneakers | Inappropriate PPE for concrete work"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers pouring concrete into a mold, with some wearing inappropriate footwear and no hard hats.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

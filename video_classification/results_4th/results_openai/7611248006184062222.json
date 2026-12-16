@@ -1,0 +1,108 @@
+{
+  "video_id": "7611248006184062222",
+  "folder": "131_7611248006184062222.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 5172,
+    "completion_tokens": 2641,
+    "total_tokens": 7813
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Crew in aerial platform | dislodges large ice from high-rise facade while positioned next to the falling debris | struck-by exposure from cascading ice",
+        "Some workers | work in an active elevated work area without visible hard hats | head injury exposure"
+      ],
+      "evidence": "Workers in the lift knock loose a large sheet of ice that crashes down immediately beside the platform.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a separate observer looking up at the lift and building facade.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The aerial platform has perimeter guardrails around the workers, but no ground exclusion zone is visible.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Workers are standing in a raised boom platform and using long manual tools to break ice.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are elevated beside a high-rise facade while large ice masses fall past and near the platform.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated work height and large falling ice could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A crew works from an elevated aerial platform beside an icy high-rise building facade. They appear to be breaking loose large ice accumulations, causing a major cascade of ice and water down the side of the building.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is exterior ice removal rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Several workers in the active elevated work area appear to lack hard hats.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least some workers wear hard hats and one worker wears a high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The platform is directly adjacent to the facade where the ice is breaking and falling.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on a tall urban building with storefront-style lower levels.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The workers are performing general exterior ice removal with poles from a lift.",
+      "labels": [
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live workers, equipment, and falling ice in a real urban setting.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs outside on the exterior of a high-rise building.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least five workers are visible in the platform and another rope-suspended worker is visible above.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

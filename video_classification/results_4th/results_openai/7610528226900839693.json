@@ -1,0 +1,105 @@
+{
+  "video_id": "7610528226900839693",
+  "folder": "085_7610528226900839693.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 154,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 1614,
+    "total_tokens": 20972
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Camera-side worker | inspects and points around unfinished elevated framing/openings | unguarded fall exposure is visible and fall protection is not apparent"
+      ],
+      "evidence": "The camera operator's hand is visible while moving around unfinished wood framing with open edges and drops below.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view follows the operator's hand pointing at framing members from a first-person perspective.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other safety controls are clearly visible around the unfinished openings.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Only wood framing and metal connector plates are visible, with no active tools or machinery shown.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "The camera is positioned around unfinished elevated framing and openings where a fall could occur.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the upper framed areas or openings could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a first-person inspection of a wood-framed residential structure under construction, with the operator pointing at framing members and metal connector plates. One worker in a hard hat and high-visibility vest appears briefly near the start, while most of the clip focuses on exposed framing and unfinished openings.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure is in exposed wood framing with trusses, studs, and connector hardware visible.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The only clearly visible full worker appears to be wearing a hard hat and high-visibility vest, and other PPE-triggering tasks are not shown clearly.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A worker at the beginning is clearly wearing a yellow hard hat and orange high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The camera-side worker appears to be within the unprotected elevated framing/opening area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure is a wood-framed building typical of residential construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visual focus is on wood framing members, trusses, and connection details.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real footage from an active framed construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip moves through a partially enclosed framed structure with open exterior areas and visible sky.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one full worker is visible at a time, briefly at the start of the clip.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 205,
+  "usage": {
+    "prompt_tokens": 41740,
+    "completion_tokens": 1304,
+    "total_tokens": 43044
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Video shows workers in hard hats performing electrical work in a structured training environment with visible electrical panels and framing."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible throughout the video, but no more than 5 workers appear at any single time."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Camera moves dynamically through the work area, suggesting a first-person perspective following the action."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Construction work is taking place inside a building with exposed wooden framing and electrical installations."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction appears to be for a commercial building with extensive electrical work and framing."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical work is being performed on exposed building framing, indicating the mechanical, electrical, and plumbing fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are handling electrical panels and wiring, which is characteristic of electrical trade work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Electrical panels and hand tools are visible being used by workers during the installation work."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are directly handling electrical panels and wiring, exposing them to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy sources that could cause serious injury or death if safety protocols are not followed."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly at electrical panels and wiring, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or lockout-tagout procedures can be clearly identified in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Multiple workers are clearly wearing hard hats throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "vest"
+      ],
+      "evidence": "While hard hats are worn, safety glasses and high-visibility vests are not clearly visible on workers near electrical hazards."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following proper procedures for electrical work, though some PPE is missing.",
+      "behavior_acts": [
+        "WORKERS | HANDLING ELECTRICAL PANELS | USING APPROPRIATE TOOLS FOR THE TASK"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Indoor commercial construction site during MEP fit-out phase with electricians performing electrical work; workers wearing hard hats but missing some required PPE like safety glasses and high-visibility vests.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

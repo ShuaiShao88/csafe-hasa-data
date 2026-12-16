@@ -1,0 +1,107 @@
+{
+  "video_id": "7647138443386047758",
+  "folder": "015_7647138443386047758.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 18320,
+    "completion_tokens": 734,
+    "thoughts_tokens": null,
+    "total_tokens": 19054
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker using a power tool on a real building exterior."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frame throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by another person filming the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is standing outside on what appears to be a balcony or exterior landing."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The stucco wall and window frame are characteristic of residential apartment or home construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is performing exterior finishing or window-related installation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is using a rotary hammer drill on stucco/concrete walls."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "A yellow and black DeWalt cordless rotary hammer drill is used."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Drilling stucco generates silica dust, exposing the worker to respiratory hazards without a mask."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is localized dust inhalation and eye exposure from hand-held power tool operation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly holding and operating the tool generating the dust."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No dust collection, ventilation, or physical barriers are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing novelty pink bunny glasses instead of actual safety glasses, and has no other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is drilling into concrete/stucco without proper safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker wears novelty plastic glasses instead of proper eye protection while drilling.",
+      "behavior_acts": [
+        "Worker | Operating a rotary hammer drill while wearing novelty pink bunny glasses | Fails to protect eyes from flying concrete chips and dust"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker is filmed drilling into a stucco wall with a cordless rotary hammer drill while wearing pink novelty bunny glasses instead of proper safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

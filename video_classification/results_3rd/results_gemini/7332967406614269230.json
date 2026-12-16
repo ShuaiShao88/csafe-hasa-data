@@ -1,0 +1,115 @@
+{
+  "video_id": "7332967406614269230",
+  "folder": "168_7332967406614269230.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 78,
+  "usage": {
+    "prompt_tokens": 88720,
+    "completion_tokens": 862,
+    "thoughts_tokens": null,
+    "total_tokens": 89582
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D animated safety simulation showing various industrial and construction accident scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show small groups of animated workers, such as the crane lifting scene with four workers on the ground."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person perspective throughout the animated sequences."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between indoor factory/warehouse environments and outdoor excavation/demolition sites."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The primary settings shown are heavy industrial manufacturing plants with overhead cranes and steel coils."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "startup_energization"
+      ],
+      "evidence": "The scenes depict active industrial operations and structural collapse/demolition hazards."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Animated workers are shown operating overhead cranes and performing manual shoveling tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "The video features overhead gantry cranes, lifting attachments, and workers using shovels."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown standing directly under suspended crane loads and getting struck or crushed by shifting steel coils."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy suspended crane loads and massive rolling steel coils represent high-energy hazards capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly inside the danger zone, standing underneath suspended loads and next to unstable rolling coils."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no physical barriers, exclusion zones, or administrative controls shown to prevent workers from entering the hazardous areas."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The animated factory workers are depicted wearing hard hats, safety gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers in the active industrial zones are wearing their basic required PPE (hard hats and gloves)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers consistently stand in the direct path of moving machinery, under suspended loads, and push heavy loads from unsafe angles.",
+      "behavior_acts": [
+        "Workers | Standing directly under a suspended crane load | Risk of being crushed if the rigging fails",
+        "Worker | Pushing a heavy steel coil from the front | Risk of being run over and crushed by the rolling coil"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation compiling multiple industrial safety accident scenarios, focusing on overhead crane operations, rigging failures, and crushing hazards from rolling steel coils.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

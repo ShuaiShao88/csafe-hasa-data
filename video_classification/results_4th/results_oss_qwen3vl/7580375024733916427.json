@@ -1,0 +1,108 @@
+{
+  "video_id": "7580375024733916427",
+  "folder": "149_7580375024733916427.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 8086,
+    "completion_tokens": 763,
+    "total_tokens": 8849
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-time, unscripted collapse of a tower crane at a construction site with workers reacting, indicating authentic footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are clearly visible in multiple frames: one in a white hard hat and yellow vest, another in an orange hard hat and vest."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the scene from a distance, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors under an overcast sky, with no indoor structures enclosing the workers or equipment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The multi-story concrete structure under construction with rebar and formwork is typical of commercial building projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the structural framing phase with exposed concrete columns and floor slabs, consistent with core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are observing and reacting to the collapse; no specific trade task (e.g., welding, plumbing) is being performed."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tower crane, classified as heavy machinery, is the central equipment shown and is collapsing."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near a collapsing crane, exposing them to being struck by falling parts and proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling crane tower represents a high-energy hazard capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the potential fall zone of the collapsing crane, indicating close proximity to the energy source."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "A blue tarp fence is visible along the perimeter, serving as a barrier to restrict access to the hazardous area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Both visible workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are wearing required PPE for proximity to machinery; no deterministic PPE missing rules are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are moving away from the collapsing crane, indicating appropriate reaction to danger.",
+      "behavior_acts": [
+        "Workers | Moving away from collapsing crane | Avoiding falling debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A tower crane collapses at a commercial construction site; two workers in full PPE react safely by moving away, with barriers present but insufficient to prevent exposure to high-energy falling debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

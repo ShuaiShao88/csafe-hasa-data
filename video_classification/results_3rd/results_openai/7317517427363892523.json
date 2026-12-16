@@ -1,0 +1,112 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 14860,
+    "completion_tokens": 2193,
+    "total_tokens": 17053
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker at lathe | reaches and leans into rotating chuck/workpiece | caught-in/entanglement hazard",
+        "Worker at lathe | works near rotating machinery without visible eye protection or machine guarding | exposure to rotating parts and flying debris",
+        "Worker at drill press | places body and hands close to the powered spindle area | caught-in/struck-by hazard"
+      ],
+      "evidence": "The animated workers repeatedly work with hands and body very close to rotating lathe and drill components, including a sequence where a worker is pulled into the machine.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from external third-person angles around the machines.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No effective chuck guard, spindle guard, barrier, or other listed protective control is visible around the operating machines.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Large powered stationary machines including a lathe and radial drill press are shown in use.",
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to rotating machinery that can pull them in or strike them while they stand within the machine operating zone.",
+      "labels": [
+        "caught_in_between",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered rotating lathe and drill press could realistically cause fatal or maiming entanglement injuries.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "This is an animated industrial workshop scene showing workers operating a lathe and a radial drill press. The clip demonstrates unsafe proximity to powered rotating machine parts, including a worker becoming entangled in the lathe.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The activity is industrial machine operation rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers in the active machine area lack hard hats, hi-vis vests, and visible eye protection while exposed to machinery and machining operations.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Some workers clearly wear gloves and closed brown work footwear while operating or standing near the machines.",
+      "labels": [
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers place their hands, arms, and torso directly within reach of rotating chucks, shafts, and drill components.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting is a factory-like machine shop with industrial equipment.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible task is operating powered industrial machine tools rather than a specific construction trade.",
+      "labels": [
+        "equipment_operator",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The people, machines, and motions are computer-generated rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "All frames show the activity inside a large enclosed workshop or factory building.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to two animated workers are visible at the same time near the machines.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

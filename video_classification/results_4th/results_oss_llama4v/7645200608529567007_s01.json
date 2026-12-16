@@ -1,0 +1,115 @@
+{
+  "video_id": "7645200608529567007_s01",
+  "folder": "040_7645200608529567007_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 718,
+    "total_tokens": 7458
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real work scenario, possibly for educational or demonstration purposes."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective seems to be from a first-person view or at least focused on the worker's actions."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is outdoors on what appears to be a construction site with wooden framing and blocks."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a residential project based on the framing and materials."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The site shows preparation work with blocks and wooden framing, suggesting site preparation or renovation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "carpenter"
+      ],
+      "evidence": "The worker is involved in handling materials and constructing, indicating laborer or carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Although not clearly visible, the worker's actions suggest the use of hand tools or power tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is in proximity to construction materials and is handling objects, posing risks of being struck or ergonomic strain."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazards appear to be related to manual handling and proximity to materials, suggesting low energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the materials and potential hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are signs and a supervisor or other workers in the background, suggesting some level of control."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing safety glasses and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is not wearing a hard hat or high-visibility vest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols by wearing gloves and safety glasses.",
+      "behavior_acts": [
+        "Worker | Handling materials | Safe handling practices observed."
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker on a residential construction site is observed handling materials while wearing safety glasses and gloves but lacks a hard hat and vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

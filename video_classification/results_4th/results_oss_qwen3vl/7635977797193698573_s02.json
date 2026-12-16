@@ -1,0 +1,109 @@
+{
+  "video_id": "7635977797193698573_s02",
+  "folder": "175_7635977797193698573_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 711,
+    "total_tokens": 5646
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The controlled setup with marked circular mats and repeated pouring into funnels suggests a demonstration rather than real work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker’s hands and lower body are visible at any time; no other workers are clearly present."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to view the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The scene appears to be in a semi-covered area with daylight visible, suggesting both indoor and outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting and materials suggest a commercial or industrial testing environment, not residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The activity involves material testing or placement on finished flooring, consistent with fit-out or finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is handling concrete-like material, suggesting mason or laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a funnel and bucket, which are hand tools, with no power tools or heavy machinery visible."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is lifting and pouring heavy material, creating ergonomic strain risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The material being poured is heavy but not inherently high-energy (no electricity, fall, or machinery hazards)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the material, placing them in close proximity to the ergonomic hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing sturdy work boots, visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is handling rough, heavy material bare-handed, triggering the gloves rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is handling heavy material without gloves, creating an unsafe act.",
+      "behavior_acts": [
+        "Worker | Handling heavy concrete material bare-handed | Risk of skin abrasion or strain"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a staged demonstration pours concrete material from funnels onto marked mats, wearing boots but no gloves, creating an ergonomic hazard with no controls present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7415091602718346527",
+  "folder": "148_7415091602718346527.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 10194,
+    "completion_tokens": 2153,
+    "total_tokens": 12347
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a person actively working on a shed in a real outdoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum two workers visible at the same time (one on ladder, one assisting)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker and shed structure."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Outdoor setting with trees, dirt, and open sky visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction of a shed, typical of residential projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Main structure of the shed (walls, roof) is being built."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker performing general construction tasks (installing wire mesh)."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Ladder (access equipment) and power drill (power tools) used by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker standing on a ladder at height, exposed to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from height over 4ft could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the ladder, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker not wearing any visible PPE (hard hat, vest, safety glasses)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker on ladder (falls_from_height) without hard hat; using power tool without safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing unsafe act of working at height without required PPE.",
+      "behavior_acts": [
+        "Worker on ladder | working at height | no hard hat worn"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker installs wire mesh on a shed roof while standing on a ladder, with another person assisting briefly, in an outdoor residential setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

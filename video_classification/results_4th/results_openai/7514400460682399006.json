@@ -1,0 +1,113 @@
+{
+  "video_id": "7514400460682399006",
+  "folder": "151_7514400460682399006.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 2174,
+    "total_tokens": 7000
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | work inside deep trench without visible shoring | trench wall collapse/caught-in-between hazard",
+        "Worker | works on a step ladder beside excavations and reinforcing bars without visible fall protection | fall-from-height hazard"
+      ],
+      "evidence": "Workers are shown in deep trenches and on a ladder near uneven excavation edges without visible trench protection or fall protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person handheld viewpoint looking at the crew.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Orange perimeter fencing is visible in the background, but no trench shoring or guardrails are visible at the work area.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "Ladders, hand tools, conduit materials, and a large orange construction vehicle or mixer are visible around the trench.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to deep trench walls, unprotected edges, ladder work, manual pipe handling, and nearby machinery.",
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A deep trench collapse, fall into excavation, or mobile machinery contact could cause severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor crew is installing underground conduit or pipe in excavated trenches on a construction site. Workers wear high-visibility vests and hard hats while using ladders and hand tools around deep, unprotected trench walls.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work involves excavation and installation of underground utilities before site completion.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers exposed to unprotected trench and ladder fall hazards do not have visible fall-arrest harnesses.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Multiple workers clearly wear hard hats, high-visibility vests, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are inside the trench and adjacent to the hazardous trench walls and equipment zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows underground utility installation in a large open construction site rather than a building interior.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "Workers are placing conduit or pipe and assisting with trench utility installation.",
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show active workers performing real site tasks outdoors.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work takes place outdoors in an open excavated area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least four workers are visible at the same time in the first frame.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

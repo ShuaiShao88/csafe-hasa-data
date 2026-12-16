@@ -1,0 +1,107 @@
+{
+  "video_id": "7331902073237146913_s02",
+  "folder": "052_7331902073237146913_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3836,
+    "completion_tokens": 2365,
+    "total_tokens": 6201
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers handling a large glass panel at a construction site with real equipment and outdoor scenery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in both frames, including at least three in the first frame and two in the second."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera captures a wide view of the workers and construction activity, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows a clear sky and trees, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction involves a multi-story structure with large glass panels, typical of commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are installing a large glass panel, which is a final finish element of the construction."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The task of handling large glass panels is a specialized task not covered by the listed trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large yellow lifting device is visible handling the glass panel."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are handling a large glass panel at a significant height above the ground."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the height shown could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned near the edge of the structure, close to the hazard of falling."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls such as guardrails, barriers, or supervision are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height, have no fall arrest harnesses, and no guardrails are visible."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are handling a large glass panel at height without proper fall protection.",
+      "behavior_acts": [
+        "Workers handling a large glass panel at height without fall arrest harnesses"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers handling a large glass panel at height on a construction site, with visible safety equipment but missing fall arrest harnesses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

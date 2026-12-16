@@ -1,0 +1,108 @@
+{
+  "video_id": "7331902073237146913_s02",
+  "folder": "052_7331902073237146913_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5570,
+    "completion_tokens": 1801,
+    "total_tokens": 7371
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction workers and equipment in a real work setting with outdoor surroundings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers visible in the first frame handling glass panels."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers and equipment, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Clear sky and outdoor surroundings visible in all frames."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large glass panels and building structure suggest a commercial construction project."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Handling large glass panels is part of fit-out installation tasks."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "Task involves handling glass panels, which is not listed in the controlled vocabulary for specific trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Yellow machine on the glass panel is heavy machinery used for handling materials."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are at height (falls_from_height) and handling large glass panels that could fall (struck_by_object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause serious injury or death, making it high-energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the edge of the structure, inside the zone where the hazard (fall) could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering controls to mitigate fall hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have required PPE (hard hats, vests) and no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handling large glass panels at height without fall arrest harness, exposing them to fall hazards.",
+      "behavior_acts": [
+        "Workers | Handling large glass panel near edge | No fall arrest harness"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction workers handling large glass panels at height on a commercial site, with potential fall and struck-by hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

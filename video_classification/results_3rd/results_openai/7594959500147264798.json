@@ -1,0 +1,110 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 9670,
+    "completion_tokens": 1119,
+    "total_tokens": 10789
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | chisels/drills masonry with a rotary hammer | no visible eye protection or hard hat in an active work area"
+      ],
+      "evidence": "The worker operates a powered chipping tool on brick and plaster while wearing gloves and a cap but no visible eye protection or hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The work is filmed from a third-person viewpoint facing the wall and worker's hands.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, supervision, or other listed controls are visible around the wall work.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A corded rotary hammer, trowels, hammer, and level are used during the wall opening and patching work.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Chipping the masonry creates flying debris and dust close to the worker's face and hands.",
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main visible hazards are debris and dust from handheld chipping rather than mobile machinery, height, or energized equipment.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An indoor worker opens a plaster-and-brick wall with a rotary hammer, exposes a chase, and fits a gray electrical box or enclosure into the opening. The worker then applies mortar or plaster around the box using hand tools.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows wall demolition/opening, installation of a box, and patching around it.",
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker is in an active work area without a hard hat and chips masonry without visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears protective gloves while handling tools and mortar.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face are close to the chipping point and flying debris zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The interior wall and electrical enclosure do not clearly identify whether the project is residential or commercial.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The task involves opening a wall, fitting an electrical enclosure, and patching masonry/plaster.",
+      "labels": [
+        "electrician",
+        "mason_concrete_worker",
+        "demolition"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show actual hands-on wall installation work with real tools and materials.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is performed on an interior wall under a concrete ceiling.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

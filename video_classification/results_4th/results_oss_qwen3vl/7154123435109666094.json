@@ -1,0 +1,112 @@
+{
+  "video_id": "7154123435109666094",
+  "folder": "041_7154123435109666094.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 27,
+  "caption": null,
+  "duration": 27,
+  "usage": {
+    "prompt_tokens": 14836,
+    "completion_tokens": 774,
+    "total_tokens": 15610
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers in PPE performing a task on a commercial roof with visible smoke and fire, consistent with real construction activity."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Between 3 and 5 workers are visible on the roof at various points in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a fixed third-person perspective, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors on a rooftop under a blue sky with distant landscape visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a large, flat-roofed commercial structure, not residential or industrial."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Workers are installing or finishing roofing materials, which falls under fit-out and finishing phases."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are performing tasks on a roof, consistent with roofing trade activities."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using long-handled tools to manage the fire, which are hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near open flames and smoke (harmful environment) and near equipment that may be machinery (e.g., torches or burners)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Open flames and thick smoke indicate a high-energy hazard capable of causing serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within a few feet of the active fire and smoke source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Red warning flags are strung around the work area, and a parapet wall acts as edge protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed hazards (fire, height) appears to be worn; no rule for missing PPE is triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing hot work near combustible materials without visible fire extinguisher or adequate fire watch.",
+      "behavior_acts": [
+        "Workers | Performing hot work near combustible roofing material | Risk of uncontrolled fire spread"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of roofers performs hot work on a commercial roof, generating significant smoke and flames, with some safety controls in place but potential for unsafe behavior due to proximity to fire and lack of visible fire suppression equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

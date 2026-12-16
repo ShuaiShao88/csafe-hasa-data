@@ -1,0 +1,109 @@
+{
+  "video_id": "7591124671781686542",
+  "folder": "083_7591124671781686542.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1664,
+    "total_tokens": 7182
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "equipment operator | operates excavator on a very steep loose embankment | machine tips/slides and rolls, creating rollover/crushing exposure",
+        "nearby workers | stand close to the unprotected slope edge and moving/rolling excavator | fall and struck-by/proximity exposure"
+      ],
+      "evidence": "The excavator slides and rolls down a steep dirt slope while workers are visible near the top edge and nearby at the bottom.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint overlooking the slope.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear guardrails, fencing, shoring, machine guarding, or other formal controls are visible around the slope operation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked CAT excavator is operating on the slope.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to a rolling excavator and an unprotected steep embankment edge.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A large excavator rollover on a steep slope could realistically kill or maim a worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Outdoor earthwork is shown on a steep embankment next to a concrete wall or drainage structure. A tracked excavator loses stability, slides/rolls down the slope, and comes to rest near the bottom while workers observe from the top and bottom areas.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene shows grading/earthmoving around a wall or drainage installation.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker is exposed near an unprotected height with no visible fall-arrest harness; other deterministic PPE-missing triggers are not clearly shown.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers wear hard hats and high-visibility clothing.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The equipment operator is inside the rolling excavator and workers are near the slope edge as it moves.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to involve earthmoving and concrete wall/drainage infrastructure in an open field area.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is excavator operation with other workers acting as spotters or helpers.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be an unstaged recording of an actual excavator incident on a jobsite.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire scene is outdoors on an open earthwork slope.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple workers are visible at the top and bottom of the slope along with the equipment operator.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

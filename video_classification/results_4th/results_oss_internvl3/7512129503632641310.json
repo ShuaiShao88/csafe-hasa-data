@@ -1,0 +1,108 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 636,
+    "total_tokens": 3871
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The setting and attire suggest an actual work environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The perspective is third-person, showing the worker from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The environment appears to be indoors with visible ductwork and pipes."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting resembles a commercial construction site with industrial elements."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is handling pipes, indicative of MEP (mechanical, electrical, plumbing) fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is working on pipes, suggesting plumbing or HVAC work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power tool on the pipe."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No immediate hazards like falls or machinery are visible."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The task involves a power tool but does not present high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is not in close proximity to any high-energy sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All necessary PPE appears to be worn for the task."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using appropriate PPE and tools correctly.",
+      "behavior_acts": [
+        "Worker | Using power tool on pipe | Proper use of equipment"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a commercial indoor setting performs plumbing work using a power tool, wearing appropriate PPE.",
+      "safety_outcome": "safe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "safe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "video_id": "7427193351138544938_s01",
+  "folder": "062_7427193351138544938_s01.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 1047,
+    "total_tokens": 5873
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | Operate energized electrical cabinet using insulating/remote tools and arc-flash PPE"
+      ],
+      "evidence": "One worker in protective gear manipulates an electrical cabinet while another stays back holding an orange insulating pole.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint across the room.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear guardrails, barriers, warning signs, or other listed controls are visible around the electrical cabinet.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The workers use long orange hand tools near electrical switchgear.",
+      "labels": [
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are working directly at electrical cabinets with energized-equipment style protective gear.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Electrical switchgear can present high-energy shock or arc-flash hazards.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are inside an electrical equipment room at a row of switchgear cabinets. One worker in arc-flash style protective clothing operates the cabinet while another worker stands back holding a long orange tool or pole.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to involve operating or energizing electrical equipment.",
+      "labels": [
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker in the active work area wears a cap rather than a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The workers clearly wear protective gloves, and the worker at the cabinet has a face/eye shield or hood.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The suited worker is standing directly in front of and touching the electrical cabinet.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows an electrical equipment room, but the overall project type is not clear from the frames.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is operation or testing of electrical switchgear.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows people performing an apparent real task in an electrical room rather than an animation or ad setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The workers and electrical cabinets are inside a room with walls and a roof.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7435041455095155999",
+  "folder": "191_7435041455095155999.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 57,
+  "usage": {
+    "prompt_tokens": 65620,
+    "completion_tokens": 803,
+    "thoughts_tokens": null,
+    "total_tokens": 66423
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an electrician performing actual diagnostic and installation work on an electrical panel."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: the person recording the video and a colleague seen briefly in the warehouse."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is recorded from a first-person perspective, showing the worker's hands as they handle tools and wire the panel."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work takes place inside an industrial or commercial warehouse facility."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The electrical panels and warehouse setting indicate a commercial or light industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing new breakers and wiring into an existing electrical panel."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is using a multimeter, screwdrivers, and installing circuit breakers."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses hand tools like insulated screwdrivers and a power drill/driver to remove panel covers."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is working inside an open, energized electrical panel with exposed live conductors."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical panel contains high-voltage commercial electrical circuits capable of causing severe injury or electrocution."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's bare hands are directly inside the panel, touching wires and components near live terminals."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are active; the panel is worked on live without lockout/tagout."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots, but no other protective equipment is visible on their hands or body."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The electrician is working bare-handed inside an energized panel without voltage-rated insulating gloves or eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working on an energized electrical panel bare-handed and without proper PPE.",
+      "behavior_acts": [
+        "Worker | Working inside live electrical panel bare-handed | Risk of severe electrical shock or arc flash"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician uses hand tools and a multimeter to diagnose and install circuit breakers inside an active commercial electrical panel without wearing safety gloves or eye protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

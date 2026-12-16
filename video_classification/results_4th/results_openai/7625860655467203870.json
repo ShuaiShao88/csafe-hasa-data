@@ -1,0 +1,114 @@
+{
+  "video_id": "7625860655467203870",
+  "folder": "033_7625860655467203870.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 41,
+  "caption": null,
+  "duration": 41,
+  "usage": {
+    "prompt_tokens": 10881,
+    "completion_tokens": 2207,
+    "total_tokens": 13088
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Visible worker | stands in active work area without a hard hat after removing it | head protection missing"
+      ],
+      "evidence": "A worker in a hi-vis vest removes his hard hat and remains standing at the construction site.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most frames are filmed from the camera holder's point of view while walking, riding, or operating equipment.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Guardrailed stairs/platforms, safety decals, organized racks/pallets, and cone/rope-style barriers are visible around parts of the site.",
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows mobile rental lifting equipment, a boom/telehandler, pallets/racks, and a hand level.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers and the camera/operator are near mobile lifting machinery handling elevated or suspended materials.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Mobile lifting equipment and elevated loads could realistically cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of an outdoor construction site and equipment yard, including plans, rental lifting equipment, pallets, conduit/material racks, and a telehandler or boom-type machine moving materials. A worker wearing a hi-vis vest is seen at the end by a vehicle and removes his hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work mainly involves staging and handling construction materials such as conduit and equipment rather than finished occupancy.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A visible worker in an active construction area is shown without a hard hat after removing it.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A worker is clearly seen wearing a hard hat, hi-vis vest, and safety glasses, and a gloved hand is visible during equipment/material handling.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operator/camera is within the operating area of the lifting equipment and near the handled load.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site appears to be a larger nonresidential construction area with rental equipment, containers, and parking/structural elements.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible tasks are mainly operating lifting equipment and moving or staging construction materials.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real jobsite equipment, materials, and a worker rather than an animation or formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip includes indoor/vehicle or desk views and extensive outdoor jobsite footage.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one clearly visible worker appears in the frames at the same time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

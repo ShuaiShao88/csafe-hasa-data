@@ -1,0 +1,117 @@
+{
+  "video_id": "7624877838105070861",
+  "folder": "065_7624877838105070861.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 19336,
+    "completion_tokens": 921,
+    "total_tokens": 20257
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Nighttime construction site with multiple workers actively pouring and finishing concrete, using real equipment like a pump and power trowel, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple frames show more than six workers simultaneously present on the slab, including those operating equipment and finishing concrete."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person, external viewpoint throughout the clip, capturing wide shots of the crew and equipment."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place under open night sky with artificial lighting, clearly outdoors on a large slab."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The structure appears to be a large commercial building or distribution center with loading docks visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The crew is pouring and finishing a large concrete slab, which is a core structural element of the building envelope."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are actively placing, screeding, and finishing concrete; some are assisting with tools and equipment, consistent with mason and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Concrete pump truck (heavy machinery), pump boom (access equipment), power trowel (power tool), and hand floats/trowels (hand tools) are all visible."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are on wet, uneven concrete (slips/trips); near concrete pump and power trowel (proximity to machinery); and exposed to dust and wet conditions (harmful environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete pump and power trowel are large, heavy machines capable of causing serious injury if contacted; the pump boom is a high-energy source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are operating directly next to and under the concrete pump boom and power trowel, within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "housekeeping_organized_storage",
+        "machine_guarding"
+      ],
+      "evidence": "Orange safety cones and barriers are visible (signage); materials are organized around the pour area (housekeeping); the power trowel has a guard around the blades (machine guarding)."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, gloves, and rubber boots appropriate for wet concrete work."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "A worker is using a power saw to cut rebar, generating sparks, without visible eye protection, triggering the PPE missing rule for safety glasses/goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is cutting rebar with a power saw without eye protection, which is a clear unsafe act.",
+      "behavior_acts": [
+        "Worker | cutting rebar with power saw | no eye protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Nighttime commercial concrete pour with a large crew; workers are mostly well-equipped but one is cutting rebar without eye protection, creating a high-energy hazard with close proximity to machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

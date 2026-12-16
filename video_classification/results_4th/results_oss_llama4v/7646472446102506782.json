@@ -1,0 +1,116 @@
+{
+  "video_id": "7646472446102506782",
+  "folder": "179_7646472446102506782.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 65726,
+    "completion_tokens": 802,
+    "total_tokens": 66528
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration or tutorial, likely for educational or training purposes, given the deliberate and slow actions performed."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is from the worker's point of view, indicating an egocentric view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The work environment appears to be an indoor setting, possibly a confined or restricted area given the context of the work being done."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The sector appears to be industrial due to the nature of the work and equipment used."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "The construction phase seems to involve site preparation and MEP (Mechanical, Electrical, Plumbing) fit-out based on the tasks performed."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The trade appears to be electrical work, given the tasks of drilling, measuring, and installing components."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The equipment and tools used include power tools (drill) and hand tools (screwdriver, tape measure)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Hazards include proximity to machinery (drill), exposure to electricity (working with electrical components), and manual handling/ergonomic risks (lifting, bending)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard energy level appears to be low, as there are no high-energy sources like heavy machinery or high voltage electricity shown."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the source of the hazard (drill, electrical components)."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Controls observed include signage/warnings, supervision (though not directly shown, implied by the context), and organized storage."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a hard hat and vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "PPE missing includes safety glasses/goggles (not worn during tasks that require eye protection) and appropriate boots."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker's behavior appears safe, following proper procedures for the tasks.",
+      "behavior_acts": [
+        "Worker | uses drill | safely",
+        "Worker | handles materials | carefully"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker performing electrical installation tasks in an industrial setting, focusing on safety and proper procedures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

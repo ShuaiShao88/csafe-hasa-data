@@ -1,0 +1,108 @@
+{
+  "video_id": "7639865304041966862",
+  "folder": "017_7639865304041966862.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 7421,
+    "completion_tokens": 2555,
+    "total_tokens": 9976
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on exterior facade | works/climbs outside an upper-floor window opening | exposed to a serious fall with no visible guardrail or fall-arrest connection",
+        "Ground workers | stand and walk below elevated exterior work | exposed to falling person or materials from overhead work"
+      ],
+      "evidence": "Workers are visible on the outside face of the multi-story building while other workers stand on the ground below.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint from inside or beside a vehicle.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "A chain-link perimeter fence and guardrailed scaffold sections are visible around parts of the work area.",
+      "labels": [
+        "barriers_fencing",
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Scaffolding/access platforms are visible on the building, but no active hand or power tools are clearly shown.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed on the exterior of the high-rise façade above ground level, with ground workers below the elevated work area.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The primary hazard is a multi-story fall from the building exterior.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor construction site at a multi-story residential-style building with several workers in high-visibility clothing. Some workers are on the ground behind fencing while at least one worker is positioned on the exterior façade several floors up, near window openings and scaffolding.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building shell and façade are still under construction with scaffolding and exterior work visible.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The elevated façade worker has no clearly visible fall-arrest harness or lanyard and is not protected by a guardrail at that position.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers clearly wear high-visibility clothing and hard hats.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The façade worker is directly at the fall exposure and ground workers are close below the overhead work area.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The structure appears to be a multi-story apartment or residential building under construction.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible tasks appear to involve façade/access work and ground support rather than a clearly identifiable listed specialty trade.",
+      "labels": [
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active construction site recorded informally from the street.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work activity is outdoors along the building exterior and street-side site area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least six workers are visible at the same time across the ground area and building exterior.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

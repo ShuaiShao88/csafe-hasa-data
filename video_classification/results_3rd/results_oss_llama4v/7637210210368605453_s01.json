@@ -1,0 +1,113 @@
+{
+  "video_id": "7637210210368605453_s01",
+  "folder": "111_7637210210368605453_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 7757,
+    "completion_tokens": 642,
+    "total_tokens": 8399
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world scenario of a statue being installed or demolished."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "A few workers are visible in the vicinity of the statue."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers and statue from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an outdoor environment."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The installation or demolition of a statue typically falls under heavy civil infrastructure or public works."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The statue is being either installed on or removed from a pedestal."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating a crane and handling the statue."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A crane is being used to lift the statue."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in proximity to the crane and the falling statue."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and the statue being lifted represent a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the crane and the statue as it is being lifted."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There appears to be an organized setup with people watching from a distance."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Some workers lack high-visibility vests, safety glasses, or appropriate footwear."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers seem to be taking precautions while handling the statue.",
+      "behavior_acts": [
+        "Worker | walking away | to avoid debris"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a statue being installed or demolished with a crane in an outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

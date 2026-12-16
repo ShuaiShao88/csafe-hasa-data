@@ -1,0 +1,108 @@
+{
+  "video_id": "7528593054077291806",
+  "folder": "094_7528593054077291806.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 76,
+  "caption": null,
+  "duration": 76,
+  "usage": {
+    "prompt_tokens": 46608,
+    "completion_tokens": 1033,
+    "total_tokens": 47641
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a construction worker at an active work site with heavy machinery in background"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker and surrounding environment"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with dirt ground and concrete retaining wall"
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large concrete retaining wall and heavy machinery indicate civil infrastructure work"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Worker digging near foundation with shovel, typical of site preparation"
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker using shovel for excavation/digging tasks"
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Worker using shovel (hand tool) with heavy machinery visible in background"
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Heavy machinery visible in background creating potential hazard exposure"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery in background could realistically cause serious harm"
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Worker is at a safe distance from the machinery in background"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in immediate work area"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker is wearing hard hat and high-visibility safety vest"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker has appropriate PPE for the task with no missing items"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker appears to be following proper safety procedures while performing tasks",
+      "behavior_acts": [
+        "WORKER | USING SHOVEL FOR DIGGING | PERFORMING TASK IN CONTROLLED MANNER"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction worker at heavy civil infrastructure site performing excavation work near concrete retaining wall with proper PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

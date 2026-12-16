@@ -1,0 +1,108 @@
+{
+  "video_id": "7649012030401252616",
+  "folder": "189_7649012030401252616.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 43620,
+    "completion_tokens": 793,
+    "thoughts_tokens": null,
+    "total_tokens": 44413
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual workers and security personnel at an active outdoor demolition and cleanup site."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers and security personnel are visible across the site throughout the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person perspective observing the site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors on a dirt road next to buildings."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The background shows commercial storefronts, including a Pizza Hut and KFC, undergoing demolition or renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The site contains collapsed structures, rubble, and active debris removal."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen manually loading metal pipes and debris onto a flatbed truck."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator arm is visible in the background of the work area."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are manually lifting and carrying long metal pipes, and heavy machinery is present nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (excavator) and moving vehicles are present on site."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are active directly adjacent to the truck and near the excavator."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Metal crowd control barriers are set up to block off the active work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "None of the active laborers are wearing standard PPE such as hard hats, safety glasses, or gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are active in a demolition zone with heavy machinery nearby but are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are handling heavy metal pipes and working in a demolition zone without any personal protective equipment.",
+      "behavior_acts": [
+        "Workers | Manually loading heavy metal pipes onto a truck | No hard hats, gloves, or protective footwear worn in an active demolition zone"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video captures an outdoor commercial demolition and cleanup site where laborers are manually loading metal pipes onto a pickup truck. Security personnel are present, and crowd control barriers are set up, but the workers lack basic personal protective equipment like hard hats and gloves while working near heavy machinery and rubble.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "7450580975668546862",
+  "folder": "030_7450580975668546862.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "input_tokens": 39667,
+    "output_tokens": 1209,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Characters and robotic arms are 3D animated/rendered, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers appear across scenes, usually one to a few at a time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person views of workers and machines throughout."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes span an indoor factory/warehouse and outdoor rock/quarry and yard settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Factory halls with robotic arms, machinery, and material handling dominate."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "mep_fit_out"
+      ],
+      "evidence": "Animated industrial operations and machinery use rather than clear construction phases; ambiguous."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "Animated workers handle material near machines and use hand tools like a hammer."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Wheel loader, industrial robotic arms, and a worker swinging a hammer are shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "caught_in_between",
+        "falls_from_height"
+      ],
+      "evidence": "Workers stand very close to moving robotic arms/rotating machinery and near rock ledges."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Mobile machinery and rotating industrial equipment could kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown right against operating robots and machines, some appearing struck/collapsed."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Some fencing/railings appear around factory areas; otherwise few controls visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Animated workers wear red/blue hard hats, hi-vis vests, and gloves in several frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "A worker swings a hammer chipping rock without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers stand inside the reach of active machinery and near unprotected edges."
+    },
+    "your_confidence": "2 - Slightly confident",
+    "behavior_acts": [
+      "Animated worker | standing within reach of operating robotic arm | can be struck/caught by machine",
+      "Animated worker | chipping rock with hammer no eye protection | flying debris hazard"
+    ],
+    "overall": {
+      "scene_summary": "An animated safety-simulation clip showing workers near heavy machinery, robotic arms, and rock edges with several unsafe proximity situations and simulated incidents.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

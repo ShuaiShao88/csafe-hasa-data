@@ -1,0 +1,108 @@
+{
+  "video_id": "7460554488261135621",
+  "folder": "129_7460554488261135621.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 36782,
+    "completion_tokens": 1455,
+    "total_tokens": 38237
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers and heavy machinery visible."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers visible (main worker in vest and another in dark clothing)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view following the worker from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction site with dirt ground."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Presence of heavy construction machinery (excavators, graders) indicates industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Unfinished ground and heavy equipment suggest site preparation phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers interacting with excavators and other heavy equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Multiple heavy machinery (excavators, graders) and a yellow container (hand tool) visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers near heavy machinery like excavators, creating exposure risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavators and other heavy machinery can realistically cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is near the excavator's tracks and cabin, within the machinery's reach zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker wearing high-visibility vest and sturdy work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker in active work area without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker climbs onto excavator tracks without proper access, risking falls or strikes.",
+      "behavior_acts": [
+        "Worker | Climbs onto excavator tracks without proper access | Risk of falling or being struck by machinery"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker in a high-visibility vest walks through a site with heavy machinery, interacts with another worker, and climbs into an excavator.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

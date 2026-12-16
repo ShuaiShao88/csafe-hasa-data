@@ -1,0 +1,111 @@
+{
+  "video_id": "7031282604229807366",
+  "folder": "081_7031282604229807366.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 55,
+  "caption": null,
+  "duration": 55,
+  "usage": {
+    "prompt_tokens": 27436,
+    "completion_tokens": 801,
+    "total_tokens": 28237
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing a real installation task with specialized equipment on a playground surface."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible operating equipment simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, not from a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being done in an open-air playground with visible sky and surrounding park elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The installation is on a public playground, which is a commercial/public works project."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The crew is installing the final safety surfacing layer, which is a finishing phase task."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing manual labor with specialized equipment to install surfacing, consistent with laborer/helper tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A power trowel is being used (power tool), and a cart for material is pushed manually (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are operating and moving near a running power trowel (proximity to machinery) and working on a wet, uneven surface (slips/trips)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power trowel is a low-energy source; it can cause injury but is not likely to kill or maim."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly operating and standing next to the running power trowel, within its operational zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, or machine guarding is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are wearing gloves, work boots, and knee pads, which are visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in an active work area with machinery and no hard hats or high-visibility vests are worn."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating machinery without required PPE (hard hat, vest) and near a wet surface without slip prevention.",
+      "behavior_acts": [
+        "Worker 1 | Operating power trowel without hard hat or vest | Exposed to head injury and struck-by risk",
+        "Worker 2 | Pushing material cart on wet surface without slip-resistant footwear | Risk of slips/trips"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers install blue safety surfacing on a playground using a power trowel and cart; they are missing required PPE (hard hat, vest) and working near machinery and a wet surface, creating slip and struck-by hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

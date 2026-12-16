@@ -1,0 +1,120 @@
+{
+  "video_id": "7611248006184062222",
+  "folder": "131_7611248006184062222.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 10808,
+    "completion_tokens": 800,
+    "total_tokens": 11608
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The scene appears to be set up for filming, with a controlled environment and people performing a specific task."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 4-5 workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The scene appears to be set in an urban environment, but it's unclear if it's a normal work site."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The workers are dealing with a large, frozen structure that appears to be part of a building or infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "unclear"
+      ],
+      "evidence": "The scene appears to be set during some sort of site preparation or maintenance phase."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers appear to be operating equipment and handling tasks that require manual labor."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The workers are using a lift and power tools to interact with the frozen structure."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The workers are at risk of falling from the lift, being struck by the frozen structure or equipment, and are exposed to a cold and potentially slippery environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The frozen structure appears to be under tension and could potentially collapse or release energy if not handled properly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the frozen structure and are actively interacting with it."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There appears to be supervision present, and the workers are using guardrails and barriers to protect themselves from the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers appear to be wearing the necessary PPE for the task."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols and taking necessary precautions.",
+      "behavior_acts": [
+        "Worker 1 | operating lift | safely",
+        "Worker 2 | handling tool | carefully"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers are using a lift and power tools to remove a frozen structure from a building in an urban environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

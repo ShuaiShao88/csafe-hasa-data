@@ -1,0 +1,106 @@
+{
+  "video_id": "7643179468781112609",
+  "folder": "039_7643179468781112609.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 7636,
+    "completion_tokens": 739,
+    "total_tokens": 8375
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scale, machinery, and environment are consistent with real heavy civil infrastructure work, not staged or animated."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No human workers are visible in any frame; only machinery is shown."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance, capturing a wide third-person view of the dam and crane operation."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors, featuring a dam, lake, and forested hills under open sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The structure is a large concrete dam, which falls under heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Water is actively being released from the dam’s outlet, suggesting operational or testing phase, not construction or demolition."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The operation involves heavy machinery (crane and excavator), implying the work of equipment operators, even if not visible."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large crawler crane and an excavator are present; the crane is also serving as access equipment for lowering the excavator."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The excavator is suspended over a significant drop near a high-flow water outlet, creating exposure to falls and proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended excavator over a dam outlet with high water pressure represents a high-energy hazard capable of causing death or maiming."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator is directly over the water outlet and dam face, within the zone where falling or machinery failure could cause catastrophic harm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; the operation appears to lack engineering or administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE can be observed as worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible, so no PPE rules can be triggered for missing items."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No human behavior is visible to assess as safe or unsafe.",
+      "behavior_acts": []
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A large crawler crane lowers an excavator over a dam’s water outlet during what appears to be operational testing; no workers are visible, but the operation presents high-energy hazards including falls from height and proximity to machinery with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

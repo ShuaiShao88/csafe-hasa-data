@@ -1,0 +1,107 @@
+{
+  "video_id": "7167235794061495595",
+  "folder": "059_7167235794061495595.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4035,
+    "completion_tokens": 685,
+    "total_tokens": 4720
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker and environment are stylized 3D animated characters and structures, not real people or footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one animated worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing the worker and scaffolding from a fixed external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is brightly lit with shadows suggesting daylight and open sky, typical of an outdoor construction site."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building structure and scaffolding suggest a commercial building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding and structural framing are visible, indicating the core and shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is standing near scaffolding and materials without performing a specialized trade task."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Scaffolding is clearly visible, which is classified as access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is near scaffolding, which is considered access equipment and poses a proximity hazard."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The scaffolding and materials present a low-energy hazard, not capable of causing immediate severe harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly next to the scaffolding structure, within its potential fall or collapse zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The animated worker is clearly wearing a yellow hard hat and an orange high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing required PPE for the visible hazard (proximity to machinery/scaffolding), so no PPE is missing per the rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is standing still and not performing any unsafe acts.",
+      "behavior_acts": [
+        "Worker | standing near scaffolding | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Animated clip of a single worker in PPE standing near scaffolding on an outdoor commercial construction site during core shell work; no unsafe behavior or missing controls observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7560800849660874014",
+  "folder": "009_7560800849660874014.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7346,
+    "completion_tokens": 776,
+    "total_tokens": 8122
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a typical construction site with workers actively pouring concrete using a pump truck, with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Three workers are visible at the same time: two near the pump hose and one walking nearby."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a fixed, elevated third-person perspective, not from a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors on an open construction site with no roof or enclosure."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the site, use of concrete pump, and formwork suggest a commercial building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete is being poured for a structural slab, which is part of core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are actively placing and managing concrete, which is the primary task of mason/concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A concrete pump truck (heavy machinery) is present; workers are using rakes or screeds (hand tools) to spread concrete."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are near the operating concrete pump (proximity_to_machinery) and walking on wet, uneven concrete (slips_trips_same_level)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The concrete pump is a large, powerful machine capable of causing serious injury if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly next to and guiding the pump hose, within the zone the machinery can reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats, high-visibility vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are in an active work area with machinery and wet concrete; all required PPE (hard hat, vest, boots) is worn."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are performing their tasks with proper PPE and appear to be coordinating safely around the pump hose.",
+      "behavior_acts": [
+        "Workers | guiding concrete pump hose | coordinated and wearing PPE"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Three workers in full PPE are safely pouring concrete using a pump truck on an outdoor commercial site during core/shell work; they are in close proximity to heavy machinery but exhibit safe behavior with no missing controls or PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

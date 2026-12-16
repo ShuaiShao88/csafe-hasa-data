@@ -1,0 +1,108 @@
+{
+  "video_id": "7596024435136613646",
+  "folder": "139_7596024435136613646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 1614,
+    "total_tokens": 8918
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show a worker in a high-visibility vest and hard hat on a construction site with dirt and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "All frames show the same worker; no other workers are visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera angle is third-person, showing the worker from the side and front."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background includes dirt, open fields, and a vehicle, indicating an outdoor setting."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of heavy equipment and open dirt area suggests heavy civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is on a piece of equipment in a dirt area, typical of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is standing on and likely operating heavy machinery."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Frames show a large piece of heavy equipment the worker is standing on."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is standing on/near heavy machinery, creating exposure to proximity hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery is a high-energy source that could realistically cause harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing on the machinery, inside the zone where energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering/administrative controls in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Frames clearly show the worker wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules fire (no exposure requiring missing items; worker has required PPE)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is not performing any unsafe acts; they are displaying a watch.",
+      "behavior_acts": [
+        "Worker | Displays watch | No unsafe act observed"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker in a high-visibility vest and hard hat stands on heavy machinery in an outdoor dirt site, displaying a watch.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

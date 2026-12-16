@@ -1,0 +1,113 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 17086,
+    "completion_tokens": 848,
+    "total_tokens": 17934
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual roof demolition and repair tasks on a residential building with real tools and materials."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three distinct workers are visible at different times on the roof, including one in a green shirt, one in black, and one in orange."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person or mounted, showing workers from an external perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on a rooftop under open sky with visible trees and neighboring houses."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building has a tiled roof, stucco walls, and a chimney typical of a single-family home or small apartment complex."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ],
+      "evidence": "Workers are removing old tiles and exposing the roof deck, indicating demolition; new materials are staged for reinstallation, indicating finishing work."
+    },
+    "trade": {
+      "labels": [
+        "roofer",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are removing and handling roof tiles and underlayment, consistent with roofing work; one worker uses a rake on the deck, suggesting laborer duties."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "Workers use hand tools like pry bars and rakes; no heavy machinery or power tools are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are on an elevated roof with no visible edge protection; debris and loose tiles create trip hazards on the walking surface."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height on a roof with no guardrails or harnesses constitute a high-energy hazard capable of causing death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing and moving near the roof edge with no guardrails, placing them within the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, supervision, or other controls are visible to mitigate fall or trip hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots",
+        "none"
+      ],
+      "evidence": "Workers wear work boots; no hard hats, vests, or eye protection are visible on any worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are on a roof at height with no hard hats or fall arrest harnesses, triggering the deterministic rules for these missing PPE items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are exposed to fall hazards without PPE or edge protection, and one worker is seen near the roof edge without any fall protection.",
+      "behavior_acts": [
+        "Worker in green shirt | standing near roof edge | no fall protection or guardrail",
+        "Worker in black shirt | walking on debris-covered roof | risk of slips/trips without PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A small crew of roofers performs demolition and repair on a residential roof without any fall protection or hard hats, exposing them to high-energy fall hazards and slips/trips on debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

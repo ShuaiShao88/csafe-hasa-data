@@ -1,0 +1,108 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7320,
+    "completion_tokens": 710,
+    "thoughts_tokens": null,
+    "total_tokens": 8030
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-life scenario of individuals loading a riding mower onto a pickup truck."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two individuals are visible in the driveway."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned statically on a tripod or held by a third person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity takes place on a residential driveway outside a garage."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The background features a residential house, garage, and driveway."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The task involves residential property maintenance/landscaping preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The individuals are performing general residential yard-maintenance tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A riding lawnmower and a pickup truck are used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The operator is riding a mower down steep, unsecured ramps, risking a fall and rollover."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A heavy riding lawnmower could roll over and crush the operator."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is directly riding the unstable machine as it tips."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls, securing straps, or stable ramps are utilized."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither individual is wearing any protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The bystander is wearing soft sneakers while assisting with heavy machinery loading."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator attempts to ride the mower down steep, unanchored ramps, causing it to tip forward.",
+      "behavior_acts": [
+        "OPERATOR | Riding lawnmower down unsecured ramps | High risk of tipping and crushing injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An operator attempts to back or drive a riding lawnmower down narrow ramps from a pickup truck bed, resulting in the mower tipping forward dangerously.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

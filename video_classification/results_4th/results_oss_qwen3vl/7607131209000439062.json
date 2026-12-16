@@ -1,0 +1,109 @@
+{
+  "video_id": "7607131209000439062",
+  "folder": "021_7607131209000439062.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 701,
+    "total_tokens": 7887
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The excavator is deliberately lifting a car in a controlled, non-work context, suggesting a staged demo rather than real work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the clip, standing near the excavator and car."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a third-person, fixed viewpoint, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors on a construction site with open sky and dirt ground."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Background buildings under construction suggest a commercial development site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The ground is unpaved and graded, with no structures completed, indicating early site work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The worker is observing/assisting while heavy machinery is operated, consistent with equipment operator and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large excavator is the primary equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is near the excavator’s bucket and the car being lifted, creating exposure to machinery and falling/striking hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator’s bucket lifting a car represents a high-energy source capable of serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is within the swing radius and drop zone of the excavator bucket and car."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, barriers, guardrails, or supervision to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is wearing a white hard hat and orange high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing required PPE for proximity to machinery; no other PPE rules triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker remains in close proximity to moving heavy machinery without adequate controls.",
+      "behavior_acts": [
+        "Worker | stands near excavator bucket lifting car | exposed to struck-by and crushing hazards"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A staged demonstration shows a worker standing dangerously close to an excavator lifting a car, with no safety controls, despite wearing hard hat and vest.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

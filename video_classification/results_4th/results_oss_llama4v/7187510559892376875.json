@@ -1,0 +1,123 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 18944,
+    "completion_tokens": 739,
+    "total_tokens": 19683
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real workers performing tasks in various settings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are multiple workers visible across different frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The video shows workers in both outdoor and indoor settings."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The settings appear to be residential or commercial buildings."
+    },
+    "phase": {
+      "labels": [
+        "finishes",
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are seen performing tasks that could be part of finishing work and site preparation."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are seen handling electrical equipment and performing tasks that require physical labor."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Workers are seen using power tools, hand tools, and working from ladders and excavator equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are exposed to various hazards including machinery, electrical equipment, and manual handling risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of electrical equipment and machinery suggests high energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are seen in close proximity to the hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "machine_guarding"
+      ],
+      "evidence": "Some safety controls are visible, such as supervision and potential signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing PPE including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE appears to be missing based on the visible workers and tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols.",
+      "behavior_acts": [
+        "Worker | using ladder safely |",
+        "Worker | handling tools properly |"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows workers in various settings performing tasks with an emphasis on safety and proper use of equipment and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

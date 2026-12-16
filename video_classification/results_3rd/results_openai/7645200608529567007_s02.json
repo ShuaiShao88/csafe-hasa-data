@@ -1,0 +1,107 @@
+{
+  "video_id": "7645200608529567007_s02",
+  "folder": "080_7645200608529567007_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 4826,
+    "completion_tokens": 1593,
+    "total_tokens": 6419
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker using miter saw | operates saw while wearing gloves and casual sneakers | gloves can catch in rotating blade and footwear is not protective"
+      ],
+      "evidence": "The worker cuts lumber on a miter saw with gloved hands close to the blade and black sneaker-style footwear.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from an external handheld viewpoint looking at the worker and saw.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The miter saw has a visible blade guard, but no other site controls are apparent.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A miter saw is used to cut lumber, and a speed square is shown on the board.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker's hands are close to an operating saw blade while cutting wood, creating blade-contact and flying-debris hazards.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The powered circular miter saw blade could cause severe injury or amputation.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A worker outdoors measures and cuts a piece of lumber using a speed square and a compound miter saw on a stand. Another person passes nearby while the cut is being made.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows lumber cutting only, without enough context to determine the construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers are in an active cutting area without hard hats, and the saw operator is wearing sneaker-style footwear.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The saw operator is visibly wearing red work gloves and clear eye protection while cutting.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operator's hands and body are directly within reach of the active saw blade.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is outdoors near a fence and vehicle, but no project type is clearly shown.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task is measuring and cutting lumber.",
+      "labels": [
+        "carpenter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real people using real tools in an outdoor work area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The cutting setup is outside on a paved surface near a fence and vehicle.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two people are visible at the same time near the saw setup.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

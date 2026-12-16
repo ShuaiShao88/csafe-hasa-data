@@ -1,0 +1,119 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 66743,
+    "completion_tokens": 697,
+    "total_tokens": 67440
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows animated characters in a simulated environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the characters, showing them from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The video takes place in an indoor, confined environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment appears to be an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows characters working on electrical and mechanical systems."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "equipment_operator"
+      ],
+      "evidence": "Characters are shown operating equipment and working with electrical systems."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows characters using heavy machinery, power tools, and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "struck_by_object",
+        "caught_in_between"
+      ],
+      "evidence": "Characters are shown being exposed to electrical hazards and interacting with hazardous objects."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video depicts high-energy hazards such as electrical arcs and explosions."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Characters are shown in close proximity to hazardous sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The video shows characters responding to signage and supervision, and interacting with guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Characters are shown wearing PPE such as hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All characters are shown wearing required PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Characters are shown performing unsafe acts such as working without proper protection.",
+      "behavior_acts": [
+        "Worker | performing task without proper protection | Why: Not following safety protocols"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows an animated simulation of workers in an industrial setting, highlighting various safety hazards and behaviors.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

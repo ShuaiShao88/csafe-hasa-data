@@ -1,0 +1,123 @@
+{
+  "video_id": "7450580975668546862",
+  "folder": "030_7450580975668546862.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 30136,
+    "completion_tokens": 959,
+    "total_tokens": 31095
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video displays stylized, non-photorealistic characters and environments with exaggerated physics and visual effects, indicating it is a computer-generated animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple distinct animated workers are shown across different scenes, including one operating machinery, one in a trench, and others in a warehouse, totaling between 2 and 5 individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera consistently shows a third-person perspective, observing the workers and environments from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "The video transitions between outdoor scenes (e.g., trench work, construction site with sky) and indoor scenes (e.g., warehouse with shelving and machinery)."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings include a factory-like warehouse with robotic arms and heavy machinery, consistent with an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Scenes depict structural work (trenches, concrete walls), installation of equipment (robotic arms, machinery), and finishing activities (handling materials in a warehouse)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "Workers are shown performing general labor (trench work), operating machinery (robotic arm), and other unspecified tasks in a warehouse setting."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Visible equipment includes a front loader (heavy machinery), robotic arms (access equipment), power tools (implied by machinery operation), and hand tools (e.g., hammer in trench scene)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "caught_in_between",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers are near heavy machinery (robotic arms, front loader), working at height (trench edges), caught in between machinery (worker trapped by robotic arm), and exposed to harmful environments (smoke, sparks)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery, robotic arms, and potential for falls from height indicates high-energy sources capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are shown in direct contact or very near hazardous machinery and environments, such as being trapped by a robotic arm or working in a trench."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Signage is visible in some frames, guardrails are present near edges, and machine guarding is implied by the design of the robotic arms."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-visibility vests, gloves, and boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE for the tasks shown, with no clear violations of the PPE rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in unsafe positions, such as being trapped by machinery and working near unguarded edges.",
+      "behavior_acts": [
+        "Worker | Trapped by robotic arm | Caught in between machinery",
+        "Worker | Working near unguarded trench edge | Falls from height hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video is an animated simulation depicting industrial construction and warehouse scenes with multiple workers engaging in unsafe behaviors near heavy machinery and at height, wearing appropriate PPE but lacking adequate controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

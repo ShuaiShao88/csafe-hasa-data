@@ -1,0 +1,114 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "input_tokens": 57937,
+    "output_tokens": 1086,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "3D-rendered animated workers and machinery throughout the clip."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several animated workers visible together in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Mostly third-person views of the crane and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open construction yard with sky visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large steel/pipe lifting operation in an industrial yard."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Crane lifting steel beams/pipes near a structural building."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "Mobile crane operator and riggers guiding steel loads."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Mobile crane lifting loads dominates the clip."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery",
+        "caught_in_between"
+      ],
+      "evidence": "Suspended loads swinging near workers standing close to the crane."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Suspended heavy loads and mobile crane operation."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers stand directly under/near swinging suspended loads."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "Red-white barriers, signage overlays, and a supervisor with clipboard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Animated workers wear hard hats, hi-vis coveralls, gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Visible workers wear appropriate PPE; no missing-item rule clearly fires."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Riggers stand within the swing zone of suspended steel loads.",
+      "behavior_acts": [
+        "Rigger | standing under/near suspended crane load | struck-by / caught-between if load swings"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated safety-training video showing a mobile crane lifting steel beams and pipes in an industrial yard, with riggers and a supervisor, illustrating correct and incorrect load-handling positions.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

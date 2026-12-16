@@ -1,0 +1,114 @@
+{
+  "video_id": "7631070215203196168",
+  "folder": "197_7631070215203196168.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 845,
+    "thoughts_tokens": null,
+    "total_tokens": 9265
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video captures actual workers performing tasks on a real construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least five workers are visible across the site during the panning shot."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third-person observer panning across the work area."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The workers are performing tasks outside on a paved courtyard area between buildings."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The modern multi-story concrete structures indicate a commercial or institutional development."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are performing exterior finishing, paving, and installation tasks on completed structures."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing general labor tasks including drilling, cutting, and sweeping."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers are using a power drill, a hand-held grinder, and a broom."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are exposed to flying debris from cutting/drilling and are working in prolonged awkward squatting postures."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are low-energy hand-held power tools and manual labor."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling and operating the power tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, machine guards, or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The supervisor and some workers are wearing hard hats, high-visibility vests, and eye protection."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "One worker is drilling without a hard hat or eye protection, and workers are handling tools and materials bare-handed."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is observed operating a power drill while squatting on the ground without wearing a hard hat or safety glasses.",
+      "behavior_acts": [
+        "Worker on right | Operating power drill without a hard hat | Risk of head injury from nearby activities or falling objects",
+        "Worker on right | Operating power drill without safety glasses | Risk of eye injury from flying debris and dust"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An outdoor construction courtyard where a small crew of workers is performing finishing tasks. One worker is drilling into the pavement while squatting, completely lacking a hard hat and eye protection, while another worker nearby cuts material with a power tool.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

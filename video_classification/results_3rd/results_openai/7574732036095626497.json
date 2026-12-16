@@ -1,0 +1,122 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 81,
+  "caption": null,
+  "duration": 81,
+  "usage": {
+    "prompt_tokens": 17801,
+    "completion_tokens": 2854,
+    "total_tokens": 20655
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Multiple workers | operate cutting, drilling, and chipping tools without visible eye protection | flying debris and silica dust can injure eyes",
+        "Worker in red shirt | cuts a floor slab at the edge of an unguarded opening | fall, kickback, and falling-material exposure",
+        "Workers near shaft/opening | sit or lean close to unprotected floor and stair openings | fall-from-height exposure without harness or guardrail",
+        "Workers | allow cut wall/floor sections and debris to drop into openings | falling objects can strike people below"
+      ],
+      "evidence": "Several workers cut concrete or masonry with large rotating blades and breakers while close to unguarded openings and falling debris.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The footage is filmed from a third-person viewpoint observing different workers and work areas.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some saw blades have partial guards and some balconies or platforms have railings, but many openings are not protected.",
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "The clip shows large powered saws, drills/breakers, a sledgehammer, and a guarded work platform/railing in some scenes.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to unguarded height openings, falling cut sections, silica dust, debris, cords, and crushing/cutting hazards from demolition work.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Open floor/stair shafts, large rotating saws, and falling masonry or concrete sections could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of demolition and renovation tasks involving wall, floor, and masonry cutting with large saws, drills, and hand tools. Several workers operate tools indoors and outdoors, often near unprotected openings and falling debris.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work consists mainly of cutting, breaking, and removing existing walls, floors, and masonry.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Many active workers lack hard hats and eye protection, some wear sneakers, and workers at unguarded openings have no visible fall arrest.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one worker wears a hard hat, several workers wear gloves, and one worker wears high-visibility clothing.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers hold the cutting tools directly and work at the immediate edge of openings and falling material zones.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The montage spans several building interiors, balconies, and masonry areas without enough context to identify one construction sector.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The tasks shown are demolition cutting, chipping, and masonry/concrete work.",
+      "labels": [
+        "demolition",
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live workers performing construction tasks at real job sites rather than animation or a classroom demonstration.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The montage includes indoor rooms, outdoor/balcony masonry areas, and cramped low-clearance spaces.",
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most two workers are visible together in scenes such as the floor-opening demolition area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

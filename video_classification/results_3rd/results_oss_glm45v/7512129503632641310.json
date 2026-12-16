@@ -1,0 +1,116 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 21754,
+    "completion_tokens": 1967,
+    "total_tokens": 23721
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows workers performing construction tasks in realistic settings, with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Most frames show a single worker, with no other workers visible simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The majority of frames are shot from a third-person perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video includes scenes inside a building (indoor) and outside on a lift/roof (outdoor)."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The work involves electrical and mechanical systems on a building, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are installing electrical panels and pipes, which is part of mechanical, electrical, and plumbing (MEP) fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ],
+      "evidence": "Workers are performing electrical panel installation and pipe work, indicating electrician and plumber/HVAC trades."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Workers use power tools (drill, saw), hand tools, and a lift (access equipment) is visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are on a lift (falls_from_height), near heavy machinery (lift), and working on electrical panels (exposure_to_electricity)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery (lift) and electrical work indicates high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to heavy machinery and electrical sources (e.g., on the lift, working on panels)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or supervision are shown in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, high-visibility vests, safety glasses, gloves, and boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE, so no missing items are detected."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using PPE and performing tasks without obvious unsafe acts.",
+      "behavior_acts": [
+        "Worker | Operating power drill on pipe | Wearing safety glasses and gloves"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows construction workers performing various tasks (electrical, mechanical, using lifts) in both indoor and outdoor settings, wearing appropriate PPE and working safely.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

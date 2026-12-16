@@ -1,0 +1,107 @@
+{
+  "video_id": "7528782997307411726",
+  "folder": "070_7528782997307411726.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 19420,
+    "completion_tokens": 768,
+    "thoughts_tokens": null,
+    "total_tokens": 20188
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows two workers actively sawing and preparing a drywall door frame inside a residential construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the frames working on the door frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a third person observing the two workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed entirely inside a building under construction."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The layout, drywalling, and door frames are characteristic of a residential apartment or home interior."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are preparing door frames and drywall openings, which is part of the interior finishing phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The workers are using hand saws to cut and trim wood/drywall door frames."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The workers are using manual hand saws to cut the door frame."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The workers are sawing drywall and wood, creating flying dust and debris close to their eyes."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard involves manual sawing with hand tools, which represents low-energy impact risks."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers' faces and eyes are in very close proximity to the cutting point where debris is generated."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Both workers are wearing hard hats and protective gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker in the blue hoodie is sawing drywall at eye level without wearing safety glasses or goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "One worker is sawing drywall at eye level without eye protection, exposing himself to falling dust and debris.",
+      "behavior_acts": [
+        "Worker in blue hoodie | Sawing drywall frame above eye level | No safety glasses worn while generating airborne debris"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two carpenters are using hand saws to trim a drywall door frame indoors. While they are wearing hard hats and gloves, one worker is sawing overhead without safety glasses, exposing his eyes to falling dust and debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

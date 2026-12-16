@@ -1,0 +1,107 @@
+{
+  "video_id": "7617050953887386910_s02",
+  "folder": "110_7617050953887386910_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 1095,
+    "total_tokens": 6094
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Excavator operator | Operates demolition equipment without visible hard hat or high-visibility vest | Reduced protection/visibility in active demolition and machinery area"
+      ],
+      "evidence": "The visible operator runs a mini excavator against the structure while wearing no clear hard hat or high-visibility vest.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint facing the excavator and building.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, or other controls are visible around the demolition area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A mini excavator is actively used, and a hand tool is visible on the dirt pile in the foreground.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is operating mobile machinery during demolition with debris and the excavator arm close to the structure.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mini excavator and demolition debris are high-energy sources capable of serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor residential-looking structure is being demolished or opened up with a mini excavator. One operator sits in the machine cab while the bucket tears into the wall near a window, with dirt and debris in the foreground.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The excavator is breaking into an existing small structure, indicating demolition or renovation work.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker is in an active demolition area near machinery without a visible hard hat or high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, vest, eye protection, gloves, boots, or harness are clearly visible on the seated operator.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The operator is seated directly on the excavator while it contacts the building and debris zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The small siding-clad building in a yard-like setting appears residential.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is machine-assisted demolition performed by an excavator operator.",
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show real outdoor machinery work rather than animation, training graphics, or an advertisement.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs outside among trees around a small building.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker, the excavator operator, is visible at the same time.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

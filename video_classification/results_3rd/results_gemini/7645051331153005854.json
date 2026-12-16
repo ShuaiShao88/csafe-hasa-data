@@ -1,0 +1,109 @@
+{
+  "video_id": "7645051331153005854",
+  "folder": "069_7645051331153005854.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 39220,
+    "completion_tokens": 849,
+    "thoughts_tokens": null,
+    "total_tokens": 40069
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real electrician installing a new 240V outlet and running conduit inside a residential garage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one male electrician is visible performing the installation throughout the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by another person filming the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The worker works on the main electrical panel outdoors on the side of the house, and runs conduit and installs the outlet indoors inside the garage."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The work is being performed on a single-family residential home and its attached garage."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker removes drywall to access the studs, drills holes, runs new electrical wiring, and installs a new outlet."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing a 240V outlet, wiring a breaker in the main panel, and testing voltage with a clamp meter."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless drill to drill holes in studs and mount boxes, and uses screwdrivers and wire strippers."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is exposed to live electrical components while working inside the main service panel and testing the new outlet."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The worker is working directly inside a main residential electrical panel with live service entry conductors."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's bare hands are directly inside the electrical panel and touching wires near live terminals."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls like lock-out/tag-out or safety barriers are observed."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is not wearing any personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific deterministic PPE missing rules are triggered as there is no active cutting/grinding/drilling of hazardous materials requiring eye protection, nor heavy machinery/heights."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working inside a live electrical panel and handling wires bare-handed without turning off the main breaker or wearing insulated gloves.",
+      "behavior_acts": [
+        "Worker | Working inside live electrical panel bare-handed | Risk of severe electrical shock or arc flash"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician installs a new 240V outlet in a residential garage, running conduit through studs and wiring a new breaker directly into the outdoor main service panel without wearing any protective gear.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

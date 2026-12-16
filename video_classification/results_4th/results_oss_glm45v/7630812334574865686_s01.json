@@ -1,0 +1,111 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 5660,
+    "completion_tokens": 1905,
+    "total_tokens": 7565
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows workers performing construction tasks like handling cement and building a brick wall, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the frames, including at least two individuals handling materials and working near the brick wall."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera view is third-person, showing the workers and construction scene from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows an open area with trees, construction equipment, and natural light, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The clip shows a brick wall under construction, but there is no clear indication of whether it is residential, commercial, or another sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are constructing a brick wall, which is a core structural element of a building, indicating the core_shell_work phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The workers are laying bricks and handling cement, which are tasks typical of masonry and concrete work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A cement mixer (heavy machinery) is visible in the background, and workers are using hand tools (trowels) to handle cement."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are handling cement, which can expose them to dust and harmful substances, and performing manual handling of heavy materials."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The cement mixer is a high-energy source that could cause serious injury if a worker is caught in it."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the cement mixer, within the zone where it could cause harm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, signage, or supervision are present in the clip."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "A worker is wearing boots in the final frame of the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are visible without hard hats, high-visibility vests, safety glasses, or fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are handling cement without proper PPE, such as safety glasses or gloves, and not wearing hard hats.",
+      "behavior_acts": [
+        "Worker | Handling cement without safety glasses or gloves | Exposure to harmful substances and potential eye/ hand injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Workers are constructing a brick wall outdoors, handling cement with inadequate PPE, and working near a cement mixer without visible safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

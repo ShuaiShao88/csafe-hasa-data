@@ -1,0 +1,107 @@
+{
+  "video_id": "7648237327617199391_s01",
+  "folder": "161_7648237327617199391_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 2040,
+    "total_tokens": 7032
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show workers performing concrete-related tasks with real materials and equipment in a construction setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible across frames (e.g., one bending in first frame, two in fourth frame), but not exceeding 5."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera is positioned to view workers from a third-person perspective, not worn as a first-person device."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "First frame shows an outdoor dirt surface; other frames depict construction areas likely outdoors."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Work involves concrete handling, but specific sector (residential/commercial/industrial) is not clearly identifiable."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Tasks involve concrete work, but the exact construction phase (e.g., site preparation, fit-out) is not clearly distinguishable."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are handling concrete, a task typical of masons or concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "A concrete slump cone (hand tool) is used in multiple frames for concrete testing."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Workers handle heavy concrete material (ergonomic strain) and concrete dust is likely present (harmful environment)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Hazards (manual handling, dust) are low energy and unlikely to cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling concrete material, placing them in close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (signage, guardrails, supervision) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers in the fourth frame are wearing blue gloves while handling concrete."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "A worker in the first frame is in an active work area (bending over concrete) without a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker performs tasks in an active work area without required PPE (hard hat).",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat | In active work area"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers perform concrete-related tasks; some wear gloves but lack hard hats, with ergonomic and dust exposure hazards present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

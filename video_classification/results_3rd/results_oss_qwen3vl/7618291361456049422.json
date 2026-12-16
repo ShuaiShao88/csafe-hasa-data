@@ -1,0 +1,106 @@
+{
+  "video_id": "7618291361456049422",
+  "folder": "186_7618291361456049422.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 13936,
+    "completion_tokens": 664,
+    "total_tokens": 14600
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "unclear",
+      "evidence": "The clip is static and lacks context; it could be real work, staged, or training footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the lower body of one worker is visible on a ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a building with white block walls, exposed ceiling trusses, and industrial flooring."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The environment resembles a warehouse or commercial facility with shelving and painted safety zones."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is on a ladder near ceiling pipes, suggesting MEP installation or maintenance."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is positioned near ceiling pipes, consistent with plumbing or HVAC work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "A red A-frame ladder is being used for access to the ceiling area."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is elevated on a ladder with no visible fall protection, creating a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from this height could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the ladder, within the fall zone with no guardrails or harness."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, supervision, signage, or machine guarding is present."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing dark work boots, visible on the ladder rungs."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls from height and is not wearing a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is elevated without fall protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Standing on ladder without fall arrest harness | Exposed to fall from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker stands on a ladder indoors, likely performing MEP work, with no fall protection, constituting an unsafe behavior and high-energy hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

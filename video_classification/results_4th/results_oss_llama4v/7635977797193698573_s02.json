@@ -1,0 +1,113 @@
+{
+  "video_id": "7635977797193698573_s02",
+  "folder": "175_7635977797193698573_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 7757,
+    "completion_tokens": 626,
+    "total_tokens": 8383
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a controlled and repetitive demonstration of a concrete slump test."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible performing the task."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The work is being done in a garage or workshop setting with limited space."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The task involves a specific industrial construction test."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The task appears to be related to foundation work, specifically a concrete slump test."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker is performing a task that could be associated with a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "The worker is using a metal cone and possibly a measuring tape."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is manually handling materials, which could pose ergonomic risks."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The task does not appear to involve high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the material being handled."
+    },
+    "controls": {
+      "labels": [
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "The workspace appears to be relatively organized."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles",
+        "hard_hat"
+      ],
+      "evidence": "The worker is not wearing a hard hat, gloves, or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker lacks PPE such as gloves, safety glasses, and a hard hat."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker performs the task in a controlled manner.",
+      "behavior_acts": [
+        "Worker | handles cone | to test concrete slump"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a controlled demonstration of a concrete slump test being performed by one worker in an industrial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

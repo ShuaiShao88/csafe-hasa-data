@@ -1,0 +1,114 @@
+{
+  "video_id": "7594566534329011487",
+  "folder": "005_7594566534329011487.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 28097,
+    "completion_tokens": 697,
+    "total_tokens": 28794
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a staged construction scenario with workers manually lifting a roof section."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Four workers are visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the construction site, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The construction site is outdoors with an unfinished building structure."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be for a residential building."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The construction phase appears to be core and shell work."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing carpentry tasks and assisting with lifting."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No heavy machinery or power tools are visible; workers are using manual handling."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are lifting a heavy roof section, at risk of falls from height and being struck by the object."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The roof section being lifted poses a high energy hazard if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the hazard source while lifting the roof."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Some workers are wearing hard hats, vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers are not wearing safety glasses or goggles while handling materials."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are manually lifting a heavy roof section without proper safety equipment.",
+      "behavior_acts": [
+        "Worker 1 | lifting roof section | no safety gear",
+        "Worker 2 | holding roof section | no safety gear"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a small crew of construction workers manually lifting a roof section on a residential building site without adequate safety controls or PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7596065455840775438",
+  "folder": "117_7596065455840775438.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 12136,
+    "completion_tokens": 812,
+    "total_tokens": 12948
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Single worker performing carpentry tasks with hand tools and nail gun in a dim, unfinished interior space, consistent with on-site work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames, performing all actions."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective, not from a body-worn viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is enclosed with wooden framing and OSB subflooring, indicating an indoor construction environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale of framing and use of standard lumber and OSB suggest a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing floor joists or framing, which is characteristic of core and shell structural work."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is handling lumber, using a hammer and nail gun to assemble wooden framing, which is the primary task of a carpenter."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A red nail gun (power tool) and a claw hammer (hand tool) are both visible and used by the worker."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Worker is bending and lifting lumber, creating ergonomic strain; uneven framing and tools on floor create trip hazards."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are ergonomic strain and trip hazards; no high-energy sources like electricity, heavy machinery, or fall risks are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling lumber and tools, placing them in immediate contact with potential ergonomic and trip hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, supervision, or organized storage; the work area appears uncontrolled."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Worker is wearing cowboy boots, which are visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker has no hard hat in active work area; no eye protection while using nail gun; no gloves while handling rough lumber."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing tasks without required PPE and in a cluttered, uncontrolled environment.",
+      "behavior_acts": [
+        "Worker | no hard hat in active work area | exposes head to falling objects or impact",
+        "Worker | no eye protection while using nail gun | risk of flying debris or nail fragments",
+        "Worker | no gloves while handling lumber | risk of splinters or abrasions"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single carpenter performs framing work indoors without required PPE (hard hat, eye protection, gloves) in an uncontrolled environment, creating ergonomic and trip hazards with low-energy sources.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

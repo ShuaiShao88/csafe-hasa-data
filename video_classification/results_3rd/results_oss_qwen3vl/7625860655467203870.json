@@ -1,0 +1,114 @@
+{
+  "video_id": "7625860655467203870",
+  "folder": "033_7625860655467203870.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 44,
+  "caption": null,
+  "duration": 44,
+  "usage": {
+    "prompt_tokens": 22486,
+    "completion_tokens": 862,
+    "total_tokens": 23348
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker in a hard hat and vest, construction equipment, blueprints, and a worksite, suggesting authentic daily work activity rather than a staged or promotional clip."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible at any point in the video, primarily seen entering/exiting a vehicle and adjusting PPE."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is consistently first-person, as if from a body-worn or dash-mounted camera, showing the worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes occur outdoors on a construction site or in a vehicle with outdoor views; no indoor workspaces are shown."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The site features large buildings, heavy equipment, and organized storage, consistent with commercial construction rather than residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The presence of dirt grading, concrete structures, and material staging suggests both site prep and early shell work phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is seen handling materials, reviewing plans, and operating equipment, consistent with general laborer/helper duties."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "An orange telehandler (heavy machinery), a lift platform (access equipment), and tools like a level and shovel are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "The worker is near operating heavy machinery and a lift platform, and a suspended load is visible, indicating exposure to machinery and fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The telehandler lifting a load and the presence of a suspended object represent high-energy sources capable of causing serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is seen near the telehandler and its suspended load, placing them within the zone the energy could reach."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning labels are visible on machinery, guardrails are present on elevated structures, and fencing is seen around the site perimeter."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, and safety glasses in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is fully equipped with required PPE for the observed tasks and exposures; no missing items are evident."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is seen properly donning PPE and operating equipment without visible unsafe acts.",
+      "behavior_acts": [
+        "Worker | Adjusts hard hat and vest before entering vehicle | Ensures PPE is properly worn"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker in a commercial construction site is seen preparing for work, reviewing plans, and operating heavy machinery while wearing full PPE. The video shows a mix of site preparation and core shell work with high-energy hazards, but controls and safe behavior are present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

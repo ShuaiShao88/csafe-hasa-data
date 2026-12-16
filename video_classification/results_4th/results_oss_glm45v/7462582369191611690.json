@@ -1,0 +1,110 @@
+{
+  "video_id": "7462582369191611690",
+  "folder": "044_7462582369191611690.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 15396,
+    "completion_tokens": 1769,
+    "total_tokens": 17165
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a worker performing electrical tasks in a real industrial setting with no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames, performing tasks near electrical panels."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing the worker and equipment from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a building with brick walls and industrial electrical equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The work involves large electrical panels and wiring, typical of industrial construction or maintenance."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or maintaining electrical panels, which is part of mechanical, electrical, and plumbing fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical wiring and working on panels, indicating electrical trade work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a ladder (access equipment) and handles wires with hand tools (e.g., pliers)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is in close proximity to exposed electrical wiring and panels, creating a risk of electrocution."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panels with exposed wiring pose a high risk of death or serious injury (electrocution)."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in direct contact with the electrical panels and wiring, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering controls (e.g., guardrails) or administrative controls (e.g., signage) are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, gloves, and boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE for electrical work (hard hat, vest, gloves, boots), so no missing items are identified."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker uses a ladder properly and wears all required PPE, indicating safe work practices.",
+      "behavior_acts": [
+        "WORKER | USING LADDER FOR ELECTRICAL WORK | WEARING ALL REQUIRED PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a high-visibility vest and hard hat performs electrical work on panels using a ladder in an indoor industrial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

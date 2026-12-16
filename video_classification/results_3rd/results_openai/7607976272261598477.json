@@ -1,0 +1,104 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 6729,
+    "completion_tokens": 1558,
+    "total_tokens": 8287
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker/camera wearer | moves on an unprotected sloped roof edge without visible fall arrest | exposed to a fall from height"
+      ],
+      "evidence": "The first-person view is on a shingled roof near an unprotected edge before the camera drops to the grass.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most frames appear from the worker's own viewpoint, with their shadow, foot, arm, and clothing close to the camera.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, tie-off system, signage, or other controls are visible at the roof edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "No construction equipment or tools are visible in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is on a roof near an exposed edge and the view appears to fall down to the yard.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the roof to the ground could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows a first-person view on a residential-style shingled roof near an unprotected edge. The camera then abruptly drops and ends close to grass and the worker's clothing, suggesting a fall or near-fall from the roof.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The frames show an existing roof surface but no specific construction phase or active task is visible.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The exposed roof worker has no visible fall-arrest harness, no guardrail protection, and appears to be wearing sneaker-like footwear.",
+      "labels": [
+        "fall_arrest_harness",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, harness, hi-vis vest, gloves, eye protection, or safety boots are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is at the roof edge within the fall zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The shingled roof, yard, and wooden fence suggest a house setting.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The person is on a roof, but no specific roofing or other construction task is clearly performed.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows a real outdoor roof and yard rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible frames are outside on a roof and in a grassy yard.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker/camera wearer is indicated by the shadow and visible body parts.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

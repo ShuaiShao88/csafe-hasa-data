@@ -1,0 +1,114 @@
+{
+  "video_id": "7630812334574865686_s01",
+  "folder": "025_7630812334574865686_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 787,
+    "total_tokens": 7072
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "Woman in hard hat and vest poses with clipboard in front of camera; scene cuts to workers performing tasks in a way that appears choreographed for video."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "One woman and at least two male workers are visible across the clip, totaling 3 workers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, showing workers from an external viewpoint; no first-person perspective is used."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are outdoors under open sky with visible ground, trees, and construction debris."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Small-scale brick wall and concrete mixer suggest a single-family home or small residential structure under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are laying brick and mixing concrete, indicating structural shell construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is mixing and moving concrete; another is laying brick — both are mason/laborer tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "Trowel used for concrete (hand tool); concrete mixer visible in background (heavy machinery)."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers manually lift and pour heavy concrete; concrete mixer is operating nearby."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Concrete mixer and manual handling pose risk of strain or minor injury, not immediate fatality."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling concrete and working within arm’s reach of the mixer."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision; site appears unorganized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Woman wears hard hat and vest; male workers wear hats but no visible vests or other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Male workers near machinery and handling concrete lack hi-vis vests, eye protection, gloves, and proper boots (one wears sandals)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers handle heavy materials without gloves or proper footwear; one worker leans over wheelbarrow in awkward posture.",
+      "behavior_acts": [
+        "Male worker | lifting concrete without gloves or proper footwear | risk of hand injury and slip",
+        "Male worker | leaning over wheelbarrow with back bent | ergonomic strain risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Staged clip showing a small crew performing masonry work outdoors on a residential site; workers exhibit unsafe behavior and lack required PPE despite exposure to manual handling and machinery hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

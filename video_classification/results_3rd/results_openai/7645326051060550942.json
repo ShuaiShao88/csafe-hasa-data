@@ -1,0 +1,110 @@
+{
+  "video_id": "7645326051060550942",
+  "folder": "014_7645326051060550942.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 179,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 3200,
+    "total_tokens": 22558
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | install and bend electrical conduit using tools while wearing visible PPE"
+      ],
+      "evidence": "The visible workers appear to be performing conduit installation without a clearly unsafe act shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "Most frames are shot from a close worker-level point of view with the camera operator's hands/tools visible.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No clear guardrails, barriers, warning signage, or other listed controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A conduit bender, hand tools, a tool bag, a visible ladder, and a red cordless tool are shown during the work.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are handling conduit and tools on a concrete floor with some materials and tools lying in the work area.",
+      "labels": [
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are mainly hand-tool, material-handling, and trip hazards rather than high-energy sources.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "Workers are inside a commercial-looking renovation or fit-out area installing metal electrical conduit on a wall. They use hand tools, a conduit bender, and a cordless tool while working around materials and tools on a concrete floor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task shown is installation of electrical conduit and boxes on an interior wall.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers have hard hats and other PPE, and no deterministic missing-PPE rule clearly fires from the frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least one worker is clearly wearing a hard hat, hi-vis vest, eye protection, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are in direct contact with the conduit, tools, and floor materials creating the low-energy hazards.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The interior work area, commercial exit door, and exposed wall systems suggest a commercial building fit-out or renovation.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "Workers are installing electrical conduit and boxes on the wall.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows apparent real workers performing an actual conduit installation task in a jobsite area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place inside an enclosed building space with walls, ceiling area, and a concrete floor.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "A main worker and at least one additional worker or camera operator's hands are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

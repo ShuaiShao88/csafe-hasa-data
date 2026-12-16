@@ -1,0 +1,108 @@
+{
+  "video_id": "7623476573135490335",
+  "folder": "195_7623476573135490335.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 121,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 1641,
+    "total_tokens": 20999
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | handles cut metal conduit with bare hands | potential laceration hazard",
+        "Worker | leaves conduit pieces and a conduit bender on the floor in the work area | creates same-level trip hazard"
+      ],
+      "evidence": "The worker grips metal conduit without gloves while multiple conduit pieces and a blue bender lie on the floor around the work area.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the worker's perspective with their hands and tools in front of the camera throughout.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, guarding, warning signs, or organized storage controls are clearly visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless drill/driver, pliers, level, tape measure, hand bender, and ladders are visible.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Loose conduit and tools are on the floor, and the worker handles cut metal conduit by hand.",
+      "labels": [
+        "slips_trips_same_level",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazards are mainly same-level trip hazards and sharp/rough conduit handling rather than high-energy sources.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker installs and measures metal conduit in an indoor mechanical/electrical room. The clip shows overhead conduit work, drilling/fastening brackets, bending conduit, and assembling fittings with hand and power tools.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task is installation of conduit and supports within an unfinished service room.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker handles cut or rough metal conduit bare-handed, while other deterministic missing-PPE conditions are not clearly shown.",
+      "labels": [
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Work boots are visible on the camera wearer, and another worker appears to be wearing a hard hat.",
+      "labels": [
+        "hard_hat",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly handling the conduit and standing next to loose floor materials.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The space resembles a commercial mechanical/electrical room with exposed piping, conduit, panels, and service equipment.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker is installing electrical conduit, boxes, and fittings.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows continuous first-person footage of actual conduit installation tasks in a work area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All frames show an enclosed interior mechanical/electrical space.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "The camera wearer is visible by hands/feet, and at least one coworker appears in the work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

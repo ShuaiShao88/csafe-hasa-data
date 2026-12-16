@@ -1,0 +1,110 @@
+{
+  "video_id": "7649073239230139656",
+  "folder": "048_7649073239230139656.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 37,
+  "caption": null,
+  "duration": 37,
+  "usage": {
+    "prompt_tokens": 43620,
+    "completion_tokens": 809,
+    "thoughts_tokens": null,
+    "total_tokens": 44429
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual field footage of a multi-story concrete building being demolished by heavy machinery."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the operator inside the cab of the primary excavator is visible performing work."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a third-person perspective standing on the ground near the demolition site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The demolition is taking place outdoors under an open sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The multi-story concrete structure being demolished appears to be a commercial or multi-family residential building."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "An excavator is actively tearing down the structural walls of the building."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "An operator is using a heavy excavator to demolish a concrete structure."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large tracked excavator is being used to pull down the building."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Falling concrete debris from the upper floors of the building poses a severe struck-by hazard, and the operator is in close proximity to the active demolition zone."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The structural collapse of concrete floors and walls represents a high-energy hazard capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator and its operator are positioned directly underneath the falling concrete slabs being demolished."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, fencing, or warning signs are visible to isolate the active demolition zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible on the operator inside the cab."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The operator is working in an active demolition zone near heavy machinery without a visible hard hat or high-visibility vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is demolishing structural columns directly above the machine, causing large concrete slabs to fall dangerously close to the cab.",
+      "behavior_acts": [
+        "OPERATOR | Demolishing structural supports directly above the excavator | Causes heavy concrete debris to fall directly toward the machine's cab"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An excavator operator is performing a highly hazardous demolition of a multi-story concrete building, pulling down structural elements directly above the machine and causing large concrete slabs to collapse close to the cab without visible safety controls or protective measures.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

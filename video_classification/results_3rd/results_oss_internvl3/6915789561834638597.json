@@ -1,0 +1,106 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 4789,
+    "completion_tokens": 575,
+    "total_tokens": 5364
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The worker is performing a task in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The worker is outside, working on the ground."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential construction site."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The worker is working on pipes, likely part of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The worker is handling pipes, typical of plumbing work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power tool to cut pipes."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No immediate hazards are visible."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tool is the only energy source, which is low-risk."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The worker is safely handling the tool."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is evident."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using the tool properly.",
+      "behavior_acts": [
+        "Worker | Cutting pipes | Proper tool use"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is safely cutting pipes at a residential construction site.",
+      "safety_outcome": "safe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "safe",
+    "adjudication_flag": ""
+  }
+}

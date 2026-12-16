@@ -1,0 +1,106 @@
+{
+  "video_id": "7611986360207019278",
+  "folder": "036_7611986360207019278.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5518,
+    "completion_tokens": 1085,
+    "total_tokens": 6603
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Ground worker | stands/works inside the suspended pipe drop zone during a crane lift | exposed to being struck by the load when rigging fails"
+      ],
+      "evidence": "A worker is directly beside the lifted pipe moments before it drops to the ground.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint looking across the work site.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No exclusion barrier or barricaded lift zone is visible around the suspended pipe.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A crane hook is lifting a pipe and tracked heavy equipment is parked beside the work area.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A suspended pipe falls near workers and heavy machinery is operating or positioned close to them.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended steel pipe and crane lift could realistically cause fatal or severe injury if dropped.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction crew is handling a large pipe suspended from a crane near tracked heavy equipment. The rigging or load control fails and the pipe drops to the ground close to a worker in the lift area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The muddy open site and pipe handling suggest early civil/site utility or foundation-related work.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers near the machinery appear to be wearing hard hats and high-visibility vests, and no deterministic missing-PPE rule is clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers are clearly wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A worker is within the area where the suspended pipe falls.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows large earthwork equipment, crane lifting, and pipe work on an open civil construction site.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "Workers are guiding or handling a crane-lifted pipe while heavy equipment is present.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an apparent real jobsite incident with workers and construction equipment.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside on a muddy construction site under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible at the same time around the lift area and background.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

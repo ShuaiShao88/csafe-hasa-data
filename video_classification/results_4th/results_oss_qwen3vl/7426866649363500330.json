@@ -1,0 +1,108 @@
+{
+  "video_id": "7426866649363500330",
+  "folder": "013_7426866649363500330.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 3,
+  "caption": null,
+  "duration": 3,
+  "usage": {
+    "prompt_tokens": 4035,
+    "completion_tokens": 702,
+    "total_tokens": 4737
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual roof tile removal on a residential building with debris scattered, suggesting real on-site work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames, handling roof tiles and debris."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the worker and roof from a fixed external perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Clear sky, palm trees, and open-air roof work confirm outdoor environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family home with tiled roof and chimney, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Worker removing old roof tiles, indicating renovation or repair phase."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Worker actively removing and handling roof tiles, consistent with roofer trade."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker using hands and possibly a pry bar (implied by posture) to remove tiles; no power tools or heavy machinery visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Worker on roof edge with loose tiles and debris, creating fall and struck-by risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from roof height (>4ft) and potential for falling tiles to strike worker or others below."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly on the roof edge and surrounded by loose tiles, within the zone of potential fall or impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; roof edge unprotected."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Worker wearing work boots; no hard hat, vest, or eye protection visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on roof with no hard hat or fall arrest harness, and no guardrail, triggering both rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker on roof edge without fall protection or hard hat, creating preventable exposure.",
+      "behavior_acts": [
+        "Worker | standing on roof edge without fall arrest or guardrail | exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A roofer performing tile removal on a residential roof without fall protection or hard hat, exposed to high-energy fall and struck-by hazards in an uncontrolled environment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

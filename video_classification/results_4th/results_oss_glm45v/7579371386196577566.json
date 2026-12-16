@@ -1,0 +1,108 @@
+{
+  "video_id": "7579371386196577566",
+  "folder": "132_7579371386196577566.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 66,
+  "caption": null,
+  "duration": 66,
+  "usage": {
+    "prompt_tokens": 40828,
+    "completion_tokens": 1233,
+    "total_tokens": 42061
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing electrical tasks in a construction site"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible in all frames"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "View is from a fixed third-person perspective"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Interior of a building under construction"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Interior framing of a residential building"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural framing and electrical work during core/shell phase"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker handling electrical wiring and using tools for electrical installation"
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "Worker uses a ladder and power tools for electrical work"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker climbing and working on a ladder"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working at height (ladder) poses high energy risk"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the ladder, within the zone of fall risk"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers"
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing gloves and work boots"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker working at height without a hard hat"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performs tasks with missing PPE and no fall protection",
+      "behavior_acts": [
+        "WORKER | WORKS AT HEIGHT ON LADDER | WITHOUT HARD HAT OR FALL PROTECTION"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker performs electrical tasks in a residential building under core/shell construction, working at height on a ladder without proper fall protection or hard hat",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

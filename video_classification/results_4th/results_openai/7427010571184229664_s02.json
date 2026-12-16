@@ -1,0 +1,107 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4134,
+    "completion_tokens": 1057,
+    "total_tokens": 5191
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Pedestrian worker | stands/kneels in the path between large rolls and a forklift-carried roll | exposed to crush/caught-in-between hazard",
+        "Forklift operator | moves a large roll close to a pedestrian worker | creates struck-by and crush exposure"
+      ],
+      "evidence": "The worker is positioned directly beside large cylindrical loads as the forklift approaches with another large roll.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is viewed from a fixed third-person angle inside the facility.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible barriers, spotter separation, or marked pedestrian controls are shown around the forklift operation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A forklift is moving large cylindrical material rolls.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "A worker is in close proximity to a moving forklift load and appears exposed to being crushed between large rolls.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The forklift and heavy cylindrical rolls are high-energy sources capable of severe crushing injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An animated indoor industrial scene shows a forklift handling a large cylindrical roll near a pedestrian worker. The worker is positioned next to large rolls in the line of fire, creating a crush and struck-by exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows material handling rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Workers near the forklift are not shown wearing high-visibility vests.",
+      "labels": [
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The visible workers appear to be wearing hard hats.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The pedestrian worker is directly adjacent to the moving load and within the forklift/load hazard zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting resembles an indoor industrial facility or warehouse with large material rolls and a forklift.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks are forklift operation and nearby material handling assistance.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames are computer-generated rather than live-action footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The scene is inside a roofed industrial building.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "A pedestrian worker and a forklift operator are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

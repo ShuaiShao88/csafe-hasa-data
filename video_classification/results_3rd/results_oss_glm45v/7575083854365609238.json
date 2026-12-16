@@ -1,0 +1,108 @@
+{
+  "video_id": "7575083854365609238",
+  "folder": "082_7575083854365609238.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 2185,
+    "total_tokens": 10645
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with scaffolding collapse, no signs of staging or animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible (4-5) in the frames, including those in orange, yellow, and green vests."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the entire scene of scaffolding and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open street and building exterior, no indoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction/renovation, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Cannot determine specific construction phase (e.g., mep_fit_out, finishes) from scaffolding alone."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers not performing specific trade tasks (e.g., carpentry, electrical), engaged in general labor."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Scaffolding is visible, which is access equipment for working at height."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Workers exposed to falling scaffolding debris, which could strike them."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling scaffolding could cause serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the collapsing scaffolding, within the zone of potential impact."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) preventing the scaffolding collapse."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers wearing hard hats, high-visibility vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers have required PPE; no rules triggered for missing items (e.g., no hard hat absence, no vest absence)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers exposed to falling scaffolding, an unsafe condition with potential for injury.",
+      "behavior_acts": [
+        "Workers | Reacting to collapsing scaffolding | Exposed to falling debris"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Scaffolding collapses on a construction site, with workers reacting to the falling debris.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

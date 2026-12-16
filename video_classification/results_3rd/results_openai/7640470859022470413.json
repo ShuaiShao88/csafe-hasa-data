@@ -1,0 +1,111 @@
+{
+  "video_id": "7640470859022470413",
+  "folder": "116_7640470859022470413.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 61,
+  "caption": null,
+  "duration": 61,
+  "usage": {
+    "prompt_tokens": 14341,
+    "completion_tokens": 3222,
+    "total_tokens": 17563
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker on column | works/climbs outside the lift basket at height | no visible guardrail or fall-arrest harness protects the exposed position",
+        "ground workers | stand near mobile heavy equipment | potential struck-by or crush exposure"
+      ],
+      "evidence": "A worker is positioned on the side of a concrete column below the boom-lift basket while ground workers are near a moving loader.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint from the roadway/vehicle side.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Concrete traffic barriers separate the roadway from the work zone, and guardrails are visible on elevated platforms/formwork.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A boom lift with a basket and a large mobile loader are visible at the bridge work area.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are elevated on/near a column and boom lift while other workers stand close to mobile equipment and overhead work.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The fall height and mobile construction equipment could realistically cause severe injury or death.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor road or bridge construction site with concrete columns, overhead formwork, a boom lift, and a mobile loader. Several workers in high-visibility clothing are working around a column, including one elevated outside the lift basket area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves concrete columns and elevated structural formwork for a bridge or roadway structure.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The elevated worker outside the protected basket area has no clearly visible fall-arrest harness.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Multiple workers are visibly wearing hard hats and high-visibility vests.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within the zone of the fall hazard and close to the mobile loader and boom lift.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on a roadway bridge or elevated highway structure beside active lanes.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The tasks involve concrete structural work, ground support, and operation of boom lift/heavy equipment.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to be real work footage captured from a passing or stopped vehicle at an active construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire visible work area is outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to about five workers are visible at the same time around the column and equipment.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

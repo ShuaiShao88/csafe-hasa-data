@@ -1,0 +1,106 @@
+{
+  "video_id": "7647138443386047758",
+  "folder": "015_7647138443386047758.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 14,
+  "caption": null,
+  "duration": 14,
+  "usage": {
+    "prompt_tokens": 10772,
+    "completion_tokens": 2187,
+    "total_tokens": 12959
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker using a power tool in a construction setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera is positioned behind the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is inside a building with walls and a window."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Work is being done on a wall in a building, likely a commercial structure."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Worker is working on a wall, possibly interior finishing."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Worker is using a power drill, common for carpenters."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker is using a DeWalt power drill."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "Worker using a power tool, which can cause struck-by injuries."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Power drill is a low-energy tool compared to heavy machinery."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is holding the power tool close to their body."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like signage or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is not wearing any PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is using a power tool without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker using a power tool without safety glasses.",
+      "behavior_acts": [
+        "WORKER | USING POWER TOOL (DRILL) | NO SAFETY GLASSES"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker using a power drill on a wall without safety glasses, wearing playful accessories like pink bunny ears.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

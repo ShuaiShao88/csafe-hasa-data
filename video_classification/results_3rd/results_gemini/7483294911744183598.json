@@ -1,0 +1,114 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "prompt_tokens": 81020,
+    "completion_tokens": 832,
+    "thoughts_tokens": null,
+    "total_tokens": 81852
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video consists of 3D animated safety hazard scenarios."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are shown across different simulated scenarios, with up to two or three visible in a single scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the simulated events from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The simulation shows both indoor factory environments and outdoor construction/machinery areas."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes depict factory machinery, industrial warehouses, and heavy equipment operations."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The simulated tasks involve structural work, material handling, and heavy machinery operations."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The animated characters operate cranes, excavators, and perform general material handling tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A mobile crane, an excavator, and large industrial rolling machines are featured in the simulations."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The animations depict workers falling from heights, getting caught in rotating machinery rollers, and being struck/crushed by heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The simulated hazards involve heavy machinery movement and falls from significant heights."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The animated workers are shown directly interacting with or standing in the immediate path of the hazard sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering or administrative controls are active to prevent the simulated accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The animated workers are depicted wearing hard hats and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker falling from height is not wearing a fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animated characters perform highly unsafe acts leading directly to simulated accidents.",
+      "behavior_acts": [
+        "Worker | Standing under a suspended load / near crane boom | Crushed by falling equipment",
+        "Worker | Reaching into active rotating machinery rollers | Arm and body pulled into the machine",
+        "Worker | Standing in the blind spot of an excavator | Run over by heavy machinery"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation compiling various industrial and construction safety hazards, demonstrating the fatal consequences of unsafe behaviors around heavy machinery, rotating equipment, and heights.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

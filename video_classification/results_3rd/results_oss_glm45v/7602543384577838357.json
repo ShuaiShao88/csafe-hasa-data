@@ -1,0 +1,108 @@
+{
+  "video_id": "7602543384577838357",
+  "folder": "103_7602543384577838357.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 55,
+  "caption": null,
+  "duration": 55,
+  "usage": {
+    "prompt_tokens": 34470,
+    "completion_tokens": 1585,
+    "total_tokens": 36055
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows real construction site with workers, cranes, and buildings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers in high-visibility vests and hard hats visible in several frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective, likely from a dashcam or external camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site with open streets and buildings visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Multi-story building under construction, typical of commercial projects."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding and structural work visible on the building."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing general construction tasks without specialized trade indicators."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane lifting a load is visible in multiple frames."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Suspended load from crane poses struck-by risk; workers near crane machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Crane load could realistically kill or maim if it falls."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the crane, within the zone where the load could reach."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Fencing around the construction site is visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers have required PPE; no rules for missing items apply."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers appear to be following safety protocols near the crane.",
+      "behavior_acts": [
+        "Workers | standing near crane | maintaining safe distance"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Outdoor commercial construction site with a crane lifting a load, workers in PPE, and barriers around the site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

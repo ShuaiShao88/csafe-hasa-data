@@ -1,0 +1,108 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 12506,
+    "completion_tokens": 1925,
+    "total_tokens": 14431
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The scene features stylized, animated characters and environments, not real-world footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames of the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is third-person, showing the worker and equipment from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is inside a building with concrete floors and walls, indicating an indoor work environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of heavy machinery and industrial equipment (e.g., metal cutting saw) suggests an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is performing metal cutting, a task associated with structural or mechanical work in the core_shell_work phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "The worker is using a metal cutting saw, a task typical of ironworkers or welders."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is operating a powered metal cutting saw, which is a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_electricity",
+        "other_hazard"
+      ],
+      "evidence": "The worker is exposed to a spinning saw blade (struck_by_object), electrical hazard from the powered tool (exposure_to_electricity), and a cracked blade (other_hazard)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The powered saw blade is a high-energy source that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned near the spinning saw blade, within the danger zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage, supervision) are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is clearly wearing a yellow hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is operating a cutting tool without eye protection, violating safety protocols."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating a tool with a cracked blade, creating a significant safety risk.",
+      "behavior_acts": [
+        "WORKER | OPERATING CRACKED SAW BLADE | RISK OF BLADE BREAKAGE AND INJURY"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated worker in an industrial setting operates a metal cutting saw with a cracked blade, wearing a hard hat but no safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

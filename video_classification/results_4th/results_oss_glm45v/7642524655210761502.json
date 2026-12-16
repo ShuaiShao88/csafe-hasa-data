@@ -1,0 +1,110 @@
+{
+  "video_id": "7642524655210761502",
+  "folder": "068_7642524655210761502.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 17130,
+    "completion_tokens": 1346,
+    "total_tokens": 18476
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing electrical tasks in a construction setting"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible in all frames"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker and surroundings"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "All scenes take place inside buildings (parking garage, wooden-walled room)"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Setting appears to be a commercial building under construction/renovation"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker installing electrical wiring and panels, typical of MEP fit-out"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Handling electrical wires, working on panels—core electrician tasks"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Visible power tools (drill) and hand tools (screwdrivers) used for electrical work"
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker handling live electrical wiring and panels"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work involves high-energy sources that can kill or maim"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling wires and tools near the electrical panel"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) in the frames"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker clearly wearing hard hat, high-visibility vest, gloves, and work boots"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for electrical work is present; no rules for missing PPE apply"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker follows safety protocols (wearing PPE, handling tools appropriately)",
+      "behavior_acts": [
+        "WORKER | INSTALLING ELECTRICAL WIRING | USING APPROPRIATE PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker performs electrical installation tasks in an indoor setting, wearing full appropriate PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

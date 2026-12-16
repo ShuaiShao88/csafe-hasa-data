@@ -1,0 +1,107 @@
+{
+  "video_id": "7645200608529567007_s01",
+  "folder": "040_7645200608529567007_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1657,
+    "total_tokens": 6649
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a construction site with wooden framing and foundation blocks, indicating real work activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one person is visible in all frames, engaged in work at the site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to film the worker from a third-person perspective, not worn as a first-person device."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows an open area with sky and construction materials, with no indoor elements visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wooden framing and foundation blocks suggest a residential construction project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The presence of foundation blocks and wooden framing indicates early construction phase work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is engaged in manual tasks (handling materials) typical of a laborer or helper role."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is handling materials, likely using hand tools, with no heavy machinery or power tools visible."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hazards (e.g., falls, machinery, electrical risks) are present in the frames."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No hazards are coded, so there is no energy source to assess."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazards are coded, so there is no source to assess proximity to."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering (e.g., guardrails) or administrative (e.g., signage) controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is clearly wearing safety glasses and gloves throughout the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active work area without a hard hat, triggering the hard_hat rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is missing a hard hat in an active work area, a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Not wearing hard hat | In active work area"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker at an outdoor residential construction site, wearing safety glasses and gloves but missing a hard hat, handling materials.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

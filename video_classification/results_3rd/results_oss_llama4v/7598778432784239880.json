@@ -1,0 +1,118 @@
+{
+  "video_id": "7598778432784239880",
+  "folder": "045_7598778432784239880.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 32,
+  "caption": null,
+  "duration": 32,
+  "usage": {
+    "prompt_tokens": 35216,
+    "completion_tokens": 716,
+    "total_tokens": 35932
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a group of workers on a construction site, wearing safety gear and following a briefing."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are more than 10 workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are on a construction site with a large structure in the background and a crane."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large industrial or infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation"
+      ],
+      "evidence": "The site is being prepared for construction, with a crane and large equipment present."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers are wearing hard hats and safety vests, and appear to be involved in site preparation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "A crane and large equipment are visible in the background."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The workers are standing near a crane and large equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and large equipment pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing close to the crane and equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The workers are wearing safety gear and appear to be following a briefing."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, safety vests, and other PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers appear to be wearing all necessary PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are following a briefing and wearing safety gear.",
+      "behavior_acts": [
+        "The workers are standing in a group, listening to a briefing."
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A group of workers on a construction site are following a briefing and wearing safety gear.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

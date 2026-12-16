@@ -1,0 +1,109 @@
+{
+  "video_id": "7597302387954437407",
+  "folder": "144_7597302387954437407.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 140,
+  "usage": {
+    "prompt_tokens": 102100,
+    "completion_tokens": 796,
+    "thoughts_tokens": null,
+    "total_tokens": 102896
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker using a tape measure, laser level, and power tools to install ceiling framing inside a residential building."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker's hands and feet are visible from an egocentric perspective throughout the clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from a first-person perspective, showing the worker's hands and tools directly in front of them."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed entirely inside a wood-framed residential room."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, hardwood floors, and window styles are typical of a residential home renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing new wood framing members to an existing ceiling structure during a home renovation."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is measuring, aligning, and fastening wood framing members."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a tape measure (hand tool) and a cordless drill/driver (power tool)."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is working overhead to install ceiling joists and framing, which involves repetitive overhead reaching."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards are low-energy ergonomic strains from overhead work and hand tool use."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the wood framing and tools."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing protective work gloves and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing gloves and boots; no specific active hazard triggers a requirement for a hard hat, safety vest, safety glasses, or fall arrest harness under the rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is carefully measuring, aligning with a laser level, and fastening the wood framing while wearing gloves.",
+      "behavior_acts": [
+        "Worker | Measures and installs ceiling framing | Safe execution of carpentry work"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video showing a carpenter installing wood framing for a ceiling inside a residential home under renovation, using a laser level, tape measure, and cordless drill.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

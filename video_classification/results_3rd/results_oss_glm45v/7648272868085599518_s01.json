@@ -1,0 +1,106 @@
+{
+  "video_id": "7648272868085599518_s01",
+  "folder": "092_7648272868085599518_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1848,
+    "total_tokens": 6840
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows two workers performing construction tasks in a real, unscripted setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the frames at the same time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera captures both workers and the work area from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a building with visible walls and a floor."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The indoor construction site appears to be a residential building under renovation."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is installing floor tiles, which is a finishing construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is performing tile installation, a task associated with masonry/concrete work."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is using hand tools (e.g., trowel) for tile installation."
+    },
+    "hazard": {
+      "labels": [
+        "slips_trips_same_level"
+      ],
+      "evidence": "A worker slips and falls on the same level while handling a tile on a wet surface."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The fall is from the same level, which is low energy and unlikely to cause severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the wet floor that caused the slip."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, signage) are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is wearing any personal protective equipment (hard hat, vest, etc.)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Workers are in an active work area and not wearing hard hats, as required for safety."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker slips and falls due to unsafe conditions (wet floor) while handling a tile.",
+      "behavior_acts": [
+        "WORKER | HANDLING TILE ON WET FLOOR | SLIPS AND FALLS"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers are installing floor tiles in an indoor residential construction site; one worker slips and falls on a wet floor due to lack of safety controls and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

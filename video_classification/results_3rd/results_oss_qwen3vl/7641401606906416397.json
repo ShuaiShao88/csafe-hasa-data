@@ -1,0 +1,114 @@
+{
+  "video_id": "7641401606906416397",
+  "folder": "004_7641401606906416397.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 29236,
+    "completion_tokens": 918,
+    "total_tokens": 30154
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing carpentry tasks on a residential construction site, interspersed with personal moments like driving and going to the gym, suggesting authentic daily life footage rather than a staged or promotional clip."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the video, performing tasks or moving between locations."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective throughout the entire clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The worker is shown inside a wooden-framed building under construction (indoor) and also outside near a vehicle and in a gym (outdoor)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site features wood framing typical of a single-family home, with no indicators of commercial, industrial, or heavy civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing wooden framing, which is characteristic of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is using tools like a nail gun and hammer to assemble wooden frames, which is the primary task of a carpenter."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power nail gun (power tool) and a hammer (hand tool) during the construction tasks."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "slips_trips_same_level"
+      ],
+      "evidence": "The worker is lifting and positioning heavy wooden beams (manual handling), and the wet, debris-strewn floor presents a slip/trip hazard at the same level."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazards involve manual handling and slips/trips, which are low-energy events compared to falls from height or machinery impacts."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling materials and working on the wet, cluttered floor, placing him in close proximity to the ergonomic and slip/trip hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing red gloves and work boots throughout the construction scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "vest"
+      ],
+      "evidence": "The worker is in an active construction area without a hard hat or safety glasses; he is also not wearing a hi-vis vest despite being near potential hazards."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing tasks without required PPE (hard hat, safety glasses, vest) and is working on a wet, cluttered floor, increasing risk of injury.",
+      "behavior_acts": [
+        "Worker | No hard hat or safety glasses while framing | Exposed to falling objects and eye hazards",
+        "Worker | No hi-vis vest in active work area | Reduced visibility to others",
+        "Worker | Working on wet, debris-covered floor | High risk of slips and trips"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single carpenter is shown working on a residential framing site, frequently without required PPE, in a cluttered and wet environment, indicating unsafe behavior and exposure to ergonomic and slip/trip hazards. The video also includes non-work scenes of driving and going to the gym.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

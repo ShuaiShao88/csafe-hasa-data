@@ -1,0 +1,121 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 90920,
+    "completion_tokens": 971,
+    "thoughts_tokens": null,
+    "total_tokens": 91891
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D animated safety simulation showing various industrial accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Each individual animated scenario shows between one and three workers at a time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the simulated events from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The simulation transitions between outdoor flatbed unloading, confined space tank entry, and indoor industrial plant floors."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings include large storage tanks, industrial piping structures, and heavy manufacturing plant floors."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are shown performing maintenance, cleaning, and equipment servicing tasks."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator",
+        "other"
+      ],
+      "evidence": "Workers are shown cutting metal bands, cleaning inside a tank, climbing ladders, and monitoring plant equipment."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A flatbed truck is shown, and workers use hand tools like bolt cutters and shovels."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The simulation depicts a worker struck by a rolling steel coil, an explosion in a tank, a fall from a tall ladder, and a hand caught in machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown include a heavy rolling steel coil, a gas explosion, and a fall from a high ladder, all of which represent high-energy, life-threatening forces."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly inside the danger zones, resulting in simulated impacts, falls, and explosions."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical engineering controls, barriers, or administrative warnings are active in the danger zones during the accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The animated characters are wearing hard hats, gloves, and boots in several of the scenarios."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker cutting metal bands has no eye protection, and the worker climbing the high ladder has no fall arrest system."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animated characters demonstrate multiple unsafe acts, such as standing in the path of unsecured heavy loads, entering unventilated tanks, and using mobile phones while working.",
+      "behavior_acts": [
+        "Worker | Cutting tensioned metal bands while standing directly in front of a heavy steel coil | Unsafe positioning",
+        "Workers | Entering a storage tank without atmospheric testing or ventilation | Confined space hazard",
+        "Worker | Climbing a high ladder while distracted or carrying items | Fall hazard",
+        "Worker | Reaching into moving machinery parts | Caught-in hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation compiling multiple common industrial safety accidents, including struck-by incidents, confined space explosions, falls from height, and machinery entanglement.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

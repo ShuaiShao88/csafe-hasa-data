@@ -1,0 +1,110 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 741,
+    "total_tokens": 7026
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The workers and structures have a stylized, non-photorealistic appearance typical of 3D animation, not real construction footage."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers are visible on multiple floors of both buildings throughout the clip, easily exceeding six individuals."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing a third-person view of the entire scene, not a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set under open sky with visible clouds, clearly outdoors."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale and design of the multi-story concrete structure suggest a commercial building under construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the structural frame stage with exposed concrete columns and slabs, characteristic of core and shell work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers are seen on the structure and operating a crane, consistent with laborer and equipment operator roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large crane is actively lifting a concrete slab, which qualifies as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near falling debris and suspended loads, and are at height without visible fall protection, indicating multiple exposures."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling concrete slab and debris represent a high-energy source capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned directly beneath and near the falling slab and debris, placing them within the impact zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision are present to mitigate the hazards shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Many workers are visibly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers at height have no visible fall arrest harnesses, and no guardrails are present to protect edges."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are positioned in the fall zone of a suspended load and falling debris without adequate protection.",
+      "behavior_acts": [
+        "Workers | standing under suspended load and falling debris | exposed to struck-by and fall hazards"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Animated simulation of a high-risk construction scene where workers are exposed to falling objects and heights without adequate controls or fall protection, despite wearing basic PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

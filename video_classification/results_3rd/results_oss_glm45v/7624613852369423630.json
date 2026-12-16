@@ -1,0 +1,117 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 39094,
+    "completion_tokens": 2419,
+    "total_tokens": 41513
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features clearly animated characters and environments, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in various scenes, but never more than 5 at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera uses third-person perspectives to show workers and scenes from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include an indoor electrical room and outdoor construction sites."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Key scenes feature an industrial factory with molten metal and heavy machinery."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Scenes show site preparation (loader moving materials) and electrical work (indoor panel maintenance)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator",
+        "electrician"
+      ],
+      "evidence": "Workers are seen pushing wheelbarrows, operating heavy machinery, and working on electrical panels."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A yellow loader (heavy machinery) and welding equipment (power tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are near electrical panels, heavy machinery, and working at height without full protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Hazards like electricity, molten metal, and heavy machinery pose high risk of death or serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the danger zone of hazards (e.g., near electrical panels, pushing into molten metal)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering or administrative controls (e.g., guardrails, barriers, lockout/tagout) are shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing hard hats, high-visibility vests, gloves, and boots in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing required PPE; no rules for missing items are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple unsafe acts are observed, including working near live electricity and pushing into molten metal.",
+      "behavior_acts": [
+        "Worker | Pushes wheelbarrow into molten metal | No fall protection or heat protection",
+        "Worker | Works near electrical panel without lockout/tagout | Exposure to live electricity"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction scenes showing workers performing tasks with multiple safety hazards (electricity, molten metal, heavy machinery) leading to accidents.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

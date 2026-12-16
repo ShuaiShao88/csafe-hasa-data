@@ -1,0 +1,123 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "prompt_tokens": 34636,
+    "completion_tokens": 893,
+    "total_tokens": 35529
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows stylized, non-photorealistic characters and environments with exaggerated physics and visual effects, indicating it is a computer-generated animation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated workers are visible in different scenes, with at least two appearing together in several frames, suggesting a small crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera consistently shows a third-person perspective, observing the workers and machinery from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between interior industrial settings and exterior construction sites with open sky and ground-level work."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes large industrial buildings, heavy machinery, and factory-like interiors, consistent with an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video depicts activities such as machinery operation, interior assembly, and finishing tasks, spanning multiple construction phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are shown operating heavy machinery, performing general labor, and engaging in unspecified tasks, fitting these trade categories."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A yellow crane and other large machinery are visible, along with workers using handheld tools and power tools in various scenes."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are shown near moving machinery, falling, being struck by objects, and slipping on surfaces, indicating multiple hazard exposures."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery, falling workers, and potential for severe impact or crushing indicates high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are frequently shown in immediate proximity to operating machinery and falling objects, placing them within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Warning signs are visible, guardrails are present in some areas, and machinery appears to have protective guards in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing red hard hats, high-visibility vests, and work boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Workers are handling materials and operating machinery without visible eye protection or gloves, triggering the PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown engaging in risky actions such as standing too close to machinery, not using proper PPE, and falling due to unsafe conditions.",
+      "behavior_acts": [
+        "Worker | standing too close to operating crane | risk of being struck by moving parts",
+        "Worker | handling materials without gloves | risk of cuts or abrasions",
+        "Worker | not wearing safety glasses near machinery | risk of eye injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated safety training video depicting multiple workers in industrial settings engaging in unsafe behaviors near heavy machinery, resulting in falls and potential strikes, with some safety controls present but critical PPE missing.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

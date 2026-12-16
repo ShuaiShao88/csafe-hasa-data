@@ -1,0 +1,110 @@
+{
+  "video_id": "7483294911744183598",
+  "folder": "152_7483294911744183598.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 71,
+  "caption": null,
+  "duration": 71,
+  "usage": {
+    "prompt_tokens": 43718,
+    "completion_tokens": 1603,
+    "total_tokens": 45321
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows stylized, computer-generated characters and environments typical of an animation or simulation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible throughout the video, but never more than 5 at a time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera follows the action from a third-person perspective, showing wide shots and following characters from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video transitions between indoor work areas and outdoor construction sites."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of heavy machinery, large industrial buildings, and construction activities indicates an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows both early stage construction work and what appears to be mechanical/electrical installations."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown operating heavy machinery and performing general construction tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large yellow construction equipment like cranes and excavators are prominently featured throughout the video."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are shown near heavy machinery, and there are incidents involving falls and being struck by equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of heavy machinery and fall hazards indicates high potential for severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned near moving machinery and in areas where falling objects could reach them."
+    },
+    "controls": {
+      "labels": [],
+      "evidence": "No visible safety barriers, guardrails, or other engineering controls are apparent in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some workers are clearly wearing red hard hats during various scenes in the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near heavy machinery are not wearing high-visibility safety vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in close proximity to moving machinery and not following proper safety protocols.",
+      "behavior_acts": [
+        "Worker near heavy machinery without proper PPE",
+        "Worker in close proximity to moving equipment"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows animated construction workers performing various tasks with heavy machinery, demonstrating both safe and unsafe practices around significant hazards in both indoor and outdoor settings.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

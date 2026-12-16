@@ -1,0 +1,106 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "input_tokens": 7537,
+    "output_tokens": 977,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The footage has a rendered video-game look with unnatural character motion and physics."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single animated worker figure is visible throughout."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person overhead view of the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open elevated deck/slab under daylight sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large formwork deck with rebar suggests a commercial structure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Rebar grid and plywood formwork indicate slab/deck construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "ironworker_welder"
+      ],
+      "evidence": "Worker handling material on rebar deck."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker carries a hand tool while moving lumber."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on an elevated deck falls off the edge to the ground below."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall is from significant height, capable of fatal injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is at the unprotected edge and falls off."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails or edge protection at the deck perimeter."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Worker wears a hi-vis vest and gloves; wears a beanie not a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "No hard hat, and falls-from-height coded with no harness or guardrail at the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker walks near unprotected edge without fall protection and falls."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated/simulated clip shows a lone worker on an elevated formwork deck with rebar, moving lumber, then falling off the unprotected edge to the ground.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

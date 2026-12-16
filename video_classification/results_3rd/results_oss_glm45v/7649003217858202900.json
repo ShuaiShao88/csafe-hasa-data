@@ -1,0 +1,112 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 18,
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 13084,
+    "completion_tokens": 1699,
+    "total_tokens": 14783
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing construction tasks (using power tools, working on wooden structures) in an outdoor setting, consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the frames, including at least two distinct individuals (one shirtless, one in a blue shirt and camouflage hat)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, showing the worker from a third-person perspective (side/front view)."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows trees and open sky, indicating an outdoor work environment."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction involves wooden framing, which is typical for residential building projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Workers are assembling wooden framing, a key task in the site preparation and foundation phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The tasks involve working with wood and using power tools (drills), which are characteristic of carpentry work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Workers are using power drills and other power tools to work on the wooden structure."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "A worker is elevated on a wooden structure without visible fall protection, exposing them to fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the height shown could result in serious injury or death, indicating high energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned near the edge of the wooden structure, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers are not wearing any of the listed PPE items (hard hats, vests, safety glasses, gloves, boots, fall harnesses)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are not wearing required PPE for the tasks and environment (hard hats for head protection, hi-vis vests for visibility, safety glasses for eye protection, gloves for hand protection, boots for foot protection, fall harnesses for height work)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple unsafe behaviors are observed, including lack of PPE and working at height without protection.",
+      "behavior_acts": [
+        "Worker | Using power tools without safety glasses | Eye injury risk",
+        "Worker | Working at height without fall protection | Fall hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A shirtless worker and another in a blue shirt work on a wooden structure outdoors, using power tools without required PPE, exposing them to fall and other hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "video_id": "7468418343222054190",
+  "folder": "118_7468418343222054190.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 7248,
+    "completion_tokens": 1600,
+    "total_tokens": 8848
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | stands/climbs on narrow metal railing at height | fall hazard without visible fall protection"
+      ],
+      "evidence": "The camera shows the worker's leg/boot on a narrow metal rail above the floor while looking down.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view appears to be from the worker's own body, including their leg and foot in frame.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No clear guardrail system, harness tie-off, barriers, signage, or other controls are visible around the worker's elevated position.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A metal rail/ladder-like structure is being used for access, but no active power or hand tool use is clearly shown.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on a narrow rail with an apparent drop to the floor below.",
+      "labels": [
+        "falls_from_height"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the shown elevated position could cause severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an indoor area with a metal stair/railing or ladder-like structure fastened near a wall with taped and patched surfaces. A worker films from a first-person perspective while positioned on the metal rails at height, focusing on a bolted bracket and surrounding tape/paint area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The wall masking tape, patching, and finish surface work suggest a finishing stage.",
+      "labels": [
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The elevated worker has no visible fall-arrest harness or protected work platform while exposed to a fall hazard.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A work boot is visible on the worker's foot.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the elevated rail and within the fall zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The visible interior railing and wall work do not clearly identify the project sector.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "The visible task area has masking tape and finish coating/patching around the metal bracket.",
+      "labels": [
+        "painter"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live first-person footage of an actual interior work area rather than animation or a staged classroom setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is inside a building next to finished walls and interior railings.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the camera-wearing worker's leg and foot are visible.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

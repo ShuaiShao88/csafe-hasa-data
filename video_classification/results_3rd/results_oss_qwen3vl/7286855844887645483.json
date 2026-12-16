@@ -1,0 +1,116 @@
+{
+  "video_id": "7286855844887645483",
+  "folder": "172_7286855844887645483.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 36,
+  "caption": null,
+  "duration": 36,
+  "usage": {
+    "prompt_tokens": 18886,
+    "completion_tokens": 875,
+    "total_tokens": 19761
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows computer-generated 3D models of workers, vehicles, and environments with artificial lighting and textures, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any single time across all frames, operating machinery or walking."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the worker and environment throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The clip transitions between an indoor warehouse/factory setting and an outdoor construction site with a trench and sky."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The indoor scenes show factory equipment and storage racks, while the outdoor scene involves heavy material handling, consistent with industrial operations."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The outdoor scene shows a trench and dumping of materials, indicating site prep; indoor scenes show material handling and equipment operation, suggesting core shell work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The worker operates a small dump vehicle and handles materials, consistent with equipment operator and laborer roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "A dump vehicle and industrial machine are visible (heavy_machinery); a wrench is held (hand tool); power tools are implied by the industrial setting."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "Worker operates near large machinery; vehicle tips over near a trench (falls from height); materials could strike worker (struck by object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tipping vehicle and trench represent potential for serious injury or death, qualifying as high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly operating the vehicle that tips over, placing them inside the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "Warning signs are visible on walls; fencing is present around the trench area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat and work boots in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker is near machinery and vehicle traffic without a hi-vis vest; no eye protection is visible during operation."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates a vehicle near an unprotected trench edge, leading to a tip-over, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Operating dump vehicle near trench edge | Risk of tipping and falling"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated simulation shows a worker operating a small dump vehicle near a trench, resulting in a tip-over. The worker wears a hard hat and boots but lacks a vest and eye protection. Hazards include proximity to machinery, falls from height, and struck-by-object. Controls include signage and fencing, but behavior is unsafe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

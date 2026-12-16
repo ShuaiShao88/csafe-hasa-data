@@ -1,0 +1,113 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 11,
+  "caption": null,
+  "duration": 11,
+  "usage": {
+    "prompt_tokens": 7636,
+    "completion_tokens": 776,
+    "total_tokens": 8412
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Scene shows an active urban street with emergency vehicles, scaffolding, and workers in high-vis vests, consistent with a real incident response."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers in high-vis vests and hard hats are visible together in multiple frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held at a third-person perspective, capturing the scene from a distance, not from a worker’s point of view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on a city street under daylight, with no indoor elements visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Tall buildings and urban infrastructure suggest a commercial district, not residential, industrial, or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "Scaffolding and debris suggest demolition or renovation; the presence of structural elements implies core/shell work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are standing near debris and scaffolding, not performing specialized tasks like welding or electrical work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A boom lift is visible in the background, and scaffolding is present, indicating access equipment and heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "other_hazard"
+      ],
+      "evidence": "Workers are near a boom lift and collapsed scaffolding, creating risk of being struck or exposed to falling debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The boom lift and collapsed scaffolding represent potential for serious injury or death if struck or crushed."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the potential fall zone of the boom lift and debris, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Blue tape and concrete barriers are visible, and traffic signs are present, indicating some control measures."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Multiple workers are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are performing tasks that trigger PPE missing rules (e.g., no grinding, no fall exposure without harness)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are standing and observing, not engaging in unsafe acts; no risky behavior is visible.",
+      "behavior_acts": [
+        "Workers | standing and observing scene | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Urban construction incident with workers near collapsed scaffolding and a boom lift; workers wear PPE and appear to be observing safely, with barriers and signage in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

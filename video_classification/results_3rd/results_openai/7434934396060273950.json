@@ -1,0 +1,107 @@
+{
+  "video_id": "7434934396060273950",
+  "folder": "184_7434934396060273950.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 100,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 1578,
+    "total_tokens": 20936
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Installs and terminates conductors at an electrical box while wearing visible PPE"
+      ],
+      "evidence": "The worker methodically handles wires and uses tools at the open electrical box without a clearly unsafe act visible.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker is filmed from a third-person close-up view rather than from the worker's own viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, lockout devices, guardrails, or other listed controls are clearly visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker uses a red cordless drill/driver and hand tools while working at the electrical box.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is handling electrical conductors inside an open electrical junction box near a panel.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Electrical conductors and an open panel area could present a potentially severe electrical energy source if energized.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is installing or organizing electrical wiring in a blue junction box mounted on an unfinished wood-framed wall. The worker uses a cordless drill/driver and hand tools while wearing a hard hat, gloves, eyewear, and work boots.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is electrical wiring installation in an unfinished wall assembly.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker appears to have the required PPE for the observed task, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is visibly wearing a hard hat, gloves, clear eyewear, and work boots.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are directly inside and next to the electrical box and conductors.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished wood framing and sheathing suggest a residential-style construction setting.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is installing and terminating electrical wiring at a junction box.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows a real person performing actual wiring work on a framed wall setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs inside an unfinished framed structure with interior wall sheathing visible.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at a time throughout the clip.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

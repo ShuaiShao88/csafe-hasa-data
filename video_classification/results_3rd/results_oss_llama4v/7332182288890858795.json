@@ -1,0 +1,144 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 84032,
+    "completion_tokens": 1012,
+    "total_tokens": 85044
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows an animated simulation of a worker in a construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both indoor and outdoor construction environments."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The construction site appears to be an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work",
+        "mep_fit_out",
+        "startup_energization",
+        "finishes"
+      ],
+      "evidence": "The video shows various construction phases, including site preparation, demolition, core and shell work, MEP fit-out, startup and energization, and finishes."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "electrician",
+        "plumber_hvac",
+        "roofer",
+        "mason_concrete_worker",
+        "ironworker_welder",
+        "equipment_operator",
+        "painter",
+        "demolition",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The video shows various trades, including carpentry, electrical work, plumbing, roofing, masonry, ironworking, equipment operation, painting, demolition, and laboring."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video shows various equipment and tools, including heavy machinery, access equipment, power tools, and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The video shows various hazards, including falls from height, slips and trips, being struck by objects, being caught in between, exposure to electricity, exposure to harmful environments, manual handling and ergonomic issues, and proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The video shows high-energy hazards, such as falls from height and exposure to electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is shown in close proximity to the hazards, such as machinery and electrical sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage",
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "shoring_trench_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The video shows various controls, including signage, supervision, housekeeping, guardrails, barriers, shoring, and machine guarding."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is shown wearing various PPE, including a hard hat, vest, safety glasses, gloves, boots, and a fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is shown wearing all required PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is shown performing unsafe acts, such as climbing without a harness and being in close proximity to hazards.",
+      "behavior_acts": [
+        "Worker | climbing without harness | why-unsafe: potential fall from height",
+        "Worker | in close proximity to machinery | why-unsafe: potential struck by object"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows an animated simulation of a worker performing various tasks in a construction site, with a focus on safety hazards and PPE usage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

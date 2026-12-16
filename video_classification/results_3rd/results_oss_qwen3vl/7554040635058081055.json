@@ -1,0 +1,117 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 33736,
+    "completion_tokens": 818,
+    "total_tokens": 34554
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple distinct, unscripted scenes of workers performing live electrical tasks in varied field environments."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several different workers are shown across the clip, but never more than 2-3 are visible simultaneously in any single scene."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Many shots are from a first-person perspective, such as the worker's view while handling wires or using tools."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are set outdoors under open sky, with visible power lines, poles, and ground-level substations."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Work involves high-voltage transmission lines, substations, and utility poles, characteristic of civil infrastructure."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "Workers are installing, connecting, and testing electrical components, indicating fit-out and energization phases."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "All visible workers are performing tasks involving electrical wiring, insulators, and switchgear, consistent with electricians."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers use bucket trucks, insulated hot sticks, and hand tools like pliers and wrenches for electrical work."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are in direct contact with live electrical components and working at height on poles and platforms."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of high-voltage power lines and substations indicates a source capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly touching or working within inches of energized conductors and equipment."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing",
+        "machine_guarding"
+      ],
+      "evidence": "Fences surround substations, and workers use insulated tools and protective gear as engineering controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, high-vis vests, gloves, safety glasses, boots, and fall harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed exposures (electricity, height) is visibly worn by the workers."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers use proper tools, maintain safe distances where possible, and wear full PPE for the tasks.",
+      "behavior_acts": [
+        "Worker | Uses insulated hot stick to manipulate live wire | Prevents direct contact with high voltage"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Multiple electricians perform high-risk tasks on live power lines and substations, using appropriate PPE and controls, demonstrating safe work practices in a heavy civil infrastructure setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

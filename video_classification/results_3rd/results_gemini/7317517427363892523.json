@@ -1,0 +1,108 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 73320,
+    "completion_tokens": 796,
+    "thoughts_tokens": null,
+    "total_tokens": 74116
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D computer-generated animation demonstrating workshop safety hazards."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two animated workers are shown in the workshop scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in a third-person perspective showing the workers and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is an indoor industrial machine shop or manufacturing workshop."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment is a manufacturing facility or machine tool workshop."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are performing machining and finishing operations on metal parts."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The workers are operating industrial machine tools such as lathes and radial drills."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large stationary machine tools including a lathe and a radial drilling machine are operated."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to rotating spindles and chucks, leading to entanglement and caught-in-between injuries."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating spindles of the lathe and drill possess high mechanical energy capable of severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers directly touch or work immediately adjacent to the moving parts of the machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical machine guards, barriers, or emergency stop controls are effectively utilized to prevent the simulated accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The animated workers are wearing gloves while operating the machinery."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific missing PPE rule is triggered as eye protection and hard hat rules do not strictly apply to these specific tasks in this context."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animation depicts multiple highly unsafe acts including wearing gloves near rotating parts and using hands near moving spindles.",
+      "behavior_acts": [
+        "Worker | Operating lathe with gloves and loose clothing | Wearing gloves near rotating machinery causes entanglement",
+        "Worker | Using hand to apply sandpaper/tape directly to rotating workpiece | Direct hand contact with high-speed rotating parts leads to severe injury"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training video demonstrating various mechanical hazards in a machine shop, specifically showing how wearing gloves, using hand tools improperly, or touching rotating workpieces on lathes and drills leads to severe entanglement and caught-in-between accidents.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

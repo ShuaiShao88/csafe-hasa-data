@@ -1,0 +1,112 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 1696,
+    "total_tokens": 21054
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Riggers/ground workers | stand very near suspended loads and crane outriggers | inside the drop, swing, and crush zone",
+        "Crane operator | moves/hoists long loads while workers are close to the load path | potential struck-by or caught-between exposure",
+        "Signal worker | uses tag line to guide a suspended load from the side"
+      ],
+      "evidence": "The animation shows workers guiding crane lifts, including scenes where workers are close to suspended beams/pipes and mobile crane components.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most views are third-person shots of the crane, workers, and work area rather than a worker-worn perspective.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Red-and-white barricades, warning-style signs, and a white-hard-hat supervisor/spotter are visible around the lifting area.",
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A large mobile crane and other construction vehicles are shown lifting and moving materials.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to suspended loads and are working near operating mobile crane equipment.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The mobile crane and suspended steel/pipe loads could cause fatal struck-by or crushing injuries.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a computer-generated construction safety scenario showing a mobile crane lifting long materials on an outdoor building site. Several workers in orange workwear and hard hats act as signalers or riggers while a crane operator moves loads, with some safe and unsafe lifting examples shown.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work involves lifting structural or large construction materials near a partially built building frame.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers wear hard hats and high-visibility orange workwear or a vest, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are clearly wearing hard hats, gloves, and one supervisor wears a high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Several workers are shown within the possible swing, drop, or crush zone of suspended loads and crane parts.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a large building construction site rather than a single-family residence or roadway project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible tasks are crane operation, rigging, signaling, and ground support for material handling.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The workers, crane, and site are rendered as computer-generated graphics rather than real footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The crane operations take place outside on an open construction yard under the sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several frames show about four workers together in the work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

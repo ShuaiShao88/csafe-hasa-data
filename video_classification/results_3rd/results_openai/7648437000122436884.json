@@ -1,0 +1,115 @@
+{
+  "video_id": "7648437000122436884",
+  "folder": "173_7648437000122436884.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 52,
+  "caption": null,
+  "duration": 52,
+  "usage": {
+    "prompt_tokens": 12784,
+    "completion_tokens": 2748,
+    "total_tokens": 15532
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | operates circular saw without clearly visible eye protection | flying wood chips and blade debris can injure eyes",
+        "Worker | works with powered cutting/grinding tools without a hard hat in an active work area"
+      ],
+      "evidence": "The worker cuts and grinds materials outdoors while wearing gloves, boots, and hearing protection but no hard hat and not always visible eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint watching the worker and work area.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The circular saw and grinder appear to have their factory blade/wheel guards in place.",
+      "labels": [
+        "machine_guarding"
+      ]
+    },
+    "equip": {
+      "evidence": "A dump truck, circular saw, grinder/drill, shovel, hammer or sledge, level, and other hand tools are visible.",
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker uses rotating cutting tools, swings hand tools, shovels and handles timber on uneven ground with scattered materials.",
+      "labels": [
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Rotating saw/grinder blades and the loaded dump truck are high-energy sources capable of serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor residential stair or path renovation, including removal/prep, cutting timber, setting boards, moving soil or gravel, and filling the steps with aggregate. One worker is visible using power tools and hand tools, with a dump truck delivering material later in the clip.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The frames show removal/prep of an existing area, layout and timber installation, and final aggregate filling of the steps.",
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker is in an active work area without a hard hat and is shown cutting wood without clearly visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears gloves and work boots, and safety glasses appear visible during the grinding segment.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and body are close to the saw, grinder, shovel, and timber during the tasks.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work occurs at an exterior yard or house entry area with residential-style landscaping and steps.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The worker cuts and installs timber forms and performs shoveling, grading, and material placement.",
+      "labels": [
+        "carpenter",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows real outdoor work footage edited into a branded montage with a business-style end card.",
+      "label": "promotional_ad"
+    },
+    "workenv": {
+      "evidence": "All visible work is outside in a yard or driveway area.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

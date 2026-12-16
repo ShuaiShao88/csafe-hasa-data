@@ -1,0 +1,107 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 9616,
+    "completion_tokens": 2205,
+    "total_tokens": 11821
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real excavator operating in a construction site with visible worker."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible operating the excavator."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the excavator and worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Outdoor setting with trees, snow, and open sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Construction site near residential houses in the background."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavator performing earthmoving, typical of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Worker operating heavy machinery (excavator)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Excavator is heavy construction machinery."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Worker at risk of falling from height on steep slope; operating heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Excavator is a high-energy source capable of causing serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is inside the excavator operating on a steep slope, close to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker in excavator wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker operating on a steep slope (falls_from_height) without a fall arrest harness and no guardrail."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker operating excavator on a steep, unstable slope.",
+      "behavior_acts": [
+        "Worker | Operating excavator on steep slope | Risk of falling from height"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Excavator operating on a steep slope with a worker inside; no visible safety controls, worker wearing hard hat but missing fall arrest harness.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

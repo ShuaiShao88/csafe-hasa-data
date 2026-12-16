@@ -1,0 +1,116 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 101920,
+    "completion_tokens": 885,
+    "thoughts_tokens": null,
+    "total_tokens": 102805
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video consists of 3D computer-animated safety training reconstructions of various industrial and construction accidents."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple animated scenes depict small groups of workers operating machinery, handling cargo, or working near conveyor belts."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera perspective is a third-person view observing the animated characters and machinery from the outside."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The compilation shows scenes set both inside industrial factories/workshops and outdoors at material handling sites."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The settings shown are primarily manufacturing plants, factories, and material processing facilities."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The scenes depict ongoing industrial operations and manufacturing rather than distinct building construction phases."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The animated workers are shown operating factory machinery, conveyor belts, and handling cargo crates."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "The video features heavy industrial processing machinery, conveyors, overhead cranes, and a pneumatic nail gun."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The animations depict workers getting caught in machinery, struck by falling cargo, and injured by a pneumatic nail gun."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy industrial machinery, overhead cranes, and high-pressure pneumatic tools represent high-energy hazards capable of causing fatal injuries."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The animated workers are shown directly interacting with and being caught inside the hazardous zones of the operating machinery."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The simulated accidents occur specifically because machine guards, barriers, and administrative controls are missing or bypassed."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The animated characters are depicted wearing basic work uniforms, hard hats, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Workers are shown operating machinery and handling rough wooden crates bare-handed, and using a nail gun without eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The animation demonstrates multiple unsafe acts, such as reaching into moving machinery, standing under suspended loads, and bypassing safety protocols.",
+      "behavior_acts": [
+        "Worker | Reaching into operating machinery | Caught in moving parts",
+        "Worker | Standing directly under a suspended crane load | Struck by falling cargo",
+        "Worker | Operating a pneumatic nail gun without eye protection | Risk of eye injury from flying fasteners"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A 3D animated compilation of industrial safety training scenarios demonstrating various fatal and severe accidents, including machinery entanglement, falling loads, and pneumatic tool misuse.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "video_id": "7601108605160426807",
+  "folder": "180_7601108605160426807.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 14860,
+    "completion_tokens": 2302,
+    "total_tokens": 17162
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Divers/workers | enter and work in deep slurry-filled shafts | exposure to drowning, entrapment, and confined-space hazards",
+        "Workers at shaft edges | stand/lean near unguarded open caissons | fall into deep opening possible",
+        "Workers | handle hoses/ropes near suspended cables and drilling equipment | struck-by or caught-in hazard from moving/suspended equipment",
+        "Several nearby workers | work around machinery and open shafts without complete PPE | reduced protection in active work area"
+      ],
+      "evidence": "Workers are shown entering muddy water-filled pile shafts while others stand at unguarded edges around suspended cables and drilling equipment.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "Most views are filmed from a third-person phone perspective looking at workers and shafts.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some site barriers/fencing are visible in the background, but many open shaft edges are not guarded.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "Drilling rigs/crane-like piling equipment, ladders, hoses, and powered water/cleaning equipment are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The clip shows deep open caissons, muddy walking surfaces, suspended drilling tools/cables, machinery, and workers submerged in slurry.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Deep shafts, mobile piling machinery, suspended tooling, and underwater work could realistically cause fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of foundation/piling work where divers or workers enter circular slurry-filled shafts to clean or retrieve equipment. Other workers operate hoses, ropes, and heavy piling machinery around muddy open excavations on an outdoor infrastructure site.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work centers on drilled pile/shaft operations and foundation construction.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some workers near open shafts and machinery lack hard hats, hi-vis vests, and fall-arrest protection at unguarded edges.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers are visibly wearing hard hats, gloves, rubber/work boots, a hi-vis vest, and harness/tether gear.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers and divers are directly beside or inside the shafts and close to suspended cables and machinery.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Bridge/viaduct structures and pile foundation work indicate infrastructure construction.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "Tasks include operating piling machinery, assisting with hoses/ropes, and specialized shaft/diving work.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be real workers performing piling and shaft-cleaning tasks on an active site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work occurs outdoors, with workers entering deep water-filled shafts that function as confined spaces.",
+      "labels": [
+        "outdoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several shots show multiple workers around the same shaft, but not more than five at once.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

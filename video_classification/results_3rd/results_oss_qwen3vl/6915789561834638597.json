@@ -1,0 +1,111 @@
+{
+  "video_id": "6915789561834638597",
+  "folder": "113_6915789561834638597.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6541,
+    "completion_tokens": 770,
+    "total_tokens": 7311
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual pipe cutting on a dirt trench site with real tools and PPE."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames performing the task."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view, camera is stationary and not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Work is being done in an open dirt trench under natural light, clearly outdoors."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Setting appears to be a small-scale foundation or utility trench next to a block wall, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Trench work with PVC pipes suggests site prep and MEP installation phase."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Worker is cutting and installing PVC pipes, a task typically performed by plumbers or HVAC technicians."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker is using a yellow cordless reciprocating saw, a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is bent over in a trench (ergonomic hazard) and exposed to dirt, dust, and potential debris (harmful environment)."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The power tool and pipe cutting create low-energy hazards; no high-energy sources like electricity or heavy machinery are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly handling the power tool and pipes, within the zone of potential injury from the tool or falling debris."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, shoring, or supervision; housekeeping is disorganized with debris in the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "Worker is wearing a white hard hat, orange safety vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker is cutting PVC pipe with a reciprocating saw without eye protection or gloves, triggering the PPE missing rules for those items."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is operating a power tool without required eye protection or gloves, which is unsafe.",
+      "behavior_acts": [
+        "Worker | cutting PVC pipe with reciprocating saw | no eye protection or gloves"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in a residential trench cuts PVC pipes with a reciprocating saw, wearing hard hat, vest, and boots but missing safety glasses and gloves, creating exposure to harmful environment and ergonomic strain with no engineering or administrative controls present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

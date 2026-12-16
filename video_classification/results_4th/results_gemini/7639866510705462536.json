@@ -1,0 +1,110 @@
+{
+  "video_id": "7639866510705462536",
+  "folder": "183_7639866510705462536.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 26062,
+    "completion_tokens": 817,
+    "thoughts_tokens": null,
+    "total_tokens": 26879
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual horizontal directional drilling utility work on a residential street."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible, with the legs and hands of multiple crew members shown around the drill head."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective of a worker looking down at their hands and feet."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors on a public residential street and grass parkway."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The crew is performing underground utility installation using horizontal directional drilling."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are pulling back or exposing underground utility lines/conduits."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The crew is operating a directional drill rig and manually handling the drill head and entangled wires."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A horizontal directional drilling rig is visible and active."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are standing directly next to the active drill stem and manually pulling entangled wires off the rotating drill head."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The rotating drill rig and drill stem possess high rotational torque capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is touching the drill stem and pulling wires directly off the drill head."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, machine guards, or administrative controls protect the worker from the rotating machinery."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a high-visibility safety vest and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "The worker is handling sharp, dirty, and potentially hazardous entangled wires bare-handed without gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is manually clearing debris and wires from a drill head without hand protection while in close proximity to heavy machinery.",
+      "behavior_acts": [
+        "Worker | Manually pulling entangled wires off a drill head bare-handed | Risk of puncture, cuts, or entanglement in machinery"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video shows a utility crew working with a horizontal directional drill rig on a residential street. A worker uses their bare hands to pull entangled copper wires and debris off the drill head and stem, presenting a severe risk of hand injury and entanglement.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

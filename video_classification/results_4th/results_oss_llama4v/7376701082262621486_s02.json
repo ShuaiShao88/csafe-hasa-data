@@ -1,0 +1,112 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 712,
+    "total_tokens": 7452
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The clip appears to show a deliberate demonstration or test of a skid-steer loader's capabilities."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the equipment, capturing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors in an industrial area with buildings and equipment visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of heavy machinery and industrial buildings suggests an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The clip shows equipment and workers in an area that appears to be under preparation or development."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is operating the skid-steer loader, while another is present and observing."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A Kubota skid-steer loader is the primary equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The workers are in close proximity to the operating machinery, which poses a risk of being struck by the equipment or its load."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The skid-steer loader's movement and the potential for the load to fall or swing pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is standing near the operating loader, within the potential danger zone."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "Although not clearly visible, the presence of a second worker could imply some level of supervision or assistance."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Both workers appear to be wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The workers do not appear to be wearing safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers' actions, particularly the proximity to the operating machinery without proper protection, suggest unsafe behavior.",
+      "behavior_acts": [
+        "Worker 1 | operating loader | ",
+        "Worker 2 | standing close to loader | potentially unsafe proximity"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The clip shows a staged demonstration or test of a Kubota skid-steer loader's capabilities in an industrial setting, with two workers present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

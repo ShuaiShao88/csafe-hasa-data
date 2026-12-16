@@ -1,0 +1,109 @@
+{
+  "video_id": "7435041455095155999",
+  "folder": "191_7435041455095155999.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 57,
+  "caption": null,
+  "duration": 57,
+  "usage": {
+    "prompt_tokens": 35626,
+    "completion_tokens": 2107,
+    "total_tokens": 37733
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows real workers performing electrical tasks in a construction setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in frames (e.g., one with hard hat, another with vest)."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames are from a first-person perspective (e.g., worker’s view of electrical panel)."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Initial frames show outdoor setting; later frames show indoor electrical work."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Electrical work on a building’s panel, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical system installation/maintenance, part of mechanical/electrical/plumbing fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers performing electrical tasks (e.g., panel work, wire handling)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Tools like screwdrivers, multimeters, and power tools visible in frames."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers interacting with live electrical panels and wires."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical energy can cause severe injury or death, meeting high_energy criteria."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly adjacent to the electrical panel (source of hazard)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., signage, barriers, lockout/tagout) in frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers wearing hard hats and boots in visible frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules triggered (e.g., no safety glasses required for non-cutting tasks, gloves not clearly missing)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "No clearly unsafe acts observed in frames; workers appear to follow standard procedures.",
+      "behavior_acts": [
+        "Workers handling electrical components with tools, no visible unsafe shortcuts."
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers performing electrical maintenance on a panel, involving tools and exposure to electricity in a mixed indoor/outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

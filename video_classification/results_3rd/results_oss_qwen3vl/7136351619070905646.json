@@ -1,0 +1,108 @@
+{
+  "video_id": "7136351619070905646",
+  "folder": "087_7136351619070905646.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 42,
+  "caption": null,
+  "duration": 42,
+  "usage": {
+    "prompt_tokens": 21586,
+    "completion_tokens": 742,
+    "total_tokens": 22328
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The visual style, character movements, and exaggerated smoke effects are characteristic of a computer-generated animation, not real footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible and active on the tanker truck at any given time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker, providing a third-person view of the action."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open area with a clear sky and industrial buildings in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of a large tanker truck and industrial buildings suggests an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "The worker is interacting with a tanker, likely involved in the transfer or handling of materials, which aligns with startup/energization activities."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating or interacting with a large piece of industrial equipment (tanker truck)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The large tanker truck is a form of heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on top of a tanker, exposed to potential falls, and there is smoke/steam indicating a harmful environment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fall from height and exposure to harmful substances (smoke/steam) constitute high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on top of the tanker, in close proximity to the source of the smoke/steam and the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Guardrails are visible around the top of the tanker, providing edge protection."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is wearing a hard hat and a fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the identified hazards (hard hat and fall arrest harness)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using a fall arrest harness and appears to be following safety protocols while working on the tanker.",
+      "behavior_acts": [
+        "Worker | Using fall arrest harness while working on tanker | Ensures safety during fall from height exposure"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated clip showing a worker safely operating on top of a tanker truck, wearing a hard hat and fall arrest harness, with guardrails for edge protection, in an industrial outdoor setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

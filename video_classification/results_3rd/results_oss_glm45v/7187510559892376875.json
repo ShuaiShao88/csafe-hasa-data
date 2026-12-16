@@ -1,0 +1,118 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 15680,
+    "completion_tokens": 2000,
+    "total_tokens": 17680
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction workers performing tasks like electrical work, plumbing, and site preparation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in some frames (e.g., frame 5 shows 3-4 workers), but no large crew."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers in most scenes, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Both indoor (e.g., electrical panel work) and outdoor (e.g., digging, pipe handling) scenes are present."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work occurs near houses (e.g., brick building, kitchen) and in residential settings."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Includes digging/site prep, electrical work (mep_fit_out), and kitchen installation (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "plumber_hvac"
+      ],
+      "evidence": "Workers perform electrical panel work (electrician) and handle pipes (plumber_hvac)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Excavator bucket (heavy_machinery), electrical tools (power_tools), and shovels (hand_tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers handle electrical panels (exposure_to_electricity), lift heavy pipes (manual_handling_ergonomic), work near machinery (proximity_to_machinery), and use ladders (falls_from_height)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electricity, falls, and machinery present high-risk energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near electrical panels and machinery, within the zone of potential harm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No clear safety controls (e.g., guardrails, barriers) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers wear hard hats (frame 5), gloves (frame 4), and boots (frame 4, 12) in some scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker on ladder (frame 15) lacks hard hat and fall arrest harness."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker uses ladder without proper PPE, exposing to fall risk.",
+      "behavior_acts": [
+        "WORKER | USING LADDER WITHOUT HARD HAT OR FALL ARREST HARNESS | UNSAFE BEHAVIOR"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows various construction tasks (electrical, plumbing, site prep) in residential settings, with some workers exhibiting unsafe behaviors like improper ladder use.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

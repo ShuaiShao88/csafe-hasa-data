@@ -1,0 +1,108 @@
+{
+  "video_id": "7633237725113503006",
+  "folder": "126_7633237725113503006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 144,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1187,
+    "total_tokens": 55887
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person perspective showing actual construction work at height with visible safety equipment"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker clearly visible wearing high-visibility vest and hard hat; possibly others in background but not clearly visible"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective from camera mounted on worker's helmet showing their point of view"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Outdoor construction site with cityscape visible in background"
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale construction project in urban area with significant height and structural elements"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Worker appears to be performing structural steel or similar core construction work at height"
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Worker appears to be performing structural steel work typical of ironworkers"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery (crane) visible in background; worker appears to be using hand tools"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker is elevated at significant height with no visible guardrails or fall protection systems"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Fall from this height could result in serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly exposed to the fall hazard with no protective barriers"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other fall protection systems in place"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker is wearing hard hat and high-visibility safety vest"
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker appears to be at height without visible fall arrest harness despite falls_from_height hazard"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is wearing basic PPE (hard hat and vest) while performing work at height",
+      "behavior_acts": [
+        "WORKER | PERFORMING WORK AT HEIGHT | Wearing hard hat and high-visibility vest"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction worker performing structural steel work at significant height on a heavy civil infrastructure project in an urban setting, wearing basic PPE but potentially lacking full fall protection",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

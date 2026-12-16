@@ -1,0 +1,107 @@
+{
+  "video_id": "7465758159991246123_s02",
+  "folder": "037_7465758159991246123_s02.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 16120,
+    "completion_tokens": 752,
+    "thoughts_tokens": null,
+    "total_tokens": 16872
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real excavator operating on a snowy, sloped residential construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the operator inside the cab of the excavator is visible."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person viewpoint observing the excavator."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outdoors in a snowy, wooded residential area."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Houses and residential structures are visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The excavator is performing earthmoving and grading work on a steep slope."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating a heavy tracked excavator."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A tracked mini-excavator is being operated."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The operator is inside a heavy machine that is actively tipping over."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator rolls completely over down a steep slope, representing high gravitational and mechanical energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is inside the cab of the machine as it rolls over."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, slope stabilization, or safety controls are present to prevent the rollover."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The operator is inside a closed cab with a blurred window, making it impossible to verify worn PPE."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific PPE missing rules are triggered as the operator is enclosed in the cab and specific exposures cannot be verified."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator drives the heavy excavator too close to a steep, unstable, snowy edge, causing it to tip and roll down the hill.",
+      "behavior_acts": [
+        "OPERATOR | Operating heavy machinery on an unstable, snowy, steep slope | Causes the excavator to lose balance and roll over down the hill"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An excavator operator attempts to maneuver on a steep, snowy, and unstable slope next to an excavation, causing the machine to lose traction, tip sideways, and completely roll over down the hill.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7617050953887386910_s02",
+  "folder": "110_7617050953887386910_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 781,
+    "total_tokens": 6616
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows an excavator actively demolishing a small building in a residential yard, with natural lighting and no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible inside the excavator cab throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, capturing a third-person view of the excavator and building."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors, with trees, dirt, and a building under demolition visible under daylight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure being demolished is a small, single-story house with siding, typical of a residential setting."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The excavator is actively tearing down a building, which is characteristic of the demolition phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "demolition"
+      ],
+      "evidence": "The worker is operating heavy machinery to demolish a structure, indicating both equipment operator and demolition trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A red Kubota excavator is the primary equipment shown, which qualifies as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The excavator is operating close to the building, creating risk of being struck by falling debris or the machine itself."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator is a high-energy source capable of causing serious injury or death if it strikes a person or collapses the structure."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator arm is in direct contact with the building, placing the machine and its energy source in close proximity to the demolition zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, barriers, or supervision is present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker inside the cab is not clearly wearing any visible PPE such as a hard hat or vest; the view is too obscured to confirm."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is operating heavy machinery near a demolition site and is not visibly wearing a hard hat or high-visibility vest, triggering the PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is operating heavy machinery without visible PPE and with no controls in place, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Operator | Operating excavator without visible hard hat or vest | Exposed to struck-by and proximity hazards without required PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single worker operates an excavator to demolish a small residential building outdoors with no visible safety controls or PPE, creating high-risk exposure to struck-by and proximity hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

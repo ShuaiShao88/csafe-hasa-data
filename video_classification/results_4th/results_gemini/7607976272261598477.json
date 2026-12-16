@@ -1,0 +1,107 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 7320,
+    "completion_tokens": 779,
+    "thoughts_tokens": null,
+    "total_tokens": 8099
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a first-person perspective of a worker walking on an asphalt shingle roof to inspect a pipe boot."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only the shadow of the camera operator walking on the roof is visible."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera is held by the worker, showing their own shadow and perspective as they walk across the roof."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene takes place entirely outdoors on a residential roof under direct sunlight."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The asphalt shingles, roof design, and surrounding wooden fence indicate a residential property."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The worker is inspecting an existing roof structure, which is typical of maintenance, repair, or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is walking on shingles and inspecting a roof penetration pipe boot."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No tools or equipment are visible in the video frames."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is walking on an elevated, sloped roof surface with a visible drop to the ground level."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from a residential roof height carries significant potential energy that can cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly standing and walking on the elevated roof surface."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible guardrails, safety nets, or administrative controls on the roof."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible on the worker's shadow, and no harness or lifeline is seen attached to the roof."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall from height without a personal fall arrest system or guardrails present."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is walking on a sloped roof without any visible fall protection equipment or tie-off points.",
+      "behavior_acts": [
+        "Worker | Walking on a sloped residential roof | Unsafe because there is no fall arrest system or guardrails to prevent a fall from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An egocentric video showing a roofer walking on an asphalt shingle roof to inspect a pipe boot without any visible fall protection equipment or safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "video_id": "7394176393673723169",
+  "folder": "182_7394176393673723169.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 14860,
+    "completion_tokens": 1089,
+    "total_tokens": 15949
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | walks through and works around scattered drills, hand tools, and bags on the floor | creates a same-level trip hazard"
+      ],
+      "evidence": "The worker moves in an active indoor work area where multiple tools and materials are scattered along the walking path.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed by another person facing the worker and panning around the room.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, guardrails, warning signs, or organized housekeeping controls are clearly visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Several cordless drills and hand tools are visible on the floor and bench area.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Loose drills, hand tools, bags, and materials are scattered across the floor where the worker walks.",
+      "labels": [
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main visible hazard is a same-level trip hazard from floor clutter rather than high-energy machinery or falls.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "An indoor construction or fit-out area shows one worker in a hard hat and high-visibility vest explaining installed electrical containment, panels, and cables. Power tools, hand tools, boxes, and materials are scattered on the floor and shelves while he walks and points around the installation.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scene shows electrical cabling, trays, conduits, and panels being installed in an unfinished room.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker wears a hard hat and hi-vis vest, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing a hard hat and high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker walks within the cluttered area containing the trip hazards.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The unfinished block-wall interior with service trays and electrical panels suggests a nonresidential building fit-out, but the exact sector is not fully certain.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker points to electrical cables, cable tray, conduit, and an electrical panel installation.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "A real person is shown in an unfinished construction space discussing visible installed components.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The clip is inside an unfinished block-wall room or service corridor.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at a time throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

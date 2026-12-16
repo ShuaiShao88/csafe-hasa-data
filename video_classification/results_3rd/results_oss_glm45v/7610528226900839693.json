@@ -1,0 +1,108 @@
+{
+  "video_id": "7610528226900839693",
+  "folder": "085_7610528226900839693.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 154,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1120,
+    "total_tokens": 55820
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows authentic construction work with wooden framing and workers on site"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker clearly visible in first frame wearing hard hat and safety vest"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective with visible hand in multiple frames indicating worn camera"
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Shows both interior framing work and exterior views with sky visible"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wooden framing structure typical of residential construction"
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural wooden framing visible but no interior finishes completed"
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "Wooden framing and structural work being performed"
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Wooden framing materials and construction visible, no heavy machinery seen"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers at elevation without visible fall protection systems"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Elevation work with potential for serious injury from falls"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned near the fall hazard edge without protection"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails or fall protection systems in place"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker visible wearing hard hat and high-visibility safety vest"
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker at height without fall arrest harness where fall hazard exists"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker performing tasks at elevation without proper fall protection",
+      "behavior_acts": [
+        "WORKER | working at height | without fall protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Construction site showing carpentry work on wooden framing structure with worker at elevation without proper fall protection",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4712,
+    "completion_tokens": 2658,
+    "total_tokens": 7370
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on ladder | works elevated while installing/receiving a ceiling light fixture | fall exposure without visible fall-arrest or guardrail protection"
+      ],
+      "evidence": "The worker is elevated on a ladder under the open ceiling while handling the light fixture and no fall-arrest system is visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from the helper's perspective, with the camera-side arm reaching into the scene.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No signage, barriers, guardrails, shoring, machine guarding, or organized control measures are visible.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A yellow stepladder is visible below the worker as access equipment.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on a ladder while working overhead near ceiling wiring and fixture components.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "A fall from the ladder and potential electrical work near ceiling wiring could cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An indoor construction fit-out scene shows a worker on a ladder beneath exposed ceiling framing, conduits, and ductwork. A helper reaches up with or points to a small ceiling light fixture while the worker appears to be installing or positioning it.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task involves installing a ceiling light fixture and working around exposed conduit during interior build-out.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The elevated worker has no visible fall-arrest harness and there is no guardrail protection around the work position.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The main worker is clearly wearing a hard hat and clear eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder and immediately beside the fixture wiring being handled.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The exposed concrete ceiling, ductwork, conduit, and interior framing suggest a commercial tenant build-out.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is handling and installing a ceiling light fixture and wiring.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show a real worker in an active construction interior rather than animation or a staged graphic.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place inside a framed interior space with exposed ceiling utilities.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "One worker is visible on the ladder and a second helper's arm reaches into the work area.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

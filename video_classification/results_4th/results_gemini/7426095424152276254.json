@@ -1,0 +1,113 @@
+{
+  "video_id": "7426095424152276254",
+  "folder": "060_7426095424152276254.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 5120,
+    "completion_tokens": 798,
+    "thoughts_tokens": null,
+    "total_tokens": 5918
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction activities including concrete finishing and roofing work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at a time in each of the distinct clips shown."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work takes place outside next to a residential building and on a roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structures shown are typical residential homes."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "finishes"
+      ],
+      "evidence": "The video shows concrete finishing for a walkway and roof shingle removal/renovation."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker",
+        "roofer"
+      ],
+      "evidence": "One worker is finishing concrete, and another is removing roofing materials."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The workers are using a hand trowel for concrete and a shingle remover tool."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The roofer is working on an elevated sloped roof without fall protection, and both workers are in awkward, bent postures."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The roofer is exposed to a fall from a roof height greater than 4 feet."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The roofer is sitting directly on the edge of the roof slope."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are visible to prevent falls or other hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The roofer is wearing a high-visibility vest, safety gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The roofer is working at height without a safety harness or a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The roofer is working on an elevated roof edge without any fall arrest system.",
+      "behavior_acts": [
+        "Roofer | Working on a sloped roof edge without a harness | Risk of falling from height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video features two separate clips of residential construction: first, a worker finishing a concrete pathway on the ground, and second, a roofer using a hand tool to strip shingles near the roof edge without fall protection.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

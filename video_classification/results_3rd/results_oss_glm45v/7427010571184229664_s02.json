@@ -1,0 +1,109 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 2462,
+    "total_tokens": 7454
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized characters and environment typical of animation, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in the first two frames (one near rolls, one on forklift)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the entire scene, not from a character's perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "First two frames show an indoor warehouse; last two frames show an outdoor construction site with cranes."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Warehouse with heavy machinery (forklift) and large materials, typical of industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Animation does not depict specific construction phase activities (e.g., foundation, framing)."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Task (handling large rolls, operating forklift) is not clearly defined in the animation to assign a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Blue forklift (heavy machinery) visible in the first two frames."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Worker near forklift (machinery) and large rolls (struck-by hazard sources)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Forklift and large rolls could realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is within the zone where machinery or rolls could reach and cause harm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering (e.g., guardrails) or administrative (e.g., signage) controls visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers wear hard hats (blue in first frames, yellow in last); one worker wears a high-visibility vest (last frames)."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near machinery (forklift) in first frames do not wear high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is shown falling near machinery, indicating unsafe proximity.",
+      "behavior_acts": [
+        "Worker near forklift | handling large rolls | close proximity to machinery causing fall"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animation depicting a construction worker near a forklift handling large rolls, with a safety warning and a person in PPE reacting to the situation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

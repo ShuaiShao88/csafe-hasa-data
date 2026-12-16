@@ -1,0 +1,107 @@
+{
+  "video_id": "7646526676062489887",
+  "folder": "130_7646526676062489887.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 4935,
+    "completion_tokens": 769,
+    "total_tokens": 5704
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing a task on a scaffold in an unfinished interior space with exposed ceiling grid and construction materials."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames, standing on a scaffold platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the worker and surrounding environment without a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is entirely indoors, with finished walls, exposed ceiling grid, and no visible outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The interior space with drop ceiling, large open areas, and commercial-grade doors suggests a commercial building under construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Exposed ceiling grid and visible ductwork suggest MEP fit-out phase, where mechanical, electrical, and plumbing systems are being installed."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is performing general installation or finishing tasks on a wall using a tool, consistent with laborer or helper duties during fit-out."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker is standing on a mobile scaffold (access equipment) and using a red hand tool (possibly a trowel or scraper)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is elevated on a scaffold platform, creating exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height above 4 feet are classified as high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the scaffold platform, within the zone where a fall could occur, with no guardrails visible at the edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, supervision, or machine guarding are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing brown work boots, clearly visible in all frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to falls from height and is not wearing a fall arrest harness, nor is there guardrail protection at the scaffold edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is elevated without fall protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Standing on scaffold without fall arrest harness or guardrails | Exposed to falls from height"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A single worker in a commercial interior performs tasks on a scaffold without fall protection, exposing them to high-energy falls from height. No engineering controls or fall arrest PPE are visible, constituting unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

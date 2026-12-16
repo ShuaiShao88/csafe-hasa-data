@@ -1,0 +1,112 @@
+{
+  "video_id": "7644329786436816142",
+  "folder": "067_7644329786436816142.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 30586,
+    "completion_tokens": 814,
+    "total_tokens": 31400
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "First-person view from inside an excavator cab during active trench digging on a residential construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Operator inside cab and at least one other worker in the trench are visible simultaneously."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective inside the excavator cab, showing the operator's arms and controls."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outdoors on an open construction site with visible sky and buildings."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Background shows newly constructed or under-construction multi-unit residential buildings."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Excavation for trenches and footings is underway, which is characteristic of the site preparation and foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "One worker is operating heavy machinery (excavator), and another is working in the trench, likely assisting or guiding."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is the primary equipment; a shovel is visible in the trench, indicating hand tools are in use."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "A worker is standing in a trench directly below the excavator’s moving bucket, creating proximity hazard; trench environment poses risk of collapse or exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator’s moving bucket and the trench environment represent high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker in the trench is directly under the excavator’s bucket, within the zone of potential impact or collapse."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Temporary fencing is visible around the site perimeter; the operator is actively supervising the worker in the trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker in the trench is visibly wearing a hard hat, high-visibility vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE for the tasks and hazards present; no missing items per deterministic rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker is standing in a trench while the excavator operates directly above, which is a high-risk unsafe act.",
+      "behavior_acts": [
+        "Worker in trench | Standing under excavator bucket during operation | Risk of being struck or buried if trench collapses or bucket drops"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Egocentric view from an excavator operator digging a trench on a residential site; a worker in full PPE stands in the trench directly under the moving bucket, creating a high-risk proximity hazard despite visible controls like fencing and supervision.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

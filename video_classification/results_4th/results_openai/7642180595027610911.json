@@ -1,0 +1,111 @@
+{
+  "video_id": "7642180595027610911",
+  "folder": "088_7642180595027610911.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 24,
+  "caption": null,
+  "duration": 24,
+  "usage": {
+    "prompt_tokens": 7484,
+    "completion_tokens": 2220,
+    "total_tokens": 9704
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker in excavation | stands in a deep trench with steep unsupported soil walls | exposed to cave-in/caught-in hazard",
+        "Worker in excavation | guides a suspended load/line from close range | exposed to struck-by or caught-between hazard",
+        "Workers at surface | work near an unprotected excavation edge | exposed to fall into the trench"
+      ],
+      "evidence": "A worker is inside a deep excavation beside vertical soil walls while a hoist line and load are positioned nearby and other workers stand at the unguarded edge.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint above and outside the trench.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, or clear trench shoring are visible around the open excavation.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A hoist line from heavy equipment is visible, and the worker appears to use/hold simple hand equipment or a tag line in the trench.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to an open deep excavation, a nearby suspended/hoisted load, and machinery activity at the trench edge.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The deep trench, possible cave-in, and hoisted load could realistically cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor excavation or utility trench with a worker standing inside the deep pit while a hoist line/load is positioned nearby. Other workers are at the surface near the open edge, and the trench walls appear steep and largely unprotected.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work shown is excavation/site work in an open trench.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The fall exposure is at unguarded excavation edges and the visible exposed worker does not appear to be wearing fall arrest.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The main worker in the excavation clearly wears a white hard hat and orange high-visibility vest.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is inside the excavation and close to the hoist line/load and unsupported soil walls.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be a roadway or utility-style trench excavation outdoors.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The visible task is a laborer guiding or working around an excavation and hoisted material.",
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show low-resolution real jobsite footage rather than animation or a staged classroom setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The excavation is outdoors in daylight beside a paved surface.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least the worker in the trench and workers' legs/arms at the surface are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

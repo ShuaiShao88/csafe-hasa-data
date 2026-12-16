@@ -1,0 +1,107 @@
+{
+  "video_id": "7644554774351858976",
+  "folder": "163_7644554774351858976.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 752,
+    "total_tokens": 7938
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "promotional_ad",
+      "evidence": "The video features a large, brightly colored machine being dramatically unloaded, likely for marketing purposes, with no visible work activity or safety context."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is briefly visible in the background during the machine’s descent."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person angle, capturing the entire scene without any first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors under a blue sky with clouds, on a paved lot with industrial buildings in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting includes large industrial buildings and heavy machinery, consistent with an industrial sector environment."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The machine is being unloaded, suggesting site preparation or equipment mobilization for early-phase work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The activity involves heavy equipment handling, implying the presence or role of an equipment operator, even if not directly visible operating."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "The large tracked machine and the lowboy trailer with ramps qualify as heavy machinery and access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is visible near the large machine during its unloading, creating exposure to proximity-to-machinery hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machine is massive and heavy, capable of causing severe injury or death if it were to tip or move unexpectedly."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is within the potential fall or movement zone of the large machine during unloading."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, barriers, guardrails, or machine guarding are present during the unloading operation."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The single visible worker appears to be wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is near heavy machinery and is not wearing a high-visibility vest, triggering the vest-missing rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing too close to a large, unstable machine during unloading without proper PPE or controls.",
+      "behavior_acts": [
+        "Worker | standing near unloading heavy machinery without hi-vis vest | exposed to proximity hazard with inadequate PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A large tracked machine is being unloaded from a lowboy trailer in an industrial outdoor setting; one worker is present nearby without a hi-vis vest, creating a proximity-to-machinery hazard with no visible controls, suggesting unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

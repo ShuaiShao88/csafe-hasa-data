@@ -1,0 +1,108 @@
+{
+  "video_id": "7647975410717773057",
+  "folder": "098_7647975410717773057.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 62,
+  "caption": null,
+  "duration": 62,
+  "usage": {
+    "prompt_tokens": 14514,
+    "completion_tokens": 1608,
+    "total_tokens": 16122
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker near fence | stands beside active excavator demolition zone | close to potential falling debris and machinery movement"
+      ],
+      "evidence": "A high-visibility worker stands along the fence while the excavator tears into the structure nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is mostly handheld third-person footage showing the demolition site and a person speaking to the camera.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear exclusion barricades, guardrails, shoring, signage, or organized storage are visible around the active demolition area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked excavator is being used to demolish the building.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is near active demolition debris and an operating excavator with loose material scattered across the ground.",
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The operating excavator and collapsing demolition materials are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor residential demolition site where a tracked excavator is tearing down a structure. A high-visibility worker stands near a fence beside the active demolition area while debris covers the ground.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The structure is being actively torn down and surrounded by demolition debris.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker near the machinery appears to be wearing a hard hat and high-visibility garment, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker near the fence is clearly wearing a hard hat and high-visibility vest or jacket.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker stands within the area that could be reached by falling demolition debris or machinery movement.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The demolition occurs among houses or townhomes in a residential-looking neighborhood.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible work is demolition using an excavator, with a worker acting near the active work zone.",
+      "labels": [
+        "demolition",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show live handheld footage of an actual excavator demolishing a building.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire demolition scene is outdoors under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one construction worker is clearly visible at a time near the demolition area.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

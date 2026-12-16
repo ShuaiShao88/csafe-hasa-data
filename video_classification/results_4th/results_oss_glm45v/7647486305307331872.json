@@ -1,0 +1,108 @@
+{
+  "video_id": "7647486305307331872",
+  "folder": "200_7647486305307331872.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 1616,
+    "total_tokens": 10076
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a crane lifting materials at a construction site with natural lighting and realistic equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers (3-4) are visible near the crane in several frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the action, showing a third-person view of the crane and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an open, sandy area with trees and construction materials in the background."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The site features heavy machinery (crane) and construction materials (rebar), typical of industrial construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The crane is lifting rebar, a material commonly used in foundation work."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are handling rebar, a key material for concrete work performed by masons or concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large crane is prominently featured, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near a crane (heavy machinery) and a suspended load of rebar, exposing them to being struck by the load or machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and suspended rebar load are high-energy sources that could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within the zone where the crane or falling load could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers, signage) are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are clearly wearing any PPE (hard hats, vests, safety glasses, etc.) in the visible frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers near heavy machinery (crane) have no hard hats, and no high-visibility vests are worn despite proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing in close proximity to a suspended load and heavy machinery, creating a high-risk situation.",
+      "behavior_acts": [
+        "Workers | standing near suspended load and heavy machinery | risk of being struck by falling load or machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A crane lifting rebar at an outdoor construction site with workers nearby, showing unsafe proximity to heavy machinery and a suspended load.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

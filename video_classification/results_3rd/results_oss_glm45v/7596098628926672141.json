@@ -1,0 +1,108 @@
+{
+  "video_id": "7596098628926672141",
+  "folder": "093_7596098628926672141.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 40,
+  "caption": null,
+  "duration": 40,
+  "usage": {
+    "prompt_tokens": 25800,
+    "completion_tokens": 1759,
+    "total_tokens": 27559
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a worker in a hard hat, tools, and an industrial work environment, indicating real work activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible in most frames, with no other workers present simultaneously."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, as if the camera is worn by the person filming, looking down at tools and the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is inside a building with walls, a ceiling, and industrial structures visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment and work activity suggest an industrial facility (e.g., factory or warehouse)."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker appears to be performing installation or maintenance tasks typical of mechanical, electrical, or plumbing fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is engaged in general tasks (handling tools, using a drill) consistent with laborer or helper work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A power drill (power tool) and a set of wrenches/screwdrivers (hand tools) are visible on the platform."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on an elevated platform, exposing them to a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can realistically cause severe injury or death, classifying it as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is on the platform, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [],
+      "evidence": "The worker is wearing a fall arrest harness, which is a control for falls from height."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, safety glasses, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed hazards is worn by the worker, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is wearing appropriate PPE and performing tasks in a controlled manner.",
+      "behavior_acts": [
+        "WORKER | USING TOOLS ON PLATFORM | WEARING FALL ARREST HARNESS AND PPE"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in an industrial indoor setting uses tools while wearing PPE and a fall arrest harness on an elevated platform.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

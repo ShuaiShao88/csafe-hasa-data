@@ -1,0 +1,116 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 205,
+  "usage": {
+    "prompt_tokens": 94202,
+    "completion_tokens": 743,
+    "total_tokens": 94945
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a group of people working together in a construction site, with a blurred effect on most of the frames, suggesting that it might be a demonstration or educational video."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 4 workers visible in the first frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The workers are in a room with exposed wooden framing and electrical wiring, indicating an indoor construction site."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a house or building under construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing electrical wiring and working on the wooden framing."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are handling electrical wiring and wearing hard hats."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The workers are using hand tools and power tools to handle the electrical wiring."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The workers are exposed to electrical wiring and are working near potential electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are handling live electrical wiring, indicating a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the electrical wiring and potential hazards."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present"
+      ],
+      "evidence": "There are no visible controls or safety measures in place, but the workers appear to be supervised."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers are not wearing high-visibility vests, safety glasses, or gloves."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be working safely, with some wearing hard hats and working together.",
+      "behavior_acts": [
+        "Worker 1 | handling wiring | safe",
+        "Worker 2 | wearing hard hat | safe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A group of workers are installing electrical wiring in a residential construction site, with some safety measures in place but also potential hazards present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

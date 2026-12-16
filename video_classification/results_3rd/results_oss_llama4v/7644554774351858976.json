@@ -1,0 +1,106 @@
+{
+  "video_id": "7644554774351858976",
+  "folder": "163_7644554774351858976.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 12842,
+    "completion_tokens": 602,
+    "total_tokens": 13444
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a large green machine on a trailer in a controlled environment with no apparent work being done."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single person is visible in the background of one frame."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera shows the machine and its surroundings from various angles."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outside with a clear blue sky and clouds."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The machine appears to be a type of heavy industrial equipment."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The video does not clearly show a specific construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The person in the background may be operating or inspecting the machine."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "The video features a large green tracked machine."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The machine is large and could pose a hazard to workers nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The machine appears to be large and powerful."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "The person in the background is at a distance from the machine."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls are visible in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The person in the background is wearing a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The person visible is wearing a hard hat."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The person in the background appears to be at a safe distance and wearing a hard hat.",
+      "behavior_acts": [
+        "Worker | walking | safe"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A large green tracked machine is shown on a trailer in an outdoor setting with one person visible in the background wearing a hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

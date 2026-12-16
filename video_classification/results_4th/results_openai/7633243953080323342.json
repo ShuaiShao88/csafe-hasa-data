@@ -1,0 +1,109 @@
+{
+  "video_id": "7633243953080323342",
+  "folder": "034_7633243953080323342.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 21,
+  "caption": null,
+  "duration": 21,
+  "usage": {
+    "prompt_tokens": 7421,
+    "completion_tokens": 3613,
+    "total_tokens": 11034
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Person on/near metal frame | falls or jumps from elevated collapsing frame without visible fall protection | fall-from-height hazard",
+        "Person on sidewalk | grabs and stands under a collapsing metal frame | struck-by/caught-in collapse zone"
+      ],
+      "evidence": "People are directly under and holding a collapsing red metal frame, and one person falls down from the frame area.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a fixed third-person surveillance-like viewpoint above the sidewalk.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, exclusion zone, guardrails, or other visible controls are protecting the area around the collapsing frame.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A red ladder-like metal frame or scaffold section is visible and collapses across the sidewalk.",
+      "labels": [
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "One person falls from the elevated frame area while the metal structure collapses onto people below.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The elevated fall and collapsing metal frame could realistically cause serious injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor sidewalk scene shows a red metal frame or scaffold-like structure beginning to collapse near the street. People are in the collapse zone; one person falls from the structure area, and another person trying to hold it is knocked down as the frame lands.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The specific construction phase is not visually identifiable from the sidewalk collapse scene.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The exposed people in the active collapse area have no visible hard hats, gloves, protective boots, or fall-arrest harnesses.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, vests, safety glasses, gloves, boots, or harnesses are clearly worn by the exposed people.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "People are directly underneath and touching the collapsing metal frame.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows a sidewalk and street but no clear project type or building context.",
+      "label": "unclear"
+    },
+    "trade": {
+      "evidence": "People are handling or near the metal frame, but no specific construction trade task is clear.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be real surveillance-style outdoor video rather than animation or a staged training scene.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The scene takes place outside on a sidewalk beside a road.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to three people are visible in the active area around the collapsing frame at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

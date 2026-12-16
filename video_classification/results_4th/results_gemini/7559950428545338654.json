@@ -1,0 +1,111 @@
+{
+  "video_id": "7559950428545338654",
+  "folder": "019_7559950428545338654.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13720,
+    "completion_tokens": 841,
+    "thoughts_tokens": null,
+    "total_tokens": 14561
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with active workers, scaffolding, and a tower crane."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are approximately four workers visible on the ground level of the construction site."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is captured from a fixed, elevated third-person security camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is an open-air construction site under a clear blue sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the concrete structure, scaffolding, and tower crane indicates a commercial or multi-story building project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are constructing the structural concrete and steel framework of the building."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Ground workers are directing operations while a tower crane operator is lifting heavy structural materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "A large tower crane is lifting a steel beam, and extensive scaffolding is erected around the structure."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A tower crane is carrying a heavy steel beam overhead, which collapses and falls directly onto the structure below, creating a massive impact and dust cloud."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane is lifting a massive steel beam at a significant height, representing extreme gravitational potential energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly on the ground level immediately adjacent to the structure where the heavy steel beam falls."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Some safety barriers and scaffolding netting are visible around the active work zones."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The visible workers are wearing high-visibility vests and safety hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing standard required PPE (hard hats and vests) for their proximity to the lifting operations."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly underneath or in the immediate fall zone of a suspended heavy load being carried by the crane.",
+      "behavior_acts": [
+        "Workers | Standing in the fall zone of a suspended load | Unsafe because the load can fall due to rigging or mechanical failure, as demonstrated when the beam collapses."
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A security camera captures a catastrophic rigging or crane failure where a large steel beam suspended by a tower crane falls and crashes onto a multi-story concrete structure under construction, sending up a massive cloud of dust near ground workers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

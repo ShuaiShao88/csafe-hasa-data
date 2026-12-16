@@ -1,0 +1,115 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4706,
+    "completion_tokens": 750,
+    "total_tokens": 5456
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a genuine recording of a worker in a construction or industrial setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is only one worker visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external perspective, not from their point of view."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The worker is in an indoor setting with exposed pipes and ductwork, suggesting a confined or restricted area."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of industrial equipment, pipes, and ductwork suggests an industrial construction or maintenance setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is interacting with pipes and equipment, indicating a mechanical, electrical, or plumbing (MEP) fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac",
+        "equipment_operator"
+      ],
+      "evidence": "The worker's task involves handling equipment and interacting with pipes, suggesting a trade related to plumbing, HVAC, or equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker is using a power tool (likely a drill or impact driver) and has hand tools or equipment nearby."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is close to industrial machinery and in an environment with potential hazards such as exposed pipes and confined spaces."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard energy appears to be relatively low, as the worker is not exposed to high-energy sources like open flames or high-voltage electricity."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the machinery or equipment being used."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "There are signs and warnings visible, supervision appears to be present, and the workspace is relatively organized."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is wearing a hard hat, high-visibility vest, safety glasses, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing appropriate PPE for the task, and no PPE is missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be following safety protocols and using proper techniques.",
+      "behavior_acts": [
+        "Worker | Using power tool with proper PPE | Safe behavior observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in an industrial setting uses a power tool while wearing proper PPE, indicating safe behavior and adherence to safety protocols.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

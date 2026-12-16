@@ -1,0 +1,110 @@
+{
+  "video_id": "7646526996100418830",
+  "folder": "125_7646526996100418830.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 761,
+    "total_tokens": 6596
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Footage shows an active excavation site with heavy machinery and a worker in PPE, consistent with real construction work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible standing near the excavator throughout the clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside the excavator cab, looking out through the windshield, indicating a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is clearly outdoors with open sky, dirt, and surrounding buildings visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves large-scale excavation and utility pipe installation, typical of civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The activity involves digging and installing underground pipes, which occurs during site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An excavator is being operated, and a worker is present on the ground, likely assisting or supervising."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is present (heavy_machinery), and a shovel is visible in the trench (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Worker is near operating excavator (proximity_to_machinery) and in an open trench (exposure_to_harmful_environment)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator’s bucket is near exposed utility cables and a worker, posing a high-energy risk of crushing or electrocution."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator bucket is within inches of the exposed cable and near the worker, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, shoring, signage, or supervision; trench appears unshored and unguarded."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker is visibly wearing a hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is wearing required PPE for proximity to machinery; no other PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is standing near active machinery without adequate trench protection or supervision.",
+      "behavior_acts": [
+        "Worker | standing near operating excavator in unshored trench | risk of being struck or trench collapse"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An excavator operator and a worker are working near exposed utility cables in an unshored trench; worker is in close proximity to high-energy machinery with no engineering controls, constituting unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

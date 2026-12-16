@@ -1,0 +1,106 @@
+{
+  "video_id": "7618842268207828237_s02",
+  "folder": "162_7618842268207828237_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1762,
+    "total_tokens": 6754
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real footage of a worker using a ladder outdoors"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Single worker visible near the ladder"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person overhead view of the worker and ladder"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Concrete ground, car, and plants indicate an outdoor setting"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Residential driveway or yard with a car and house nearby"
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Cannot determine the specific construction phase from the frames"
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Worker handling a ladder, general labor task"
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "Ladder is used for access, classified as access equipment"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on a ladder without visible fall protection, exposing them to fall risk"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can result in serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the ladder, directly exposed to the fall hazard"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or other safety controls visible around the ladder"
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is not wearing any visible PPE (hard hat, vest, etc.)"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker in an active work area without a hard hat"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is on a ladder without fall protection and missing a hard hat",
+      "behavior_acts": [
+        "WORKER | STANDING ON LADDER WITHOUT FALL PROTECTION | RISK OF FALL FROM HEIGHT"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker is using a ladder in an outdoor residential area without fall protection or a hard hat",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "7589402143593860407",
+  "folder": "102_7589402143593860407.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 22,
+  "caption": null,
+  "duration": 22,
+  "usage": {
+    "prompt_tokens": 25046,
+    "completion_tokens": 695,
+    "total_tokens": 25741
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration or simulation of a construction task."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the body, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "confined"
+      ],
+      "evidence": "The workers are in an indoor, confined space with limited room to maneuver."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction site appears to be a residential building."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The workers are demolishing or renovating a wall."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "carpenter"
+      ],
+      "evidence": "The workers are performing tasks related to demolition and manual labor."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "The workers are using hand tools and power tools to demolish the wall."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are at risk of being struck by falling objects, and are handling heavy materials."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The wall being demolished poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the hazard source (the wall being demolished)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls or safety measures in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are not wearing any personal protective equipment."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are not wearing hard hats, vests, safety glasses, gloves, or boots."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are not following safety protocols and are at risk of injury.",
+      "behavior_acts": [
+        "Worker 1 | handling heavy wall | no protection",
+        "Worker 2 | not wearing PPE | observing"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Two workers are demolishing a wall in a residential building without proper safety equipment or controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

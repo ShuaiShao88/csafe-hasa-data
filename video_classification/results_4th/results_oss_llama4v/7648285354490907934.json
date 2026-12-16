@@ -1,0 +1,107 @@
+{
+  "video_id": "7648285354490907934",
+  "folder": "023_7648285354490907934.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 38,
+  "caption": null,
+  "duration": 38,
+  "usage": {
+    "prompt_tokens": 41318,
+    "completion_tokens": 682,
+    "total_tokens": 42000
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of a man drinking from a bottle near portable toilets."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "There is one worker visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on a construction site with gravel and a blue sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The presence of portable toilets and construction equipment suggests a heavy civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The scene shows a construction site with gravel and equipment, indicating site preparation or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest and appears to be performing a laborer/helper role."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There is no heavy machinery, access equipment, power tools, or hand tools visible in the video."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is drinking from a bottle, which could be considered a hazardous behavior."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard appears to be low-energy, related to the worker's behavior rather than a physical hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the portable toilet and the bottle."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible controls, such as signage, supervision, or guardrails, in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is wearing a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is not wearing a hard hat or safety glasses/goggles."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is drinking from a bottle while on the construction site, which is an unsafe behavior.",
+      "behavior_acts": [
+        "Worker | drinking from bottle | potentially impairing ability to work safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A worker in a high-visibility vest is drinking from a bottle near portable toilets on a construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

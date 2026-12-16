@@ -1,0 +1,108 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 31,
+  "caption": null,
+  "duration": 31,
+  "usage": {
+    "prompt_tokens": 10747,
+    "completion_tokens": 607,
+    "total_tokens": 11354
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real construction site with visible workers and emergency response."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several workers are visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors on a city street."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Construction appears to be in a commercial urban area."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Scaffolding collapse suggests demolition or renovation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are present, likely involved in labor tasks."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific equipment or tools are clearly visible."
+    },
+    "hazard": {
+      "labels": [
+        "caught_in_between",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "Scaffolding collapse poses entrapment and debris hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Scaffolding collapse is a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are near the collapsed scaffolding."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are near a collapsed structure without visible safety measures.",
+      "behavior_acts": [
+        "Workers | standing near collapsed scaffolding | potential entrapment risk"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A collapsed scaffolding at a commercial construction site with workers nearby and emergency response present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7642725054664445198",
+  "folder": "008_7642725054664445198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 9,
+  "caption": null,
+  "duration": 9,
+  "usage": {
+    "prompt_tokens": 7882,
+    "completion_tokens": 1617,
+    "total_tokens": 9499
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a construction site with a worker interacting with heavy machinery, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames of the clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera angle is from a first-person perspective, likely mounted on the equipment, showing the worker climbing in."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows an open construction site with dirt and buildings, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The site features multi-story buildings under construction, typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The buildings have exposed structural framing, which is characteristic of the core shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is interacting with heavy machinery, and a 'Clark Equipment Inspection' sticker is visible, indicating equipment operation or inspection."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large yellow construction equipment is visible, which is classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is in close proximity to heavy machinery, creating a hazard exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery is capable of causing serious injury or death, classifying it as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the heavy machinery, which is the source of high energy, indicating close proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No engineering or administrative controls (e.g., signage, guardrails, supervision) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the task is present, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using proper PPE and following safe procedures while climbing into the equipment.",
+      "behavior_acts": [
+        "Worker | climbing into heavy machinery | using proper PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A construction worker in PPE climbs into heavy machinery at an outdoor commercial construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

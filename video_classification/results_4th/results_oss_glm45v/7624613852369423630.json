@@ -1,0 +1,116 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 39094,
+    "completion_tokens": 2445,
+    "total_tokens": 41539
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features stylized, computer-generated characters and environments typical of animation, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible across scenes, but no more than 5 workers appear simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera uses third-person perspectives to show wide shots and multiple angles of workers and scenes."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include an indoor electrical room and outdoor construction sites with heavy machinery."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Prominent scenes feature an industrial factory with molten metal and an indoor electrical room, typical of industrial settings."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out",
+        "core_shell_work"
+      ],
+      "evidence": "Scenes show construction site preparation (loader/dump truck), electrical work (indoor panels), and building work (worker on structure)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator",
+        "electrician"
+      ],
+      "evidence": "Workers perform manual labor (wheelbarrow), operate heavy machinery (loader), and conduct electrical work (panel maintenance)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "A yellow loader (heavy machinery) and welding/electrical equipment (power tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are near molten metal (harmful environment), heavy machinery (proximity), and electrical panels (electricity exposure)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Molten metal, electrical arcs, and heavy machinery present high-risk energy sources capable of severe harm."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned within the immediate danger zone of molten metal, machinery, and electrical panels."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible engineering (e.g., guardrails) or administrative (e.g., clear signage) controls are present to mitigate hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Multiple workers wear hard hats, high-visibility vests, and gloves in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some workers in active work areas (e.g., pushing wheelbarrow near molten metal) are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers engage in hazardous acts like operating near molten metal without proper PPE and working with electricity unsafely.",
+      "behavior_acts": [
+        "Worker pushing wheelbarrow near molten metal without hard hat | pushing wheelbarrow near molten metal | no hard hat"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction scenes depicting workers exposed to high-energy hazards (molten metal, machinery, electricity) with unsafe behaviors and missing PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

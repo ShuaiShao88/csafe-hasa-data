@@ -1,0 +1,110 @@
+{
+  "video_id": "7642893155540421902",
+  "folder": "128_7642893155540421902.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 55056,
+    "completion_tokens": 837,
+    "thoughts_tokens": null,
+    "total_tokens": 55893
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing actual electrical installation tasks on a construction site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The main worker is filming, and at least two other workers are visible on the floor below."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from a first-person perspective, showing the worker's own hands, tools, and feet."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building with finished drywall and exposed ceiling structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The large open layout, exposed metal deck ceiling, and commercial-grade electrical conduit indicate a commercial building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing electrical conduit and junction boxes, which is part of the MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is bending conduit, mounting electrical boxes, and running wiring paths."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "The worker uses a power drill, a hand level, a tape measure, and is working from an elevated platform or ladder."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is working near the ceiling and looks down at other workers far below, indicating they are working at a height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working at a height where a fall could cause severe injury or death represents high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned directly at the elevated edge/height where the fall hazard exists."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, barriers, or safety nets are visible directly protecting the elevated work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots",
+        "vest"
+      ],
+      "evidence": "The worker is wearing safety gloves, work boots, and a high-visibility yellow long-sleeve shirt."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall from height without a visible fall arrest harness or guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working at an elevated height near an open edge without visible fall protection equipment.",
+      "behavior_acts": [
+        "Worker | Working at height near an unprotected edge | No fall arrest harness or guardrails are present to prevent a fall"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician is filmed from an egocentric perspective installing conduit and electrical boxes near a ceiling. The worker is positioned at a significant height above the floor below without visible fall protection controls or a harness.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

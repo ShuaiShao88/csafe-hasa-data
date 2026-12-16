@@ -1,0 +1,109 @@
+{
+  "video_id": "6919305858404846850",
+  "folder": "142_6919305858404846850.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 8086,
+    "completion_tokens": 817,
+    "total_tokens": 8903
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a camera operator filming a construction site, with a worker visible on a scaffold in the camera's viewfinder, suggesting authentic documentation of ongoing work."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible on the scaffold in the camera's viewfinder; no other workers are seen in the surrounding frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from the perspective of the camera operator holding the camera, with the camera body and viewfinder visible, indicating a first-person viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is set outdoors, with a clear view of a high-rise building under construction, sky, and surrounding cityscape."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building under construction is a large, modern high-rise with glass facades, typical of commercial office or mixed-use development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the structural and facade installation phase, with visible scaffolding, cranes, and incomplete upper floors, consistent with core and shell work."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker is on a scaffold, likely performing inspection or coordination, which does not clearly align with standard trade categories like carpenter or electrician."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "heavy_machinery"
+      ],
+      "evidence": "A scaffold is visible (access equipment), and a large crane is present on the building (heavy machinery)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is positioned on a scaffold at a significant height, exposing them to the risk of falling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The potential for a fall from height on a high-rise scaffold constitutes high-energy hazard capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the scaffold, within the zone where a fall could occur, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The scaffold has visible guardrails, providing edge protection for the worker."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is visibly wearing a hard hat, high-visibility vest, and a fall arrest harness."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is fully equipped with required PPE for the exposure (falls_from_height), so no PPE is missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is properly harnessed and positioned on a scaffold with guardrails, indicating adherence to safety protocols.",
+      "behavior_acts": [
+        "Worker | standing on scaffold with harness and guardrails | safe work at height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A camera operator films a single worker on a scaffold at a high-rise commercial construction site; the worker is properly equipped with PPE and guardrails, indicating safe behavior despite the high-energy fall hazard.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

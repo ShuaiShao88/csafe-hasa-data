@@ -1,0 +1,112 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 65696,
+    "completion_tokens": 838,
+    "thoughts_tokens": null,
+    "total_tokens": 66534
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction workers measuring, bending, cutting, and installing electrical conduit on an outdoor brick wall."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible collaborating on the installation of the conduit."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from the first-person perspective of one of the workers wearing a body-mounted camera."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed outside next to a brick building and a large generator unit."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The brick building structure, commercial-grade generator, and electrical panels indicate a commercial or institutional property."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are installing electrical conduit piping along the exterior wall."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The workers are bending, cutting, and mounting electrical conduit, which is standard electrical trade work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers use ladders, a portable band saw, a conduit bender, a level, and a tape measure."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are standing on A-frame ladders to mount the conduit high on the wall."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working from ladders at heights above 4 feet presents a high-energy fall hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are standing directly on the ladders, placing them in close proximity to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No active engineering or administrative controls like fall arrest systems or guardrails are present for the ladder work."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, high-visibility safety vests, work gloves, and protective boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker operates a power band saw to cut metal conduit without wearing eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker uses a power band saw to cut metal conduit without wearing safety glasses.",
+      "behavior_acts": [
+        "Worker | Cutting metal conduit with a portable band saw | Operating power cutting tools without eye protection"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video captures two electricians working together outdoors to measure, bend, cut, and mount metal conduit along a brick wall. They use ladders to reach the installation height and a portable band saw to cut the pipe, but the operator fails to wear eye protection during the cut.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

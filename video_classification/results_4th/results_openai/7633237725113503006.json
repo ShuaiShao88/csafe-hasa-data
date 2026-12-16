@@ -1,0 +1,109 @@
+{
+  "video_id": "7633237725113503006",
+  "folder": "126_7633237725113503006.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 144,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 2954,
+    "total_tokens": 22312
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on exterior frame | stand and lean on narrow elevated steel members with no visible guardrail or confirmed tie-off | fall exposure at high elevation"
+      ],
+      "evidence": "Workers are positioned on exposed steel at a high-rise exterior edge while a crane line and steel members are nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view moves with a worker at the edge and repeatedly shows close-up portions of his helmet, vest, and hands.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "Some temporary orange barrier/fencing is visible on adjacent deck areas, but the immediate steel edge appears open.",
+      "labels": [
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A crane boom/hook and rigging are visible above the workers and steel structure.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are high above the street on exposed steel while crane rigging and structural members are close to them.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The height, crane rigging, and structural steel could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows workers on the exterior of a high-rise commercial structure in an urban area. They appear to be handling or positioning steel members near a crane line while working at significant height above a road and construction area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves exposed structural steel and unfinished building edges.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to have hard hats, hi-vis vests, gloves, and harness gear, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The main visible worker wears a hard hat, high-visibility vest, gloves, and visible fall-arrest harness/lanyard gear.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are within the fall zone and close to crane rigging and structural steel being handled.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on a large urban high-rise building rather than a single-family home or road project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task centers on working with structural steel members at the building exterior.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows real workers, real equipment, and an active high-rise construction setting.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The workers are outside on the exterior of the building with sky and city streets visible.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least two workers are visible around the elevated exterior work area, with no large crew shown at once.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

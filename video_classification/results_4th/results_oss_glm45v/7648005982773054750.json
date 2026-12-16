@@ -1,0 +1,110 @@
+{
+  "video_id": "7648005982773054750",
+  "folder": "196_7648005982773054750.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 163,
+  "usage": {
+    "prompt_tokens": 57940,
+    "completion_tokens": 1106,
+    "total_tokens": 59046
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows actual construction work on a residential house roof with workers performing tasks"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible throughout the video, including at least 3-4 people working on and around the house"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing wide views of the construction site and workers"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction work is taking place outside in a residential neighborhood setting"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Single-family house in a neighborhood undergoing roofing work"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "Roof demolition and preparation work visible, with old shingles being removed and new materials present"
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are performing roofing tasks on the house including shingle removal and installation"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "Various tools visible including what appears to be power equipment, hand tools, and ladders for roof access"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on the roof without visible fall protection systems"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from roof height could result in serious injury or death"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned at the roof edge where fall hazard is present"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, fall arrest systems or other engineering controls for fall protection"
+    },
+    "ppe_present": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Some workers visible wearing high-visibility safety vests"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers on roof not wearing hard hats or fall arrest harnesses despite height exposure"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers performing roofing tasks without required fall protection",
+      "behavior_acts": [
+        "ROOFER | WORKING ON ROOF | NO FALL PROTECTION USED"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Residential roofing construction site with workers performing roof demolition and installation without proper fall protection measures",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

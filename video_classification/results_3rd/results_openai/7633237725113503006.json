@@ -1,0 +1,109 @@
+{
+  "video_id": "7633237725113503006",
+  "folder": "126_7633237725113503006.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 144,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 3668,
+    "total_tokens": 23026
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker at exterior edge | guides/works next to a crane-suspended steel member while standing at an unguarded high edge | fall, struck-by, and pinch-point exposure"
+      ],
+      "evidence": "A worker is positioned on the exterior high-rise edge beside crane rigging and steel members.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view moves with a worker at the elevated workface and shows close-up body/helmet-mounted perspective.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No fixed guardrail, barricade, signage, or other protective control is clearly visible at the worker's exposed edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A crane boom, hook, and rigging are visible above and beside the workers.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are at a high exterior edge while a crane hook/steel member is being handled nearby.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The fall height and crane-suspended steel/rigging could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows workers on the exterior of a high-rise commercial construction site handling or aligning steel near a crane hook. They are working at significant height with the street and construction area far below.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves exterior structural steel/edge work on a high-rise frame.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers appear to have hard hats, hi-vis vests, gloves, and fall-protection gear, and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The main worker clearly wears a hard hat, hi-vis vest, gloves, and visible fall-protection straps/lanyard hardware.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is immediately beside the elevated edge, steel member, and crane rigging.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting is a multi-story urban building construction project rather than a house or roadway-only site.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The task shown is aligning or handling structural steel with crane rigging.",
+      "labels": [
+        "ironworker_welder"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show an active real construction site with workers, crane rigging, and surrounding city traffic.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is performed outdoors on an exposed high-rise exterior edge.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At least the camera-side worker and another worker in hi-vis are visible during the clip.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

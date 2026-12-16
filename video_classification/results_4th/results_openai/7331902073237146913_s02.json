@@ -1,0 +1,109 @@
+{
+  "video_id": "7331902073237146913_s02",
+  "folder": "052_7331902073237146913_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4134,
+    "completion_tokens": 1590,
+    "total_tokens": 5724
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | guide a large suspended glass panel from an exposed building edge | close to a fall edge and suspended load"
+      ],
+      "evidence": "Workers are positioned at an open high-rise edge while handling a large suspended glazing panel.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a third-person camera looking at the workers and facade.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, or other site controls are clearly visible at the exposed edge.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A red lift platform and a suspended glazing/vacuum lifting device are visible near the facade.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are at height beside an open edge and a large suspended glass panel/lifting device.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The high elevation, suspended panel, and lifting equipment could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A small crew is installing or positioning a large exterior glass panel on a multi-story building facade. They are working outdoors at height near a suspended panel and access/lifting equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task appears to be exterior facade or glazing installation on a building shell.",
+      "labels": [
+        "core_shell_work",
+        "finishes"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers appear to have hard hats, hi-vis vests, and harnesses, so no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The workers visibly wear hard hats, high-visibility vests, and fall-arrest harness gear.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The workers are directly beside the suspended glass panel and open edge.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows work on a multi-story building facade rather than road or utility infrastructure.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is exterior glazing/curtain-wall panel installation.",
+      "labels": [
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows an active work crew and equipment on an actual building facade.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place on the exterior of a building under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Three workers are visible together near the panel.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

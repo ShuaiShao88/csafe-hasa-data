@@ -1,0 +1,109 @@
+{
+  "video_id": "7579961547259186462",
+  "folder": "185_7579961547259186462.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 11928,
+    "completion_tokens": 1799,
+    "total_tokens": 13727
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing construction tasks in a realistic setting with visible tools and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames of the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most frames show a third-person view of the worker, while the first frame is egocentric but not the majority."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being conducted inside a structure with visible pipes and metal panels, indicating an indoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The work involves installation or repair of mechanical systems (pipes, metal ducts) typical of commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or repairing mechanical components, which is part of MEP (mechanical, electrical, plumbing) fit-out."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "The work involves handling pipes and mechanical equipment, typical of a plumber or HVAC technician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker is using a power drill to work on metal panels."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is operating an electric power drill, posing a risk of electrical exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical exposure is a high-energy hazard that can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close contact with the electric drill, the source of the electrical hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls such as signage, supervision, or engineering protections are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE, so no missing items are identified."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is following safety protocols by wearing all required PPE and using tools correctly.",
+      "behavior_acts": [
+        "WORKER | USES POWER DRILL | WEARING APPROPRIATE PPE (HARD HAT, VEST, GLOVES, BOOTS)"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker in a commercial indoor setting installs or repairs mechanical components using a power drill while wearing appropriate PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

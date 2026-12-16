@@ -1,0 +1,108 @@
+{
+  "video_id": "7522148508015627534",
+  "folder": "101_7522148508015627534.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 171,
+  "usage": {
+    "prompt_tokens": 19358,
+    "completion_tokens": 2484,
+    "total_tokens": 21842
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "workers in blue and white | stand and work within the swing/fall zone of a large suspended or tilting metal component | exposed to struck-by and crush hazards",
+        "worker in white shirt | approaches the raised component without a hard hat | exposed in an active industrial work area"
+      ],
+      "evidence": "Several workers remain close to a large metal component as it tips up and hangs at an angle.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a fixed overhead surveillance-style camera looking across the workshop.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No exclusion barriers, spotter separation, or other visible controls isolate the workers from the moving load.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The shop contains large industrial machinery and a raised access platform/stair structure near the work area.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "A large metal component tips and remains elevated while workers stand within its potential fall and crush zone.",
+      "labels": [
+        "struck_by_object",
+        "caught_in_between",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The large suspended or tipping metal component could realistically crush or seriously injure a worker.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an indoor industrial workshop with several workers in blue coveralls and one worker in a white shirt around a large metal component. The component is moved or tipped, then remains angled above the floor while workers stand nearby, creating a serious struck-by/crush exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task appears to be industrial material handling or fabrication rather than a clearly identifiable construction phase.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker in the white shirt is in the active work area near the load without a visible hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "At least two workers in blue coveralls are visibly wearing hard hats.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers stand directly beside and partly under the potential swing or drop path of the large component.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting is a large indoor industrial shop with heavy equipment and fabricated metal components.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The workers appear to be handling or guiding a large fabricated component rather than performing a specific visible trade like welding or electrical work.",
+      "labels": [
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be real surveillance video from an active industrial work area.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible activity occurs inside a large enclosed workshop or factory building.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to several workers are visible at the same time, including two or three near the component and another in the background.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7259382145100107016",
+  "folder": "054_7259382145100107016.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 132,
+  "usage": {
+    "prompt_tokens": 56320,
+    "completion_tokens": 1989,
+    "total_tokens": 58309
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a computer-generated animation, not real footage, as evidenced by the stylized graphics and lack of real-world details."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Maximum 3-4 workers are visible at the same time in various frames, such as the initial scene with three workers near the crane."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera uses a third-person perspective, showing the entire construction scene from a distance rather than a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is an open construction site with visible sky and natural lighting, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The construction site features large-scale structural elements and heavy machinery, typical of industrial construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are installing structural beams, which is characteristic of the core and shell construction phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are operating cranes (equipment operators) and assisting with lift operations (laborers/helpers)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large crane is prominently featured, classified as heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near the crane (proximity to machinery) and the lifted beam (risk of being struck by the object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The crane and heavy beam pose a high risk of severe injury or death, classifying the hazard energy as high."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned close to the crane and the lifted beam, within the zone where energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "supervision_present"
+      ],
+      "evidence": "Red and white barriers/fencing are visible, and a supervisor in a high-visibility vest is present, indicating safety controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, gloves, and boots throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE is observed; all visible workers wear required items, and no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers follow safety protocols, such as using signals for crane operations and wearing proper PPE.",
+      "behavior_acts": [
+        "Ground crew member | Signals crane operator | Follows safe communication protocol",
+        "Crane operator | Follows signals | Operates machinery safely"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated construction site showing workers safely operating a crane to lift structural beams, with proper PPE and safety measures in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

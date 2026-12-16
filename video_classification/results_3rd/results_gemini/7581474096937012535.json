@@ -1,0 +1,109 @@
+{
+  "video_id": "7581474096937012535",
+  "folder": "167_7581474096937012535.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 10620,
+    "completion_tokens": 860,
+    "thoughts_tokens": null,
+    "total_tokens": 11480
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real-time footage of an excavation site where a utility line has been struck."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "An excavator operator is filming, and another worker in high-visibility clothing is visible standing near a truck in the background."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is from the operator inside the cab of the excavator, looking out at the bucket and trench."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The excavation work is taking place outdoors under an open sky."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The excavation involves underground utility lines and drainage pipes, typical of civil infrastructure work."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is undergoing excavation and utility exposure work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An excavator operator is operating the machinery while a ground laborer stands nearby."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is actively being used and its bucket is visible holding up a damaged utility line."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The excavator bucket is holding a tensioned, damaged utility cable, posing a struck-by hazard if it snaps, and workers are in proximity to heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy excavator and the tensioned utility line represent high-energy hazard sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The excavator bucket is directly engaged with the damaged utility line, and the operator is inside the immediate work zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no visible physical barriers, shoring, or warning signs around the immediate excavation trench."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker visible in the background is wearing a hard hat and a high-visibility safety vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker in the background is wearing standard required PPE (hard hat and vest) for their proximity to the machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The excavator has struck and snagged a multi-strand telecommunications or utility cable, pulling it taut with the bucket.",
+      "behavior_acts": [
+        "OPERATOR | Struck and snagged an underground utility cable with the excavator bucket | Caused severe damage to utility infrastructure and created a tensioned line hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An egocentric video filmed from inside an excavator cab showing a major utility strike. The excavator's bucket has snagged and pulled a thick, multi-colored telecommunications cable out of the ground, exposing the inner copper strands next to an open concrete drainage pipe.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

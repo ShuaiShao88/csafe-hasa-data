@@ -1,0 +1,110 @@
+{
+  "video_id": "7649003217858202900",
+  "folder": "091_7649003217858202900.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 18,
+  "usage": {
+    "prompt_tokens": 22720,
+    "completion_tokens": 836,
+    "thoughts_tokens": null,
+    "total_tokens": 23556
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker actively assembling wooden roof trusses on an outdoor residential construction site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one shirtless worker is visible in the frame throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned in front of the worker, capturing his actions from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background clearly shows trees, dirt ground, and a bright blue sky."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The light wood framing and roof trusses are typical of residential home construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is installing roof trusses, which is part of the structural framing phase."
+    },
+    "trade": {
+      "labels": [
+        "carpenter"
+      ],
+      "evidence": "The worker is aligning, securing, and fastening wooden framing members."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a cordless impact driver and a hand hammer to secure the wood."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is sitting directly on elevated roof trusses with an open drop visible below him."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the roof trusses to the ground level represents a high-energy hazard that could cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is positioned directly on top of the hazard source, straddling the elevated wooden trusses."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety nets, or administrative controls visible in the work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is shirtless, wearing shorts, sunglasses, and a cap, with no protective equipment worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to fall hazards without a harness, and is driving fasteners with power tools without a hard hat or safety glasses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing framing tasks at height without fall protection or basic personal protective equipment.",
+      "behavior_acts": [
+        "Worker | Working on elevated roof trusses without fall protection | Risk of falling from height",
+        "Worker | Operating power tools and hammer without eye protection or hard hat | Risk of eye injury from flying debris or head injury"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A shirtless worker is shown working on elevated residential roof trusses, using an impact driver and hammer to secure the wood framing. He is completely lacking fall protection, a hard hat, and safety glasses, exposing himself to severe fall and impact hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

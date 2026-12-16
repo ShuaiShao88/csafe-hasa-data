@@ -1,0 +1,110 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 1605,
+    "total_tokens": 6604
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | perform electrical work using insulating tools while wearing protective PPE",
+        "Elevated-platform workers | work from guarded lift platform while wearing fall-arrest harnesses"
+      ],
+      "evidence": "The workers appear to use insulating poles and PPE near electrical equipment and are harnessed on the elevated platform.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "Most sampled frames show a gloved hand and platform rail from the worker/camera holder's perspective.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "A fenced electrical area and guardrails on the aerial platform are visible.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "An aerial work platform and insulated hand tools or hot sticks are visible.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are near energized electrical equipment and later work from an elevated platform.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Electrical energy and elevated work could realistically cause fatal injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows outdoor electrical utility or infrastructure work. Workers first handle an open electrical cabinet with long insulated poles, then several workers stand on an elevated aerial platform near cables or structural members.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task involves work on energized electrical systems rather than structural construction.",
+      "labels": [
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible workers have hard hats or hoods, gloves, boots, and harnesses/guardrails where elevated work is shown, and no deterministic missing-PPE rule fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Workers are visibly wearing hard hats or protective hoods, gloves, work boots, and fall-arrest harnesses on the lift.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are close to open electrical equipment and are standing on the elevated platform at height.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to involve utility electrical infrastructure outdoors.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The workers are handling electrical cabinets, cables, and insulated electrical tools.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames look like live field footage of workers performing electrical utility tasks.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs outside under open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Up to several workers are visible together on or near the work platform.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

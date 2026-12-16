@@ -1,0 +1,110 @@
+{
+  "video_id": "7435041455095155999",
+  "folder": "191_7435041455095155999.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 57,
+  "caption": null,
+  "duration": 57,
+  "usage": {
+    "prompt_tokens": 28336,
+    "completion_tokens": 804,
+    "total_tokens": 29140
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows unscripted, practical electrical work being performed in a real facility with visible tools, equipment, and workers in standard PPE."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible: one in the foreground performing work and another in the background wearing a hard hat and safety vest."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera perspective is first-person, showing the worker’s hands and tools from their own point of view throughout the majority of the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed inside a building with concrete floors, brick walls, and industrial ceiling structures."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting appears to be a commercial or industrial building with large electrical panels and professional-grade equipment, not residential or heavy civil."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or servicing electrical panels and wiring, which is characteristic of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is performing tasks involving electrical panels, breakers, and wiring, which are specific to the electrician trade."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a power drill and a multimeter (power tools) and screwdrivers (hand tools) during the task."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is directly handling live electrical components inside an open panel, exposing them to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical panel contains high-voltage components capable of causing severe injury or death if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker’s hands are inside the electrical panel, directly manipulating wires and breakers, placing them in the zone of potential electrical energy release."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "machine_guarding"
+      ],
+      "evidence": "Warning labels are visible on the panel door, and the panel enclosure itself provides machine guarding for internal components."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "One worker is clearly wearing a hard hat and safety vest; both workers are wearing work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is performing electrical work without eye protection, which is required for tasks involving potential arc flash or flying debris."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is performing live electrical work without required eye protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Worker | Performing live electrical work | Missing safety glasses/goggles"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician performs live electrical work inside a commercial building, wearing hard hat and vest but missing eye protection, with another worker present in the background. The work involves high-energy electrical components with close proximity exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

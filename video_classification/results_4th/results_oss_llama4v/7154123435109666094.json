@@ -1,0 +1,113 @@
+{
+  "video_id": "7154123435109666094",
+  "folder": "041_7154123435109666094.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 27,
+  "caption": null,
+  "duration": 27,
+  "usage": {
+    "prompt_tokens": 30131,
+    "completion_tokens": 643,
+    "total_tokens": 30774
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed on a rooftop."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 4 workers visible on the rooftop."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, capturing their actions from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed on a rooftop with an outdoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The construction appears to be part of a commercial or industrial project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The workers are installing or repairing roofing material."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The workers are performing roofing tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using tools to manipulate the roofing material."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The workers are near an open flame and smoke."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The open flame presents a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are close to the source of smoke and flame."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ],
+      "evidence": "There are red flags and possibly supervision present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers are not wearing safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be taking precautions around the flame.",
+      "behavior_acts": [
+        "Worker 1 | handling material | safely",
+        "Worker 2 | monitoring area | alertly"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "Workers on a rooftop are using tools and handling material near an open flame, with some safety precautions in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

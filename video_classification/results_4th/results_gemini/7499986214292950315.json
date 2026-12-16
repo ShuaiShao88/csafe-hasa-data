@@ -1,0 +1,110 @@
+{
+  "video_id": "7499986214292950315",
+  "folder": "100_7499986214292950315.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 8420,
+    "completion_tokens": 805,
+    "thoughts_tokens": null,
+    "total_tokens": 9225
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing actual electrical installation tasks on-site."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the frame, working on a ladder."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is mounted at a high angle, providing a third-person view of the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside an enclosed room with finished walls and an exposed ceiling structure."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building interior, electrical equipment, and ceiling layout are characteristic of a commercial office or utility space."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing or adjusting electrical conduit and junction boxes."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is handling electrical enclosures and wiring components."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "An A-frame ladder is used for access, and the worker is using hand tools to work on the electrical box."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is standing near the top of an A-frame ladder, creating a fall hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the upper steps of a ladder onto a hard concrete floor carries high impact energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the ladder, which is the source of the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical fall protection, guardrails, or administrative controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat, a high-visibility yellow shirt/vest, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing a hard hat, and no specific triggers for missing safety glasses, gloves, or fall harnesses are met under the strict rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing on the top step/cap of the A-frame ladder, which is an extremely unstable position.",
+      "behavior_acts": [
+        "Worker | Standing on the top cap of an A-frame ladder | Highly unstable position that violates ladder safety guidelines and increases fall risk"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician is filmed from an elevated angle working on an electrical box while standing unsafely on the top cap of an A-frame ladder.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

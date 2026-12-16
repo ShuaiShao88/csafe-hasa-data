@@ -1,0 +1,110 @@
+{
+  "video_id": "7031282604229807366",
+  "folder": "081_7031282604229807366.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 55,
+  "caption": null,
+  "duration": 55,
+  "usage": {
+    "prompt_tokens": 34470,
+    "completion_tokens": 1513,
+    "total_tokens": 35983
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers operating equipment in a playground setting"
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible at the same time"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of workers and equipment"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air playground setting"
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Construction in a public playground area"
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Applying a finished surface to the playground"
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers performing material spreading and finishing tasks"
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Power trowel and manual spreader in use"
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers near operating power trowel and handling material"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Power-operated equipment in use"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers operating and near the power trowel"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or signage"
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Workers wearing gloves"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers in active work area without hard hats or high-visibility vests"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers not wearing required PPE (hard hats, vests)",
+      "behavior_acts": [
+        "Worker | Operating power trowel without hard hat | No hard hat worn",
+        "Worker | Handling material without high-visibility vest | No vest worn"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers applying a blue surface to a playground using a power trowel and manual spreader, with some PPE missing",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

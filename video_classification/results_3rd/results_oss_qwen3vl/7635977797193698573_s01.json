@@ -1,0 +1,107 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 740,
+    "total_tokens": 7025
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "The controlled setup with a marked target board and repeated pouring suggests a demonstration or training exercise, not active construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker’s hands and lower body are consistently visible performing the task; other feet in frame are not actively engaged."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned to view the worker from a third-person perspective, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The wet concrete floor and lack of natural light or outdoor elements indicate an indoor setting."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The activity involves concrete testing or quality control, common in industrial or precast facilities."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Concrete work is being performed, which typically occurs during the core and shell phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "The worker is handling and testing concrete, which is the primary task of a mason or concrete worker."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a bucket and trowel, which are hand tools; no power tools or heavy machinery are visible."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The worker is lifting and pouring a heavy bucket of concrete, creating ergonomic strain risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard is ergonomic strain from manual handling; no high-energy sources like electricity, falls, or machinery are present."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the heavy bucket, placing them in close proximity to the ergonomic hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present to mitigate the hazard."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing gloves and work boots, visible in multiple frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is missing according to the deterministic rules; no hard hat, vest, or eye protection is required for this specific task."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is performing the task methodically without obvious unsafe acts.",
+      "behavior_acts": [
+        "Worker | pouring concrete from bucket | safe handling technique"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in an indoor industrial setting performs a concrete test using hand tools, wearing gloves and boots. The activity presents a manual handling ergonomic hazard with no engineering controls, but behavior is safe and no PPE is missing per rules.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

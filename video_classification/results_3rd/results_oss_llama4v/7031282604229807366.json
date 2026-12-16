@@ -1,0 +1,114 @@
+{
+  "video_id": "7031282604229807366",
+  "folder": "081_7031282604229807366.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 55,
+  "caption": null,
+  "duration": 55,
+  "usage": {
+    "prompt_tokens": 58607,
+    "completion_tokens": 630,
+    "total_tokens": 59237
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a demonstration of a process."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the workers from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is being done outdoors in a confined area."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The project appears to be commercial in nature."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The phase of construction appears to be finishes."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be laborers or helpers."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using power tools and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are in proximity to machinery and handling materials manually."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The hazard energy appears to be low."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the source of the hazard."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Signage and warnings are present, as well as supervision and organized storage."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The workers are not wearing hard hats or vests."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be behaving safely.",
+      "behavior_acts": [
+        "Worker 1 | operating machine | safely",
+        "Worker 2 | assisting | safely"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows two workers safely installing a rubber surface in a commercial setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "low",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

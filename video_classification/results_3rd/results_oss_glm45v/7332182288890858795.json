@@ -1,0 +1,132 @@
+{
+  "video_id": "7332182288890858795",
+  "folder": "047_7332182288890858795.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 48920,
+    "completion_tokens": 1389,
+    "total_tokens": 50309
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows animated characters and scenarios typical of safety training animations, not real construction footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any given time throughout the various scenes in the animation."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera primarily shows third-person views of the workers and their surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The video shows both indoor factory settings and outdoor construction sites, plus confined spaces like tanks and vessels."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes depict industrial construction and manufacturing environments with heavy machinery and industrial structures."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The animation shows various construction phases including foundation work, structural assembly, and finishing tasks."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "ironworker_welder",
+        "other"
+      ],
+      "evidence": "The video shows workers performing equipment operation, general labor, and other trade-specific tasks in industrial settings."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The scenes include heavy machinery like cranes and robotic arms, access equipment like elevated work platforms, and various power tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery",
+        "exposure_to_electricity",
+        "other_hazard"
+      ],
+      "evidence": "Multiple hazards are demonstrated including falls from height, being struck by moving machinery and falling objects, confined space hazards, proximity to heavy machinery, electrical hazards, and other construction dangers."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards shown (falls from height, heavy machinery, electrical exposure) are all high-energy sources that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are frequently shown in close proximity to hazard sources, often inside the danger zone."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "machine_guarding",
+        "none"
+      ],
+      "evidence": "Some safety controls like barriers and machine guarding are visible but often inadequate or missing in the hazardous situations shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are shown wearing various PPE including hard hats, high-visibility vests, safety glasses, gloves, boots, and fall arrest harnesses in different scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "In several scenes, workers are exposed to fall hazards without fall arrest harnesses, and some are working near machinery without appropriate eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are repeatedly shown performing unsafe acts such as working near moving machinery, entering confined spaces without proper precautions, and working at heights without fall protection.",
+      "behavior_acts": [
+        "Worker | Enters confined space without proper precautions | No atmospheric testing or rescue plan",
+        "Worker | Works near moving robotic arm | In close proximity to active machinery",
+        "Worker | Works at height without fall protection | Standing on unprotected platform near edge",
+        "Worker | Reaches toward power lines | Working near overhead electrical lines"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The animation demonstrates multiple construction safety hazards and accidents across various work environments, showing workers performing unsafe acts with inadequate safety controls and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

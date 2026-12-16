@@ -1,0 +1,114 @@
+{
+  "video_id": "7640465777094642957",
+  "folder": "043_7640465777094642957.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 73,
+  "caption": null,
+  "duration": 73,
+  "usage": {
+    "prompt_tokens": 44874,
+    "completion_tokens": 1546,
+    "total_tokens": 46420
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features stylized, computer-generated characters and environments typical of animation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show 2-3 workers at a time (e.g., two workers on a crane, three in a factory)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The majority of the video uses third-person perspectives to show workers and hazards from an external viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "indoor"
+      ],
+      "evidence": "Scenes include an outdoor construction site with cranes and scaffolding, and an indoor factory setting with industrial equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The video depicts both construction (outdoor) and manufacturing (indoor factory) environments, which fall under the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Outdoor scenes show cranes and scaffolding (site preparation), while indoor scenes feature factory work (mep_fit_out)."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are shown handling materials and performing general tasks (e.g., moving glass, working near machinery) consistent with laborer/helper roles."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy machinery (cranes, trucks) and hand tools (for handling materials) are visible in multiple scenes."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are shown at height (falls risk), near falling objects (struck-by), and close to heavy machinery (proximity risk)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Hazards like falls from height and struck-by incidents involve energy levels that could cause serious harm or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned within the zone where hazard energy could reach them (e.g., near falling objects, machinery)."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are shown in the scenes with hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, high-visibility vests, and gloves in multiple scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE rules are triggered (e.g., all workers near machinery have vests, no falls from height without harnesses in visible scenes)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Multiple unsafe acts are depicted, including workers at height without fall protection and being struck by falling objects.",
+      "behavior_acts": [
+        "Worker | Falls from height | No fall arrest harness",
+        "Worker | Struck by falling object | No protection"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated compilation of construction and industrial safety scenarios showing workers exposed to hazards like falls, struck-by incidents, and machinery proximity, with some PPE use but no visible safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "video_id": "7605703184811592973",
+  "folder": "122_7605703184811592973.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 74,
+  "caption": null,
+  "duration": 74,
+  "usage": {
+    "prompt_tokens": 35986,
+    "completion_tokens": 908,
+    "total_tokens": 36894
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features computer-generated characters and environments, including exaggerated physics like a worker being struck by an excavator bucket and a bone breaking animation, which are not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At most two workers are visible simultaneously in any frame, such as one operating machinery and another nearby, or two on a wind turbine."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing third-person views of the workers and machinery throughout the entire clip."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes take place outdoors, including a construction site with an excavator and a wind turbine on a hillside."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scenes involve heavy machinery and wind turbine maintenance, which fall under heavy civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "startup_energization"
+      ],
+      "evidence": "The first scene shows excavation work (site preparation), and the second shows wind turbine maintenance (startup/energization phase)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "One worker operates an excavator, another assists or is struck, and wind turbine workers perform specialized maintenance tasks not fitting standard trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "A yellow excavator is present (heavy machinery), workers are on a wind turbine (access equipment), and tools like a long pole are used (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "A worker is struck by an excavator bucket, another falls from a wind turbine, and workers are near heavy machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator bucket and fall from height represent high-energy sources capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly in the path of the excavator bucket and at the edge of a wind turbine, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "Signage is visible on walls, guardrails are present on the turbine, and the excavator has a bucket guard."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers wear hard hats, high-visibility vests, gloves, boots, and fall arrest harnesses in the wind turbine scene."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All workers are wearing appropriate PPE for the tasks shown; no PPE is missing based on the deterministic rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are shown in unsafe positions, such as being too close to machinery and not properly secured on a turbine.",
+      "behavior_acts": [
+        "Worker | Standing too close to excavator bucket | Risk of being struck",
+        "Worker | Working on turbine without secure anchor | Risk of falling"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "The video is a safety simulation showing two hazardous scenarios: a worker being struck by an excavator bucket and another falling from a wind turbine, both demonstrating unsafe behaviors and the importance of PPE and controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

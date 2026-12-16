@@ -1,0 +1,113 @@
+{
+  "video_id": "7610230055926549790",
+  "folder": "006_7610230055926549790.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 33736,
+    "completion_tokens": 817,
+    "total_tokens": 34553
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing steel erection tasks on a high-rise building with real-world background and equipment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least 3-4 different workers are visible across frames, sometimes working in pairs on beams."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, showing workers from a distance, not from a body-worn perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All scenes are under open sky with visible buildings and ground-level construction in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "High-rise building with glass curtain walls in the background, typical of commercial office construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are erecting structural steel beams, which is characteristic of the core and shell phase."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "Workers are handling, aligning, and bolting structural steel members, which is the primary task of ironworkers."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Crane is visible lifting beams (heavy machinery); workers use pry bars and wrenches (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are at significant height without guardrails; crane is actively lifting heavy steel nearby."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height and suspended loads from cranes are high-energy hazards capable of causing death or maiming."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly on or immediately adjacent to suspended steel beams and working at height with no edge protection."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision; workers rely solely on personal fall arrest systems."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "All visible workers wear hard hats, high-vis vests, gloves, work boots, and full-body harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the exposures (falls, proximity to machinery) is visibly worn by workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing tasks at height without guardrails or other engineering controls, relying only on fall arrest.",
+      "behavior_acts": [
+        "Worker | Standing on narrow steel beam without guardrails | Exposed to fall hazard",
+        "Worker | Guiding suspended beam with hands | Proximity to heavy machinery hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Ironworkers performing high-risk steel erection at height on a commercial building, wearing full PPE but lacking engineering controls like guardrails, exposing them to high-energy fall and struck-by hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

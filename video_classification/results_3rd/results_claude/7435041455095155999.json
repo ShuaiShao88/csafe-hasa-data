@@ -1,0 +1,109 @@
+{
+  "video_id": "7435041455095155999",
+  "folder": "191_7435041455095155999.mp4",
+  "human_tags": [],
+  "provider": "anthropic",
+  "model": "claude-opus-4-8",
+  "n_frames": 57,
+  "caption": null,
+  "duration": 57,
+  "usage": {
+    "input_tokens": 37147,
+    "output_tokens": 1071,
+    "cache_read_input_tokens": 3238,
+    "cache_creation_input_tokens": 0
+  },
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Handheld first-person footage of an electrician working on live panels."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The camera-wearer plus at least one other person handing tools are visible."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "Most frames show the wearer's own arms and hands working on panels."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Opens outdoors at a vehicle, then moves into indoor electrical rooms."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Large multi-breaker panels, brick electrical room, industrial floor scrubber."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ],
+      "evidence": "Electrician wiring and metering panelboards during electrical fit-out/energization."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Working inside breaker panels with meters, wires, and breakers."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Impact driver, screwdrivers, clamp meter and hand tools used on panels."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Hands working inside energized panels with exposed live conductors."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Large commercial panelboards with live high-current busbars and conductors."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Bare hands reach directly into open live electrical panels."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings"
+      ],
+      "evidence": "Danger/warning labels visible on the large panelboard covers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker seen indoors near the scrubber wears a hard hat and hi-vis."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Hands work bare inside live panels handling conductors without insulating gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Working bare-handed inside apparently energized panels."
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "behavior_acts": [
+      "Electrician | reaching bare-handed into open live panels | risk of electric shock/arc flash"
+    ],
+    "overall": {
+      "scene_summary": "First-person electrician footage moving from a truck to commercial electrical rooms, working inside large energized panelboards with hand and power tools and a clamp meter, mostly bare-handed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

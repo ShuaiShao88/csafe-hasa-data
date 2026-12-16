@@ -1,0 +1,113 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 31,
+  "caption": null,
+  "duration": 31,
+  "usage": {
+    "prompt_tokens": 34199,
+    "completion_tokens": 701,
+    "total_tokens": 34900
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-world construction site accident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are a few workers visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing it from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The accident occurs on a city street with tall buildings in the background."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The scene involves a large construction site with scaffolding and heavy equipment."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The building appears to be under demolition or renovation, with scaffolding and debris present."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "The workers are involved in demolition activities, handling heavy equipment and dealing with debris."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ],
+      "evidence": "Cranes and scaffolding are visible, indicating the use of heavy machinery and access equipment."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The scene shows a worker struck by a falling object, and there is a risk of falls from height due to the incomplete building structure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The falling object and structural collapse indicate high energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in close proximity to the hazard, with one being struck by a falling object."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "barriers_fencing"
+      ],
+      "evidence": "There are signs and barriers present, and supervisors appear to be on site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing hard hats and vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Some workers are not wearing safety glasses or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in dangerous proximity to hazards, and one worker is struck.",
+      "behavior_acts": [
+        "Worker | being struck by falling object | no safety measures"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "A construction site accident involving a falling object striking a worker.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

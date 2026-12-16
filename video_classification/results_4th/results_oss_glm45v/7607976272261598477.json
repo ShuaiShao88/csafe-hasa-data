@@ -1,0 +1,104 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4992,
+    "completion_tokens": 1672,
+    "total_tokens": 6664
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a real roof with shingles and a shadow of a person, typical of work footage."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "No actual workers are visible; only a shadow is present."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View is from the person’s perspective, as indicated by the shadow in the frame."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Scene is outside, with a roof and surrounding greenery (grass, fence)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The roof appears to be part of a residential structure (house)."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Roof with shingles is part of the finishing phase of construction."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Activity on a roof is typical of a roofer’s work."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery or tools are visible; only a vent pipe is present."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker (shadow) is on an elevated roof surface, posing a fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from roof height can realistically cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the roof, within the hazard zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., guardrails, barriers) are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible to assess PPE worn."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are present to determine missing PPE."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "No actual workers are shown, so behavior cannot be determined.",
+      "behavior_acts": []
+    },
+    "your_confidence": "2 - Slightly confident",
+    "overall": {
+      "scene_summary": "A person (shadow) on a residential roof, likely performing roofing work, with a potential fall hazard due to the height.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": "adjudicate"
+  }
+}

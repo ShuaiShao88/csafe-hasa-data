@@ -1,0 +1,108 @@
+{
+  "video_id": "7608327120326085901",
+  "folder": "090_7608327120326085901.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 77,
+  "caption": null,
+  "duration": 77,
+  "usage": {
+    "prompt_tokens": 17109,
+    "completion_tokens": 1616,
+    "total_tokens": 18725
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | Performs electrical installation/testing while wearing hard hat, eye protection, gloves, and work boots"
+      ],
+      "evidence": "The worker is shown using electrical tools and handling wiring while generally wearing visible PPE.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is mostly filmed from a third-person viewpoint with interview and demonstration shots.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No clear lockout, barriers, guardrails, or other site controls are visible in the sampled frames.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "The worker uses a drill/driver, tester, wire tools, and other hand tools during electrical tasks.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker handles outlets, wiring, and electrical panels/components at close range.",
+      "labels": [
+        "exposure_to_electricity"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Electrical panels and energized testing could involve potentially severe electrical energy.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an interview-style sequence intercut with a worker demonstrating electrical installation and testing tasks in an indoor construction/training mockup. She uses tools on outlets, wiring, panels, and conduit while wearing typical construction PPE in most task shots.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work consists of installing, testing, and working around electrical wiring and devices.",
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "During the visible construction/electrical task shots, the worker is generally shown with required PPE and no deterministic missing-PPE rule clearly fires.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly seen wearing a hard hat, safety glasses, gloves, and work boots during the task demonstrations.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and tools are directly at outlets, wiring, and electrical equipment.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting includes wood-framed walls, doors, outlets, and interior mockups resembling residential electrical work.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The tasks shown involve outlets, wiring, panels, conduit, testing, and electrical hand tools.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip is edited with interview segments and controlled demonstration shots rather than continuous live jobsite footage.",
+      "label": "staged_demonstration"
+    },
+    "workenv": {
+      "evidence": "The construction tasks are shown inside framed rooms and indoor mockup areas.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at a time throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

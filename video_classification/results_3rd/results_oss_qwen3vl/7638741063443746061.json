@@ -1,0 +1,107 @@
+{
+  "video_id": "7638741063443746061",
+  "folder": "031_7638741063443746061.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 205,
+  "usage": {
+    "prompt_tokens": 33106,
+    "completion_tokens": 706,
+    "total_tokens": 33812
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Workers in hard hats are gathered around an electrical panel in a framed structure, suggesting a training or instructional setting rather than active construction."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three to four workers are visible in the initial frames, gathered around the electrical panel."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, with hands and tools visible in the foreground, indicating a body-worn camera."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is inside a framed building with no visible outdoor elements."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The interior framing and electrical panel suggest a commercial building under construction or being trained on."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are installing or working on electrical panels, which is part of MEP fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are handling electrical wiring and panels, consistent with electrician tasks."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "Tools are visible near the electrical panel, including what appears to be a power drill or driver and hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are directly interacting with an open electrical panel, exposing them to electrical hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical panels can deliver lethal current, qualifying as high-energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within arm’s reach of live electrical components, indicating close proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, guardrails, machine guarding, or supervision is apparent in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "At least two workers are clearly wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Workers are working on electrical panels without visible eye protection, triggering the PPE missing rule for exposure to electricity."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are handling live electrical components without eye protection, which is unsafe.",
+      "behavior_acts": [
+        "Worker | Working on open electrical panel | No eye protection while exposed to electrical hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A small crew of electricians in a commercial indoor setting, likely during training, working on an electrical panel without eye protection, exposing them to high-energy electrical hazards in close proximity with no visible controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

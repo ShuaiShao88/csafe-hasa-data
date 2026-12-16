@@ -1,0 +1,107 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 9520,
+    "completion_tokens": 823,
+    "thoughts_tokens": null,
+    "total_tokens": 10343
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real-life incident of a homeowner attempting to unload a riding lawnmower from a pickup truck bed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two men are visible in the driveway during the unloading process."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned statically on a tripod or held by a third person, capturing the entire scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity takes place entirely outdoors on a residential concrete driveway."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a private residential driveway in front of a house garage."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The task involves residential property maintenance/landscaping preparation rather than active construction phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The individuals are performing general labor/residential maintenance tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A riding lawnmower is being operated and unloaded from a pickup truck."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The operator is on a riding lawnmower elevated on a truck bed, and the machine tips backward off the ramps."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy riding lawnmower falls from the height of the truck bed, posing a severe crushing and impact hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The operator is riding the machine as it tips over, and the bystander is standing close to the falling hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls, barriers, or proper ramp securing mechanisms are utilized."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither individual is wearing any personal protective equipment such as helmets, safety glasses, or boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "While safety gear is absent, this is a residential/domestic task where standard construction PPE rules do not strictly apply by default."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator attempts to back a heavy riding lawnmower down unsecured, steep ramps while sitting on it, causing it to tip over.",
+      "behavior_acts": [
+        "Operator | Backing riding mower down steep, unsecured ramps while mounted | Causes the mower to tip backward and fall off the truck bed"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A homeowner attempts to back a riding lawnmower down metal ramps from a pickup truck bed. The ramps slip or the mower loses traction, causing the heavy machine to tip backward and crash onto the concrete driveway with the operator still mounted.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

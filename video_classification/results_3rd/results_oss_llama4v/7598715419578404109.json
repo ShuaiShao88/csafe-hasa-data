@@ -1,0 +1,122 @@
+{
+  "video_id": "7598715419578404109",
+  "folder": "150_7598715419578404109.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 19,
+  "caption": null,
+  "duration": 19,
+  "usage": {
+    "prompt_tokens": 21995,
+    "completion_tokens": 692,
+    "total_tokens": 22687
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with a partially collapsed building."
+    },
+    "worker_count": {
+      "label": "no_workers",
+      "evidence": "There are no workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, showing a third-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The construction site is outdoors, but the environment is not clearly shown."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The building appears to be a residential house under construction."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "unclear"
+      ],
+      "evidence": "The video shows a partially constructed building with a collapsed structure."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The video does not clearly show specific trades, but the collapse suggests issues with construction."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "No equipment is visible in the video, but the collapse suggests heavy machinery may have been involved."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery",
+        "other_hazard"
+      ],
+      "evidence": "The video shows a partially collapsed building with structural damage."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapse of the building suggests high energy release."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The camera shows the collapse from a close distance."
+    },
+    "controls": {
+      "labels": [
+        "none",
+        "unclear"
+      ],
+      "evidence": "No safety controls are visible in the video."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible in the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "No workers are visible, but the lack of PPE is inferred from the context."
+    },
+    "behavior": {
+      "label": "unclear",
+      "evidence": "There are no workers visible to assess behavior.",
+      "behavior_acts": []
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A partially collapsed residential building under construction with no workers visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

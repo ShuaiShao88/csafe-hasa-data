@@ -1,0 +1,112 @@
+{
+  "video_id": "7594959500147264798",
+  "folder": "055_7594959500147264798.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 17986,
+    "completion_tokens": 744,
+    "total_tokens": 18730
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing actual wall modification and electrical box installation in a real indoor setting."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible performing all tasks throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker and wall from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is being performed inside a building with finished walls and ceiling visible."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting appears to be a residential interior based on wall finish and scale of work."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is installing an electrical box, which is part of MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is installing an electrical junction box, a task typically performed by an electrician."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A power drill is used to cut the wall, and a trowel and hammer are used for plastering and leveling."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Dust from drilling and plastering creates harmful airborne particles; repetitive plastering motions pose ergonomic risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard is dust and manual strain, not high-energy sources like electricity or falling objects."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the dust-generating tools and materials at close range."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is wearing gloves and dark boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "vest"
+      ],
+      "evidence": "Worker has no hard hat or eye protection while drilling/plastering; no hi-vis vest is worn despite indoor work near tools."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is not wearing required PPE (hard hat, eye protection) while performing dusty, high-risk tasks.",
+      "behavior_acts": [
+        "Worker | drilling into wall without safety glasses | risk of eye injury from flying debris",
+        "Worker | plastering without hard hat | risk of head injury from falling material or accidental impact"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single electrician performs wall modification and electrical box installation indoors without required PPE, generating dust and ergonomic strain, with no visible safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

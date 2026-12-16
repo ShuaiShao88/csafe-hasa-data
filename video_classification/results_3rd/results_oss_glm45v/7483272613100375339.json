@@ -1,0 +1,106 @@
+{
+  "video_id": "7483272613100375339",
+  "folder": "147_7483272613100375339.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 2533,
+    "total_tokens": 8681
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real skid-steer loader tipping over in an outdoor setting, not staged or animated."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker is visible in the cab of the skid-steer loader."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set in an outdoor area with trees and grass."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction activity appears to be on a site that could be residential (e.g., landscaping or site prep for a home)."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The skid-steer is working on earthmoving, which is part of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "The worker is operating heavy machinery (skid-steer loader)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A skid-steer loader (heavy machinery) is the main equipment shown."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is exposed to the risk of the tipping skid-steer (machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The skid-steer is heavy machinery with high energy potential, capable of causing serious injury if it rolls over."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is inside the skid-steer, which is the source of the hazard (tipping), so they are in close proximity."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (e.g., guardrails, barriers) are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The worker's PPE (e.g., hard hat, vest) is not clearly visible in the frames."
+    },
+    "ppe_missing": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Since the worker's PPE is not visible, it's unclear if any PPE is missing (e.g., no hard hat or vest)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The operator is operating machinery that is tipping over, which is an unsafe act.",
+      "behavior_acts": [
+        "Operator | Operating machinery that is tipping over | Risk of rollover accident"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A skid-steer loader tips over on an outdoor construction site, with a worker inside the cab.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7581474096937012535",
+  "folder": "167_7581474096937012535.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 5835,
+    "completion_tokens": 896,
+    "total_tokens": 6731
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows an unpolished, first-person view from inside heavy machinery operating on a real construction site with dirt, exposed utilities, and a worker in PPE, consistent with authentic field footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in the background wearing a hard hat and high-visibility vest; no other workers are seen at any point in the clip."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The view is from inside the cab of the excavator, looking out through the windshield, indicating a first-person, worn or mounted camera perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene is outdoors, with open sky, dirt, and distant buildings visible; no indoor elements are present."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work involves excavation and utility installation (large pipe and cable), typical of civil infrastructure projects like road or utility corridors."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The activity involves digging and installing underground utilities, which falls under site preparation and foundational work."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An excavator is being operated (equipment_operator), and a worker is standing nearby, likely assisting or supervising (laborer_helper)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator (heavy_machinery) is the primary equipment; a long-handled tool (possibly a shovel or probe) is visible in the trench (hand_tools)."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is near the excavator bucket and the trench edge (proximity_to_machinery); the open trench and exposed utilities suggest potential for harmful environmental exposure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator bucket is in close proximity to the worker and the trench, which could cause serious injury or death if it moves unexpectedly or collapses."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing within the swing radius of the excavator bucket and near the edge of the trench, placing them in the zone where the energy source (machinery) could reach."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, or supervision is present; the trench edge is unprotected and no machine guarding is apparent."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The visible worker is wearing a hard hat and a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing required PPE for proximity to machinery; no other PPE rules are triggered (no fall, no eye protection needed, no gloves or boots visible but not required for this exposure)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is standing too close to the excavator bucket and trench edge without any protective controls, creating a high-risk situation.",
+      "behavior_acts": [
+        "Worker | Standing within excavator swing radius near trench edge | Risk of being struck or caught in machinery movement"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An excavator operator works in a trench installing utilities while a worker stands dangerously close to the machinery and unprotected trench edge, with no safety controls in place, indicating high-risk unsafe behavior.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

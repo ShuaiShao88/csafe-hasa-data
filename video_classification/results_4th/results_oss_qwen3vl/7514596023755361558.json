@@ -1,0 +1,108 @@
+{
+  "video_id": "7514596023755361558",
+  "folder": "166_7514596023755361558.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 6285,
+    "completion_tokens": 729,
+    "total_tokens": 7014
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are actively pouring and finishing wet concrete on a slab with no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "At least seven workers are visible simultaneously working on the slab."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is third-person, showing the entire work area from a fixed external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors under daylight with trees and sky visible in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The scale and context suggest a residential building under construction, with no industrial or heavy civil features."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Workers are pouring and finishing a structural concrete slab, which is part of core and shell construction."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Workers are performing concrete placement and finishing, which is the primary task of mason/concrete workers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Workers are using hand trowels and floats to finish the concrete; no power tools or heavy machinery are visible."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level"
+      ],
+      "evidence": "Workers are on an elevated slab with no guardrails, and the wet concrete surface presents a slip hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall hazard from the elevated slab without edge protection constitutes high-energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly on the edge of the elevated slab with no guardrails, placing them in the fall zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, barriers, or supervision are visible; the work area is uncontrolled."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "All visible workers are wearing hard hats and rubber boots appropriate for wet concrete work."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height and are not wearing fall arrest harnesses, nor is there guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are operating on an elevated slab without fall protection, which is a clear safety violation.",
+      "behavior_acts": [
+        "Workers | Working on elevated slab without guardrails or fall arrest | Exposed to fall hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A large crew of concrete workers is finishing a wet slab on an elevated structure without any fall protection, exposing them to high-energy fall hazards despite wearing hard hats and boots.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

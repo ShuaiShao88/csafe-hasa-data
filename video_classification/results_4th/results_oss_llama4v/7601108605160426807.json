@@ -1,0 +1,120 @@
+{
+  "video_id": "7601108605160426807",
+  "folder": "180_7601108605160426807.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 67760,
+    "completion_tokens": 812,
+    "total_tokens": 68572
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video appears to be a staged demonstration of a construction process."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are 2-5 workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, capturing their actions from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are in an outdoor setting, working in a confined space (a large pit)."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project appears to be related to heavy civil infrastructure, possibly involving excavation or construction of a large structure."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The workers are preparing the site, likely for foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers are performing tasks that require physical labor and equipment operation."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using heavy machinery, power tools, and hand tools to perform their tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The workers are at risk of falling from heights, are in close proximity to machinery, and are exposed to a harmful environment (mud, water)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are exposed to high-energy sources, such as heavy machinery and deep water."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the sources of hazard, such as the machinery and the water."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are some controls in place, such as signage, supervision, guardrails, and barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing some PPE, including hard hats, vests, safety glasses, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Some workers are missing fall arrest harnesses when working at heights."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Some workers are performing unsafe acts, such as working without proper fall protection.",
+      "behavior_acts": [
+        "Worker 1 | climbing without harness | unsafe",
+        "Worker 2 | handling equipment without gloves | unsafe"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a staged demonstration of a construction process involving excavation and heavy machinery. Workers are performing tasks in a confined outdoor space, with some safety equipment but also some unsafe acts.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

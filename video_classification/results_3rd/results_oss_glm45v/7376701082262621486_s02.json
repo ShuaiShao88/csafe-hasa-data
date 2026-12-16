@@ -1,0 +1,110 @@
+{
+  "video_id": "7376701082262621486_s02",
+  "folder": "137_7376701082262621486_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 2096,
+    "total_tokens": 8244
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show a construction site with workers and machinery, indicating real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are visible in the frames (e.g., one in a hard hat, one near machinery)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most frames show the scene from a third-person perspective, focusing on machinery and workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Background includes trees, open sky, and an outdoor construction site."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Presence of heavy machinery and an industrial-looking site suggests the industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "Frames do not clearly show a specific construction phase (e.g., site preparation, demolition)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "A worker is operating a skid-steer loader, indicating the equipment operator trade."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "A skid-steer loader (heavy machinery) and wooden planks (hand tools) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Workers are near operating heavy machinery, and the machinery is on unstable planks, creating exposure to being struck by the machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The skid-steer loader is a high-energy source that could cause serious injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing near the operating machinery, within the zone where the energy could reach them."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "A worker is clearly wearing a yellow hard hat and an orange high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers near the operating machinery are not wearing hard hats or high-visibility vests, which are required due to proximity to machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are in close proximity to operating heavy machinery without required PPE.",
+      "behavior_acts": [
+        "Worker near machinery | standing near operating heavy machinery without hard hat or vest | exposure to machinery hazard"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction site where a skid-steer loader operates on unstable planks, with workers nearby without proper PPE, leading to a hazardous situation.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

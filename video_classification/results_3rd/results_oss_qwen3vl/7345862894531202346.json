@@ -1,0 +1,109 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 68,
+  "caption": null,
+  "duration": 68,
+  "usage": {
+    "prompt_tokens": 33286,
+    "completion_tokens": 779,
+    "total_tokens": 34065
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video features stylized, non-photorealistic characters and environments with exaggerated physics, indicating it is a computer-generated animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible at any point in the video, performing all actions."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, showing the worker from a third-person perspective throughout the clip."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The setting is an enclosed industrial space with walls, windows, and structural steel, consistent with an indoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The environment features heavy steel structures, large machinery, and industrial materials, typical of an industrial facility."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is cutting structural metal, which is characteristic of core and shell construction activities."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder"
+      ],
+      "evidence": "The worker is cutting metal with a power saw, a task commonly performed by ironworkers or welders in fabrication."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker uses a powered chop saw and an angle grinder, both classified as power tools."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is electrocuted by a power tool, and sparks fly from the cutting tool, indicating exposure to electricity and risk of being struck by flying debris."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrocution event and the use of high-power cutting tools represent a high-energy hazard capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in direct contact with the power tool and the electrical source, placing him in close proximity to the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls such as machine guarding, signage, or supervision are present in the scene."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "The worker is wearing a hard hat and work boots throughout the video."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker is cutting metal without eye protection or gloves, which are required for this task to prevent injury from sparks and sharp edges."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates a power tool without required PPE and is electrocuted, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | cuts metal with power tool without eye protection or gloves | exposes self to flying debris and electrical hazard"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated worker in an industrial indoor setting cuts metal with a power tool without required PPE, resulting in electrocution. The scene depicts unsafe behavior with high-energy hazards and no safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "video_id": "7581474096937012535",
+  "folder": "167_7581474096937012535.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 9791,
+    "completion_tokens": 681,
+    "total_tokens": 10472
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video appears to be a real construction site with workers and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the background of the first frame."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera appears to be mounted on the excavator, providing a first-person view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is being done outdoors in a trench or excavation."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The work appears to be related to excavation or utility installation."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is being excavated, suggesting a site preparation or foundation phase."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An excavator is being used, and a worker is present, possibly assisting."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is visible, and a worker is holding a tool."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is near the excavator, and there is a risk of being struck by the machinery or falling into the trench."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is relatively close to the excavator."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection"
+      ],
+      "evidence": "There are no visible controls in the frames, but the worker is wearing a vest."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "The worker in the background is wearing a vest and hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The visible worker is wearing appropriate PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be at a safe distance from the excavator.",
+      "behavior_acts": [
+        "Worker | standing | at a distance from excavator"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows a worker and an excavator operator working in a trench or excavation site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

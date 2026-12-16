@@ -1,0 +1,109 @@
+{
+  "video_id": "7345862894531202346",
+  "folder": "136_7345862894531202346.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 68,
+  "usage": {
+    "prompt_tokens": 77720,
+    "completion_tokens": 794,
+    "thoughts_tokens": null,
+    "total_tokens": 78514
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D animated safety training demonstration depicting various workshop hazards."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Each individual scenario within the compilation shows a single animated worker at a time."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera maintains a third-person perspective showing the worker and their surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scenes take place inside an industrial workshop or fabrication facility."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is an indoor industrial fabrication shop with metal cutting and grinding equipment."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "The tasks shown focus on metal fabrication, cutting, and grinding of materials."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "laborer_helper"
+      ],
+      "evidence": "The animated worker is performing metal cutting and grinding tasks typical of ironworkers or shop laborers."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "The worker uses a stationary chop saw and a handheld angle grinder."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The animation shows a cutting disc shattering (struck-by hazard) and a worker receiving an electric shock from a grinder."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "High-speed rotating cutting discs and mains electricity pose severe, life-threatening hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker directly operates the power tools, placing them in immediate proximity to the hazards."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are active to prevent the depicted accidents."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The animated worker is wearing a yellow hard hat throughout the scenarios."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is cutting and grinding metal without wearing safety glasses or a face shield."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker operates damaged equipment and handles electrical tools unsafely, leading to simulated injuries.",
+      "behavior_acts": [
+        "Worker | Operating a chop saw with a cracked blade | Unsafe because the blade shatters under high-speed rotation",
+        "Worker | Operating an electric grinder with a damaged cord or wet hands | Unsafe because it results in electrocution"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animated safety training compilation demonstrating the severe consequences of unsafe tool usage, including a shattering chop saw disc and a fatal electrocution while using an angle grinder.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

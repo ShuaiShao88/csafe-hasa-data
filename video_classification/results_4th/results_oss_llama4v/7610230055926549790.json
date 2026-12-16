@@ -1,0 +1,125 @@
+{
+  "video_id": "7610230055926549790",
+  "folder": "006_7610230055926549790.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 69,
+  "caption": null,
+  "duration": 69,
+  "usage": {
+    "prompt_tokens": 72845,
+    "completion_tokens": 815,
+    "total_tokens": 73660
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction work being performed."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the video."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the worker's body, capturing the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are on a construction site outdoors, and some shots show them in a confined space between beams."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, possibly a bridge or a high-rise building."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The video shows various stages of construction, including site preparation, demolition, and core work."
+    },
+    "trade": {
+      "labels": [
+        "ironworker_welder",
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing tasks related to ironwork, equipment operation, and laboring."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The video shows heavy machinery, access equipment, and power tools being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are at risk of falling from heights, being struck by objects, and being caught in between equipment."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are exposed to high-energy sources, such as heavy machinery and falling objects."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the hazardous energy sources."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The video shows some safety controls, such as signage, supervision, guardrails, and barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The workers are wearing personal protective equipment, including hard hats, vests, safety glasses, gloves, boots, and fall arrest harnesses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing all required PPE."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers appear to be following safety protocols and performing tasks safely.",
+      "behavior_acts": [
+        "Worker 1 | climbing | safe",
+        "Worker 2 | handling equipment | safe"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows two construction workers performing tasks on a high-rise building site, with a focus on safety and proper equipment usage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

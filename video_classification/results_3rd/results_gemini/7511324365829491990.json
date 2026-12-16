@@ -1,0 +1,110 @@
+{
+  "video_id": "7511324365829491990",
+  "folder": "086_7511324365829491990.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 823,
+    "thoughts_tokens": null,
+    "total_tokens": 12543
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video is a 3D physics simulation depicting a catastrophic crane failure and collapsing concrete slab."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Dozens of simulated worker figures are positioned across multiple floors of the two towers."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a fixed third-person perspective looking up at the two towers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The simulation takes place outdoors between two high-rise concrete structures under a clear sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The high-rise concrete structures represent multi-story commercial or residential tower construction."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The buildings are in the structural concrete framing phase with exposed columns and slabs."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "The simulation depicts crane rigging operations and general laborers stationed on the building edges."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A tower crane is shown hoisting a large concrete slab between the buildings."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The falling concrete slab strikes the building edges, causing simulated workers to fall from height and debris to rain down."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A massive concrete slab suspended at extreme heights falls, presenting fatal kinetic energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Simulated workers are standing directly on the edges of the slabs immediately adjacent to the falling load."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, safety netting, or physical barriers are present on the open edges of the high-rise structures."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The simulated figures are modeled wearing yellow hard hats and orange high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Workers are exposed to falls from height on unprotected building edges without wearing fall arrest harnesses."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Simulated workers are standing directly on the edge of high-rise slabs under and adjacent to a suspended load.",
+      "behavior_acts": [
+        "Simulated workers | Standing on unprotected high-rise edges directly under a suspended load | Extreme risk of falling and being struck by falling materials"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An animation depicting a catastrophic crane rigging failure where a large concrete slab breaks loose, collides with two adjacent high-rise towers, and knocks multiple simulated workers off the unprotected building edges.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

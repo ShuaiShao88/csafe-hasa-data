@@ -1,0 +1,104 @@
+{
+  "video_id": "7468881787188530475",
+  "folder": "192_7468881787188530475.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 85,
+  "caption": null,
+  "duration": 85,
+  "usage": {
+    "prompt_tokens": 18493,
+    "completion_tokens": 2133,
+    "total_tokens": 20626
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker | operates a large drill while moving along a cluttered subfloor | scattered tools, debris, and loose material create trip and handling hazards"
+      ],
+      "evidence": "The worker drills through exposed framing while tools, wood pieces, debris, and a loose strip lie in the walking area.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view shows the worker's hands, legs, and drill from the worker's own perspective.",
+      "label": "egocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, supervision, or organized storage are visible, and the floor is cluttered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A cordless power drill with a long auger bit is used on the wall framing.",
+      "labels": [
+        "power_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is close to a rotating drill bit and is walking/working around scattered tools and debris on the floor.",
+      "labels": [
+        "caught_in_between",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The main visible sources are a handheld drill and same-level trip hazards, which are lower-energy hazards.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A first-person worker is drilling holes through exposed wood wall framing inside a partially built structure. The area appears to be rough-framed with windows, utility boxes or piping, and scattered tools and debris on the subfloor.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The work appears to be rough-in drilling through framing for utilities in an unfinished wall.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker's head and eyes are not visible enough to determine missing head or eye protection, and no deterministic missing-PPE rule can be confirmed.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker's footwear is visible and appears to be work boots, while other PPE is not clearly shown.",
+      "labels": [
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and body are immediately adjacent to the rotating drill and the floor obstacles.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The clip shows wood-framed interior walls and residential-style windows.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task is drilling through wall framing near utility rough-in locations.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show an actual worker performing drilling work in an unfinished building.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is inside an unfinished framed building with windows and subfloor visible.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only the camera-wearing worker's hands, legs, and tool are visible.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

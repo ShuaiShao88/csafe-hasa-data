@@ -1,0 +1,111 @@
+{
+  "video_id": "7642524655210761502",
+  "folder": "068_7642524655210761502.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 25,
+  "caption": null,
+  "duration": 25,
+  "usage": {
+    "prompt_tokens": 8113,
+    "completion_tokens": 2156,
+    "total_tokens": 10269
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | pulls and terminates electrical wiring while wearing visible hard hat, hi-vis vest, gloves, and work boots"
+      ],
+      "evidence": "The worker appears to be performing electrical rough-in tasks with visible PPE and no clear unsafe act shown.",
+      "label": "safe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker and work area are filmed from an external handheld viewpoint rather than the worker's eyes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The elevated yellow work platform has guardrails around the worker.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Aerial/access platform, hand tools, wire reels, and a drill/driver are visible during the electrical work.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on access equipment, works inside an open electrical panel, pulls wire overhead, and has loose wire and insulation around the floor.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "exposure_to_electricity",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The open electrical panel and elevated work position represent potentially severe energy sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single electrician works on electrical rough-in/fit-out, pulling wire from reels and terminating conductors in an open panel. The work occurs in an unfinished indoor structure and briefly on a guarded access platform near the ceiling.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The clip shows wiring being pulled and connected in an unfinished interior electrical panel.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible worker wears a hard hat, hi-vis vest, gloves, and work boots, and no deterministic missing-PPE rule is triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker is clearly wearing a hard hat, high-visibility vest, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands are inside the open electrical panel and the worker is directly on the elevated platform.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a larger unfinished building with garage/interior areas and commercial-style electrical installation.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The worker pulls conductors and terminates wiring in an electrical panel.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows apparent real construction electrical work in progress rather than animation or a formal training setup.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work takes place under a roof in a garage/interior framed room.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at a time throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "video_id": "7528782997307411726",
+  "folder": "070_7528782997307411726.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 15,
+  "caption": null,
+  "duration": 15,
+  "usage": {
+    "prompt_tokens": 11350,
+    "completion_tokens": 1665,
+    "total_tokens": 13015
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Two workers performing construction tasks in a real indoor setting."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing both workers."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a building with walls and a ceiling."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Cannot determine if residential, commercial, or other from the frames."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Workers are finishing drywall, which is part of mep_fit_out and finishes."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "other"
+      ],
+      "evidence": "Workers are doing drywall finishing, typically done by carpenters or other trades."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "One worker uses a power tool (sander/grinder), the other uses a hand tool (trowel/scraper)."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Dust from drywall work and manual handling of tools/materials."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "Hazards are dust and manual handling, which are low energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are close to the dust source (drywall) and manual handling tasks."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Both workers wear hard hats, one wears a high-visibility vest, both wear gloves, and both wear boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE is present; no rules for missing PPE apply."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using PPE and performing tasks safely.",
+      "behavior_acts": [
+        "Worker in yellow shirt | Uses power tool | Wears hard hat, vest, gloves, and boots",
+        "Worker in blue hoodie | Uses hand tool | Wears hard hat, gloves, and boots"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers performing drywall finishing tasks in an indoor construction site, wearing appropriate PPE and using tools safely.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

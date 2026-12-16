@@ -1,0 +1,108 @@
+{
+  "video_id": "6943195067762986246",
+  "folder": "123_6943195067762986246.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 8460,
+    "completion_tokens": 1532,
+    "total_tokens": 9992
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The worker’s stylized appearance and movements indicate a digital animation rather than real work footage."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames of the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera provides a third-person view of the worker, not a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The background shows an open, outdoor construction site environment."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "The clip does not provide enough information to determine the specific construction sector (e.g., residential, commercial)."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase (e.g., site preparation, core shell) is not clearly identifiable from the visual content."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The worker’s task is not clearly identifiable as a specific trade (e.g., carpenter, laborer) from the frames."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The worker is holding a tool that appears to be a hand tool (e.g., hammer)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is shown falling from a height, indicating exposure to falls from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from height can result in serious injury or death, indicating high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker was in close proximity to the edge of the structure (the source of the fall hazard) before falling."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls (e.g., guardrails, barriers) are visible in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is clearly wearing a high-visibility vest, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is in an active work area but is not wearing a hard hat (only a blue cap)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker falls from a height, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker | Working at height without fall protection | Falls from height"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A worker in a high-visibility vest and gloves falls from a height at an outdoor construction site.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

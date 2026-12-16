@@ -1,0 +1,113 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 811,
+    "total_tokens": 5296
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "training_educational",
+      "evidence": "Two workers in full PPE performing a coordinated task with insulated hot sticks on an open electrical panel, suggesting a safety drill or training scenario."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Exactly two workers are visible and actively engaged in the task throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a third-person angle, capturing both workers and the equipment from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is outdoors under a clear sky, with a fence, trees, and gravel ground visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of a large electrical panel and safety procedures suggests an industrial or utility setting."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization"
+      ],
+      "evidence": "Workers are manipulating live electrical equipment with insulated tools, consistent with energization or maintenance of electrical systems."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Workers are using insulated hot sticks to operate an electrical panel, a task specific to electricians."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "The workers are using insulated hot sticks, which are classified as hand tools for electrical work."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are directly interacting with an open electrical panel, exposing them to live electrical components."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical panel likely contains high-voltage components capable of causing severe injury or death if mishandled."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing within arm’s reach of the open electrical panel, placing them in the zone where electrical energy could directly affect them."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "machine_guarding"
+      ],
+      "evidence": "A red fire extinguisher (signage/warning), coordinated teamwork (supervision), and the use of insulated tools (machine guarding) are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Both workers wear hard hats, high-visibility vests, safety glasses, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for electrical work is visibly worn; no deterministic missing PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using proper insulated tools and PPE while performing a coordinated task, indicating adherence to safety protocols.",
+      "behavior_acts": [
+        "Worker 1 | Uses insulated hot stick to operate electrical panel | Following safe electrical work procedure",
+        "Worker 2 | Assists with insulated hot stick | Supporting safe electrical work procedure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "Two electricians in full PPE perform a safe, coordinated electrical panel operation outdoors using insulated tools, likely during a training or energization phase, with high-energy exposure mitigated by controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

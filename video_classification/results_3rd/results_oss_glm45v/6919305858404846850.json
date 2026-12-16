@@ -1,0 +1,107 @@
+{
+  "video_id": "6919305858404846850",
+  "folder": "142_6919305858404846850.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 9616,
+    "completion_tokens": 1922,
+    "total_tokens": 11538
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows a worker on a construction site being filmed, with visible building and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible on the camera screen in initial frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "View through a camera's viewfinder, indicating first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Construction site with open sky and buildings visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "Tall building under construction, typical of commercial sector."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "Structural work on a tall building with visible floors and framework."
+    },
+    "trade": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No specific trade task (e.g., carpentry, electrical) shown."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Crane visible in the background of the construction site."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on a platform at height, with risk of falling."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "safe_distance",
+      "evidence": "Worker on a platform with guardrails, not close to the edge."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "Railings visible around the worker's platform."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker wearing a white hard hat and high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE as worker has required items (hard hat, vest)."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker not performing any clearly unsafe acts.",
+      "behavior_acts": [
+        "Worker | standing on platform | no unsafe acts observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A camera recording a construction worker on a platform, then panning to a tall building under construction with a crane.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

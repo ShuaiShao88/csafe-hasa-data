@@ -1,0 +1,106 @@
+{
+  "video_id": "7635977797193698573_s01",
+  "folder": "077_7635977797193698573_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8001/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 4789,
+    "completion_tokens": 537,
+    "total_tokens": 5326
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows actual construction activity."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible handling the concrete."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Activity appears to be indoors on a concrete floor."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Not enough context to determine the project sector."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "No clear indication of construction phase."
+    },
+    "trade": {
+      "labels": [
+        "mason_concrete_worker"
+      ],
+      "evidence": "Worker is handling concrete."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Using a funnel and other tools for concrete placement."
+    },
+    "hazard": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible hazards like machinery or falls."
+    },
+    "hazard_energy": {
+      "label": "none",
+      "evidence": "No high-energy sources present."
+    },
+    "proximity_to_source": {
+      "label": "none",
+      "evidence": "No hazardous energy source nearby."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like barriers or signage."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves"
+      ],
+      "evidence": "Worker is wearing gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE based on visible tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker is handling concrete safely.",
+      "behavior_acts": [
+        "Worker | Pouring concrete | Properly using tools"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Worker pouring concrete indoors with gloves, no visible hazards.",
+      "safety_outcome": "safe"
+    },
+    "risk_severity": "none",
+    "safety_outcome": "safe",
+    "adjudication_flag": ""
+  }
+}

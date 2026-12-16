@@ -1,0 +1,109 @@
+{
+  "video_id": "7648272868085599518_s02",
+  "folder": "108_7648272868085599518_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 4134,
+    "completion_tokens": 1110,
+    "total_tokens": 5244
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers | chip and remove wall tile/plaster without visible eye protection | flying debris and dust can injure eyes",
+        "Workers | stand directly under/next to falling wall debris during demolition | falling fragments can strike them"
+      ],
+      "evidence": "Two workers are breaking out wall material in a bathroom with debris falling and no visible eye protection.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a third-person viewpoint looking into the bathroom.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No barriers, signage, dust controls, edge protection, or other listed controls are visible in the bathroom work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A ladder, a drill/driver on the vanity, and hand tools are visible around the work area.",
+      "labels": [
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are performing demolition with falling debris, dust, and cluttered floor surfaces in close quarters.",
+      "labels": [
+        "struck_by_object",
+        "slips_trips_same_level",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The demolition debris appears to be localized wall tile/plaster rather than a high-energy source like machinery, major height, or electricity.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "Two workers are renovating a small bathroom and removing wall tile or plaster from an interior wall. Tools, a ladder, debris, and bathroom fixtures are visible in the confined indoor work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The workers are removing existing bathroom wall finishes/materials.",
+      "labels": [
+        "demolition_renovation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The visible workers are in an active work area without hard hats and are chipping/demolishing material without visible eye protection.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hats, hi-vis vests, safety glasses, gloves, boots, or harnesses are clearly visible on the workers.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The workers are directly beside and underneath the wall area being broken apart.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is occurring in a small bathroom consistent with a residential renovation.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The visible task is removal of existing wall material during a bathroom renovation.",
+      "labels": [
+        "demolition"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip appears to show actual workers performing renovation work in a bathroom.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire visible work area is inside a bathroom.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Two workers are visible at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "video_id": "7468418343222054190",
+  "folder": "118_7468418343222054190.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 14240,
+    "completion_tokens": 2129,
+    "total_tokens": 16369
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Shows real construction work with tools and a worker on a ladder."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Visible worker's legs and feet on a ladder."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person view from the worker's perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Indoor setting with walls and ceiling visible."
+    },
+    "sector": {
+      "label": "unclear",
+      "evidence": "Cannot determine if residential or commercial from the video."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Worker performing painting or finishing work on walls."
+    },
+    "trade": {
+      "labels": [
+        "painter"
+      ],
+      "evidence": "Worker applying paint or finish to walls."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Using a manual tool to scrape or apply material."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Worker on a ladder without visible fall protection."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height can result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is on the ladder, close to the fall hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, signage, or other safety controls visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "Worker's boots are visible on the ladder."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "fall_arrest_harness"
+      ],
+      "evidence": "Worker in active work area without hard hat; falls_from_height hazard with no harness and no guardrail."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker using ladder without fall arrest harness and hard hat.",
+      "behavior_acts": [
+        "WORKER | USING LADDER WITHOUT FALL ARREST HARNESS | NO GUARDRAIL PROTECTION"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A construction worker on a ladder performing finishing work indoors, using hand tools, with no visible PPE (hard hat, fall arrest harness) and no safety controls.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

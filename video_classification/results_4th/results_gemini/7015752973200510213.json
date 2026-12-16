@@ -1,0 +1,111 @@
+{
+  "video_id": "7015752973200510213",
+  "folder": "084_7015752973200510213.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 20520,
+    "completion_tokens": 813,
+    "thoughts_tokens": null,
+    "total_tokens": 21333
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows real construction site operations with workers and heavy machinery in a muddy outdoor environment."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers are visible on site, including one walking near the suspended load and another standing to the left."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary, filming the scene from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is taking place outside in a muddy, wet environment with trees in the background."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood-framed residential structures under construction are visible in the background."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The site is undergoing ground preparation, utility installation, and grading work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "An equipment operator is operating the excavator while laborers assist with rigging and guiding the suspended load."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "An excavator is being used to lift a pallet of concrete rings with rigging straps."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are standing in close proximity to an active excavator and directly next to a suspended load of concrete rings."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The heavy suspended load of concrete rings and the active excavator represent high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "A worker walks directly next to the suspended load and under the excavator arm."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, warning signs, or administrative controls are visible to isolate the hazard zone."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The visible workers are wearing hard hats, high-visibility safety vests, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing hard hats and high-visibility vests near the machinery, satisfying the standard PPE rules for this exposure."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "A worker walks directly next to and stands near a suspended load being lifted by heavy machinery.",
+      "behavior_acts": [
+        "Worker | Walking directly next to a suspended load | Risk of being struck if the load slips or rigging fails"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An excavator lifts a pallet of concrete rings using rigging straps on a muddy residential construction site. A worker walks directly into the danger zone next to the suspended load, demonstrating unsafe behavior near active heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

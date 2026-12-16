@@ -1,0 +1,109 @@
+{
+  "video_id": "7590893364506103095",
+  "folder": "099_7590893364506103095.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 48,
+  "caption": null,
+  "duration": 48,
+  "usage": {
+    "prompt_tokens": 12092,
+    "completion_tokens": 3226,
+    "total_tokens": 15318
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | cuts and strips conductors with pliers without eye protection | flying wire pieces or sharp ends could injure the eyes",
+        "Worker | handles cut wire ends bare-handed | sharp conductor ends could cause hand injury",
+        "Worker | works in an unfinished active ceiling/framing area without a hard hat | overhead materials could cause head injury"
+      ],
+      "evidence": "The worker is bareheaded and without visible eye protection or gloves while cutting and stripping wires in exposed framing.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The view is from a fixed phone-like third-person angle with close-up cutaways, not from the worker's viewpoint.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, signage, supervision, or other explicit safety controls are visible around the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "Pliers and a screwdriver are used, and a red cordless driver is visible beside the work area.",
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker's hands and face are close to cut wire ends and hand-tool cutting/stripping activity.",
+      "labels": [
+        "struck_by_object",
+        "other_hazard"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The visible hazard source is low-energy hand-tool cutting and sharp wire ends rather than mobile machinery or a major fall source.",
+      "label": "low_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker is performing electrical rough-in or fit-out work in an unfinished indoor framed wall/ceiling area. He cuts, strips, and manipulates conductors at an electrical box using pliers and hand tools, with a cordless driver nearby.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The task involves routing and terminating electrical wiring in an unfinished interior space.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker has no hard hat in an active work area and no visible eye protection or gloves while cutting and handling wires.",
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "No hard hat, vest, safety glasses, gloves, boots, or harness are clearly worn.",
+      "labels": [
+        "none"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker's hands and face are directly next to the wires and pliers during cutting and stripping.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The exposed metal studs, ceiling utilities, and interior fit-out setting appear consistent with a commercial build-out.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible task is cutting, stripping, and placing electrical conductors in a box.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows a real person doing actual wiring work in an unfinished construction interior.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The worker is inside an unfinished building space with exposed ceiling and wall framing.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible throughout the sampled frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "video_id": "7600406810230607134",
+  "folder": "072_7600406810230607134.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 154,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1289,
+    "total_tokens": 55989
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a construction site with real workers, equipment, and site conditions"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the later frames wearing PPE"
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "First-person perspective with visible hand and arm throughout the video"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open-air construction site with dirt, trenches, and sky visible"
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale site with utility installation, excavation, and heavy equipment"
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out"
+      ],
+      "evidence": "Site shows excavation work and utility pipe installation in trenches"
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "plumber_hvac"
+      ],
+      "evidence": "Workers performing excavation and utility pipe installation tasks"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Heavy equipment visible in background; hand tools implied for pipe work"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "Deep trenches present fall hazard; heavy machinery in background; potential for falling debris"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Trenches and heavy machinery present significant risk of serious injury"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker walking near trenches and heavy equipment within hazard zones"
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Blue perimeter fencing visible around the construction site"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Worker clearly wearing hard hat, high-visibility vest, and safety glasses in final frames"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE appears to be worn by the visible worker"
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Worker conducting site walk-through while wearing proper PPE",
+      "behavior_acts": [
+        "WORKER | CONDUCTING SITE WALKTHROUGH | wearing proper PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site walkthrough showing site preparation, utility installation, and safety practices with a worker in proper PPE",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

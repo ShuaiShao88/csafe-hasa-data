@@ -1,0 +1,109 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 56820,
+    "completion_tokens": 771,
+    "thoughts_tokens": null,
+    "total_tokens": 57591
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The entire video is a 3D animated simulation demonstrating a suspended platform failure."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The animation shows two workers on the suspended platform and one supervisor inside the building."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera views the scene from external third-person angles."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The workers are operating on a suspended scaffold on the exterior facade of a high-rise building."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building is a multi-story glass-facade commercial office tower."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The workers are performing window cleaning/maintenance on the exterior glass."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are performing window cleaning tasks using squeegees."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment"
+      ],
+      "evidence": "The workers are positioned on a suspended motorized platform (gondola/scaffold)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The workers are suspended many stories high on a platform that experiences a catastrophic cable failure."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The extreme elevation of the suspended platform poses a fatal fall hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are directly on the failing suspended platform."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The suspended platform is equipped with yellow perimeter guardrails."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The workers are wearing red hard hats, white gloves, and dark boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "One worker is shown with his safety harness lying on the platform floor instead of wearing it, causing him to fall to his death when the platform tilts."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "One worker fails to wear his personal fall arrest harness while working on a suspended platform.",
+      "behavior_acts": [
+        "Worker | Working on suspended platform without wearing safety harness | Left harness on the floor, leading to a fatal fall during equipment failure"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An educational 3D animation demonstrating the fatal consequences of failing to wear a personal fall arrest system (harness) while working on a suspended window-washing platform during a catastrophic cable failure.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

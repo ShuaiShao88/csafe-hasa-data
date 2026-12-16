@@ -1,0 +1,109 @@
+{
+  "video_id": "7648237327617199391_s02",
+  "folder": "159_7648237327617199391_s02.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 4999,
+    "completion_tokens": 2162,
+    "total_tokens": 7161
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker near mixer | operates or stands at concrete mixer wearing sandals and no hi-vis vest | inappropriate footwear and low visibility around machinery and wet concrete"
+      ],
+      "evidence": "A worker in sandals stands next to the operating concrete mixer while concrete is being discharged.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from an outside observer's handheld viewpoint rather than a worker-mounted view.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No visible signage, barriers, guarding, or organized control measures are apparent around the mixer or pour area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A rotating concrete mixer and concrete hand-finishing/testing tools are visible.",
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are close to an operating mixer, wet concrete, and spilled material during the pour and slump handling.",
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_harmful_environment",
+        "slips_trips_same_level"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The operating concrete mixer is the most severe visible energy source and could cause serious injury if contacted.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "Workers are mixing and pouring wet concrete from a concrete mixer into a chute/form, then leveling or testing the concrete with hand tools. Some workers wear gloves, boots, and a hi-vis vest, while one worker near the mixer appears to be in sandals without high-visibility clothing.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible task is placing and finishing fresh concrete for a slab or similar base element.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "One worker near the mixer lacks a hi-vis vest and is wearing sandals in the active work area.",
+      "labels": [
+        "vest",
+        "boots"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "A hi-vis vest, blue gloves, and rubber work boots are clearly worn by workers in later frames.",
+      "labels": [
+        "vest",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "A worker stands immediately beside the mixer drum and discharge area while concrete is flowing.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The setting appears to be a small building construction site, but the exact project type is not fully clear.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The workers are handling, pouring, testing, and finishing concrete.",
+      "labels": [
+        "mason_concrete_worker"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage shows actual workers and equipment performing a concrete pour on a construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The mixer and concrete work are shown in an open construction area with daylight and exterior surroundings.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Multiple workers' bodies or legs are visible at the concrete work area at the same time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

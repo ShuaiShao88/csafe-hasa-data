@@ -1,0 +1,107 @@
+{
+  "video_id": "7468418343222054190",
+  "folder": "118_7468418343222054190.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 20,
+  "caption": null,
+  "duration": 20,
+  "usage": {
+    "prompt_tokens": 14240,
+    "completion_tokens": 1727,
+    "total_tokens": 15967
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker performing a task in a real indoor construction setting with visible tools and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "A single worker’s legs and partial body are visible in multiple frames, indicating one person is present."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The perspective is first-person, as if the camera is worn by the worker, showing their view of the task."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene is set indoors, with walls, a ceiling, and interior structures visible."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The indoor space appears to be a commercial building under renovation, based on the scale and type of work."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "The worker is performing tasks like wallpaper removal or painting, which are part of the finishes phase."
+    },
+    "trade": {
+      "labels": [
+        "painter"
+      ],
+      "evidence": "The worker is using tools to remove wallpaper or apply paint, typical of a painter’s trade."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "power_tools"
+      ],
+      "evidence": "A red power tool (likely a wallpaper steamer) and a hand tool (scraper) are visible being used."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is on a ladder, which poses a fall risk if proper fall protection is not used."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height (even a short ladder) can result in serious injury, classifying it as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the ladder, within the zone where a fall could occur."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or fall protection equipment are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No hard hat, vest, or other PPE is visible on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "A visible worker in an active work area (on a ladder) has no hard hat, triggering the rule for hard_hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is using a ladder without fall protection, which is an unsafe act.",
+      "behavior_acts": [
+        "WORKER | USING LADDER WITHOUT FALL PROTECTION | FALL FROM HEIGHT RISK"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "A single worker is performing wallpaper removal or painting in an indoor commercial space, using tools and a ladder without visible fall protection or PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "7648237327617199391_s01",
+  "folder": "161_7648237327617199391_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 631,
+    "total_tokens": 7371
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The video shows a controlled and repeated action, suggesting a demonstration."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker is visible in the main action."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned to show the worker from an external view."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "unclear"
+      ],
+      "evidence": "The background suggests an outdoor setting, but it's partially obscured."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The activity appears to be related to industrial or construction materials testing."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The specific construction phase is not identifiable from the action shown."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "The worker's task involves handling materials, possibly related to testing or construction."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "none"
+      ],
+      "evidence": "The worker uses a metal cylinder, which could be considered a tool."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic",
+        "exposure_to_harmful_environment"
+      ],
+      "evidence": "The worker is handling materials that could pose ergonomic risks."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The materials being handled do not appear to have high energy potential."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is in close proximity to the material being handled."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No specific safety controls are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is wearing gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The worker is not wearing a hard hat or high-visibility vest."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker appears to be handling the task safely with proper PPE for the task.",
+      "behavior_acts": [
+        "Worker | Handling material | "
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker is shown handling and testing construction materials in a controlled setting.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

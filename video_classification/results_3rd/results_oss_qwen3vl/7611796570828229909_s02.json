@@ -1,0 +1,113 @@
+{
+  "video_id": "7611796570828229909_s02",
+  "folder": "170_7611796570828229909_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 31,
+  "caption": null,
+  "duration": 31,
+  "usage": {
+    "prompt_tokens": 16636,
+    "completion_tokens": 807,
+    "total_tokens": 17443
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows an uncontrolled collapse of scaffolding with emergency vehicles and workers on-site, consistent with real incident footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers in safety vests and hard hats are visible in the street and near the collapsed structure, but not more than five at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a third-person perspective, showing the scene from across the street and from above, not from a first-person viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place on a city street with buildings, traffic lights, and open sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting is an urban street with tall buildings, typical of commercial construction or renovation."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "core_shell_work"
+      ],
+      "evidence": "The presence of scaffolding and its collapse suggests active renovation or core shell work on a building facade."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are present but not performing clearly identifiable skilled trades; some appear to be general laborers or emergency responders."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "heavy_machinery"
+      ],
+      "evidence": "Collapsed scaffolding (access equipment) and a crane arm visible in the background (heavy machinery) are present."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are near collapsed scaffolding (struck_by_object), debris is on the ground from above (falls_from_height), and a crane is nearby (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The collapsed scaffolding and presence of a crane indicate potential for severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing near the collapsed scaffolding and crane, within the zone where falling objects or machinery movement could reach them."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing",
+        "signage_warnings"
+      ],
+      "evidence": "Blue tape and concrete barriers are visible, and a 'SIDEWALK CLOSED' sign is seen in later frames, indicating some controls are in place."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Multiple workers are clearly wearing hard hats and high-visibility vests."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No workers are visible without required PPE for the hazards present; hard hats and vests are worn by all visible workers."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing near the collapsed scaffolding without clear evacuation or safe distancing.",
+      "behavior_acts": [
+        "Workers | Standing near collapsed scaffolding | Exposed to falling debris and unstable structure"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A scaffolding collapse on a city street with workers and emergency responders present; workers are near the hazard zone despite visible PPE and some barriers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

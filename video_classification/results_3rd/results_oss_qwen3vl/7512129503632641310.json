@@ -1,0 +1,118 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 17536,
+    "completion_tokens": 996,
+    "total_tokens": 18532
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple scenes show a worker performing actual construction tasks (drilling, bending conduit, working on electrical panels) in varied real-world settings with authentic equipment and PPE."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is consistently visible performing tasks throughout all sampled frames; no other workers are clearly present in any scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned externally, capturing the worker from a third-person perspective in all frames; no first-person or egocentric view is shown."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The worker is shown inside a building with exposed ductwork and electrical panels, and also outdoors on a rooftop and on a scissor lift platform under open sky."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The setting includes a large building with industrial-style MEP systems, rooftop solar panels, and commercial-grade equipment, typical of a commercial construction project."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The worker installs conduit and electrical panels (mep_fit_out), works on a finished rooftop with solar panels (finishes), and is seen in a partially finished interior space (core_shell_work)."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is consistently handling electrical conduit, cutting metal pipe, and working inside electrical panels, which are core tasks of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A SkyTrak telehandler (heavy_machinery) and scissor lift (access_equipment) are visible; the worker uses a cordless drill and pipe bender (power_tools), and hand tools are seen in an open panel."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is on a scissor lift and rooftop (falls_from_height), works inside live electrical panels (exposure_to_electricity), and is near a telehandler (proximity_to_machinery)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The combination of working at height on a lift, near heavy machinery, and inside electrical panels represents high-energy hazards that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly inside an electrical panel and standing on a scissor lift platform, placing them within the zone where energy from electricity or a fall could reach."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "machine_guarding"
+      ],
+      "evidence": "The scissor lift has guardrails, and the electrical panel has a door that serves as machine guarding; no other controls like signage or supervision are clearly visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "The worker is consistently wearing a hard hat, high-visibility vest, gloves, and work boots in all frames where PPE is visible."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is wearing all required PPE for the tasks shown (hard hat, vest, gloves, boots); no PPE is missing based on the deterministic rules provided."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is using tools correctly, wearing appropriate PPE, and working within the confines of the scissor lift guardrails; no unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | uses cordless drill on conduit | safe use of power tool with PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A single electrician performs various tasks across indoor and outdoor commercial construction sites, including working at height on a scissor lift and inside electrical panels, while wearing full PPE and using appropriate equipment; no unsafe behaviors are observed.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

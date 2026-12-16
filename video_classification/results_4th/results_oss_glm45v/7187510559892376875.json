@@ -1,0 +1,118 @@
+{
+  "video_id": "7187510559892376875",
+  "folder": "112_7187510559892376875.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 16,
+  "caption": null,
+  "duration": 16,
+  "usage": {
+    "prompt_tokens": 13080,
+    "completion_tokens": 2460,
+    "total_tokens": 15540
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show workers performing authentic construction tasks like electrical work, digging, and ladder use in real-world settings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers visible in several frames, with a maximum of 3 workers present at once (e.g., first frame shows 3 workers)."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Camera is positioned as a third-person observer, not worn by a worker, showing workers and their actions from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "Scenes include outdoor construction sites (dirt, fog) and indoor work areas (basements, bathrooms, kitchens)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Work is performed in residential settings like homes (bathrooms, kitchens, basements) and residential fences."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "Frames show digging (site prep), electrical panel work (mep fit-out), and kitchen cabinet installation (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "Workers handle electrical panels/wiring (electrician) and perform digging tasks (laborer)."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Frames show an excavator bucket (heavy machinery), power tools in use, and hand tools like pliers."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "proximity_to_machinery",
+        "falls_from_height"
+      ],
+      "evidence": "Workers handle electrical panels (exposure to electricity), work near heavy machinery (proximity to machinery), and use ladders (falls from height)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electrical work and heavy machinery present, both capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in direct contact with electrical panels and heavy machinery, within the zone of potential energy release."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or signage in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are seen wearing hard hats, high-visibility vests, gloves, and boots in various scenes."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Some workers in active work areas (e.g., brown jacket in first frame) are not wearing hard hats."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers perform unsafe acts like standing on the top step of a ladder and working near electrical panels without proper protection.",
+      "behavior_acts": [
+        "Worker on ladder | standing on top step | ladder safety violation",
+        "Worker near electrical panel | not using proper PPE | electrical hazard exposure"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "The video shows multiple construction workers performing tasks in both outdoor and indoor settings, including electrical work, digging, and ladder use, with visible safety hazards and PPE usage.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

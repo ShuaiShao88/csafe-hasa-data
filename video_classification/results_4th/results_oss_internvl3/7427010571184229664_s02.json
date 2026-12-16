@@ -1,0 +1,106 @@
+{
+  "video_id": "7427010571184229664_s02",
+  "folder": "050_7427010571184229664_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "OpenGVLab/InternVL3-78B",
+  "base_url": "http://localhost:8009/v1",
+  "n_frames": 2,
+  "caption": null,
+  "duration": 2,
+  "usage": {
+    "prompt_tokens": 3235,
+    "completion_tokens": 618,
+    "total_tokens": 3853
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The clip shows animated characters and machinery in a stylized environment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One animated worker is visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The perspective is third-person, showing the worker and environment."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The scene takes place inside a large industrial building."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting appears to be an industrial facility with large machinery and materials."
+    },
+    "phase": {
+      "labels": [
+        "unclear"
+      ],
+      "evidence": "The construction phase is not discernible from the frames."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The worker is handling materials, suggesting laborer/helper tasks."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A forklift is visible, indicating heavy machinery."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "The worker is near a forklift, indicating proximity to machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The forklift represents a high-energy hazard source."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is close to the forklift."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No safety controls like barriers or guardrails are visible."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No PPE is visible on the worker."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "The worker is near heavy machinery without a hi-vis vest."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is in close proximity to heavy machinery without proper PPE.",
+      "behavior_acts": [
+        "Worker | Handling materials near forklift | Unsafe due to proximity to machinery without PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An animated worker handles materials near a forklift in an industrial setting without proper PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

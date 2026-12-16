@@ -1,0 +1,113 @@
+{
+  "video_id": "7522148508015627534",
+  "folder": "101_7522148508015627534.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 171,
+  "usage": {
+    "prompt_tokens": 15826,
+    "completion_tokens": 866,
+    "total_tokens": 16692
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Static overhead camera captures workers in an industrial facility performing tasks around large machinery, consistent with real surveillance footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At most three workers are visible simultaneously: two in blue coveralls and one in a white shirt."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is shot from a fixed, elevated third-person perspective, typical of security cameras."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a large, enclosed industrial building with a concrete floor and structural steel."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The setting is a heavy manufacturing or assembly plant with large-scale machinery and metal components, not residential or commercial construction."
+    },
+    "phase": {
+      "labels": [
+        "startup_energization",
+        "finishes"
+      ],
+      "evidence": "Workers are inspecting and moving large assembled machinery, suggesting final assembly or commissioning (startup_energization), and the facility appears complete (finishes)."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "Workers are moving and inspecting large equipment, consistent with equipment operators or laborers assisting in assembly or setup."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Large industrial machines are present, and workers are seen using long-handled tools (e.g., rakes or poles) for handling materials."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are in close proximity to large, heavy machinery, and one is seen manually lifting and moving a large metal panel, posing ergonomic risks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large machinery and heavy components present a high-energy hazard capable of causing serious injury if mishandled or if they fail."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly next to and interacting with large machinery and components, placing them within the potential hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, machine guarding, signage, or supervision is present to mitigate the identified hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats and what appear to be work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "gloves"
+      ],
+      "evidence": "Workers are near heavy machinery without hi-vis vests, and one is handling a large metal panel bare-handed, triggering the gloves rule."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are handling heavy components without proper PPE (vests, gloves) and without engineering controls, indicating unsafe behavior.",
+      "behavior_acts": [
+        "Worker in blue | manually lifting large metal panel | no gloves, no mechanical aid",
+        "Workers | standing near heavy machinery | no hi-vis vest, no guardrails"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two to three workers in an industrial facility are manually handling large, heavy machinery components without adequate PPE or safety controls, creating a high-risk situation for ergonomic injury and struck-by hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": "7641401606906416397",
+  "folder": "004_7641401606906416397.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 67820,
+    "completion_tokens": 803,
+    "thoughts_tokens": null,
+    "total_tokens": 68623
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an active residential construction site with a worker performing framing and electrical rough-in tasks."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the active construction scenes."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned on a tripod or stable surface capturing the worker from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed inside a residential wood-framed structure under a completed roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The wood framing, trusses, and layout are characteristic of a single-family residential home."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The worker is seen installing wood blocking (framing) and mounting a blue plastic electrical box."
+    },
+    "trade": {
+      "labels": [
+        "carpenter",
+        "electrician"
+      ],
+      "evidence": "The worker performs wood framing adjustments and installs electrical rough-in boxes."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses a battery-powered nail gun, a hammer, and a tape measure."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object"
+      ],
+      "evidence": "The worker is hammering and using a nail gun overhead, creating a hazard of falling debris or fasteners."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The primary hazard involves hand tools and a nail gun operated at standing height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly handling the tools and materials causing the hazard."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering safety controls are visible in the immediate work area."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The worker wears safety glasses and protective work gloves during the overhead tasks."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The worker is working in an active construction zone with overhead hazards but is not wearing a hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker performs overhead framing and installation tasks without wearing a hard hat.",
+      "behavior_acts": [
+        "Worker | Performing overhead carpentry and electrical rough-in | Unsafe because he is not wearing a hard hat to protect against falling objects or structural contact"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A worker is shown inside a residential wood-frame building performing carpentry and electrical rough-in tasks. He wears safety glasses and gloves but lacks a hard hat while working directly under exposed ceiling joists and trusses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

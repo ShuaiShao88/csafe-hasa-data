@@ -1,0 +1,118 @@
+{
+  "video_id": "7639324851311824142",
+  "folder": "027_7639324851311824142.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 80,
+  "caption": null,
+  "duration": 80,
+  "usage": {
+    "prompt_tokens": 17628,
+    "completion_tokens": 2791,
+    "total_tokens": 20419
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker on flatbed trailer | pries/works beside an unsecured large coil | coil can roll and crush or strike him",
+        "Worker on flatbed trailer | works in active loading area without hard hat and in open sandals | inadequate protection around heavy material",
+        "Worker on fixed ladder | climbs/works at height without visible fall arrest | fall from height occurs"
+      ],
+      "evidence": "The animation shows a worker beside a large coil that rolls/crushes him and another worker falling from a ladder.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scenes are shown from external third-person viewpoints rather than a worker-worn view.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Some scenes show guardrails/railings, cones, and barricade-like edge protection around industrial areas.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A flatbed truck, ladders/industrial access structures, and hand tools are visible across the scenes.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Visible exposures include rolling heavy coils, crushing/struck-by events, ladder falls, and an explosion/fire at an industrial tank.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The rolling coil, explosion/fire, and fall from height are high-energy sources capable of severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "This is a 3D animated industrial safety clip showing multiple scenarios: a worker handling large coils on a flatbed, workers near a large tank that explodes, and a ladder fall inside an industrial space. The clip emphasizes high-energy hazards such as crushing, falling, and fire/explosion exposure.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The scenes show industrial handling, inspection, and emergency scenarios, but the construction phase is not clearly identifiable.",
+      "labels": [
+        "unclear"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The coil-handling worker lacks a hard hat and wears sandals, and the ladder/fall-height worker has no visible fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several industrial workers visibly wear hard hats, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are shown directly next to rolling coils, at the explosion area, and on the ladder where the fall occurs.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "Large tanks, piping, industrial structures, and plant-like equipment dominate the scenes.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "The visible tasks include material handling, industrial maintenance/inspection, and general site work rather than a specific craft.",
+      "labels": [
+        "laborer_helper",
+        "other"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "All scenes are computer-rendered 3D animation rather than live work footage.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip includes outdoor yard/tank scenes, indoor industrial areas, and an enclosed cylindrical/shaft-like space.",
+      "labels": [
+        "outdoor",
+        "indoor",
+        "confined"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most a small group of workers is visible in the same scene, generally one or two and later a few responders/vehicles.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

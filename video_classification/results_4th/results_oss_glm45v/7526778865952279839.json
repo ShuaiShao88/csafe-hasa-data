@@ -1,0 +1,109 @@
+{
+  "video_id": "7526778865952279839",
+  "folder": "177_7526778865952279839.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 13,
+  "caption": null,
+  "duration": 13,
+  "usage": {
+    "prompt_tokens": 10194,
+    "completion_tokens": 1444,
+    "total_tokens": 11638
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with workers and heavy machinery in operation"
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple workers visible on the structure and ground throughout the clip"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Wide third-person view of the construction site, not from a worker's perspective"
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open sky and outdoor construction environment visible"
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large concrete structure with cranes, typical of heavy civil projects"
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Structure is being demolished with debris falling and collapsing"
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Workers are involved in the demolition of the structure"
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Multiple cranes and other heavy machinery visible on site"
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "falls_from_height"
+      ],
+      "evidence": "Workers near cranes, with falling debris and elevated work"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery and falling debris pose high risk of injury"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are on the structure near machinery and collapsing debris"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers"
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers visible wearing hard hats and high-visibility vests"
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No missing PPE detected; workers are wearing required items"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers remain on the structure as it collapses",
+      "behavior_acts": [
+        "Workers on elevated structure during demolition"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction site with workers on a structure being demolished by cranes, with heavy machinery and falling debris",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "6919305858404846850",
+  "folder": "142_6919305858404846850.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 12,
+  "caption": null,
+  "duration": 12,
+  "usage": {
+    "prompt_tokens": 8086,
+    "completion_tokens": 823,
+    "total_tokens": 8909
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows a camera operator filming a construction site with a worker visible on a scaffold, suggesting authentic documentation rather than staging or animation."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is clearly visible on the scaffold in the camera’s viewfinder across multiple frames."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from the perspective of the camera operator holding the camera, with the camera body and viewfinder visible, indicating a first-person viewpoint."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors, with a clear view of a high-rise building under construction, sky, and surrounding cityscape."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building under construction is a tall, modern high-rise with glass facade, typical of commercial office or mixed-use development."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The building is in the structural and facade installation phase, with visible scaffolding and incomplete upper floors, consistent with core and shell work."
+    },
+    "trade": {
+      "labels": [
+        "other"
+      ],
+      "evidence": "The worker’s specific trade is not identifiable from the action shown; they appear to be performing general scaffolding or inspection work."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "The worker is on a scaffold (access equipment) and appears to be holding a small tool, possibly a hammer or measuring device (hand tool)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is positioned on a scaffold at a significant height with no visible guardrails or edge protection, exposing them to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height at this elevation constitute high-energy hazards capable of causing serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the scaffold at height, within the zone where a fall could occur, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, supervision, or other controls are present to mitigate the fall hazard in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is clearly wearing a white hard hat, high-visibility vest, and a full-body harness attached to the scaffold."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The worker is fully equipped with required PPE for the exposure (falls from height), so no PPE is missing per the deterministic rules."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The worker is properly harnessed and appears to be performing a routine task without unsafe acts.",
+      "behavior_acts": [
+        "Worker | standing on scaffold while secured by harness | no unsafe act observed"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A camera operator films a single worker on a high scaffold at a commercial high-rise construction site; the worker is properly harnessed and wearing PPE, but no edge protection is visible, creating a high-energy fall hazard at close proximity.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

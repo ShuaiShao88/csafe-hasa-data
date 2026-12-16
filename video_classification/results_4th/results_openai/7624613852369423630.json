@@ -1,0 +1,126 @@
+{
+  "video_id": "7624613852369423630",
+  "folder": "143_7624613852369423630.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 63,
+  "caption": null,
+  "duration": 63,
+  "usage": {
+    "prompt_tokens": 14687,
+    "completion_tokens": 2341,
+    "total_tokens": 17028
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "worker at furnace | climbs onto or leans over a wheelbarrow at an open molten-material pit | falls into high-heat material",
+        "loader operator | carries a large unsecured concrete block in a raised bucket near a pedestrian and truck | dropped-load and struck-by risk",
+        "worker at height | drills/chips concrete from a suspended position without visible eye protection | fall and flying-debris exposure",
+        "electrician | works inside an energized electrical cabinet | arc-flash/electrocution exposure"
+      ],
+      "evidence": "The animation shows workers falling into molten material, a loader dropping a block, a high worker using a power tool, and an electrical arc-flash explosion.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The views are third-person animated shots observing workers from outside the action.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Warning-style signs and small yellow barrier rails are visible in some work areas, but openings and energized equipment remain exposed.",
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A wheel loader, suspended height-access setup, electrical/power tools, and handled tools or equipment are shown.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to molten/fire hazards, a dropped load from a loader, height work, and an energized electrical cabinet.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_electricity",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "Molten material, mobile machinery with a raised load, height exposure, and energized electrical equipment are all potentially fatal sources.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "This is an animated safety clip showing several industrial/construction work scenarios. It depicts unsafe exposure around a molten pit, mobile equipment lifting a large block, suspended exterior work with a power tool, and electrical cabinet work ending in an arc-flash explosion.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible tasks include exterior fit-out/tool work and energized electrical cabinet work.",
+      "labels": [
+        "mep_fit_out",
+        "startup_energization"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Some active-area workers lack hard hats, workers near mobile equipment lack hi-vis, the drilling worker lacks visible eye protection, and a worker falls at an unguarded opening without fall arrest.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers visibly wear hard hats, orange vests, gloves, and one suspended worker wears a fall-arrest harness.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "fall_arrest_harness"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly beside or inside the reach of molten material, raised loads, machinery, height edges, and energized parts.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scenes show industrial facilities, switchgear, heavy equipment, and molten material handling.",
+      "label": "industrial"
+    },
+    "trade": {
+      "evidence": "Tasks shown include loader operation, concrete wall drilling/chipping, electrical cabinet work, and general material handling.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "electrician",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The characters, equipment, fire, and electrical effects are computer-generated animation.",
+      "label": "animation_simulation"
+    },
+    "workenv": {
+      "evidence": "The clip moves between indoor industrial/electrical rooms and outdoor yard or exterior wall work.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most a small group of several workers is visible at one time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

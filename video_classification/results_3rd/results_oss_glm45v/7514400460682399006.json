@@ -1,0 +1,112 @@
+{
+  "video_id": "7514400460682399006",
+  "folder": "151_7514400460682399006.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8005/v1",
+  "n_frames": 35,
+  "caption": null,
+  "duration": 35,
+  "usage": {
+    "prompt_tokens": 22910,
+    "completion_tokens": 1531,
+    "total_tokens": 24441
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Frames show actual construction workers performing tasks on a site with real equipment and environments."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "Multiple frames show groups of 6 or more workers collaborating on tasks like pipe installation and trench work."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a distance to view workers and activities, typical of third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "All frames depict open-air construction sites with dirt, sky, and outdoor elements."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale excavation, pipe installation, and heavy machinery indicate civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "Frames show trench digging (site prep) and pipe/structural framework installation (core shell)."
+    },
+    "trade": {
+      "labels": [
+        "plumber_hvac"
+      ],
+      "evidence": "Workers are handling and installing large pipes, typical of plumbing or HVAC trades."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator (heavy machinery) is visible, and workers use hand tools like hammers."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in deep trenches (fall hazard) and near heavy machinery (excavator)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Trench collapse and heavy machinery present risks that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside trenches (close to collapse hazard) and near operating machinery."
+    },
+    "controls": {
+      "labels": [
+        "barriers_fencing"
+      ],
+      "evidence": "Red fencing is visible in some frames, indicating barrier controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Multiple workers wear hard hats, high-visibility vests, gloves, and work boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing required PPE; no rules for missing items are triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers use PPE and follow procedures for trench and pipe installation.",
+      "behavior_acts": [
+        "Workers | Installing pipes in trenches | Using PPE and following safety procedures"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Construction workers installing large pipes in trenches on a heavy civil infrastructure site, with visible PPE and hazards like trench work and heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "video_id": "7602543384577838357",
+  "folder": "103_7602543384577838357.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 34,
+  "caption": null,
+  "duration": 34,
+  "usage": {
+    "prompt_tokens": 9670,
+    "completion_tokens": 1627,
+    "total_tokens": 11297
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Crane crew | hoisting a suspended load above/near an active roadway | no visible exclusion zone protecting traffic or pedestrians from a falling load"
+      ],
+      "evidence": "A crane load is suspended over or very near the street while vehicles and workers are visible below/nearby.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person vehicle/street viewpoint rather than a worker-worn camera.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "The site frontage has mesh fencing/barriers and scaffold/edge rail elements visible.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "A tower crane or crane boom is hoisting a load, and scaffolding/access structures are installed along the building.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment"
+      ]
+    },
+    "hazard": {
+      "evidence": "A suspended load is being moved above/near traffic and workers at the site frontage.",
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The suspended crane load could cause fatal injury if dropped.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an urban high-rise construction site beside an active roadway. A crane hoists a suspended load near the building while vehicles pass and several site workers stand near the sidewalk behind/near fencing and scaffolding.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The building exterior and scaffolded structure are still under construction with crane lifting activity present.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "Visible site workers appear to be wearing high-visibility gear and no deterministic missing-PPE rule is clearly triggered.",
+      "labels": [
+        "none"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers near the site frontage are visibly wearing high-visibility vests and at least some appear to have hard hats.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Traffic and workers appear within the potential drop zone or immediate operating area of the suspended load.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work is on a multi-story urban building that appears to be a commercial high-rise.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible activity is crane lifting with workers standing/assisting around the site frontage.",
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The footage appears to be a real street recording of an active construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work activity is outside along a street and building exterior.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Several workers are visible together near the sidewalk/site entrance, but fewer than six at one time.",
+      "label": "small_crew_2_5"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

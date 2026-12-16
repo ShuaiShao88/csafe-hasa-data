@@ -1,0 +1,109 @@
+{
+  "video_id": "7599144598417575198",
+  "folder": "022_7599144598417575198.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 7186,
+    "completion_tokens": 764,
+    "total_tokens": 7950
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual roofing work on a residential house with real tools and materials, and an unscripted fall occurs."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least three workers are visible on the roof and ground during the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is held by a bystander, showing a third-person view of the scene."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The entire scene takes place outside under a clear sky, on a residential lawn and roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The structure is a single-family house with siding and a garage, typical of residential construction."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are installing roofing materials, which is a finishing phase task."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "Workers are installing shingles or roofing panels on a sloped roof, which is the primary task of roofers."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "access_equipment"
+      ],
+      "evidence": "A ladder is used for roof access (access_equipment), and workers appear to be using hand tools for installation."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "struck_by_object"
+      ],
+      "evidence": "A worker falls from a ladder (falls_from_height), and the falling worker and materials strike a stack of roofing bundles (struck_by_object)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The fall from height (ladder to ground) and impact with materials present a high potential for serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on the ladder and roof edge, within the zone of falling energy, and lands on materials below."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No guardrails, fall arrest, barriers, signage, or supervision are visible; the ladder is not secured."
+    },
+    "ppe_present": {
+      "labels": [
+        "vest",
+        "hard_hat"
+      ],
+      "evidence": "The falling worker is wearing a high-visibility vest and a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker fell from height without a fall arrest harness, and no guardrail was present to protect the edge."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker descended the ladder while carrying a large panel, losing balance and falling — an unsafe act.",
+      "behavior_acts": [
+        "Worker | Descending ladder while carrying large panel | Unstable load and improper body position caused fall"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A roofer falls from a ladder while carrying a large panel on a residential roof, with no fall protection, striking materials below; other workers are present but no controls are in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

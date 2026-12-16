@@ -1,0 +1,119 @@
+{
+  "video_id": "7574732036095626497",
+  "folder": "073_7574732036095626497.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 81,
+  "caption": null,
+  "duration": 81,
+  "usage": {
+    "prompt_tokens": 39136,
+    "completion_tokens": 889,
+    "total_tokens": 40025
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Multiple workers performing unscripted, physically demanding tasks with real tools and materials in various construction settings."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Several different workers are shown across the clip, but no more than 2-5 are visible in any single scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "All shots are third-person, observing the workers from a distance, not from a first-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows work being done inside buildings (e.g., cutting concrete floors) and outside (e.g., cutting brick walls on a balcony)."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The settings include tiled balconies, interior rooms with windows, and brick walls typical of residential buildings."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation",
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are cutting concrete and brick, creating openings, and working around existing structures, indicating demolition and fit-out activities."
+    },
+    "trade": {
+      "labels": [
+        "demolition",
+        "laborer_helper",
+        "other"
+      ],
+      "evidence": "Workers are performing demolition tasks (cutting walls/floors) and general labor; some tasks don't fit a specific trade."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers are using large power saws and grinders; some are also using hand tools for clearing debris."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "exposure_to_harmful_environment",
+        "manual_handling_ergonomic",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are exposed to flying debris, dust, and loud noise; they are in close proximity to large, spinning saws and are performing heavy lifting."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The large, spinning blades of the power saws and the potential for falling debris from cut walls represent a high-energy hazard capable of causing severe injury."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are operating the power tools with their hands and bodies very close to the spinning blades and the point of cutting."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, machine guarding, barriers, or signage are present to mitigate the hazards shown."
+    },
+    "ppe_present": {
+      "labels": [
+        "gloves",
+        "boots",
+        "vest"
+      ],
+      "evidence": "Some workers are wearing gloves and boots; one worker is wearing a high-visibility vest."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Multiple workers are cutting without hard hats or eye protection, which is required for this type of work."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are performing high-risk tasks without required PPE and in close proximity to dangerous machinery.",
+      "behavior_acts": [
+        "Worker in red shirt | cutting concrete floor with large saw | no eye protection or hard hat",
+        "Worker in blue shirt | cutting brick wall with grinder | no eye protection or hard hat",
+        "Worker in yellow vest | cutting concrete wall with large saw | no eye protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A compilation of workers performing demolition and renovation tasks with large power saws in residential settings, consistently exhibiting unsafe behavior by lacking required PPE and working in close proximity to high-energy hazards.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

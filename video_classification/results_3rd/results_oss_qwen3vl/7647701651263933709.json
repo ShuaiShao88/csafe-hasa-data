@@ -1,0 +1,113 @@
+{
+  "video_id": "7647701651263933709",
+  "folder": "104_7647701651263933709.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8000/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 95,
+  "usage": {
+    "prompt_tokens": 33106,
+    "completion_tokens": 853,
+    "total_tokens": 33959
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Workers are performing actual electrical and framing tasks in an unfinished building with exposed studs and wiring, using real tools and PPE."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two distinct workers are visible at different times, one on a ladder and another assisting or observing, with a third briefly seen in the background."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is shot from a first-person perspective, with the camera holder’s hands and arms frequently visible, indicating a body-worn or handheld POV."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The entire scene takes place inside a building under construction with exposed wooden framing and ceiling ductwork."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The scale of the framing, presence of multiple electrical panels, and open-plan layout suggest a commercial or institutional building, not a single-family home."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The video shows both structural framing (core shell) and the installation of electrical wiring and fixtures (MEP fit-out)."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "carpenter"
+      ],
+      "evidence": "One worker is installing light fixtures and wiring (electrician), while another is securing wooden studs with a drill (carpenter)."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "A cordless drill is used for framing, and screwdrivers and wire connectors are visible, indicating both power and hand tools are in use."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity",
+        "falls_from_height"
+      ],
+      "evidence": "Workers are handling live electrical wires and working from a ladder at height, exposing them to electrical and fall hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of exposed electrical wiring and work at height (ladder) constitutes high-energy hazards that could cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are directly handling electrical wires and standing on a ladder within the fall zone, placing them in close proximity to the energy sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, or machine guarding are present; the work is being done without engineered or administrative controls."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles",
+        "boots"
+      ],
+      "evidence": "Workers are visibly wearing hard hats, safety glasses, and work boots throughout the clip."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE for the observed tasks (hard hat, eye protection, boots) is being worn; no rule for missing PPE is triggered."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are using appropriate PPE and tools correctly; no unsafe acts are observed.",
+      "behavior_acts": [
+        "Worker | Installing light fixture on ceiling | Safe act with proper PPE",
+        "Worker | Securing wooden stud with drill | Safe act with proper PPE"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers in a commercial building under construction perform electrical and carpentry tasks from a ladder, wearing full PPE, with no visible safety controls in place.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "video_id": "7435041455095155999",
+  "folder": "191_7435041455095155999.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 57,
+  "caption": null,
+  "duration": 57,
+  "usage": {
+    "prompt_tokens": 65620,
+    "completion_tokens": 799,
+    "thoughts_tokens": null,
+    "total_tokens": 66419
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows an electrician performing real diagnostic and installation work on an electrical panel."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "The video shows the main electrician filming and another worker in a hard hat and safety vest."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The majority of the video is filmed from a first-person perspective as the electrician works on the panel."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "The work is performed inside an electrical room or utility area of a building."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The size of the electrical panels and the brick interior walls indicate a commercial or institutional building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "The electrician is installing and testing circuit breakers inside an active electrical panel."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The worker is testing voltage, handling circuit breakers, and wiring a panel."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The worker uses hand tools like screwdrivers and a power impact driver to open and secure the panel covers."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "The worker is handling exposed, live wires and components inside an open electrical breaker panel."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The electrical panel contains high-voltage commercial power lines capable of causing severe shock or electrocution."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker's bare hands are directly touching wires and components inside the live electrical panel."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No administrative or engineering controls are active to prevent contact with live electrical components during this task."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing work boots, but is not wearing gloves, safety glasses, or a hard hat."
+    },
+    "ppe_missing": {
+      "labels": [
+        "gloves",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The worker is handling live electrical components bare-handed without insulated safety gloves or eye protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is working inside a live electrical panel with bare hands and no protective gloves.",
+      "behavior_acts": [
+        "Electrician | Working inside a live electrical panel bare-handed | Risk of severe electrical shock or electrocution"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "An electrician is filmed from a first-person perspective opening an electrical panel, testing circuits with a multimeter, and installing a new breaker bare-handed without protective gloves or safety glasses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

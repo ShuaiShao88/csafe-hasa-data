@@ -1,0 +1,111 @@
+{
+  "video_id": "7583156577536871702",
+  "folder": "145_7583156577536871702.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 11720,
+    "completion_tokens": 868,
+    "thoughts_tokens": null,
+    "total_tokens": 12588
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The physics of the falling concrete segment, the behavior of the dust clouds, and the repetitive, stiff movements of the workers indicate this is an AI-generated or 3D-animated simulation of a bridge collapse."
+    },
+    "worker_count": {
+      "label": "large_crew_6_plus",
+      "evidence": "There are dozens of animated worker figures positioned across the bridge deck and the lower roadway."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned at a high, static third-person vantage point overlooking the entire bridge construction site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outdoors on an elevated highway bridge overpass."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The project involves the construction of a major highway bridge or overpass structure."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "A massive precast concrete bridge girder is being lifted and installed onto the bridge piers."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "A crane operator is lifting the load while numerous ground workers stand by on the deck."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A large lattice boom crane and several construction trucks are visible on and near the bridge."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The massive concrete girder slips from its rigging, falling onto the bridge deck, crushing a truck, and threatening to strike or throw workers off the edge."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The suspended multi-ton concrete bridge segment represents a massive source of gravitational potential energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Multiple workers are standing directly underneath and adjacent to the path of the falling concrete girder."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, exclusion zones, or safety nets are present to protect the workers from the falling suspended load."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "The animated worker figures are depicted wearing orange high-visibility vests and white hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "The workers are wearing basic PPE (hard hats and vests) and there are no specific triggers for other specialized PPE."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are standing directly inside the danger zone of a heavy suspended load without an established exclusion zone.",
+      "behavior_acts": [
+        "CREW | Standing directly under and near a suspended heavy load | Exposed to catastrophic crush hazard when the rigging fails"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "This is a 3D animation/simulation depicting a catastrophic failure during a bridge construction lift, where a massive precast concrete girder slips from a crane's rigging and crashes onto the bridge deck, crushing a truck and endangering numerous nearby workers.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

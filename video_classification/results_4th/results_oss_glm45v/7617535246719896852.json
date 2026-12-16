@@ -1,0 +1,109 @@
+{
+  "video_id": "7617535246719896852",
+  "folder": "079_7617535246719896852.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 8,
+  "caption": null,
+  "duration": 8,
+  "usage": {
+    "prompt_tokens": 7304,
+    "completion_tokens": 1780,
+    "total_tokens": 9084
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Real construction site with heavy machinery (crane, excavator) demolishing a brick structure."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "One worker visible in the background of the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view of the construction site and machinery."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open outdoor setting with sky, landscape, and construction materials visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Demolition of a large brick structure, typical of industrial sites."
+    },
+    "phase": {
+      "labels": [
+        "demolition_renovation"
+      ],
+      "evidence": "Excavator is actively breaking down a brick chimney, indicating demolition work."
+    },
+    "trade": {
+      "labels": [
+        "demolition"
+      ],
+      "evidence": "Excavator is used to dismantle a brick structure, which is demolition work."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools"
+      ],
+      "evidence": "Crane and excavator (heavy machinery) and excavator's arm (power tool) are visible."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Falling debris from the chimney and workers near heavy machinery (crane, excavator)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falling debris from a tall structure and heavy machinery present, both high-energy sources."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are in the vicinity of the crane and excavator, which are high-energy sources."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls (guardrails, signage, barriers) in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible PPE (hard hat, vest, etc.) on the worker in the background."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Worker near heavy machinery (proximity_to_machinery) has no visible hi-vis vest, and no visible hard hat."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is in the vicinity of heavy machinery and falling debris without visible PPE.",
+      "behavior_acts": [
+        "Worker near heavy machinery and falling debris without visible PPE."
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Crane and excavator demolishing a brick chimney with a worker nearby, showing hazards like falling debris and proximity to heavy machinery.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

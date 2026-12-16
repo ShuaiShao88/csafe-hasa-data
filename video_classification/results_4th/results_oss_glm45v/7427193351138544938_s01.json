@@ -1,0 +1,107 @@
+{
+  "video_id": "7427193351138544938_s01",
+  "folder": "062_7427193351138544938_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 6148,
+    "completion_tokens": 2096,
+    "total_tokens": 8244
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Two workers in a real indoor work environment performing tasks."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers visible in the frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing both workers and their actions."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Enclosed space with walls, ceiling, and industrial equipment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Large electrical panels and industrial setting indicate an industrial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers performing electrical work on panels, part of mechanical/electrical fit-out."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Working on electrical equipment and panels, typical of electrician tasks."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker using a tool on the electrical panel, likely a power tool."
+    },
+    "hazard": {
+      "labels": [
+        "exposure_to_electricity"
+      ],
+      "evidence": "Workers are in direct contact with electrical panels, posing an electrical hazard."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electricity can cause severe injury or death, classifying as high energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly next to the electrical panel, within the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, signage, or supervision."
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker in suit has a visor (safety glasses/goggles) and gloves; other worker has gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker on left is not wearing a hard hat in an active work area."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers follow procedures, with one assisting to maintain safety around electrical panels.",
+      "behavior_acts": [
+        "Worker 1 | Assists with long pole | To maintain safe distance from electrical panel"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers performing electrical maintenance in an indoor industrial facility, with one worker in full protective gear and the other assisting with a long pole to ensure safety around electrical panels.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

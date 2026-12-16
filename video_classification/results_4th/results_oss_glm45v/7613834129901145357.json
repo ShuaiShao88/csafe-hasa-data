@@ -1,0 +1,110 @@
+{
+  "video_id": "7613834129901145357",
+  "folder": "155_7613834129901145357.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 59,
+  "caption": null,
+  "duration": 59,
+  "usage": {
+    "prompt_tokens": 17666,
+    "completion_tokens": 1887,
+    "total_tokens": 19553
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The clip shows workers performing construction tasks like bending, measuring, and installing metal pipes, which is consistent with real work footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible: one in a high-visibility vest and hard hat, and another (camera operator) wearing red gloves."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The majority of the clip is shot from a first-person perspective, showing the camera operator’s hands and feet."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting includes brick walls, concrete flooring, and visible sky, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The work is being done on a non-residential building with commercial equipment, suggesting a commercial sector."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers are installing metal pipes/conduit along walls, which is typical of MEP (mechanical, electrical, plumbing) fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "The task of installing metal conduit is a key responsibility of electricians."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "Workers use a power pipe bender (power tool) and hand tools like tape measures and levels."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "A worker is seen standing on a ladder, posing a fall hazard from height."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Falls from height are a high-energy hazard that could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker on the ladder is within the zone where a fall could occur, indicating close proximity to the hazard source."
+    },
+    "controls": {
+      "labels": [
+        "supervision_present"
+      ],
+      "evidence": "Two workers are present, indicating supervision, which is an administrative control."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "One worker wears a hard hat, high-visibility vest, gloves, and boots; the camera operator wears gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All visible workers are wearing appropriate PPE, so no items are missing."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers are wearing required PPE and using tools/ladders appropriately, indicating safe behavior.",
+      "behavior_acts": [
+        "WORKER | USES LADDER WITH HARD HAT AND VEST | NO UNSAFE ACTS"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Workers installing metal conduit on an outdoor commercial construction site, using ladders and PPE.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

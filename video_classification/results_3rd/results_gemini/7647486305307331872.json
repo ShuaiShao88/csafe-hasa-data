@@ -1,0 +1,110 @@
+{
+  "video_id": "7647486305307331872",
+  "folder": "200_7647486305307331872.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 13920,
+    "completion_tokens": 830,
+    "thoughts_tokens": null,
+    "total_tokens": 14750
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows actual construction equipment lifting rebar on a dirt site."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers are seen running away as the crane tips over."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The video is filmed from a third-person perspective capturing the crane and surrounding workers."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity takes place in an open dirt yard under a clear blue sky."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The large stock of rebar and heavy mobile crane suggest an industrial storage or staging yard."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The handling and staging of rebar bundles is typical of foundation and reinforcement preparation."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator",
+        "laborer_helper"
+      ],
+      "evidence": "An operator is controlling the mobile crane while laborers assist on the ground."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "A mobile crane is used to lift a heavy bundle of rebar."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are in close proximity to a tipping crane and a falling bundle of heavy rebar."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The tipping mobile crane and falling multi-ton bundle of rebar represent massive kinetic energy."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are standing directly next to the crane as it begins to tip into the trench."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No physical barriers, trench shoring, or warning signs are present to prevent the crane from tipping into the excavation."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "None of the visible workers are wearing any PPE such as hard hats, safety vests, or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest"
+      ],
+      "evidence": "Workers are in an active work area near heavy machinery without hard hats or high-visibility vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The crane is operated too close to an unsupported trench edge, causing the ground to collapse and the crane to tip.",
+      "behavior_acts": [
+        "EQUIPMENT OPERATOR | Operating crane too close to an un-shored trench edge | Causes ground collapse and crane tip-over",
+        "LABORERS | Standing directly in the fall zone of a suspended load and tipping crane | Exposes them to severe struck-by hazards"
+      ]
+    },
+    "your_confidence": "5 - Extremely confident / certain",
+    "overall": {
+      "scene_summary": "A mobile crane lifting a heavy bundle of rebar tips over into an open trench as the soil beneath its wheels collapses, forcing nearby workers to run for safety.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

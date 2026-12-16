@@ -1,0 +1,107 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 31002,
+    "completion_tokens": 2147,
+    "total_tokens": 33149
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The characters and scenes are clearly animated, not real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple frames show two workers on the scaffold."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The view is from a third-person perspective, showing the workers from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The setting is outside a building with open sky and greenery visible in the background."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a large commercial structure with extensive glass windows."
+    },
+    "phase": {
+      "labels": [
+        "finishes"
+      ],
+      "evidence": "Workers are performing window cleaning, which is a finishing task in construction."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "Workers are performing window cleaning tasks, which is a labor-related trade."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Workers use a suspended scaffold (access equipment) and long-handled window cleaning tools (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "Workers are on a suspended scaffold at height, exposed to fall risk."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from the scaffold height could result in serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned near the edge of the scaffold, within the fall hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection"
+      ],
+      "evidence": "The scaffold has yellow guardrails to prevent falls from the edge."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Both workers are clearly wearing red hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Workers have hard hats, and guardrails are present; no other PPE rules are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers are not using fall arrest harnesses while working at height, exposing them to fall risk.",
+      "behavior_acts": [
+        "WORKERS | NOT USING FALL ARREST HARNESS WHILE WORKING AT HEIGHT | EXPOSED TO FALL RISK"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "Animated video of workers on a suspended scaffold cleaning windows, with a fall incident occurring due to lack of fall arrest harnesses.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

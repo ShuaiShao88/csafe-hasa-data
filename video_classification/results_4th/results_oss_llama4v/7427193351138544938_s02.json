@@ -1,0 +1,112 @@
+{
+  "video_id": "7427193351138544938_s02",
+  "folder": "074_7427193351138544938_s02.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 6740,
+    "completion_tokens": 664,
+    "total_tokens": 7404
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The workers are performing a coordinated action with a safety bar."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two workers are visible in the scene."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the scene, capturing the workers from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The scene is set outside with a clear sky and trees visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The presence of a large electrical box or transformer suggests an industrial setting."
+    },
+    "phase": {
+      "labels": [],
+      "evidence": "The activity appears to be a safety demonstration or training."
+    },
+    "trade": {
+      "labels": [
+        "electrician",
+        "laborer_helper"
+      ],
+      "evidence": "The workers are interacting with electrical equipment and wearing protective gear."
+    },
+    "equip": {
+      "labels": [
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The workers are using a long safety bar."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "exposure_to_electricity"
+      ],
+      "evidence": "The workers are near an electrical box and handling a safety bar."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The presence of electrical equipment poses a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "One worker is very close to the electrical box."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "barriers_fencing"
+      ],
+      "evidence": "There is a fence and possibly warning signs on the electrical box."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The workers are wearing protective gear including hard hats, vests, safety glasses, and gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Both workers are wearing appropriate PPE for their tasks."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "The workers are performing a coordinated safety action.",
+      "behavior_acts": [
+        "Worker 1 | Handling safety bar | ",
+        "Worker 2 | Handling safety bar | "
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers in an industrial setting perform a safety demonstration with a long bar near an electrical box.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

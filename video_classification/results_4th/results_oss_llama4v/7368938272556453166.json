@@ -1,0 +1,114 @@
+{
+  "video_id": "7368938272556453166",
+  "folder": "078_7368938272556453166.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 49,
+  "caption": null,
+  "duration": 49,
+  "usage": {
+    "prompt_tokens": 52505,
+    "completion_tokens": 662,
+    "total_tokens": 53167
+  },
+  "labels_dropped": 1,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows animated workers on a platform outside a building."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible on the platform."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera shows the workers from an external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The workers are on a platform outside a building with a confined space."
+    },
+    "sector": {
+      "label": "commercial",
+      "evidence": "The building appears to be a commercial high-rise."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work",
+        "mep_fit_out"
+      ],
+      "evidence": "The workers are performing tasks that could be related to these phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers are wearing blue uniforms and red hard hats."
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "power_tools"
+      ],
+      "evidence": "The workers are using a platform and power tools."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery"
+      ],
+      "evidence": "The workers are on a platform high above the ground and near machinery."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The workers are at risk of falling from a great height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are very close to the edge of the platform."
+    },
+    "controls": {
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "The platform has guardrails and barriers."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "The workers are wearing hard hats."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest",
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "The workers are not wearing vests, safety glasses, or gloves."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers are not following safety protocols.",
+      "behavior_acts": [
+        "Worker 1 | not wearing safety glasses | why-unsafe: risk of eye injury",
+        "Worker 2 | not wearing gloves | why-unsafe: risk of hand injury"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The video shows two animated workers on a platform outside a commercial building, performing tasks without proper safety equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

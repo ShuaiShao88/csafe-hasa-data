@@ -1,0 +1,110 @@
+{
+  "video_id": "7647662123429973261",
+  "folder": "138_7647662123429973261.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 732,
+    "total_tokens": 5217
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Outdoor construction site with heavy machinery and workers in typical work attire, no signs of staging or simulation."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "At least two workers visible in different frames, one walking near machinery and another in the background."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the site and workers from a fixed external perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Open dirt field under overcast sky, no indoor structures visible."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "Large-scale earthwork with heavy machinery and rebar bundles, typical of civil infrastructure projects."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "Gravel and dirt ground with rebar bundles and earth-moving equipment, indicating early site prep or foundation work."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "Workers walking near machinery and rebar; one likely operating the skid steer, others assisting or moving materials."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "Yellow skid steer loader visible; rebar bundles suggest manual handling tools may be in use."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers walking near operating heavy machinery; rebar bundles suggest manual lifting hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Heavy machinery (skid steer) capable of causing serious injury if contacted."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker walking within a few feet of the skid steer loader, inside its potential movement zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, signage, barriers, or supervision; site appears uncontrolled."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "boots"
+      ],
+      "evidence": "Worker in foreground wears a hard hat and work boots; other workers partially visible but appear similarly equipped."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Worker near heavy machinery has no visible high-visibility vest, triggering the vest rule for proximity_to_machinery."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker walking near active machinery without high-vis vest and no clear safe path or supervision.",
+      "behavior_acts": [
+        "Worker | walking near operating skid steer without high-vis vest | increases risk of being struck by machinery"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Outdoor heavy civil site during foundation prep with workers near active skid steer; unsafe due to lack of high-vis vest and no controls; high-energy hazard present.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

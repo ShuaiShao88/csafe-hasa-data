@@ -1,0 +1,108 @@
+{
+  "video_id": "7554040635058081055",
+  "folder": "011_7554040635058081055.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 7,
+  "caption": null,
+  "duration": 7,
+  "usage": {
+    "prompt_tokens": 6726,
+    "completion_tokens": 2155,
+    "total_tokens": 8881
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing electrical work in a real outdoor setting with visible power lines and equipment."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible in all frames throughout the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective showing the worker and their surroundings."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "Sky and buildings are visible in the background, indicating an outdoor environment."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Electrical work on power lines is characteristic of industrial sector construction."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Electrical line installation is part of mechanical, electrical, and plumbing (MEP) fit-out work."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is handling electrical lines and using tools for electrical work."
+    },
+    "equip": {
+      "labels": [
+        "power_tools"
+      ],
+      "evidence": "Worker is using a red power tool (e.g., impact wrench) to perform tasks."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is elevated in a bucket lift (falls_from_height) and handling live electrical lines (exposure_to_electricity)."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Electricity is a high-energy hazard that can cause severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in direct contact with electrical lines, inside the hazard zone."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, or other engineering controls are present in the frames."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing a yellow hard hat and red/black protective gloves."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "Falls_from_height is coded, and the worker has no fall arrest harness visible (bucket lift is not a substitute for harness in this context)."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing work at height without required fall arrest protection.",
+      "behavior_acts": [
+        "WORKER | working on electrical lines at height without fall arrest harness | missing fall protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "A worker in a bucket lift performs electrical work on power lines, wearing a hard hat and gloves but missing a fall arrest harness.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

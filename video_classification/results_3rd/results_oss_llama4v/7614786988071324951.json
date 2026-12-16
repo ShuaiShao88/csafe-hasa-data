@@ -1,0 +1,118 @@
+{
+  "video_id": "7614786988071324951",
+  "folder": "029_7614786988071324951.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8002/v1",
+  "n_frames": 6,
+  "caption": null,
+  "duration": 6,
+  "usage": {
+    "prompt_tokens": 8774,
+    "completion_tokens": 751,
+    "total_tokens": 9525
+  },
+  "labels_dropped": 2,
+  "annotation": {
+    "video_authenticity": {
+      "label": "staged_demonstration",
+      "evidence": "The clip appears to be a staged demonstration of a construction site accident."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are two workers visible in the clip."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is positioned outside the workers, showing them from a third-person perspective."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The clip shows a construction site with an unfinished building in the background and dirt on the ground."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction site appears to be for a large infrastructure project, such as a building or a road."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "core_shell_work"
+      ],
+      "evidence": "The clip shows workers handling materials and equipment on a construction site, indicating site preparation and core shell work phases."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "The workers appear to be laborers or helpers, and one of them is operating a forklift."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The clip shows a forklift (heavy machinery) and workers handling pipes (hand tools)."
+    },
+    "hazard": {
+      "labels": [
+        "struck_by_object",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "The workers are at risk of being struck by the pipes or the forklift, and are handling heavy materials."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The forklift and the falling pipes pose a high-energy hazard."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The workers are in close proximity to the forklift and the falling pipes."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ],
+      "evidence": "There are no visible controls in the clip, but the workers appear to be aware of the hazards."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ],
+      "evidence": "The workers are wearing hard hats, vests, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "The workers are not wearing safety glasses or goggles while handling materials."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The workers appear to be engaging in unsafe behavior, such as running and not wearing safety glasses.",
+      "behavior_acts": [
+        "Worker 1 | running | to avoid being hit by pipes",
+        "Worker 2 | not wearing safety glasses | while handling materials"
+      ]
+    },
+    "your_confidence": null,
+    "overall": {
+      "scene_summary": "The clip shows a staged demonstration of a construction site accident, with two workers handling materials and equipment.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

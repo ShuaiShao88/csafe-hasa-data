@@ -1,0 +1,111 @@
+{
+  "video_id": "7224251936466275590",
+  "folder": "032_7224251936466275590.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 17,
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 10336,
+    "completion_tokens": 761,
+    "total_tokens": 11097
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Worker performing hands-on electrical box installation in an unfinished wooden frame, consistent with active construction."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout all frames."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view from a fixed or handheld camera, not worn by the worker."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Work is being done inside a framed structure with OSB sheathing and no visible sky or outdoor elements."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "Wood-framed construction with visible wiring and plumbing typical of single-family home building."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Installation of electrical boxes and visible wiring within wall framing indicates MEP fit-out phase."
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is installing an electrical box and handling wires, which is the core task of an electrician."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools"
+      ],
+      "evidence": "Worker uses a hammer and screwdriver; no power tools, heavy machinery, or access equipment are visible."
+    },
+    "hazard": {
+      "labels": [
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Worker is kneeling and reaching in a constrained space, which poses ergonomic strain risk."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "No high-energy sources like live electricity, heavy machinery, or fall hazards are present; hazard is ergonomic."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is directly interacting with the wooden structure and electrical box, within the zone of ergonomic strain."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible signage, supervision, guardrails, barriers, shoring, or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Worker is not wearing any visible PPE: no hard hat, vest, gloves, safety glasses, or boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Worker is in an active work area without a hard hat; no hi-vis vest near machinery (though none present); no eye protection while hammering; no gloves handling materials; footwear not visible but likely inappropriate given context."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is performing tasks without required PPE and in a posture that increases ergonomic risk.",
+      "behavior_acts": [
+        "Worker | hammering electrical box without gloves or eye protection | risk of flying debris and hand injury",
+        "Worker | kneeling in confined space without knee protection | ergonomic strain and potential injury"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician performs unsafe work installing an electrical box indoors without any PPE, in a residential framing environment, using hand tools and exhibiting ergonomic risk.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

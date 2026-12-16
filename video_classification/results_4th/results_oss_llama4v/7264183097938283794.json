@@ -1,0 +1,116 @@
+{
+  "video_id": "7264183097938283794",
+  "folder": "010_7264183097938283794.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+  "base_url": "http://localhost:8008/v1",
+  "n_frames": 5,
+  "caption": null,
+  "duration": 5,
+  "usage": {
+    "prompt_tokens": 7757,
+    "completion_tokens": 780,
+    "total_tokens": 8537
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a real construction site with workers and heavy machinery."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "There are approximately 5 workers visible in the trench and near the site."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The camera appears to be mounted on a vehicle or equipment, providing a first-person view of the site."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor",
+        "confined"
+      ],
+      "evidence": "The work is taking place outdoors in a trench, which is a confined space."
+    },
+    "sector": {
+      "label": "heavy_civil_infrastructure",
+      "evidence": "The construction of a large trench suggests work on a civil infrastructure project."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation"
+      ],
+      "evidence": "The video shows the excavation of a trench, which is part of site preparation."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper"
+      ],
+      "evidence": "The workers appear to be laborers or helpers, involved in manual tasks in the trench."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "hand_tools"
+      ],
+      "evidence": "An excavator is visible, and workers are using hand tools such as shovels."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "proximity_to_machinery",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are in a deep trench, near heavy machinery, and performing manual handling tasks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The excavator and the depth of the trench pose high-energy hazards."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are inside the trench, very close to the potential hazard of falling soil or equipment."
+    },
+    "controls": {
+      "labels": [
+        "signage_warnings",
+        "supervision_present",
+        "housekeeping_organized_storage"
+      ],
+      "evidence": "Some workers appear to be supervised, and there is a visible organization of the site."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Most workers are wearing hard hats, vests, and some form of gloves and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers in the trench are not wearing safety glasses or goggles while handling tools."
+    },
+    "behavior": {
+      "label": "safe_behavior",
+      "evidence": "Workers seem to be following safety protocols, wearing required PPE, but could improve with better visibility of safety acts.",
+      "behavior_acts": [
+        "Worker 1 | handling shovel | moving soil"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "The video shows a construction site where workers are digging a large trench with heavy machinery and manual tools. Workers are wearing most required PPE but may lack eye protection in some cases.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

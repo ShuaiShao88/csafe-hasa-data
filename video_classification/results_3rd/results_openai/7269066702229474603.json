@@ -1,0 +1,111 @@
+{
+  "video_id": "7269066702229474603",
+  "folder": "164_7269066702229474603.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 53,
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 12957,
+    "completion_tokens": 2698,
+    "total_tokens": 15655
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker | works in an active framed construction area without a hard hat | head injury exposure from overhead framing/materials",
+        "Worker | performs overhead cable routing from a stepladder without visible fall-arrest protection | fall-from-height exposure",
+        "Worker | wears low-cut athletic-style footwear instead of protective boots | foot injury risk"
+      ],
+      "evidence": "The worker pulls and routes cable overhead inside open framing while on a stepladder, with no hard hat or harness visible and low-cut shoes visible.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The worker is filmed from an external third-person viewpoint throughout the clip.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "No guardrails, barriers, warning signs, shoring, or machine guarding are visible in the work area.",
+      "labels": [
+        "none"
+      ]
+    },
+    "equip": {
+      "evidence": "A blue stepladder and hand tools/tool belt are visible while the worker routes cable.",
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "The worker is elevated on a stepladder, pulls overhead cable, and works around loose cables/debris on the floor.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "manual_handling_ergonomic"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible exposure is a potential fall while working from the stepladder.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "A single worker inside a wood-framed building routes yellow electrical cable through ceiling framing and wall studs. He uses a blue stepladder and hand tools while performing overhead rough-in electrical work.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The worker is installing/routing electrical cable in open framing before finishes are installed.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "The worker is in an active work area without a hard hat, is elevated without a visible harness, and appears to wear low-cut athletic-style shoes.",
+      "labels": [
+        "hard_hat",
+        "boots",
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "The worker clearly wears dark eye protection and gloves while handling the cable.",
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "The worker is directly on the ladder and within the fall/trip exposure zone while routing cable.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The scene shows wood stud walls and roof framing typical of a residential build-out.",
+      "label": "residential"
+    },
+    "trade": {
+      "evidence": "The task shown is routing electrical wiring through framed walls and ceiling areas.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The clip shows a worker performing an actual construction rough-in task in an unfinished framed building.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "All visible work occurs inside an unfinished framed structure.",
+      "labels": [
+        "indoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "Only one worker is visible at any time in the frames.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

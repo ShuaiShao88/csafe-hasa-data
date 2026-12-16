@@ -1,0 +1,115 @@
+{
+  "video_id": "7382678772924845358",
+  "folder": "020_7382678772924845358.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 79,
+  "caption": null,
+  "duration": 79,
+  "usage": {
+    "prompt_tokens": 17455,
+    "completion_tokens": 3865,
+    "total_tokens": 21320
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers in and around the excavation | work within the excavator swing/bucket area | struck-by and caught-in-between exposure",
+        "Workers near the excavation edge | stand by an unguarded drop without visible fall arrest | fall-from-height exposure"
+      ],
+      "evidence": "Workers are positioned near an open excavation while an excavator bucket and chain operate close overhead.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is filmed from a third-person viewpoint looking at the workers and equipment.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Several workers appear to be directing or monitoring the operation, but no guardrails or substantial barriers are visible at the excavation edge.",
+      "labels": [
+        "supervision_present"
+      ]
+    },
+    "equip": {
+      "evidence": "A tracked excavator, a ladder into the excavation, and small hand tools/layout tools are visible.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are on uneven spoil and near an open excavation while an excavator bucket operates close to people below.",
+      "labels": [
+        "falls_from_height",
+        "slips_trips_same_level",
+        "struck_by_object",
+        "caught_in_between",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The operating excavator, overhead bucket/chain, and excavation could cause fatal or severe injury.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip shows an outdoor excavation site with workers in high-visibility gear around a trench or utility structure. A tracked excavator is operating above and beside the excavation while workers and apparent supervisors stand nearby and point toward the work area.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible work involves excavation, earthmoving, and placement of a concrete utility structure.",
+      "labels": [
+        "site_preparation_foundation"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "No harnesses or guardrails are visible for workers standing near the excavation edge.",
+      "labels": [
+        "fall_arrest_harness"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Visible workers are wearing hard hats, high-visibility vests or shirts, eye protection, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are close to the excavator, bucket, and open excavation rather than separated by a safe distance.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be excavation and utility/drainage structure installation rather than building interior work.",
+      "label": "heavy_civil_infrastructure"
+    },
+    "trade": {
+      "evidence": "The tasks shown include operating an excavator and assisting with excavation and concrete utility structure placement.",
+      "labels": [
+        "mason_concrete_worker",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show active workers and machinery on a real outdoor construction site.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The entire scene is outside under an open sky.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At the widest view, six or more workers are visible including foreground workers, trench workers, a signaler, and the excavator operator.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "4 - Very confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

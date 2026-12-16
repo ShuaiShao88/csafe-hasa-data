@@ -1,0 +1,106 @@
+{
+  "video_id": "7607976272261598477",
+  "folder": "193_7607976272261598477.mp4",
+  "human_tags": [],
+  "provider": "gemini",
+  "model": "gemini-3.5-flash",
+  "mode": "frames",
+  "caption": null,
+  "duration": 17,
+  "usage": {
+    "prompt_tokens": 21620,
+    "completion_tokens": 779,
+    "thoughts_tokens": null,
+    "total_tokens": 22399
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The video shows a worker walking on an active residential shingle roof."
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible via their shadow and legs as they record the video."
+    },
+    "camera": {
+      "label": "egocentric",
+      "evidence": "The video is filmed from a first-person perspective looking down at the roof and the worker's own body."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The work is being performed on an outdoor residential roof."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The roof structure, shingles, and surrounding yard are typical of a residential home."
+    },
+    "phase": {
+      "labels": [
+        "core_shell_work"
+      ],
+      "evidence": "The worker is walking on completed roof shingles, which is part of the building envelope shell work."
+    },
+    "trade": {
+      "labels": [
+        "roofer"
+      ],
+      "evidence": "The worker is walking on a shingled roof inspecting a pipe boot flashing."
+    },
+    "equip": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No heavy machinery, power tools, hand tools, or access equipment are actively shown in use."
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height"
+      ],
+      "evidence": "The worker is walking on an elevated, sloped roof without visible edge protection or fall arrest systems."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "A fall from a residential roof height carries high gravitational energy capable of causing severe injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is standing directly on the elevated roof surface near the edge."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "There are no guardrails, safety nets, or administrative controls visible on the roof."
+    },
+    "ppe_present": {
+      "labels": [
+        "boots"
+      ],
+      "evidence": "The worker is wearing sneakers/work shoes visible at the bottom of the frame."
+    },
+    "ppe_missing": {
+      "labels": [
+        "fall_arrest_harness"
+      ],
+      "evidence": "The worker is exposed to a fall from height on a sloped roof with no harness or guardrail protection."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is walking on a sloped roof without fall protection while holding a camera/phone.",
+      "behavior_acts": [
+        "Worker | Walking on a high-slope roof without fall protection while holding a phone | Increases risk of slipping and falling from height"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An egocentric video shows a worker walking on a residential shingled roof near a pipe boot flashing. The worker is filming their path and shadow, demonstrating a lack of fall protection equipment while working at heights.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

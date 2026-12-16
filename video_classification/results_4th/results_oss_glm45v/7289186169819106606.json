@@ -1,0 +1,117 @@
+{
+  "video_id": "7289186169819106606",
+  "folder": "127_7289186169819106606.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 90,
+  "caption": null,
+  "duration": 104,
+  "usage": {
+    "prompt_tokens": 54700,
+    "completion_tokens": 1659,
+    "total_tokens": 56359
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "The video shows computer-generated characters and environments with instructional elements, typical of safety training animations."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple scenes show 1-3 workers at a time, with a maximum of approximately 3 workers visible simultaneously."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Most of the video uses third-person perspective to show the overall work environment and activities."
+    },
+    "workenv": {
+      "labels": [
+        "indoor",
+        "outdoor"
+      ],
+      "evidence": "The video shows both outdoor industrial sites with heavy machinery and indoor factory settings."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "The scenes depict industrial manufacturing and processing facilities with heavy machinery and production equipment."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "mep_fit_out",
+        "finishes"
+      ],
+      "evidence": "The video shows various construction and manufacturing activities including site work, equipment installation, and finishing tasks."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "carpenter"
+      ],
+      "evidence": "Workers are shown performing general labor tasks and woodworking/assembly work with various tools."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ],
+      "evidence": "The video displays industrial equipment including conveyor systems, cranes, nail guns, and various hand tools."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object",
+        "manual_handling_ergonomic"
+      ],
+      "evidence": "Workers are shown in close proximity to moving machinery, potential for being struck by equipment, and performing heavy manual handling tasks."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "The hazards involve heavy machinery and power tools that could realistically cause serious injury or death."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are positioned within the danger zone of various hazard sources throughout the video."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls such as guardrails, barriers, or proper supervision are demonstrated in the scenes."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "safety_glasses_goggles"
+      ],
+      "evidence": "Some workers are shown wearing hard hats, and safety glasses appear to be worn during certain tasks."
+    },
+    "ppe_missing": {
+      "labels": [
+        "vest"
+      ],
+      "evidence": "Workers near heavy machinery and vehicle traffic are not wearing high-visibility safety vests."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The video demonstrates multiple unsafe practices including working near moving machinery without proper protection and improper tool handling.",
+      "behavior_acts": [
+        "WORKER | Operating near moving conveyor belt | WHY UNSAFE: close proximity to machinery with moving parts",
+        "WORKER | Using nail gun without proper safety measures | WHY UNSAFE: potential for ricochet or misfire injuries"
+      ]
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "overall": {
+      "scene_summary": "An animated safety demonstration video showing various industrial hazards and unsafe practices in manufacturing and construction settings, including machinery operation, material handling, and tool use.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "video_id": "7317517427363892523",
+  "folder": "178_7317517427363892523.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 64,
+  "caption": null,
+  "duration": 64,
+  "usage": {
+    "prompt_tokens": 39672,
+    "completion_tokens": 1700,
+    "total_tokens": 41372
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "animation_simulation",
+      "evidence": "Stylized characters and machinery indicate an animated simulation rather than real footage."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Multiple workers appear in different scenes, but never more than 5 at once."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person view showing the entire scene from a distance, not first-person."
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Large industrial building with machinery inside, no outdoor elements visible."
+    },
+    "sector": {
+      "label": "industrial",
+      "evidence": "Presence of lathes, drill presses, and heavy industrial equipment indicates an industrial setting."
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Workers operating machinery like lathes and drill presses, typical of fit-out installation tasks."
+    },
+    "trade": {
+      "labels": [
+        "equipment_operator"
+      ],
+      "evidence": "Workers are operating industrial machinery (lathes, drill presses) as their primary task."
+    },
+    "equip": {
+      "labels": [
+        "heavy_machinery"
+      ],
+      "evidence": "Large industrial machines like lathes and drill presses are prominently featured."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery"
+      ],
+      "evidence": "Workers are positioned near rotating machinery, exposing them to entanglement hazards."
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Rotating machinery can cause severe injury or death, indicating high energy risk."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Workers are within the danger zone of rotating machinery parts."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails, barriers, or machine guarding are present."
+    },
+    "ppe_present": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are clearly wearing hard hats, high-visibility vests, gloves, and boots."
+    },
+    "ppe_missing": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "All required PPE (hard hat, vest, gloves, boots) are worn; no rules for missing PPE are triggered."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Workers perform acts that expose them to machinery hazards, such as standing too close to rotating parts.",
+      "behavior_acts": [
+        "Worker | Operates rotating lathe chuck while standing too close | Risk of entanglement in machinery",
+        "Worker | Does not maintain safe distance from drill press spindle | High risk of being struck by rotating parts"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Animated video of workers in an industrial factory performing unsafe acts near rotating machinery, leading to accidents.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

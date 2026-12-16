@@ -1,0 +1,113 @@
+{
+  "video_id": "7524724398935313694",
+  "folder": "089_7524724398935313694.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 10,
+  "caption": null,
+  "duration": 10,
+  "usage": {
+    "prompt_tokens": 5718,
+    "completion_tokens": 1692,
+    "total_tokens": 7410
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Workers on top | stand on a tilting elevated structure attached to crane lines | fall/struck-by risk from unstable suspended load",
+        "Ground workers | walk near and under the leaning structure | inside potential collapse and falling-debris zone"
+      ],
+      "evidence": "Workers remain on the elevated tilting structure while others walk at ground level beneath or near the unstable load.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The scene is filmed from a fixed third-person viewpoint looking at the structure and cranes.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible around the upper and lower platforms, but no clear ground exclusion barrier is shown.",
+      "labels": [
+        "guardrails_edge_protection"
+      ]
+    },
+    "equip": {
+      "evidence": "Multiple tower cranes and rigging lines are visible around the structure.",
+      "labels": [
+        "heavy_machinery"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are exposed to height, crane-rigged suspended/unstable structure, falling debris, dust, and nearby crane operations.",
+      "labels": [
+        "falls_from_height",
+        "struck_by_object",
+        "caught_in_between",
+        "exposure_to_harmful_environment",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The tilting elevated concrete/steel structure and crane rigging represent a high-energy collapse or struck-by source.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "An outdoor construction site shows tower cranes around a large elevated concrete/steel structure that is tilted while rigging lines hang above it. Several workers are on top of the structure and others are on the ground nearby amid debris and dust.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The partially built structural frame and core-like concrete elements indicate structural construction activity.",
+      "labels": [
+        "core_shell_work"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "At least one worker near the crane-rigged structure appears without high-visibility clothing, and some workers appear without clearly visible hard hats in the active work area.",
+      "labels": [
+        "hard_hat",
+        "vest"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Several workers are clearly wearing hard hats, orange high-visibility vests, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are on the tilting structure and on the ground within the apparent collapse and falling-object zone.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The site has tower cranes and a multi-story structural frame typical of a commercial building project.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "Workers appear to be handling structural/rigging work around a large steel/concrete assembly rather than finish or MEP tasks.",
+      "labels": [
+        "ironworker_welder",
+        "equipment_operator",
+        "laborer_helper"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames resemble real construction site footage with workers, cranes, debris, and dust present.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The work is taking place outside in an open construction site with tower cranes.",
+      "labels": [
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "More than six workers are visible at the same time on the structure and at ground level.",
+      "label": "large_crew_6_plus"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

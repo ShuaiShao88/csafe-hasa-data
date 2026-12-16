@@ -1,0 +1,109 @@
+{
+  "video_id": "7269066702229474603",
+  "folder": "164_7269066702229474603.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "zai-org/GLM-4.5V",
+  "base_url": "http://localhost:8007/v1",
+  "n_frames": 53,
+  "caption": null,
+  "duration": 53,
+  "usage": {
+    "prompt_tokens": 33314,
+    "completion_tokens": 1203,
+    "total_tokens": 34517
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "Video shows a worker performing electrical installation work in a residential construction site"
+    },
+    "worker_count": {
+      "label": "one_worker",
+      "evidence": "Only one worker is visible throughout the video"
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "Third-person perspective following the worker around the construction site"
+    },
+    "workenv": {
+      "labels": [
+        "indoor"
+      ],
+      "evidence": "Construction work is taking place inside a building with exposed wooden framing"
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The construction appears to be a house under construction with typical residential framing"
+    },
+    "phase": {
+      "labels": [
+        "mep_fit_out"
+      ],
+      "evidence": "Worker is installing electrical wiring and boxes in the building framing structure"
+    },
+    "trade": {
+      "labels": [
+        "electrician"
+      ],
+      "evidence": "Worker is installing electrical wiring, boxes, and performing electrical work"
+    },
+    "equip": {
+      "labels": [
+        "access_equipment",
+        "hand_tools"
+      ],
+      "evidence": "Worker is using a ladder (access equipment) and various hand tools for electrical work"
+    },
+    "hazard": {
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity"
+      ],
+      "evidence": "Worker is working at height on a ladder and handling electrical wiring"
+    },
+    "hazard_energy": {
+      "label": "high_energy",
+      "evidence": "Working at height and electrical work both present high energy hazards that could cause serious injury"
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "Worker is in close proximity to fall hazard (on ladder) and electrical hazard (handling wires)"
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible safety controls like guardrails or barriers in the video"
+    },
+    "ppe_present": {
+      "labels": [
+        "safety_glasses_goggles",
+        "gloves"
+      ],
+      "evidence": "Worker is wearing safety glasses/goggles and gloves while performing electrical work"
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat"
+      ],
+      "evidence": "Worker is in an active construction area but not wearing a hard hat"
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "Worker is missing required hard hat protection in an active construction work area",
+      "behavior_acts": [
+        "WORKER | NOT WEARING HARD HAT | working in active construction area without head protection"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "An electrician working on electrical installation in a residential construction site, using a ladder and handling wiring while wearing safety glasses and gloves but missing a hard hat",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "high",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

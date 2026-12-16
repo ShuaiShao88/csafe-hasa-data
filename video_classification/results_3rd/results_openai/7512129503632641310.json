@@ -1,0 +1,114 @@
+{
+  "video_id": "7512129503632641310",
+  "folder": "181_7512129503632641310.mp4",
+  "human_tags": [],
+  "model": "gpt-5.5",
+  "n_frames": 33,
+  "caption": null,
+  "duration": 33,
+  "usage": {
+    "prompt_tokens": 9497,
+    "completion_tokens": 2199,
+    "total_tokens": 11696
+  },
+  "annotation": {
+    "behavior": {
+      "behavior_acts": [
+        "Worker indoors | bends conduit in an active work area without a hard hat | head protection missing"
+      ],
+      "evidence": "One indoor work segment shows a worker bending conduit while wearing a vest and safety glasses but no hard hat.",
+      "label": "unsafe_behavior"
+    },
+    "camera": {
+      "evidence": "The clip is mostly filmed from a third-person handheld or set-down camera view, with only brief selfie-like shots.",
+      "label": "allocentric"
+    },
+    "controls": {
+      "evidence": "Guardrails are visible on the elevated red platform and rooftop perimeter, with site fencing visible near the telehandler area.",
+      "labels": [
+        "guardrails_edge_protection",
+        "barriers_fencing"
+      ]
+    },
+    "equip": {
+      "evidence": "The frames show a drill/portable power tool, hand tools and conduit bender, an elevated work platform, and a SkyTrak telehandler.",
+      "labels": [
+        "heavy_machinery",
+        "access_equipment",
+        "power_tools",
+        "hand_tools"
+      ]
+    },
+    "hazard": {
+      "evidence": "Workers are shown on a raised platform and roof, working at open electrical panels, and near a telehandler on the site.",
+      "labels": [
+        "falls_from_height",
+        "exposure_to_electricity",
+        "proximity_to_machinery"
+      ]
+    },
+    "hazard_energy": {
+      "evidence": "The most severe visible sources include elevated work areas, electrical equipment, and mobile machinery.",
+      "label": "high_energy"
+    },
+    "overall": {
+      "scene_summary": "The clip is a montage of electrical/conduit work in and around a commercial building, including indoor panel work, exterior wall-mounted electrical equipment, rooftop work, and a telehandler on site. Workers are generally wearing high-visibility vests and other PPE, with one indoor conduit-bending segment showing no hard hat.",
+      "safety_outcome": "unsafe"
+    },
+    "phase": {
+      "evidence": "The visible tasks involve installing or working on conduit, panels, and electrical equipment during building systems fit-out.",
+      "labels": [
+        "mep_fit_out"
+      ]
+    },
+    "ppe_missing": {
+      "evidence": "A worker performing indoor conduit bending in an active work area is visibly not wearing a hard hat.",
+      "labels": [
+        "hard_hat"
+      ]
+    },
+    "ppe_present": {
+      "evidence": "Across the clip, workers are clearly seen wearing hard hats, high-visibility vests, safety glasses, gloves, and work boots.",
+      "labels": [
+        "hard_hat",
+        "vest",
+        "safety_glasses_goggles",
+        "gloves",
+        "boots"
+      ]
+    },
+    "proximity_to_source": {
+      "evidence": "Workers are directly at open electrical equipment and on elevated surfaces, placing them close to the hazard sources.",
+      "label": "close_proximity"
+    },
+    "sector": {
+      "evidence": "The work appears to be on a larger nonresidential building with electrical rooms, exterior panels, and rooftop equipment.",
+      "label": "commercial"
+    },
+    "trade": {
+      "evidence": "The visible work centers on conduit, electrical panels, wiring, and electrical equipment installation.",
+      "labels": [
+        "electrician"
+      ]
+    },
+    "video_authenticity": {
+      "evidence": "The frames show ordinary jobsite activities and workers using tools in real construction environments.",
+      "label": "real_work_footage"
+    },
+    "workenv": {
+      "evidence": "The montage includes indoor electrical-room work and outdoor wall, rooftop, and yard areas.",
+      "labels": [
+        "indoor",
+        "outdoor"
+      ]
+    },
+    "worker_count": {
+      "evidence": "At most one clearly visible worker appears in any sampled frame.",
+      "label": "one_worker"
+    },
+    "your_confidence": "3 - Somewhat confident",
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "video_id": "7376701082262621486_s01",
+  "folder": "114_7376701082262621486_s01.mp4",
+  "human_tags": [],
+  "provider": "open_source",
+  "model": "Qwen/Qwen3-VL-235B-A22B-Instruct",
+  "base_url": "http://localhost:8010/v1",
+  "n_frames": 4,
+  "caption": null,
+  "duration": 4,
+  "usage": {
+    "prompt_tokens": 4485,
+    "completion_tokens": 825,
+    "total_tokens": 5310
+  },
+  "labels_dropped": 0,
+  "annotation": {
+    "video_authenticity": {
+      "label": "real_work_footage",
+      "evidence": "The scene shows a casual, unscripted moment of equipment loading at a residential driveway, with natural lighting and no production cues."
+    },
+    "worker_count": {
+      "label": "small_crew_2_5",
+      "evidence": "Two men are visible: one operating the machine and one standing nearby observing."
+    },
+    "camera": {
+      "label": "allocentric",
+      "evidence": "The camera is stationary and positioned at a third-person angle, capturing the full scene from a distance."
+    },
+    "workenv": {
+      "labels": [
+        "outdoor"
+      ],
+      "evidence": "The activity occurs on a paved driveway with trees and open sky visible; no indoor elements are shown."
+    },
+    "sector": {
+      "label": "residential",
+      "evidence": "The setting is a single-family home with a garage and driveway, typical of residential construction or maintenance."
+    },
+    "phase": {
+      "labels": [
+        "site_preparation_foundation",
+        "finishes"
+      ],
+      "evidence": "The presence of a lawn mower and driveway suggests landscaping or site cleanup, which can occur during site prep or final finishes."
+    },
+    "trade": {
+      "labels": [
+        "laborer_helper",
+        "equipment_operator"
+      ],
+      "evidence": "One worker is operating a piece of equipment (lawn mower) and the other appears to be assisting or supervising, consistent with laborer/helper roles."
+    },
+    "equip": {
+      "labels": [
+        "hand_tools",
+        "heavy_machinery"
+      ],
+      "evidence": "The lawn mower is a piece of heavy machinery; the ramps used are hand tools for positioning equipment."
+    },
+    "hazard": {
+      "labels": [
+        "proximity_to_machinery",
+        "struck_by_object"
+      ],
+      "evidence": "The worker is riding the lawn mower as it is being loaded, creating exposure to machinery and potential for being struck if it shifts or falls."
+    },
+    "hazard_energy": {
+      "label": "low_energy",
+      "evidence": "The machinery is small and low-speed; while hazardous, it lacks the energy to cause catastrophic injury like a large excavator or fall from height."
+    },
+    "proximity_to_source": {
+      "label": "close_proximity",
+      "evidence": "The worker is directly on and operating the machine as it is being loaded, placing him within the zone of potential movement or failure."
+    },
+    "controls": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "No visible guardrails, barriers, signage, supervision, or machine guarding are present during the loading operation."
+    },
+    "ppe_present": {
+      "labels": [
+        "none"
+      ],
+      "evidence": "Neither worker is visibly wearing any PPE such as hard hats, vests, gloves, or safety glasses."
+    },
+    "ppe_missing": {
+      "labels": [
+        "hard_hat",
+        "vest",
+        "gloves",
+        "boots"
+      ],
+      "evidence": "Workers are near machinery without hard hats or hi-vis vests; one is handling equipment bare-handed and wearing sneakers, triggering multiple PPE missing rules."
+    },
+    "behavior": {
+      "label": "unsafe_behavior",
+      "evidence": "The worker is riding the lawn mower during loading, which is an unsafe act that increases risk of being struck or falling.",
+      "behavior_acts": [
+        "Worker | riding lawn mower during loading | increases risk of being struck or falling"
+      ]
+    },
+    "your_confidence": "4 - Very confident",
+    "overall": {
+      "scene_summary": "Two workers load a lawn mower onto a pickup truck using ramps; one rides the machine during loading, creating proximity-to-machinery and struck-by hazards with no PPE or controls visible.",
+      "safety_outcome": "unsafe"
+    },
+    "risk_severity": "medium",
+    "safety_outcome": "unsafe",
+    "adjudication_flag": ""
+  }
+}
